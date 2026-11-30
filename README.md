@@ -94,6 +94,7 @@ Data/                source phenotype data
 PM data/             Biolog plate definitions and ingest
 pm_mining/           compound and descriptor mining for the PM panels
 biolog_pubs/         literature mining over Biolog publications
+template_biolog/     Biolog PM1-PM10 wells with structures and descriptors, as a reusable kit
 sdd/                 specifications: requirements, plans and acceptance criteria
 environment/         conda lockfiles
 manuscript/          manuscript drafts, figures and working documents
