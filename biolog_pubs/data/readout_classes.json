@@ -1,0 +1,67 @@
+{
+  "_README": [
+    "Per-table readout declarations -- the semantic seam of ADR-010.",
+    "What a PM table measured is a property of the TABLE, not of the row, so this",
+    "file turns 1,023 per-row judgements into one decision per table. The negative",
+    "call value is DERIVED from readout_class by pmcurate/calls.py; it is never",
+    "written by hand and never defaulted (FR-006, FR-007).",
+    "",
+    "readout_class vocabulary:",
+    "  respiration  -- tetrazolium dye reduction / colour intensity / OmniLog units.",
+    "                  A negative means the well never changed colour.",
+    "  growth       -- optical density or turbidity. A negative means no growth.",
+    "  growth_rate  -- a kinetic growth rate from an OD time course.",
+    "  differential -- a CONTRAST between genotypes or isolates, not a growth call.",
+    "                  Rows keep provenance and value but take NO call and are",
+    "                  excluded from the matrix.",
+    "",
+    "Every entry must carry `evidence` -- the Methods quote that justifies it.",
+    "A table absent from this file aborts the build rather than defaulting."
+  ],
+
+  "PMC5120136|mbo006163081st1.xlsx": {
+    "readout_class": "respiration",
+    "metric_expected": "ductape_activity_index",
+    "evidence": "DuctApe activity index (0-9) combines lag, slope, height and AUC of the OmniLog colorimetric signal; the underlying measurement is tetrazolium reduction, not turbidity.",
+    "source": "pm_mining/specs/PMC5120136_TableS1A.json call_rule.note"
+  },
+
+  "PMC6510287|table_3": {
+    "readout_class": "respiration",
+    "metric_expected": "binary",
+    "evidence": "'plates were incubated at 37C with bacterial active metabolism being read every 15 min for 24 h using Om[n]ilog reader (Biolog...), a system that uses respiration as a universal reporter of active metabolism'",
+    "source": "PMC6510287 Methods, via pm_mining/cache/xml/PMC6510287.xml",
+    "note": "Resolved during TG-02; this was one of the two tables requirements.md left open."
+  },
+
+  "PMC3783153|table_3": {
+    "readout_class": "respiration",
+    "metric_expected": "binary",
+    "evidence": "'It employs the reduction of tetrazolium dye by NADH as a reporter system for measuring respiration... Respiration is of course different from growth... Wells were considered positive if the final colour intensity value minus the negative control and minus the standard deviation of the negative controls was a positive value'",
+    "source": "PMC3783153 Methods, via pm_mining/cache/xml/PMC3783153.xml",
+    "note": "Resolved during TG-02. The authors themselves flag that respiration is not growth."
+  },
+
+  "PMC8147183|table_1": {
+    "readout_class": "respiration",
+    "metric_expected": "growth_rate",
+    "evidence": "'Each well contained a tetrazolium dye to detect color changes (colorless to red) due to cell respiration (NADH production). The color changes were automatically recorded every 15 min... and converted into OmniLog units'",
+    "source": "PMC8147183 Methods, via pm_mining/cache/xml/PMC8147183.xml",
+    "note": "The metric is NAMED growth_rate and the paper's prose says 'growth rates', but the instrument reads colour. This is precisely why ADR-010 requires the readout to be declared rather than inferred from the metric string -- inferring would have produced no_growth for 62 rows that never measured growth."
+  },
+
+  "PMC10470067|table_4": {
+    "readout_class": "differential",
+    "metric_expected": "fast_growth_binary",
+    "evidence": "Table footnote: '2 = both phcA mutant and WT grow fast; 1 = only phcA mutant; 0 = neither'. The cell encodes which genotype grew FASTER, not whether either grew.",
+    "source": "pm_mining/specs/PMC10470067_table_4.json call_rule.note",
+    "note": "216 rows keep value_raw, raw_verdict and provenance but take no call (FR-006)."
+  },
+
+  "PMC5421757|table_3": {
+    "readout_class": "differential",
+    "metric_expected": "",
+    "evidence": "'*' marks significantly BETTER utilisation of one isolate versus the other by AUC -- a comparative marker, not a growth/no-growth call. The pilot spec deliberately carries no call_rule for this table.",
+    "source": "pm_mining/specs/PMC5421757_table_3.json notes"
+  }
+}

@@ -1,0 +1,16 @@
+conflict_type,smiles_canonical,compound_name,activity_canonical,evidence_sources,provenance_ref,name_compound_csv,activity_compound_csv
+exact_structure_dropped_from_combined,CC(C)C[C@H](N)C(=O)O,L-Leucine | L-leucine,"0,1","biolog,fitness_browser",label_row=160;workbook_row=163;label_row=246;workbook_row=255,,
+exact_structure_dropped_from_combined,CC(O)CO,"1,2-Propanediol | 1,2-propanediol","0,1","biolog,fitness_browser",label_row=37;workbook_row=37;label_row=175;workbook_row=178,,
+exact_structure_dropped_from_combined,CCC(O)C(=O)O,α-Hydroxy Butyric Acid | ß-Hydroxy Butyric Acid,"0,1","biolog,biolog",label_row=50;workbook_row=50;label_row=135;workbook_row=137,,
+exact_structure_dropped_from_combined,CSCC[C@H](N)C(=O)O,L-Methionine | L-methionine,"0,1","biolog,fitness_browser",label_row=162;workbook_row=165;label_row=248;workbook_row=257,,
+exact_structure_dropped_from_combined,C[C@@H](O)[C@H](N)C(=O)O,L-Threonine | L-threonine,"0,1","biolog,fitness_browser",label_row=71;workbook_row=71;label_row=255;workbook_row=264,,
+exact_structure_dropped_from_combined,NCC(=O)O,Glycine | glycine,"0,1","biolog,fitness_browser",label_row=155;workbook_row=158;label_row=238;workbook_row=244,,
+exact_structure_dropped_from_combined,N[C@@H](Cc1ccccc1)C(=O)O,L-Phenylalanine | L-phenylalanine,"0,1","biolog,fitness_browser",label_row=164;workbook_row=167;label_row=250;workbook_row=259,,
+exact_structure_dropped_from_biolog_only,CCC(O)C(=O)O,α-Hydroxy Butyric Acid | ß-Hydroxy Butyric Acid,"0,1","biolog,biolog",label_row=50;workbook_row=50;label_row=135;workbook_row=137,,
+inter_file_vs_compound_csv,CC(C)C[C@H](N)C(=O)O,L-leucine,1,fitness_browser,label_row=246;workbook_row=255,L-Leucine,0.0
+inter_file_vs_compound_csv,CC(O)CO,"1,2-propanediol",1,fitness_browser,label_row=175;workbook_row=178,"1,2-Propanediol",0.0
+inter_file_vs_compound_csv,CCC(O)C(=O)O,ß-Hydroxy Butyric Acid,1,biolog,label_row=135;workbook_row=137,α-Hydroxy Butyric Acid,0.0
+inter_file_vs_compound_csv,CSCC[C@H](N)C(=O)O,L-methionine,1,fitness_browser,label_row=248;workbook_row=257,L-Methionine,0.0
+inter_file_vs_compound_csv,C[C@@H](O)[C@H](N)C(=O)O,L-threonine,1,fitness_browser,label_row=255;workbook_row=264,L-Threonine,0.0
+inter_file_vs_compound_csv,NCC(=O)O,glycine,1,fitness_browser,label_row=238;workbook_row=244,Glycine,0.0
+inter_file_vs_compound_csv,N[C@@H](Cc1ccccc1)C(=O)O,L-phenylalanine,1,fitness_browser,label_row=250;workbook_row=259,L-Phenylalanine,0.0

@@ -1,0 +1,43 @@
+{
+  "best_rung": "ag_nested_best",
+  "combined": {
+    "lr_rdkit2d": {
+      "observed_auroc_r0": 0.8195,
+      "n_shuffles": 100,
+      "null_mean": 0.4943,
+      "null_sd": 0.0462,
+      "null_q95": 0.5619,
+      "p": 0.009900990099009901,
+      "note": "whole pipeline incl. inner-CV C selection"
+    },
+    "lgbm_combined": {
+      "observed_auroc_r0": 0.8468,
+      "n_shuffles": 100,
+      "null_mean": 0.4962,
+      "null_sd": 0.0499,
+      "null_q95": 0.5648,
+      "p": 0.009900990099009901,
+      "note": "fixed-config LightGBM on combined 2D+3D features: AutoGluon proxy (ADR-025)"
+    }
+  },
+  "biolog_only": {
+    "lr_rdkit2d": {
+      "observed_auroc_r0": 0.6978,
+      "n_shuffles": 100,
+      "null_mean": 0.485,
+      "null_sd": 0.0533,
+      "null_q95": 0.577,
+      "p": 0.009900990099009901,
+      "note": "whole pipeline incl. inner-CV C selection"
+    },
+    "lgbm_combined": {
+      "observed_auroc_r0": 0.7288,
+      "n_shuffles": 100,
+      "null_mean": 0.4828,
+      "null_sd": 0.0605,
+      "null_q95": 0.5791,
+      "p": 0.009900990099009901,
+      "note": "fixed-config LightGBM on combined 2D+3D features: AutoGluon proxy (ADR-025)"
+    }
+  }
+}

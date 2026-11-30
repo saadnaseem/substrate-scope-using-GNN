@@ -1,0 +1,26 @@
+{
+ "selected": {
+  "colsample_bytree": 0.5196304046796006,
+  "learning_rate": 0.026889234022734337,
+  "min_child_samples": 10,
+  "n_estimators": 100,
+  "num_leaves": 7,
+  "reg_lambda": 0.021783232593009995,
+  "subsample": 0.7432264814557737
+ },
+ "inner_auroc": 0.7763413742690058,
+ "n_configs": 20,
+ "cell": "gbm_ecfp4__biolog_only__tanimoto_cluster__r0f4",
+ "rung": "gbm_ecfp4",
+ "feature_set": "ecfp4",
+ "feature_dim": 2048,
+ "variant": "biolog_only",
+ "split_type": "tanimoto_cluster",
+ "repeat": 0,
+ "fold": 4,
+ "n_train": 139,
+ "n_test": 33,
+ "inner_seed": 30034,
+ "outer_auroc": 0.6756198347107438,
+ "wall_seconds": 3.9
+}

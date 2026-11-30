@@ -1,0 +1,50 @@
+{
+  "pmcid": "PMC3783153",
+  "doi": "10.1371/journal.pone.0075913",
+  "locator": "table_3",
+  "orientation": "rows_are_compounds",
+  "header_row": 0,
+  "data_start_row": 1,
+  "compound_axis_index": 0,
+  "metric": "binary",
+  "plate_hint": [
+    "PM1",
+    "PM2",
+    "PM3"
+  ],
+  "plate_source": "methods",
+  "skip_labels": [
+    "substrates"
+  ],
+  "series": [
+    {
+      "column": 1,
+      "organism": "Mycobacterium tuberculosis",
+      "strain": "H37Rv",
+      "organism_verbatim": "M. tuberculosis (Biolog column)"
+    },
+    {
+      "column": 4,
+      "organism": "Mycobacterium bovis",
+      "strain": "",
+      "organism_verbatim": "M. bovis (Biolog column)"
+    },
+    {
+      "column": 7,
+      "organism": "Mycobacterium bovis",
+      "strain": "BCG",
+      "organism_verbatim": "M. bovis BCG (Biolog column)"
+    }
+  ],
+  "call_rule": {
+    "kind": "value_map",
+    "basis": "author_stated",
+    "map": {
+      "C": "positive",
+      "-": "negative",
+      "NT": "not_tested"
+    },
+    "note": "table footnote: C = utilised as a carbon substrate; - = not utilised; NT = not tested"
+  },
+  "notes": "Columns 2,3,5,6,8,9 are Roisin's agar and in-silico predictions, NOT Biolog -- deliberately excluded. Only the three Biolog columns are PM observations. 'C>' appears once and is left unmapped so it surfaces as a flag. Methods state 'PM1, 2a, 3b' -- the elided list form, which the plate parser now expands; the hint was PM1-only before that fix and produced spurious plate_conflict flags."
+}

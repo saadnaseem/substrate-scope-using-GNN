@@ -1,0 +1,133 @@
+{
+  "knc": "KNC (k-nearest-class preservation) considered and dropped: with two classes it reduces to k=1 and carries no information (FR-036b).",
+  "continuity_source": "trustworthiness and continuity implemented in this script from Venna & Kaski's rank definitions; scikit-learn provides no continuity (FR-036a).",
+  "lcmc": "chance-corrected LCMC = Q_NX(K) - K/(N-1) (Chen & Buja 2009); baseline K/(N-1) is the hypergeometric expectation (FR-036f).",
+  "no_random_overlap_z": "no metric is reported as a z-score or p-value against a random-overlap null (FR-036e1).",
+  "tsne": "t-SNE not reported. At n=226: perplexity heuristic n/100 = 2.3; learning rate n/12 = 18.8 (< the authors' floor of 200); sklearn 'auto' = 50 (FR-035c).",
+  "scrna_dr2020": "not installed or vendored (no licence, dead APIs); metric definitions reimplemented (FR-038c).",
+  "glass_box_umap": "not used (FR-038b).",
+  "pcs_as_features": "no PCA component is used as a model input anywhere in Phase P (FR-038a).",
+  "fr038_rule": {
+    "combined": {
+      "umap_minus_pca": {
+        "trustworthiness_k10_mean": 0.118,
+        "continuity_k10_mean": 0.0516,
+        "neighbourhood_preservation_k5_mean": 0.2561,
+        "random_triplet_accuracy_mean": -0.0352,
+        "distance_spearman_mean": -0.0687,
+        "lcmc_k10_mean": 0.2428
+      },
+      "umap_better_by_more_than_0_02_on": [
+        "trustworthiness_k10_mean",
+        "continuity_k10_mean",
+        "neighbourhood_preservation_k5_mean",
+        "lcmc_k10_mean"
+      ],
+      "decision": "UMAP exceeds PCA by >0.02 on some metrics; PCA remains main text per FR-034, UMAP SI with this gap reported"
+    },
+    "biolog_only": {
+      "umap_minus_pca": {
+        "trustworthiness_k10_mean": 0.0659,
+        "continuity_k10_mean": 0.0424,
+        "neighbourhood_preservation_k5_mean": 0.2075,
+        "random_triplet_accuracy_mean": -0.0242,
+        "distance_spearman_mean": -0.0949,
+        "lcmc_k10_mean": 0.223
+      },
+      "umap_better_by_more_than_0_02_on": [
+        "trustworthiness_k10_mean",
+        "continuity_k10_mean",
+        "neighbourhood_preservation_k5_mean",
+        "lcmc_k10_mean"
+      ],
+      "decision": "UMAP exceeds PCA by >0.02 on some metrics; PCA remains main text per FR-034, UMAP SI with this gap reported"
+    }
+  },
+  "lcmc_dominance": {
+    "combined": [
+      {
+        "embedding": "umap_nn10_md0.5",
+        "K_from": 6,
+        "K_to": 14
+      },
+      {
+        "embedding": "umap_nn30_md0.5",
+        "K_from": 19,
+        "K_to": 33
+      },
+      {
+        "embedding": "umap_nn50_md0.1",
+        "K_from": 36,
+        "K_to": 47
+      },
+      {
+        "embedding": "umap_nn50_md0.5",
+        "K_from": 48,
+        "K_to": 138
+      },
+      {
+        "embedding": "pca",
+        "K_from": 139,
+        "K_to": 173
+      },
+      {
+        "embedding": "umap_nn50_md0.1",
+        "K_from": 174,
+        "K_to": 196
+      },
+      {
+        "embedding": "umap_nn30_md0.5",
+        "K_from": 197,
+        "K_to": 221
+      }
+    ],
+    "biolog_only": [
+      {
+        "embedding": "umap_nn5_md0.5",
+        "K_from": 2,
+        "K_to": 6
+      },
+      {
+        "embedding": "umap_nn10_md0.5",
+        "K_from": 7,
+        "K_to": 13
+      },
+      {
+        "embedding": "umap_nn30_md0.5",
+        "K_from": 27,
+        "K_to": 36
+      },
+      {
+        "embedding": "umap_nn50_md0.1",
+        "K_from": 37,
+        "K_to": 45
+      },
+      {
+        "embedding": "umap_nn50_md0.5",
+        "K_from": 49,
+        "K_to": 80
+      },
+      {
+        "embedding": "umap_nn50_md0.5",
+        "K_from": 82,
+        "K_to": 91
+      },
+      {
+        "embedding": "umap_nn50_md0.0",
+        "K_from": 92,
+        "K_to": 138
+      },
+      {
+        "embedding": "umap_nn50_md0.1",
+        "K_from": 150,
+        "K_to": 157
+      },
+      {
+        "embedding": "pca",
+        "K_from": 159,
+        "K_to": 170
+      }
+    ]
+  },
+  "seeds": "PCA and classical MDS are deterministic (SD 0 by construction); UMAP over random_state 0-4."
+}

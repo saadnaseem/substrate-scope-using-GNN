@@ -1,0 +1,14 @@
+model,family,feature_set,variant,split_type,repeat,fold,inchikey,y_true,y_score
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,BJRNKVDFDLYUGJ-RMPHRYRLSA-N,0,0.13735934367145403
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,DLRVVLDZNNYCBX-LIZSDCNHSA-N,0,0.1116494086451165
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,DLRVVLDZNNYCBX-ZZFZYMBESA-N,0,0.1116494086451165
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,FGMPLJWBKKVCDB-BYPYZUCNSA-N,1,0.5186125653694151
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,GKUQBELMWYQKKJ-UHFFFAOYSA-N,0,0.16881699234786043
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,HNDVDQJCIGZPNO-YFKPBYRVSA-N,1,0.6294818283217307
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,KZNQNBZMBZJQJO-YFKPBYRVSA-N,0,0.4534116795107477
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,LMRVFVDBBWZLJM-KZCQQNKXSA-N,0,0.11440358865293855
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,MUPFEKGTMRGPLJ-BQCSWRFHSA-N,0,0.11440358865293855
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,NGFMICBWJRZIBI-UJPOAAIJSA-N,0,0.1250274408269731
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,ODHCTXKNWHHXJC-VKHMYHEASA-N,1,0.5128332437953769
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,ONIBWKKTOPOVIA-BYPYZUCNSA-N,1,0.516221784008185
+gbm_ecfp4,descriptor,ecfp4,biolog_only,scaffold,2,4,QWIZNVHXZXRPDR-WSCXOGSTSA-N,0,0.1116494086451165

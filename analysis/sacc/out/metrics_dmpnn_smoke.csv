@@ -1,0 +1,2 @@
+dataset,split,model,fold,n_test,prevalence,auroc,auprc
+carbon_only,scaffold,dmpnn,0,31,0.129,0.6759259259259258,0.25666666666666665

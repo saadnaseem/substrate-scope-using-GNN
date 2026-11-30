@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.03359818286283781
+ },
+ "inner_auroc": 0.898125,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__combined__class_holdout__r0f3",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "combined",
+ "split_type": "class_holdout",
+ "repeat": 0,
+ "fold": 3,
+ "n_train": 168,
+ "n_test": 58,
+ "inner_seed": 30033,
+ "outer_auroc": 0.6629901960784313,
+ "wall_seconds": 4.2
+}

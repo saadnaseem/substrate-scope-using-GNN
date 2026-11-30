@@ -1,0 +1,32 @@
+{
+  "F1_plate_confound": {
+    "caption": "Prevalence of a positive call by Biolog plate for S. cerevisiae S288c. The published model was trained on all four plates pooled into a single binary target, so plate identity \u2014 which is readable from structure \u2014 carries most of the label signal."
+  },
+  "F2_attrition": {
+    "caption": "Reduction from the 384 wells published in Supplementary Data 1 to the compounds that can actually train a carbon-source model. The binding constraint is positives, not compounds."
+  },
+  "F3_leakage": {
+    "caption": "Structural leakage from training into the held-out set. The published single 80/20 partition placed a structurally identical compound in training for 37% of its test set; the scaffold and class splits remove identical-structure leakage entirely."
+  },
+  "F4_confound_vs_models": {
+    "caption": "Pooled out-of-fold performance on the four-plate merged target, with bootstrap 95% CIs. The plate-prior comparator uses no molecular information at all, yet its CI contains the published AUROC of 0.753 \u2014 so the published number does not evidence structure-based prediction of carbon utilization."
+  },
+  "F5_carbon_only": {
+    "caption": "The mission-scope task: carbon-source utilization only, deduplicated, contradictory labels removed. A modest signal survives every split type, including chemical-class holdout: the best models reach AUROC ~0.70-0.75 with CI lower bounds above 0.5. AUPRC is 2-3x the 0.128 chance level, and the Tanimoto 1-NN baseline overlaps every learned model, so at n=156 no model can be ranked above similarity."
+  },
+  "F6_roc_pr_curves": {
+    "caption": "Pooled out-of-fold ROC and precision-recall curves under the scaffold-held-out split. The PR panels carry the prevalence line, which is the only honest reference for AUPRC under imbalance."
+  },
+  "F7_calibration": {
+    "caption": "Reliability curves with expected calibration error, pooled out-of-fold under the scaffold split. A predicted 0.8 should be right 80% of the time; departures bound how a probability from this model may be used to rank compounds."
+  },
+  "F8_applicability_domain": {
+    "caption": "Applicability domain for the carbon-only scaffold split. Panel A: how structurally close each held-out compound is to its training set. Panel B: AUROC inside and outside a Tanimoto 0.4 domain, which bounds where a prediction may be trusted."
+  },
+  "F9_chemical_space": {
+    "caption": "PCA of ECFP4 fingerprints for all 363 resolved compounds. Panel A: the three nutrient categories occupy distinguishable regions, which is why a structure-only model can infer the source plate and inherit its prevalence. Panel B: within the carbon plates the used and unused compounds are not separated, which is the actual difficulty."
+  },
+  "F10_published_reproduction": {
+    "caption": "The published S. cerevisiae result re-examined on its own predictions. Panel B adds the bootstrap CI that was not reported. Panel C shows the model's mean predicted probability per source plate tracking that plate's observed prevalence, which is the signature of the plate confound."
+  }
+}

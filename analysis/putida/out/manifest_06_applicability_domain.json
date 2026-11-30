@@ -1,0 +1,36 @@
+{
+  "name": "06_applicability_domain",
+  "written_utc": "2026-10-12T06:40:45+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "fingerprint": "ECFP4 counts (2048, achiral), MinMax similarity",
+    "bins": [
+      "[0,0.3)",
+      "[0.3,0.5)",
+      "[0.5,0.7)",
+      "[0.7,1]"
+    ],
+    "in_domain_sim": 0.5,
+    "pca_variance": 0.9
+  },
+  "inputs": {
+    "fingerprints": {
+      "path": "analysis/putida/out/fingerprints.npz",
+      "sha256": "d2863b5817c1e33a92186e1824b20ed0ced014e895c068052fae439c58a636cb"
+    },
+    "oof_baselines": {
+      "path": "analysis/putida/out/oof_baselines.csv",
+      "sha256": "2a613bd670fa13bb965be28218f8f015c0ed4164249a747aba8bb32cb70b5bb9"
+    }
+  },
+  "outputs": {
+    "ad_report": {
+      "path": "analysis/putida/out/ad_report.csv",
+      "sha256": "acdbfc23302111ff1e5b51f0cc9e34c737be5fa84738c392aa85108e46ede88e"
+    },
+    "stratified": {
+      "path": "analysis/putida/out/stratified_by_similarity_baselines.csv",
+      "sha256": "fd16c0b482ee6cfa0c538579d4b7249ae5085c58160e8bc94fef21bbbad617e0"
+    }
+  }
+}

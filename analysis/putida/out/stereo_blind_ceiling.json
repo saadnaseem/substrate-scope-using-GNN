@@ -1,0 +1,108 @@
+{
+  "combined": {
+    "variant": "combined",
+    "n": 226,
+    "n_pos": 112,
+    "prevalence": 0.4956,
+    "n_flat_groups": 188,
+    "n_multi_member_groups": 20,
+    "n_conflicting_groups": 6,
+    "n_compounds_in_conflicting_groups": 18,
+    "conflicting_group_counts": [
+      {
+        "structure_key_flat": "NC(CC(=O)O)C(=O)O",
+        "n_pos": 1,
+        "n_neg": 1,
+        "names": "L-Aspartic Acid | L-aspartic acid | D-Aspartic Acid"
+      },
+      {
+        "structure_key_flat": "NC(CO)C(=O)O",
+        "n_pos": 1,
+        "n_neg": 1,
+        "names": "L-Serine | L-serine | D-Serine"
+      },
+      {
+        "structure_key_flat": "O=C(CO)C(O)C(O)C(O)CO",
+        "n_pos": 1,
+        "n_neg": 3,
+        "names": "L-Sorbose | D-Tagatose | D-Psicose | D-Fructose"
+      },
+      {
+        "structure_key_flat": "O=C(O)CC(O)C(=O)O",
+        "n_pos": 2,
+        "n_neg": 1,
+        "names": "L-Malic Acid | D,L-Malic Acid | D-Malic Acid"
+      },
+      {
+        "structure_key_flat": "O=C1OC(C(O)CO)C(O)C1O",
+        "n_pos": 1,
+        "n_neg": 1,
+        "names": "D-Galactonic Acid-γ-Lactone | L-Galactonic Acid-γ-Lactone"
+      },
+      {
+        "structure_key_flat": "O=CC(O)C(O)C(O)C(O)CO",
+        "n_pos": 2,
+        "n_neg": 3,
+        "names": "ß-D-Allose | D-Galactose | D-Mannose | α-D-Glucose | glucose | L-Glucose"
+      }
+    ],
+    "ceiling_auroc": 0.9978,
+    "ceiling_auprc": 0.9971,
+    "ceiling_accuracy": 0.969,
+    "forced_errors": 7,
+    "derivation": "Score each compound by the positive fraction of its structure_key_flat group (Bayes-optimal for any scorer constant within a group). Accuracy ceiling = (N - sum over conflicting groups of min(n_pos, n_neg)) / N. AUROC ceiling: every pos/neg pair is ordered correctly except pairs inside the same conflicting group, which tie (0.5), and pairs across groups ordered by group fraction."
+  },
+  "biolog_only": {
+    "variant": "biolog_only",
+    "n": 172,
+    "n_pos": 52,
+    "prevalence": 0.3023,
+    "n_flat_groups": 134,
+    "n_multi_member_groups": 20,
+    "n_conflicting_groups": 6,
+    "n_compounds_in_conflicting_groups": 18,
+    "conflicting_group_counts": [
+      {
+        "structure_key_flat": "NC(CC(=O)O)C(=O)O",
+        "n_pos": 1,
+        "n_neg": 1,
+        "names": "L-Aspartic Acid | D-Aspartic Acid"
+      },
+      {
+        "structure_key_flat": "NC(CO)C(=O)O",
+        "n_pos": 1,
+        "n_neg": 1,
+        "names": "L-Serine | D-Serine"
+      },
+      {
+        "structure_key_flat": "O=C(CO)C(O)C(O)C(O)CO",
+        "n_pos": 1,
+        "n_neg": 3,
+        "names": "L-Sorbose | D-Tagatose | D-Psicose | D-Fructose"
+      },
+      {
+        "structure_key_flat": "O=C(O)CC(O)C(=O)O",
+        "n_pos": 2,
+        "n_neg": 1,
+        "names": "L-Malic Acid | D,L-Malic Acid | D-Malic Acid"
+      },
+      {
+        "structure_key_flat": "O=C1OC(C(O)CO)C(O)C1O",
+        "n_pos": 1,
+        "n_neg": 1,
+        "names": "D-Galactonic Acid-γ-Lactone | L-Galactonic Acid-γ-Lactone"
+      },
+      {
+        "structure_key_flat": "O=CC(O)C(O)C(O)C(O)CO",
+        "n_pos": 2,
+        "n_neg": 3,
+        "names": "ß-D-Allose | D-Galactose | D-Mannose | α-D-Glucose | L-Glucose"
+      }
+    ],
+    "ceiling_auroc": 0.9955,
+    "ceiling_auprc": 0.9871,
+    "ceiling_accuracy": 0.9593,
+    "forced_errors": 7,
+    "derivation": "Score each compound by the positive fraction of its structure_key_flat group (Bayes-optimal for any scorer constant within a group). Accuracy ceiling = (N - sum over conflicting groups of min(n_pos, n_neg)) / N. AUROC ceiling: every pos/neg pair is ordered correctly except pairs inside the same conflicting group, which tie (0.5), and pairs across groups ordered by group fraction."
+  }
+}

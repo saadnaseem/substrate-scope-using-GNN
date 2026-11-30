@@ -1,0 +1,29 @@
+variant,structure_key_flat,smiles_positive,name_positive,smiles_negative,name_negative,evidence_positive,evidence_negative
+combined,NC(CC(=O)O)C(=O)O,N[C@@H](CC(=O)O)C(=O)O,L-Aspartic Acid | L-aspartic acid,N[C@H](CC(=O)O)C(=O)O,D-Aspartic Acid,both,biolog
+combined,NC(CO)C(=O)O,N[C@@H](CO)C(=O)O,L-Serine | L-serine,N[C@H](CO)C(=O)O,D-Serine,both,biolog
+combined,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO,L-Sorbose,biolog,biolog
+combined,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Tagatose,biolog,biolog
+combined,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,D-Psicose,biolog,biolog
+combined,O=C(O)CC(O)C(=O)O,O=C(O)C[C@H](O)C(=O)O,L-Malic Acid,O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog
+combined,O=C(O)CC(O)C(=O)O,O=C(O)CC(O)C(=O)O,"D,L-Malic Acid",O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog
+combined,O=C1OC(C(O)CO)C(O)C1O,O=C1O[C@H]([C@@H](O)CO)[C@@H](O)[C@@H]1O,L-Galactonic Acid-γ-Lactone,O=C1O[C@@H]([C@H](O)CO)[C@H](O)[C@H]1O,D-Galactonic Acid-γ-Lactone,biolog,biolog
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,biolog,biolog
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose | glucose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,both,biolog
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,biolog,biolog
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose | glucose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,both,biolog
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,biolog,biolog
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose | glucose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,both,biolog
+biolog_only,NC(CC(=O)O)C(=O)O,N[C@@H](CC(=O)O)C(=O)O,L-Aspartic Acid,N[C@H](CC(=O)O)C(=O)O,D-Aspartic Acid,biolog,biolog
+biolog_only,NC(CO)C(=O)O,N[C@@H](CO)C(=O)O,L-Serine,N[C@H](CO)C(=O)O,D-Serine,biolog,biolog
+biolog_only,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO,L-Sorbose,biolog,biolog
+biolog_only,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Tagatose,biolog,biolog
+biolog_only,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,D-Psicose,biolog,biolog
+biolog_only,O=C(O)CC(O)C(=O)O,O=C(O)C[C@H](O)C(=O)O,L-Malic Acid,O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog
+biolog_only,O=C(O)CC(O)C(=O)O,O=C(O)CC(O)C(=O)O,"D,L-Malic Acid",O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog
+biolog_only,O=C1OC(C(O)CO)C(O)C1O,O=C1O[C@H]([C@@H](O)CO)[C@@H](O)[C@@H]1O,L-Galactonic Acid-γ-Lactone,O=C1O[C@@H]([C@H](O)CO)[C@H](O)[C@H]1O,D-Galactonic Acid-γ-Lactone,biolog,biolog
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,biolog,biolog
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,biolog,biolog
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,biolog,biolog
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,biolog,biolog
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,biolog,biolog
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,biolog,biolog

@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.0008858667904100823
+ },
+ "inner_auroc": 0.8849195428658794,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__combined__tanimoto_cluster__r3f4",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "combined",
+ "split_type": "tanimoto_cluster",
+ "repeat": 3,
+ "fold": 4,
+ "n_train": 181,
+ "n_test": 45,
+ "inner_seed": 30334,
+ "outer_auroc": 0.683531746031746,
+ "wall_seconds": 2.9
+}

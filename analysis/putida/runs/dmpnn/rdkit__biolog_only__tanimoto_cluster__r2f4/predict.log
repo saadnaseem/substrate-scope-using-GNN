@@ -1,0 +1,94 @@
+$ <HOME>/miniconda3/envs/chemprop/bin/chemprop_predict --test_path <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f4/predict_in.csv --checkpoint_dir <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f4/final --preds_path <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f4/predict_out.csv --individual_ensemble_predictions --no_cuda --num_workers 0 --features_generator rdkit_2d_normalized --no_features_scaling
+
+Loading training args
+Setting molecule featurization parameters to default.
+Loading data
+Validating SMILES
+Test size = 56
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Saving predictions to <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f4/predict_out.csv
+Elapsed time = 0:00:04
+
+--- stderr ---
+
+0it [00:00, ?it/s]
+56it [00:00, 1927.78it/s]
+
+  0%|          | 0/56 [00:00<?, ?it/s]
+  4%|▎         | 2/56 [00:00<00:04, 12.17it/s]
+  7%|▋         | 4/56 [00:00<00:04, 12.03it/s]
+ 14%|█▍        | 8/56 [00:00<00:02, 19.64it/s]
+ 20%|█▉        | 11/56 [00:00<00:02, 20.56it/s]
+ 25%|██▌       | 14/56 [00:00<00:01, 22.58it/s]
+ 34%|███▍      | 19/56 [00:00<00:01, 28.88it/s]
+ 39%|███▉      | 22/56 [00:01<00:01, 23.39it/s]
+ 45%|████▍     | 25/56 [00:01<00:01, 22.43it/s]
+ 52%|█████▏    | 29/56 [00:01<00:01, 23.44it/s]
+ 59%|█████▉    | 33/56 [00:01<00:00, 26.33it/s]
+ 70%|██████▉   | 39/56 [00:01<00:00, 34.33it/s]
+ 80%|████████  | 45/56 [00:01<00:00, 36.52it/s]
+ 88%|████████▊ | 49/56 [00:01<00:00, 36.86it/s]
+ 95%|█████████▍| 53/56 [00:01<00:00, 32.33it/s]
+100%|██████████| 56/56 [00:02<00:00, 27.32it/s]
+
+  0%|          | 0/5 [00:00<?, ?it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s][A
+
+                                     [A
+ 20%|██        | 1/5 [00:00<00:02,  1.70it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s][A
+
+                                     [A
+ 40%|████      | 2/5 [00:00<00:00,  3.06it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s][A
+
+                                     [A
+ 60%|██████    | 3/5 [00:00<00:00,  4.04it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s][A
+
+                                     [A
+ 80%|████████  | 4/5 [00:01<00:00,  4.10it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s][A
+
+                                     [A
+100%|██████████| 5/5 [00:01<00:00,  4.71it/s]
+100%|██████████| 5/5 [00:01<00:00,  3.91it/s]

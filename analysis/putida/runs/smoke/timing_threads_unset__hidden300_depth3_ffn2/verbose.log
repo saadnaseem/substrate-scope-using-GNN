@@ -1,0 +1,274 @@
+Command line
+python <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 300 --depth 3 --ffn_num_layers 2 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_unset__hidden300_depth3_ffn2 --quiet
+Args
+{'activation': 'ReLU',
+ 'adding_bond_types': True,
+ 'adding_h': False,
+ 'aggregation': 'mean',
+ 'aggregation_norm': 100,
+ 'atom_constraints': [],
+ 'atom_descriptor_scaling': True,
+ 'atom_descriptors': None,
+ 'atom_descriptors_path': None,
+ 'atom_descriptors_size': 0,
+ 'atom_features_size': 0,
+ 'atom_messages': False,
+ 'atom_targets': [],
+ 'batch_size': 50,
+ 'bias': False,
+ 'bias_solvent': False,
+ 'bond_constraints': [],
+ 'bond_descriptor_scaling': True,
+ 'bond_descriptors': None,
+ 'bond_descriptors_path': None,
+ 'bond_descriptors_size': 0,
+ 'bond_features_size': 0,
+ 'bond_targets': [],
+ 'cache_cutoff': 10000,
+ 'checkpoint_dir': None,
+ 'checkpoint_frzn': None,
+ 'checkpoint_path': None,
+ 'checkpoint_paths': None,
+ 'class_balance': False,
+ 'config_path': None,
+ 'constraints_path': None,
+ 'crossval_index_dir': None,
+ 'crossval_index_file': None,
+ 'crossval_index_sets': None,
+ 'cuda': False,
+ 'data_path': '<DRIVE>/My '
+              'Drive/GNN/analysis/putida/runs/smoke/timing_data_261.csv',
+ 'data_weights_path': None,
+ 'dataset_type': 'classification',
+ 'depth': 3,
+ 'depth_solvent': 3,
+ 'device': device(type='cpu'),
+ 'dropout': 0.0,
+ 'empty_cache': False,
+ 'ensemble_size': 1,
+ 'epochs': 30,
+ 'evidential_regularization': 0,
+ 'explicit_h': False,
+ 'extra_metrics': [],
+ 'features_generator': ['rdkit_2d_normalized'],
+ 'features_only': False,
+ 'features_path': None,
+ 'features_scaling': False,
+ 'features_size': None,
+ 'ffn_hidden_size': 300,
+ 'ffn_num_layers': 2,
+ 'final_lr': 0.0001,
+ 'folds_file': '<DRIVE>/My '
+               'Drive/GNN/analysis/putida/runs/smoke/timing_folds.pkl',
+ 'freeze_first_only': False,
+ 'frzn_ffn_layers': 0,
+ 'gpu': None,
+ 'grad_clip': None,
+ 'hidden_size': 300,
+ 'hidden_size_solvent': 300,
+ 'ignore_columns': None,
+ 'ignore_nan_metrics': False,
+ 'init_lr': 0.0001,
+ 'is_atom_bond_targets': False,
+ 'keeping_atom_map': False,
+ 'log_frequency': 10,
+ 'loss_function': 'binary_cross_entropy',
+ 'max_data_size': None,
+ 'max_lr': 0.001,
+ 'metric': 'auc',
+ 'metrics': ['auc'],
+ 'minimize_score': False,
+ 'mpn_shared': False,
+ 'multiclass_num_classes': 3,
+ 'no_adding_bond_types': False,
+ 'no_atom_descriptor_scaling': False,
+ 'no_bond_descriptor_scaling': False,
+ 'no_cache_mol': False,
+ 'no_cuda': True,
+ 'no_features_scaling': True,
+ 'no_shared_atom_bond_ffn': False,
+ 'num_folds': 1,
+ 'num_lrs': 1,
+ 'num_tasks': 1,
+ 'num_workers': 0,
+ 'number_of_molecules': 1,
+ 'overwrite_default_atom_features': False,
+ 'overwrite_default_bond_features': False,
+ 'phase_features_path': None,
+ 'pytorch_seed': 0,
+ 'quantile_loss_alpha': 0.1,
+ 'quantiles': [],
+ 'quiet': True,
+ 'reaction': False,
+ 'reaction_mode': 'reac_diff',
+ 'reaction_solvent': False,
+ 'resume_experiment': False,
+ 'save_dir': '<DRIVE>/My '
+             'Drive/GNN/analysis/putida/runs/smoke/timing_threads_unset__hidden300_depth3_ffn2',
+ 'save_preds': False,
+ 'save_smiles_splits': False,
+ 'seed': 0,
+ 'separate_test_atom_descriptors_path': None,
+ 'separate_test_bond_descriptors_path': None,
+ 'separate_test_constraints_path': None,
+ 'separate_test_features_path': None,
+ 'separate_test_path': None,
+ 'separate_test_phase_features_path': None,
+ 'separate_val_atom_descriptors_path': None,
+ 'separate_val_bond_descriptors_path': None,
+ 'separate_val_constraints_path': None,
+ 'separate_val_features_path': None,
+ 'separate_val_path': None,
+ 'separate_val_phase_features_path': None,
+ 'shared_atom_bond_ffn': True,
+ 'show_individual_scores': False,
+ 'smiles_columns': ['SMILES'],
+ 'spectra_activation': 'exp',
+ 'spectra_phase_mask_path': None,
+ 'spectra_target_floor': 1e-08,
+ 'split_key_molecule': 0,
+ 'split_sizes': [0.8, 0.1, 0.1],
+ 'split_type': 'predetermined',
+ 'target_columns': None,
+ 'target_weights': None,
+ 'task_names': ['ACTIVITY'],
+ 'test': False,
+ 'test_fold_index': 2,
+ 'train_data_size': None,
+ 'undirected': False,
+ 'use_input_features': True,
+ 'val_fold_index': 1,
+ 'warmup_epochs': 2.0,
+ 'weights_ffn_num_layers': 2}
+Setting molecule featurization parameters to default.
+Loading data
+Number of tasks = 1
+Fold 0
+Splitting data with seed 0
+Label averages per scaffold, in decreasing order of scaffold frequency,capped at 10 scaffolds and 20 labels:
+Scaffold 0
+Task 0: count = 180 | target average = 0.511111
+
+
+Scaffold 1
+Task 0: count = 51 | target average = 0.509804
+
+
+Scaffold 2
+Task 0: count = 30 | target average = 0.700000
+
+
+Class sizes
+ACTIVITY 0: 46.74%, 1: 53.26%
+Total size = 261 | train size = 180 | val size = 30 | test size = 51
+Building model 0
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.0, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=300, bias=False)
+        (W_h): Linear(in_features=300, out_features=300, bias=False)
+        (W_o): Linear(in_features=433, out_features=300, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.0, inplace=False)
+    (1): Linear(in_features=500, out_features=300, bias=True)
+    (2): ReLU()
+    (3): Dropout(p=0.0, inplace=False)
+    (4): Linear(in_features=300, out_features=1, bias=True)
+  )
+)
+Number of parameters = 415,201
+Epoch 0
+Validation auc = 0.767196
+Epoch 1
+Validation auc = 0.788360
+Epoch 2
+Loss = 5.8686e-01, PNorm = 35.1156, GNorm = 0.5888, lr_0 = 8.4834e-04
+Loss = 4.0699e-01, PNorm = 35.1206, GNorm = 0.3701, lr_0 = 8.2540e-04
+Validation auc = 0.804233
+Epoch 3
+Validation auc = 0.804233
+Epoch 4
+Validation auc = 0.804233
+Epoch 5
+Loss = 4.4306e-01, PNorm = 35.1605, GNorm = 0.1975, lr_0 = 6.2751e-04
+Validation auc = 0.809524
+Epoch 6
+Validation auc = 0.820106
+Epoch 7
+Validation auc = 0.820106
+Epoch 8
+Loss = 3.9252e-01, PNorm = 35.1979, GNorm = 0.4262, lr_0 = 4.5161e-04
+Validation auc = 0.825397
+Epoch 9
+Validation auc = 0.835979
+Epoch 10
+Validation auc = 0.835979
+Epoch 11
+Loss = 3.9571e-01, PNorm = 35.2261, GNorm = 0.3560, lr_0 = 3.3405e-04
+Validation auc = 0.835979
+Epoch 12
+Validation auc = 0.835979
+Epoch 13
+Loss = 3.9370e-01, PNorm = 35.2480, GNorm = 0.6740, lr_0 = 2.4709e-04
+Validation auc = 0.825397
+Epoch 14
+Validation auc = 0.830688
+Epoch 15
+Validation auc = 0.835979
+Epoch 16
+Loss = 3.6884e-01, PNorm = 35.2656, GNorm = 0.7242, lr_0 = 1.8277e-04
+Validation auc = 0.835979
+Epoch 17
+Validation auc = 0.835979
+Epoch 18
+Validation auc = 0.835979
+Epoch 19
+Loss = 3.4419e-01, PNorm = 35.2784, GNorm = 0.8122, lr_0 = 1.3519e-04
+Validation auc = 0.835979
+Epoch 20
+Validation auc = 0.835979
+Epoch 21
+Validation auc = 0.835979
+Epoch 22
+Loss = 4.0283e-01, PNorm = 35.2891, GNorm = 1.0045, lr_0 = 1.0000e-04
+Validation auc = 0.835979
+Epoch 23
+Validation auc = 0.835979
+Epoch 24
+Loss = 3.8336e-01, PNorm = 35.2984, GNorm = 1.0489, lr_0 = 1.0000e-04
+Validation auc = 0.835979
+Epoch 25
+Validation auc = 0.835979
+Epoch 26
+Validation auc = 0.835979
+Epoch 27
+Loss = 3.8323e-01, PNorm = 35.3078, GNorm = 0.6351, lr_0 = 1.0000e-04
+Loss = 3.1863e-01, PNorm = 35.3087, GNorm = 0.3495, lr_0 = 1.0000e-04
+Validation auc = 0.835979
+Epoch 28
+Validation auc = 0.835979
+Epoch 29
+Validation auc = 0.835979
+Model 0 best validation auc = 0.835979 on epoch 9
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Loading pretrained parameter "readout.4.weight".
+Loading pretrained parameter "readout.4.bias".
+Model 0 test auc = 0.929231
+Ensemble test auc = 0.929231
+1-fold cross validation
+	Seed 0 ==> test auc = 0.929231
+Overall test auc = 0.929231 +/- 0.000000
+Elapsed time = 0:00:15

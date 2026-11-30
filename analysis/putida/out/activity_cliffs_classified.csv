@@ -1,0 +1,29 @@
+variant,structure_key_flat,smiles_positive,name_positive,smiles_negative,name_negative,evidence_positive,evidence_negative,ik_pos,ik_neg,pair_class
+combined,NC(CC(=O)O)C(=O)O,N[C@@H](CC(=O)O)C(=O)O,L-Aspartic Acid | L-aspartic acid,N[C@H](CC(=O)O)C(=O)O,D-Aspartic Acid,both,biolog,CKLJMWTZIZZHCS-REOHCLBHSA-N,CKLJMWTZIZZHCS-UWTATZPHSA-N,enantiomer
+combined,NC(CO)C(=O)O,N[C@@H](CO)C(=O)O,L-Serine | L-serine,N[C@H](CO)C(=O)O,D-Serine,both,biolog,MTCFGRXMJLQNBG-REOHCLBHSA-N,MTCFGRXMJLQNBG-UWTATZPHSA-N,enantiomer
+combined,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO,L-Sorbose,biolog,biolog,BJHIKXHVCXFQLS-UYFOZJQFSA-N,BJHIKXHVCXFQLS-OTWZMJIISA-N,diastereomer
+combined,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Tagatose,biolog,biolog,BJHIKXHVCXFQLS-UYFOZJQFSA-N,BJHIKXHVCXFQLS-PQLUHFTBSA-N,diastereomer
+combined,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,D-Psicose,biolog,biolog,BJHIKXHVCXFQLS-UYFOZJQFSA-N,BJHIKXHVCXFQLS-PUFIMZNGSA-N,diastereomer
+combined,O=C(O)CC(O)C(=O)O,O=C(O)C[C@H](O)C(=O)O,L-Malic Acid,O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog,BJEPYKJPYRNKOW-REOHCLBHSA-N,BJEPYKJPYRNKOW-UWTATZPHSA-N,enantiomer
+combined,O=C(O)CC(O)C(=O)O,O=C(O)CC(O)C(=O)O,"D,L-Malic Acid",O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog,BJEPYKJPYRNKOW-UHFFFAOYSA-N,BJEPYKJPYRNKOW-UWTATZPHSA-N,unspecified
+combined,O=C1OC(C(O)CO)C(O)C1O,O=C1O[C@H]([C@@H](O)CO)[C@@H](O)[C@@H]1O,L-Galactonic Acid-γ-Lactone,O=C1O[C@@H]([C@H](O)CO)[C@H](O)[C@H]1O,D-Galactonic Acid-γ-Lactone,biolog,biolog,SXZYCXMUPBBULW-NEEWWZBLSA-N,SXZYCXMUPBBULW-AIHAYLRMSA-N,enantiomer
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,biolog,biolog,GZCGUPFRVQAUEE-KVTDHHQDSA-N,GZCGUPFRVQAUEE-BGPJRJDNSA-N,diastereomer
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose | glucose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,both,biolog,GZCGUPFRVQAUEE-SLPGGIOYSA-N,GZCGUPFRVQAUEE-BGPJRJDNSA-N,diastereomer
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,biolog,biolog,GZCGUPFRVQAUEE-KVTDHHQDSA-N,GZCGUPFRVQAUEE-KCDKBNATSA-N,diastereomer
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose | glucose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,both,biolog,GZCGUPFRVQAUEE-SLPGGIOYSA-N,GZCGUPFRVQAUEE-KCDKBNATSA-N,diastereomer
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,biolog,biolog,GZCGUPFRVQAUEE-KVTDHHQDSA-N,GZCGUPFRVQAUEE-VANKVMQKSA-N,diastereomer
+combined,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose | glucose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,both,biolog,GZCGUPFRVQAUEE-SLPGGIOYSA-N,GZCGUPFRVQAUEE-VANKVMQKSA-N,enantiomer
+biolog_only,NC(CC(=O)O)C(=O)O,N[C@@H](CC(=O)O)C(=O)O,L-Aspartic Acid,N[C@H](CC(=O)O)C(=O)O,D-Aspartic Acid,biolog,biolog,CKLJMWTZIZZHCS-REOHCLBHSA-N,CKLJMWTZIZZHCS-UWTATZPHSA-N,enantiomer
+biolog_only,NC(CO)C(=O)O,N[C@@H](CO)C(=O)O,L-Serine,N[C@H](CO)C(=O)O,D-Serine,biolog,biolog,MTCFGRXMJLQNBG-REOHCLBHSA-N,MTCFGRXMJLQNBG-UWTATZPHSA-N,enantiomer
+biolog_only,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO,L-Sorbose,biolog,biolog,BJHIKXHVCXFQLS-UYFOZJQFSA-N,BJHIKXHVCXFQLS-OTWZMJIISA-N,diastereomer
+biolog_only,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Tagatose,biolog,biolog,BJHIKXHVCXFQLS-UYFOZJQFSA-N,BJHIKXHVCXFQLS-PQLUHFTBSA-N,diastereomer
+biolog_only,O=C(CO)C(O)C(O)C(O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,D-Fructose,O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,D-Psicose,biolog,biolog,BJHIKXHVCXFQLS-UYFOZJQFSA-N,BJHIKXHVCXFQLS-PUFIMZNGSA-N,diastereomer
+biolog_only,O=C(O)CC(O)C(=O)O,O=C(O)C[C@H](O)C(=O)O,L-Malic Acid,O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog,BJEPYKJPYRNKOW-REOHCLBHSA-N,BJEPYKJPYRNKOW-UWTATZPHSA-N,enantiomer
+biolog_only,O=C(O)CC(O)C(=O)O,O=C(O)CC(O)C(=O)O,"D,L-Malic Acid",O=C(O)C[C@@H](O)C(=O)O,D-Malic Acid,biolog,biolog,BJEPYKJPYRNKOW-UHFFFAOYSA-N,BJEPYKJPYRNKOW-UWTATZPHSA-N,unspecified
+biolog_only,O=C1OC(C(O)CO)C(O)C1O,O=C1O[C@H]([C@@H](O)CO)[C@@H](O)[C@@H]1O,L-Galactonic Acid-γ-Lactone,O=C1O[C@@H]([C@H](O)CO)[C@H](O)[C@H]1O,D-Galactonic Acid-γ-Lactone,biolog,biolog,SXZYCXMUPBBULW-NEEWWZBLSA-N,SXZYCXMUPBBULW-AIHAYLRMSA-N,enantiomer
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,biolog,biolog,GZCGUPFRVQAUEE-KVTDHHQDSA-N,GZCGUPFRVQAUEE-BGPJRJDNSA-N,diastereomer
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,ß-D-Allose,biolog,biolog,GZCGUPFRVQAUEE-SLPGGIOYSA-N,GZCGUPFRVQAUEE-BGPJRJDNSA-N,diastereomer
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,biolog,biolog,GZCGUPFRVQAUEE-KVTDHHQDSA-N,GZCGUPFRVQAUEE-KCDKBNATSA-N,diastereomer
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,D-Galactose,biolog,biolog,GZCGUPFRVQAUEE-SLPGGIOYSA-N,GZCGUPFRVQAUEE-KCDKBNATSA-N,diastereomer
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,D-Mannose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,biolog,biolog,GZCGUPFRVQAUEE-KVTDHHQDSA-N,GZCGUPFRVQAUEE-VANKVMQKSA-N,diastereomer
+biolog_only,O=CC(O)C(O)C(O)C(O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,α-D-Glucose,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,L-Glucose,biolog,biolog,GZCGUPFRVQAUEE-SLPGGIOYSA-N,GZCGUPFRVQAUEE-VANKVMQKSA-N,enantiomer

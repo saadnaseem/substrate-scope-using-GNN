@@ -1,0 +1,36 @@
+﻿plate_id,well,plate_map_name,annotation_name,resolution
+PM1,F01,Glycyl-L-Aspartic Acid,Gly-Asp,plate_map_wins
+PM1,F03,myo-Inositol,m-Inositol,plate_map_wins
+PM1,G01,Glycyl-L-Glutamic Acid,Gly-Glu,plate_map_wins
+PM1,G06,L-Alanyl-Glycine,Ala-Gly,plate_map_wins
+PM1,G08,N-Acetyl-β-D-Mannosamine,N-Acetyl-D-Mannosamine,plate_map_wins
+PM1,H01,Glycyl-L-Proline,Gly-Pro,plate_map_wins
+PM2A,C03,Lactitol,D-Lactitol,plate_map_wins
+PM2A,D10,γ-Amino Butyric Acid,g-Amino-N-Butyric acid,plate_map_wins
+PM2A,H12,3-Hydroxy-2-Butanone,3-Hydroxy-2-buta,plate_map_wins
+PM3B,A02,Ammonium Formate,Ammonia,plate_map_wins
+PM3B,A03,Sodium Nitrite,Nitrite,plate_map_wins
+PM3B,A04,Sodium Nitrate,Nitrate,plate_map_wins
+PM4A,A02,Sodium Phosphate,Phosphate,plate_map_wins
+PM4A,A03,Tetrasodium pyrophosphate,Pyrophosphate,plate_map_wins
+PM4A,E04,Phosphocholine chloride,Phosphoryl Choline,plate_map_wins
+PM4A,F02,Sodium Sulfate,Sulfate,plate_map_wins
+PM4A,F03,Sodium thiophosphate,Thiosulfate,plate_map_wins
+PM4A,F09,L-Cysteinyl-Glycine,Cys-Gly,plate_map_wins
+PM4A,G09,Glycyl-L-Methionine,Gly-Met,plate_map_wins
+PM4A,H08,m-Amino benzene sulfonic acid,p-Aminobenzene Sulfonic acid,plate_map_wins
+PM5,C08,trans-4-Hydroxy L-Proline,Hydroxy-L-Proline,plate_map_wins
+PM5,C09,5-Amino-4-imidazole-carboxamide,(5) 4-Amino-Imidazole-4(5)-Carboxamide,plate_map_wins
+PM5,D09,"2,6-Diaminopimelic acid","DL-Diamino-a,e-Pimelic acid",plate_map_wins
+PM5,F07,Deferoxamine Mesylate,Deferoxamine,plate_map_wins
+PM5,F08,D-(+)-Glucose,a-D-Glucose,plate_map_wins
+PM5,F11,Glutathione (reduced form),Glutathione,plate_map_wins
+PM5,G03,Cyano-Cobalamine,Cyanocobalamin,plate_map_wins
+PM5,G10,Pyrrolo-Quinoline Quinone,Pyrrolo-Quinoline Qui,plate_map_wins
+PM5,G12,myo-Inositol,m-Inositol,plate_map_wins
+PM5,H02,"D,L-α-Hydroxy-Butyric Acid",a-Hydroxybutyric acid,plate_map_wins
+PM5,H05,"D,L-α-Lipoic Acid (oxidized form)",DL-Thioctic acid,plate_map_wins
+PM6,A02,Positive Control: L-Glutamine,L-Glutamine,plate_map_wins
+PM7,A02,Positive Control: L-Glutamine,L-Glutamine,plate_map_wins
+PM8,A02,Positive Control: L-Glutamine,L-Glutamine,plate_map_wins
+PM8,D02,Pro-Ile,Pro-lle,plate_map_wins

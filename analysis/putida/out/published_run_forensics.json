@@ -1,0 +1,639 @@
+{
+  "published_claim": {
+    "auroc": 0.868,
+    "auprc": 0.871,
+    "n_test": 52
+  },
+  "v10": {
+    "hyperparameters": {
+      "depth": 5,
+      "dropout": 0.05,
+      "ffn_hidden_size": 2200,
+      "ffn_num_layers": 2,
+      "hidden_size": 2200
+    },
+    "n_checkpoint_runs": 10,
+    "data_paths": [
+      "activity_shuffled.csv"
+    ],
+    "preds_rows": 261,
+    "activity_is_canonical_labels_bytes": true,
+    "shuffled_is_permutation_of_activity": true,
+    "internal_test_auc_mean": 0.8296483000000002,
+    "internal_test_auc_sd": 0.04997628751506946,
+    "split_cell_index": 7,
+    "split_seeded": false,
+    "shuffle_cell_index": 6,
+    "shuffle_seeded": false,
+    "nb_scores_n": 52,
+    "nb_score0_vs_v10_same_smiles": [
+      0.83715487,
+      0.6929800868034363
+    ],
+    "in_sample_metrics_on_v9_test52": {
+      "auroc": 0.9222222222222223,
+      "auprc_trapezoid": 0.9336319679076401,
+      "n": 52
+    },
+    "checkpoints_load_under_installed": true,
+    "repredict_max_abs_diff": 0.0
+  },
+  "v9_present": true,
+  "v9_external_artifacts": {
+    "v9_activity_20.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/activity_20.csv",
+      "sha256": "955809aed436011af463b7c1959f9b85f5efc1d4c73a8f6bbd9f1993209f19e9",
+      "mtime": "2025-08-19 18:24:08"
+    },
+    "v9_activity_80.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/activity_80.csv",
+      "sha256": "1c66b641ba5a7a27a31c591f670f4e243daadd468f4b20c0d3440535542d8575",
+      "mtime": "2025-08-19 18:24:08"
+    },
+    "v9_test_20.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/test_20.csv",
+      "sha256": "f00ac42183068348cb6deafa632db35d3edf1c0c9634910d4ec774a0ea2893f2",
+      "mtime": "2025-08-19 18:25:14"
+    },
+    "v9_test_20_results_rdkit.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/test_20_results_rdkit.csv",
+      "sha256": "6f7e70f8dca9baee89f1a1ad8a4ffd87890be0cbd82d2e42a0dcad69c32fb836",
+      "mtime": "2025-08-19 18:40:54"
+    },
+    "v9_hyperparameters.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/hyperparameters.json",
+      "sha256": "17bf962ad0e85a9e3d16b7490f24f2d666286526bff59532662dc07ef62e7f20",
+      "mtime": "2025-08-19 18:34:39"
+    },
+    "v9_performance_results.txt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/performance_results.txt",
+      "sha256": "e9c73fbccdb38f5b85cb3c1f929c5014e031a406e5aa9f9708eba3b73077ad9f",
+      "mtime": "2025-08-19 18:43:54"
+    },
+    "v9_checkpoints_rdkit_0_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/0/args.json",
+      "sha256": "c14621be8a376afbecd8ca9e173fab1c9b80bd95ea84544b192d1b9c36ea36aa",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_0_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/0/verbose.log",
+      "sha256": "a5862738f2f656b57ff83a772969e0e82cb0c5f80d57b2596f56b20715194a76",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_0_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/0/test_scores.csv",
+      "sha256": "76ab3255ba19aa2c4bd0890a56252640752bb7a3b301af29a391271b133651a6",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_1_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/1/args.json",
+      "sha256": "8c95ceb7e030e70d2d0edc8abd435202db5291d8d90526b4a40fd3f31869f2a2",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_1_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/1/verbose.log",
+      "sha256": "d43388df14595e6d1ba3058d6c680e6390a80e351a7d3bb1f887a7a3752219d6",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_1_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/1/test_scores.csv",
+      "sha256": "e1bc106bbaffa29fe9ef818a9c5b117c8c0229a625f57eef5244f7a5724b2c47",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_2_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/2/args.json",
+      "sha256": "9d62139605060a2567822bd99697c8ca9e278d4c1ac5df682cf3e08d6c7216c4",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_2_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/2/verbose.log",
+      "sha256": "a3768c7bc935a533685db1dff1e4c65fc9f3a6e0bbd2e1d76540493deffb53cb",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_2_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/2/test_scores.csv",
+      "sha256": "a0597bacd511fe7887630a49b87e64e55ef61d268999da0e3c4bb6afda6731f9",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_3_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/3/args.json",
+      "sha256": "888368f1be4f0b523c21a222547ce4e6c0d7728879dbd29af2ed03b26969a9ac",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_3_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/3/verbose.log",
+      "sha256": "d8650b349a9034ee086e98efb30d863e48fa7a69ef71b7815011ec021c986411",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_3_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/3/test_scores.csv",
+      "sha256": "019415cf6b432c531c2d0b2e811064276a196d49553e2364851cc07142d51107",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_4_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/4/args.json",
+      "sha256": "0c7b82c54ca84f6af6b439fb53ce966035618a57276c5aac62b73d797a8d39a2",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_4_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/4/verbose.log",
+      "sha256": "c3798ede1d6a737be4fa9cfff6b1d48383e770f1f863af84f5a8a771696317b3",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_4_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/4/test_scores.csv",
+      "sha256": "556d6f6774cda05dbe025acc3001c5d42554fd792a1b2fb8b3a4756673597a71",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_5_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/5/args.json",
+      "sha256": "310e2bfc12b834fc42ea0d8c09d3b8417da21c21d39c5f32a08a296b587f7fec",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_5_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/5/verbose.log",
+      "sha256": "a99a320cc006cd5e2dcd5d1b50e2821719e6323c7e1aee541cdace74d47fc6ee",
+      "mtime": "2025-08-19 18:36:38"
+    },
+    "v9_checkpoints_rdkit_5_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/5/test_scores.csv",
+      "sha256": "997a44b9f04d7e3917d501dfe2dbbb1acce856c48e5d7c6e9e1d4b4e0543f5f7",
+      "mtime": "2025-08-19 18:36:38"
+    },
+    "v9_checkpoints_rdkit_6_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/6/args.json",
+      "sha256": "24220b59477fab64109b3bcbf8ad666e164dccd92184e637a0473e7a09518ec0",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_6_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/6/verbose.log",
+      "sha256": "d290e3cc3dda2b18693541af3f9ae8281166130211d5e0d9afe7844385a823f4",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_6_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/6/test_scores.csv",
+      "sha256": "6736c87d6647007e9073aeab1cc15fa339ea4ab486850bda95f0c41b948adfbf",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_7_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/7/args.json",
+      "sha256": "65dae121810a455b00c7e9f78b3e60551c737e9550e0a2a6789b0e6821695647",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_7_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/7/verbose.log",
+      "sha256": "621b058f796539c8f170ea71ffc98acf27ad7e1d612487595c6c061921c948ee",
+      "mtime": "2025-08-19 18:36:36"
+    },
+    "v9_checkpoints_rdkit_7_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/7/test_scores.csv",
+      "sha256": "4b9e5cb67fef7f787578af2ecdbedda5644b530bd5975dbfd2831d4ace61aa6a",
+      "mtime": "2025-08-19 18:36:36"
+    },
+    "v9_checkpoints_rdkit_8_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/8/args.json",
+      "sha256": "8c121de3a7eaaabd130216641f77526719333794499becdf9686eeb05a0db38f",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_8_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/8/verbose.log",
+      "sha256": "7af07d0f5dbb5e06c36a2ef40c77b51d4ac3890c1c9385146778d0def51feba9",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_8_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/8/test_scores.csv",
+      "sha256": "55d523388ac1622688d00a04336ce7d0b5b25c847679b91255f102232f218437",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_9_args.json": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/9/args.json",
+      "sha256": "78a436bcc33f92e405d904a6c4f31858e17d72a62fea86914da6fc1e0cbdd3c5",
+      "mtime": "2025-08-19 18:35:48"
+    },
+    "v9_checkpoints_rdkit_9_verbose.log": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/9/verbose.log",
+      "sha256": "ad49b3753d58072bd14cf6d36c558cfe18b8fc4d4e8bd65ab8c66bff244b0de7",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoints_rdkit_9_test_scores.csv": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/9/test_scores.csv",
+      "sha256": "d2e4be3627f62183b58e1d23b3d2e03d95f0b17476f4b7a174e4f66ecfee6367",
+      "mtime": "2025-08-19 18:36:37"
+    },
+    "v9_checkpoint_0_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/0/fold_0/model_0/model.pt",
+      "sha256": "0c97cc97fcc09a3118fe1434d9fc5ff26b2a2e1073b6acc330568c4a53708ff0",
+      "mtime": "2025-08-19 18:36:04",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_1_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/1/fold_0/model_0/model.pt",
+      "sha256": "bfd39784fa010bc9c8cedf042c1a762f0892a875004a65cbe5fb20fd0c400a17",
+      "mtime": "2025-08-19 18:36:13",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_2_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/2/fold_0/model_0/model.pt",
+      "sha256": "b2bc896242ad833df62b24d0fc32ffad0f892483e3e8074eaa5c3ff59cb4ca10",
+      "mtime": "2025-08-19 18:36:05",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_3_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/3/fold_0/model_0/model.pt",
+      "sha256": "9ebffdae71ffaf8e3150059889cca000e83fe52bf9a1a8a8de11fc98d5b1a39f",
+      "mtime": "2025-08-19 18:36:11",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_4_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/4/fold_0/model_0/model.pt",
+      "sha256": "c789206c3fd868c20c497fd737352dc3711a74b76667133a736d0f947b6f29d3",
+      "mtime": "2025-08-19 18:36:08",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_5_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/5/fold_0/model_0/model.pt",
+      "sha256": "ec77989c59dfeacc1906f9f114f6f18d4c3da37a2c3767eebc7d6e09db5869c8",
+      "mtime": "2025-08-19 18:36:38",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_6_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/6/fold_0/model_0/model.pt",
+      "sha256": "3f3d283e13913dc20e028f674c7f1bd2ae8cf08856149764d6b94706fb7cc1c7",
+      "mtime": "2025-08-19 18:36:36",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_7_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/7/fold_0/model_0/model.pt",
+      "sha256": "b17de61704a72fde221bda123d582c7ddeefce5f2b44f67c8f758c114e93c322",
+      "mtime": "2025-08-19 18:35:58",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_8_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/8/fold_0/model_0/model.pt",
+      "sha256": "29acd7163069339b000dd3780d8fb26a57d4a3106c6deaa9279afee000ca39f5",
+      "mtime": "2025-08-19 18:36:17",
+      "note": "hashed, not copied"
+    },
+    "v9_checkpoint_9_model.pt": {
+      "original": "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/9/fold_0/model_0/model.pt",
+      "sha256": "ef27ab67c201761d46d8569f66da2f577e3120c25ca9105bb5623b62ac8569a2",
+      "mtime": "2025-08-19 18:36:34",
+      "note": "hashed, not copied"
+    }
+  },
+  "v9": {
+    "hyperparameters": {
+      "depth": 5,
+      "dropout": 0.05,
+      "ffn_hidden_size": 700,
+      "ffn_num_layers": 2,
+      "hidden_size": 700
+    },
+    "data_paths": [
+      "activity_80.csv"
+    ],
+    "n_activity_80": 209,
+    "n_activity_20": 52,
+    "class_counts_20": {
+      "0": 27,
+      "1": 25
+    },
+    "test_20_smiles_equal_activity_20": true,
+    "preds_smiles_equal_activity_20": true,
+    "shuffled_identical_to_v10": true,
+    "80_plus_20_equals_shuffled": true,
+    "80_20_exact_smiles_overlap": 0,
+    "20_rows_are_shuffled_rows_in_order": true,
+    "metrics_stored_preds": {
+      "auroc": 0.8681481481481481,
+      "auprc_trapezoid": 0.871316561275947,
+      "n": 52
+    },
+    "internal_test_auc_mean": 0.8232415,
+    "internal_test_auc_sd": 0.044980296837738964,
+    "nb_scores_max_abs_diff_vs_v9_preds": 4.8890882939356395e-09,
+    "leakage_80_vs_20": {
+      "isomeric": {
+        "n_test_with_structure_in_train": 8,
+        "smiles": [
+          "N[C@@H](CCC(=O)O)C(=O)O",
+          "N[C@@H](CC(N)=O)C(=O)O",
+          "CCCCCCCCCC(O)=O",
+          "N[C@@H](CCSC)C(O)=O",
+          "N[C@@H]([C@@H](C)CC)C(=O)O",
+          "N1[C@@H](CCC1)C(=O)O",
+          "N[C@@H](CCC(N)=O)C(O)=O",
+          "ON1[C@@H](CCC1)C(=O)O"
+        ]
+      },
+      "stereo_stripped": {
+        "n_test_with_structure_in_train": 12,
+        "smiles": [
+          "N[C@@H](CCC(=O)O)C(=O)O",
+          "N[C@@H](CC(N)=O)C(=O)O",
+          "CCCCCCCCCC(O)=O",
+          "OC(C1O)C(OC(C(CO)O)C(O)C(CO)O)OC(CO)C1O",
+          "O=C[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)C",
+          "N[C@@H](CCSC)C(O)=O",
+          "N[C@@H]([C@@H](C)CC)C(=O)O",
+          "N1[C@@H](CCC1)C(=O)O",
+          "N[C@H]([C@@H](O)C)C(=O)O",
+          "N[C@@H](CCC(N)=O)C(O)=O",
+          "O[C@@H]1[C@@H](CO)O[C@H](OC)[C@@H](O)[C@H]1O",
+          "ON1[C@@H](CCC1)C(=O)O"
+        ],
+        "label_agree": 11,
+        "metrics_excluding_shared": {
+          "auroc": 0.8235294117647058,
+          "auprc_trapezoid": 0.8168872047393405,
+          "n": 40
+        }
+      }
+    },
+    "readme_hyperopt_line": {
+      "line": 215,
+      "text": "chemprop_hyperopt --data_path activity_80.csv --dataset_type classification --num_iters 20 --config_save_path hyperparameters.json"
+    },
+    "checkpoints_load_under_installed": true,
+    "repredict_max_abs_diff": 0.0,
+    "metrics_repredicted": {
+      "auroc": 0.8681481481481481,
+      "auprc_trapezoid": 0.871316561275947,
+      "n": 52
+    }
+  },
+  "mtimes": {
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/activity_shuffled.csv": "2025-08-19 18:23:25",
+    "~/Coding/biolog_data_V9_08192025 copy/activity_shuffled.csv": "2025-08-19 18:23:25",
+    "~/Coding/biolog_data_V9_08192025 copy/chemprop/activity_80.csv": "2025-08-19 18:24:08",
+    "~/Coding/biolog_data_V9_08192025 copy/activity_20.csv": "2025-08-19 18:24:08",
+    "~/Coding/biolog_data_V9_08192025 copy/chemprop/test_20.csv": "2025-08-19 18:25:14",
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/data_analysis_V2.ipynb": "2025-08-19 18:25:15",
+    "~/Coding/biolog_data_V9_08192025 copy/readme_07312025.md": "2025-08-19 18:26:15",
+    "~/Coding/biolog_data_V9_08192025 copy/chemprop/hyperparameters.json": "2025-08-19 18:34:39",
+    "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/0/args.json": "2025-08-19 18:35:48",
+    "~/Coding/biolog_data_V9_08192025 copy/chemprop/checkpoints_rdkit/0/fold_0/model_0/model.pt": "2025-08-19 18:36:04",
+    "~/Coding/biolog_data_V9_08192025 copy/chemprop/test_20_results_rdkit.csv": "2025-08-19 18:40:54",
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/performance_results.txt": "2025-08-19 18:43:54",
+    "~/Coding/biolog_data_V9_08192025 copy/performance_results.txt": "2025-08-19 18:43:54",
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/eval_V1.ipynb": "2025-08-19 18:44:47",
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/hyperparameters.json": "2025-08-19 23:51:59",
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/checkpoints_rdkit/0/args.json": "2025-08-19 23:52:57",
+    "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/test_20_results_rdkit.csv": "2025-08-20 00:05:39"
+  },
+  "manuscript": {
+    "line": 85,
+    "claims_ensemble_5": true,
+    "claims_80_20": true,
+    "claims_hidden_300_1600": true,
+    "claims_2000_seed_models": true
+  },
+  "chemprop_source_root": "<HOME>/Coding/Strudel_ML_10232025/chemprop/chemprop",
+  "source_facts": [
+    {
+      "key": "num_folds_seed",
+      "file": "chemprop/train/cross_validate.py",
+      "line": 43,
+      "text": "init_seed = args.seed",
+      "note": ""
+    },
+    {
+      "key": "num_folds_seed",
+      "file": "chemprop/train/cross_validate.py",
+      "line": 113,
+      "text": "for fold_num in range(args.num_folds):",
+      "note": ""
+    },
+    {
+      "key": "num_folds_seed",
+      "file": "chemprop/train/cross_validate.py",
+      "line": 115,
+      "text": "args.seed = init_seed + fold_num",
+      "note": "each 'fold' is a fresh split_data(...) call at seed+fold: overlapping random draws, not a partition"
+    },
+    {
+      "key": "num_folds_seed",
+      "file": "chemprop/train/run_training.py",
+      "line": 82,
+      "text": "seed=args.seed,",
+      "note": "split seed passed to split_data"
+    },
+    {
+      "key": "seeds",
+      "file": "chemprop/train/run_training.py",
+      "line": 48,
+      "text": "torch.manual_seed(args.pytorch_seed)",
+      "note": "weight init uses --pytorch_seed only"
+    },
+    {
+      "key": "seeds",
+      "file": "chemprop/train/run_training.py",
+      "line": 229,
+      "text": "seed=args.seed",
+      "note": "train DataLoader shuffle uses --seed"
+    },
+    {
+      "key": "seeds",
+      "file": "chemprop/args.py",
+      "line": 295,
+      "text": "seed: int = 0",
+      "note": ""
+    },
+    {
+      "key": "seeds",
+      "file": "chemprop/args.py",
+      "line": 300,
+      "text": "pytorch_seed: int = 0",
+      "note": ""
+    },
+    {
+      "key": "seeds",
+      "file": "chemprop/train/cross_validate.py",
+      "line": 115,
+      "text": "args.seed = init_seed + fold_num",
+      "note": "cross_validate increments --seed per fold but never --pytorch_seed"
+    },
+    {
+      "key": "class_balance",
+      "file": "chemprop/data/data.py",
+      "line": 823,
+      "text": "self.length = 2 * min(len(self.positive_indices), len(self.negative_indices))",
+      "note": "epoch length = 2*min(n_pos, n_neg); majority-class rows beyond that are not seen in an epoch"
+    },
+    {
+      "key": "class_balance",
+      "file": "chemprop/data/data.py",
+      "line": 827,
+      "text": "self.length = len(self.dataset)",
+      "note": "without --class_balance"
+    },
+    {
+      "key": "rdkit_norm",
+      "file": "chemprop/args.py",
+      "line": 220,
+      "text": "if self.features_generator is not None and 'rdkit_2d_normalized' in self.features_generator and self.features_scaling:",
+      "note": ""
+    },
+    {
+      "key": "rdkit_norm",
+      "file": "chemprop/args.py",
+      "line": 221,
+      "text": "raise ValueError('When using rdkit_2d_normalized features, --no_features_scaling must be specified.')",
+      "note": ""
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/interpret.py",
+      "line": 13,
+      "text": "MIN_ATOMS = 15",
+      "note": "module constant"
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/interpret.py",
+      "line": 318,
+      "text": "MIN_ATOMS = args.min_atoms",
+      "note": "overwritten at run time by --min_atoms"
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/args.py",
+      "line": 1057,
+      "text": "min_atoms: int = 8",
+      "note": "InterpretArgs default"
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/args.py",
+      "line": 1055,
+      "text": "max_atoms: int = 20",
+      "note": ""
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/args.py",
+      "line": 1059,
+      "text": "prop_delta: float = 0.5",
+      "note": ""
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/interpret.py",
+      "line": 223,
+      "text": "if len(cur_atoms) <= MIN_ATOMS:",
+      "note": "rollout stops at MIN_ATOMS"
+    },
+    {
+      "key": "min_atoms",
+      "file": "chemprop/interpret.py",
+      "line": 328,
+      "text": "if score > args.prop_delta:",
+      "note": "rationales searched only for molecules scored above prop_delta"
+    },
+    {
+      "key": "predetermined",
+      "file": "chemprop/data/utils.py",
+      "line": 762,
+      "text": "elif split_type == 'predetermined':",
+      "note": ""
+    },
+    {
+      "key": "predetermined",
+      "file": "chemprop/data/utils.py",
+      "line": 763,
+      "text": "if not val_fold_index and sizes[2] != 0:",
+      "note": "`not val_fold_index` is also True for val_fold_index == 0 (falsy) -> raises unless split_sizes[2]==0"
+    },
+    {
+      "key": "predetermined",
+      "file": "chemprop/data/utils.py",
+      "line": 774,
+      "text": "all_fold_indices = pickle.load(f)",
+      "note": "folds_file = pickle of a list of K index lists"
+    },
+    {
+      "key": "predetermined",
+      "file": "chemprop/data/utils.py",
+      "line": 783,
+      "text": "test = folds[test_fold_index]",
+      "note": ""
+    },
+    {
+      "key": "predetermined",
+      "file": "chemprop/data/utils.py",
+      "line": 789,
+      "text": "if i != test_fold_index and (val_fold_index is None or i != val_fold_index):",
+      "note": "all remaining folds -> train"
+    },
+    {
+      "key": "predetermined",
+      "file": "chemprop/args.py",
+      "line": 778,
+      "text": "if not (self.split_type == 'predetermined') == (self.folds_file is not None) == (self.test_fold_index is not None):",
+      "note": ""
+    },
+    {
+      "key": "index_predetermined",
+      "file": "chemprop/data/utils.py",
+      "line": 751,
+      "text": "split_indices = args.crossval_index_sets[args.seed]",
+      "note": "index_predetermined picks the [train,val,test] triple BY --seed"
+    },
+    {
+      "key": "index_predetermined",
+      "file": "chemprop/args.py",
+      "line": 790,
+      "text": "self.num_folds = len(self.crossval_index_sets)",
+      "note": ""
+    },
+    {
+      "key": "index_predetermined",
+      "file": "chemprop/args.py",
+      "line": 791,
+      "text": "self.seed = 0",
+      "note": "--seed is forcibly reset to 0 when --crossval_index_file is used"
+    },
+    {
+      "key": "hyperopt",
+      "file": "chemprop/hyperopt_utils.py",
+      "line": 38,
+      "text": "\"linked_hidden_size\": hp.quniform(\"linked_hidden_size\", low=300, high=2400, q=100),",
+      "note": "'basic' space hidden size is hard-coded 300-2400; no CLI cap"
+    },
+    {
+      "key": "hyperopt",
+      "file": "chemprop/hyperparameter_optimization.py",
+      "line": 100,
+      "text": "mean_score, std_score = cross_validate(args=hyper_args, train_func=run_training)",
+      "note": "trial objective = cross_validate TEST score of the hyperopt data's own split"
+    },
+    {
+      "key": "hyperopt",
+      "file": "chemprop/hyperparameter_optimization.py",
+      "line": 84,
+      "text": "folder_name = f\"trial_seed_{seed}\"",
+      "note": ""
+    },
+    {
+      "key": "hyperopt",
+      "file": "chemprop/args.py",
+      "line": 1137,
+      "text": "self.startup_random_iters = self.num_iters // 2",
+      "note": ""
+    },
+    {
+      "key": "determinism",
+      "file": "chemprop/**",
+      "line": null,
+      "text": "use_deterministic_algorithms: absent from the whole package",
+      "note": "supports FR-030 (CPU for the archived record)"
+    }
+  ],
+  "heavy_atoms": {
+    "n": 261,
+    "median": 10.0,
+    "frac_le_8": 0.3371647509578544,
+    "frac_le_15": 0.8659003831417624,
+    "frac_le_20": 0.9118773946360154
+  }
+}

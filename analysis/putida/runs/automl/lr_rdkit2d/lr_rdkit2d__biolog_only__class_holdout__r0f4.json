@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.03359818286283781
+ },
+ "inner_auroc": 0.8361188920012449,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__biolog_only__class_holdout__r0f4",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "biolog_only",
+ "split_type": "class_holdout",
+ "repeat": 0,
+ "fold": 4,
+ "n_train": 118,
+ "n_test": 54,
+ "inner_seed": 30034,
+ "outer_auroc": 0.4458874458874459,
+ "wall_seconds": 1.3
+}

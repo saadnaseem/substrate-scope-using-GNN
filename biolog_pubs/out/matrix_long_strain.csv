@@ -1,0 +1,1862 @@
+﻿organism_name,strain_id,strain_role,plate_id,well,compound,call,conflict,calls_seen,n_observations,n_papers,papers
+Candida albicans,WO-1 opaque,variant_state,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A03,N-Acetyl-D-Glucosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A04,D-Saccharic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A05,Succinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A06,D-Galactose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A07,L-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A08,L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A09,D-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A10,D-Trehalose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A11,D-Mannose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,A12,Dulcitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B01,D-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B02,D-Sorbitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B03,Glycerol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B04,L-Fucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B05,D-Glucuronic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B06,D-Gluconic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B07,"D,L-α-Glycerol-Phosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B09,L-Lactic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B10,Formic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B11,D-Mannitol,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,B12,L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C01,D-Glucose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C02,D-Galactonic Acid-γ-Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C03,"D,L-Malic Acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C04,D-Ribose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C05,Tween 20,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C06,L-Rhamnose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C07,D-Fructose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C08,Acetic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C09,α-D-Glucose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C10,Maltose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C11,D-Melibiose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,C12,Thymidine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D01,L-Asparagine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D02,D-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D03,D-Glucosaminic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D04,"1,2-Propanediol",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D05,Tween 40,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D06,α-Keto-Glutaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D07,α-Keto-Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D08,α-Methyl-D-Galactoside,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D10,Lactulose,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D11,Sucrose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,D12,Uridine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E01,L-Glutamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E02,m-Tartaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E03,D-Glucose-1-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E04,D-Fructose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E05,Tween 80,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E06,α-Hydroxy Glutaric Acid-γ-Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E07,α-Hydroxy Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E08,β-Methyl-D-Glucoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E09,Adonitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E10,Maltotriose,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F01,Glycyl-L-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F02,Citric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F03,myo-Inositol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F04,D-Threonine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F05,Fumaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F06,Bromo Succinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F07,Propionic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F08,Mucic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F09,Glycolic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F10,Glyoxylic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F11,D-Cellobiose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,F12,Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G01,Glycyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G02,Tricarballylic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G03,L-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G05,L-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G07,Acetoacetic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G08,N-Acetyl-β-D-Mannosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G09,Mono Methyl Succinate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G10,Methyl Pyruvate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G11,D-Malic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,G12,L-Malic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H01,Glycyl-L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H02,p-Hydroxy Phenyl Acetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H03,m-Hydroxy Phenyl Acetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H04,Tyramine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H05,D-Psicose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H06,L-Lyxose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H07,Glucuronamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H08,Pyruvic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H09,L-Galactonic Acid-γ-Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H10,D-Galacturonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H11,Phenylethyl-amine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM1,H12,2-Aminoethanol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A02,Chondroitin Sulfate C,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A03,α-Cyclodextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A04,β-Cyclodextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A05,γ-Cyclodextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A06,Dextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A07,Gelatin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A08,Glycogen,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A09,Inulin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A10,Laminarin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A11,Mannan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B01,N-Acetyl-D-Galactosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B02,N-Acetyl-Neuraminic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B03,β-D-Allose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B04,Amygdalin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B06,D-Arabitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B07,L-Arabitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B08,Arbutin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B09,2-Deoxy-D-Ribose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B10,i-Erythritol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B11,D-Fucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C01,Gentiobiose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C02,L-Glucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C03,Lactitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C04,D-Melezitose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C05,Maltitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C06,α-Methyl-D-Glucoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C07,β-Methyl-D-Galactoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C08,3-Methyl Glucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C09,β-Methyl-D-Glucuronic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C10,α-Methyl-D-Mannoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C11,β-Methyl-D-Xyloside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D01,D-Raffinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D02,Salicin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D03,Sedoheptulosan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D04,L-Sorbose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D05,Stachyose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D08,Xylitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D09,N-Acetyl-D-Glucosaminitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D10,γ-Amino Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D11,δ-Amino Valeric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,D12,Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E01,Capric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E02,Caproic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E03,Citraconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E04,Citramalic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E05,D-Glucosamine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E06,2-Hydroxy Benzoic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E07,4-Hydroxy Benzoic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E08,β-Hydroxy Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E09,γ-Hydroxybutyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E10,α-Keto-Valeric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E11,Itaconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,E12,5-Keto-D-Gluconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F01,D-Lactic Acid Methyl Ester,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F02,Malonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F03,Melibionic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F04,Oxalic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F05,Oxalomalic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F06,Quinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F07,"D-Ribono-1,4-Lactone",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F08,Sebacic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F09,Sorbic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F10,Succinamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F11,D-Tartaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,F12,L-Tartaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G01,Acetamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G02,L-Alaninamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G03,N-Acetyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G04,L-Arginine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G05,Glycine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G06,L-Histidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G07,L-Homoserine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G08,Hydroxy-L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G09,L-Isoleucine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G10,L-Leucine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G11,L-Lysine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,G12,L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H01,L-Ornithine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H02,L-Phenylalanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H03,L-Pyroglutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H04,L-Valine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H05,"D,L-Carnitine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H06,Sec-Butylamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H07,"D,L-Octopamine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H08,Putrescine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H09,Dihydroxy Acetone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H10,"2,3-Butanediol",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM2A,H12,3-Hydroxy-2-Butanone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A02,Ammonium Formate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A03,Sodium Nitrite,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A04,Sodium Nitrate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A05,Urea,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A06,Biuret,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A07,L-Alanine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A08,L-Arginine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A09,L-Asparagine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A10,L-Aspartic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A11,L-Cysteine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,A12,L-Glutamic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B01,L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B02,Glycine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B03,L-Histidine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B04,L-Isoleucine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B05,L-Leucine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B06,L-Lysine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B07,L-Methionine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B08,L-Phenylalanine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B09,L-Proline,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B10,L-Serine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B11,L-Threonine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,B12,L-Tryptophan,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C01,L-Tyrosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C02,L-Valine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C03,D-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C04,D-Asparagine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C05,D-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C06,D-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C07,D-Lysine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C08,D-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C09,D-Valine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C10,L-Citrulline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C11,L-Homoserine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,C12,L-Ornithine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D01,N-Acetyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D02,N-Phthaloyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D03,L-Pyroglutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D04,Hydroxylamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D05,Methylamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D06,N-Amylamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D07,N-Butylamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D08,Ethylamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D09,Ethanolamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D10,Ethylenediamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D11,Putrescine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,D12,Agmatine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E01,Histamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E02,β-Phenylethyl-amine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E03,Tyramine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E04,Acetamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E05,Formamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E06,Glucuronamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E07,"D,L-Lactamide",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E08,D-Glucosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E09,D-Galactosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E10,D-Mannosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E11,N-Acetyl-D-Glucosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,E12,N-Acetyl-D-Galactosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F01,N-Acetyl-D-Mannosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F02,Adenine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F03,Adenosine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F04,Cytidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F05,Cytosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F06,Guanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F07,Guanosine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F08,Thymine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F09,Thymidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F10,Uracil,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F11,Uridine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,F12,Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G01,Xanthine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G02,Xanthosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G03,Uric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G04,Alloxan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G05,Allantoin,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G06,Parabanic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G07,"D,L-α-Amino-N-Butyric Acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G08,γ-Amino-N-Butyric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G09,ε-Amino-N-Caproic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G10,"D,L-α-Amino-Caprylic Acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G11,δ-Amino-N-Valeric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,G12,α-Amino-N-Valeric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H01,Ala-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H02,Ala-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H03,Ala-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H04,Ala-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H05,Ala-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H06,Ala-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H07,Ala-Thr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H08,Gly-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H09,Gly-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H10,Gly-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H11,Gly-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM3B,H12,Met-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A02,Sodium Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A03,Tetrasodium pyrophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A04,Trimeta Phosphate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A05,Tripoly Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A06,Triethyl Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A07,Hypophosphite,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A08,Adenosine-2'-monophosphate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A09,Adenosine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A10,Adenosine-5'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A11,"Adenosine-2',3'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,A12,"Adenosine-3',5'-cyclic monophosphate",weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B01,Thiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B02,Dithiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B03,"D,L-α-Glycerol Phosphate",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B04,β-Glycerol Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B05,Carbamyl Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B06,D-2-Phospho-Glyceric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B07,D-3-Phospho-Glyceric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B08,Guanosine-2'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B09,Guanosine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B10,Guanosine-5'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B11,"Guanosine-2',3'-cyclic monophosphate",weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,B12,"Guanosine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C01,Phosphoenol Pyruvate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C02,Phospho-Glycolic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C03,D-Glucose-1-Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C04,D-Glucose-6-Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C05,2-Deoxy-D-Glucose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C06,D-Glucosamine-6-Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C07,6-Phospho-Gluconic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C08,Cytidine-2'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C09,Cytidine-3'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C10,Cytidine-5'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C11,"Cytidine-2',3'-cyclic monophosphate",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,C12,"Cytidine-3',5'-cyclic monophosphate",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D01,D-Mannose-1-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D02,D-Mannose-6-Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D03,Cysteamine-S-Phosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D04,Phospho-L-Arginine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D05,O-Phospho-D-Serine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D06,O-Phospho-L-Serine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D07,O-Phospho-L-Threonine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D08,Uridine-2'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D09,Uridine-3'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D10,Uridine-5'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D11,"Uridine-2',3'-cyclic monophosphate",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,D12,"Uridine-3',5'-cyclic monophosphate",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E01,O-Phospho-D-Tyrosine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E02,O-Phospho-L-Tyrosine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E03,Phosphocreatine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E04,Phosphocholine chloride,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E05,O-Phosphoryl-Ethanolamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E06,Phosphono Acetic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E07,2-Aminoethyl Phosphonic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E08,Methylene Diphosphonic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E09,Thymidine-3'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E10,Thymidine-5'-monophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E11,Inositol Hexaphosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,E12,"Thymidine-3',5'-cyclic monophosphate",weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F02,Sodium Sulfate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F03,Sodium thiophosphate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F04,Tetrathionate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F05,Thiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F06,Dithiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F07,L-Cysteine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F08,D-Cysteine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F09,L-Cysteinyl-Glycine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F10,L-Cysteic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F11,Cysteamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,F12,L-Cysteine Sulfinic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G01,N-Acetyl-L-Cysteine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G02,S-Methyl-L-Cysteine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G03,Cystathionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G04,Lanthionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G05,Glutathione,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G06,"D,L-Ethionine",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G07,L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G08,D-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G09,Glycyl-L-Methionine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G10,"N-Acetyl-D,L-Methionine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G11,L-Methionine Sulfoxide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,G12,L-Methionine Sulfone,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H01,L-Djenkolic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H02,Thiourea,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H03,1-Thio-β-D-Glucose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H04,"D,L-Lipoamide",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H05,Taurocholic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H06,Taurine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H07,Hypotaurine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H08,m-Amino benzene sulfonic acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H09,Butane Sulfonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H10,2-Hydroxyethane Sulfonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H11,Methane Sulfonic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM4A,H12,Tetramethylene Sulfone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A02,Positive Control,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A03,L-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A04,L-Arginine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A05,L-Asparagine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A06,L-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A07,L-Cysteine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A08,L-Glutamic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A09,"Adenosine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A10,Adenine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A11,Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,A12,2'-Deoxy Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B01,L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B02,Glycine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B03,L-Histidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B04,L-Isoleucine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B05,L-Leucine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B06,L-Lysine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B07,L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B08,L-Phenylalanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B09,"Guanosine-3',5'-cyclic monophosphate",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B10,Guanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B11,Guanosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,B12,2'-Deoxy Guanosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C01,L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C02,L-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C03,L-Threonine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C04,L-Tryptophan,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C05,L-Tyrosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C06,L-Valine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C07,L-Isoleucine + L-Valine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C08,trans-4-Hydroxy L-Proline,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C09,5-Amino-4-imidazole-carboxamide,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C10,Hypoxanthine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C11,Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,C12,2'-Deoxy Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D01,L-Ornithine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D02,L-Citrulline,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D03,Chorismic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D04,(-)Shikimic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D05,L-Homoserine Lactone,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D06,D-Alanine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D07,D-Aspartic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D08,D-Glutamic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D09,"2,6-Diaminopimelic acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D10,Cytosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D11,Cytidine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,D12,2'-Deoxy Cytidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E01,Putrescine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E02,Spermidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E03,Spermine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E04,Pyridoxine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E05,Pyridoxal,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E06,Pyridoxamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E07,β-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E08,D-Pantothenic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E09,Orotic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E10,Uracil,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E11,Uridine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,E12,2'-Deoxy Uridine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F01,Quinolinic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F02,Nicotinic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F03,Nicotinamide,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F04,β-Nicotinamide Adenine Dinucleotide,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F05,δ-Amino-Levulinic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F06,Hematin,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F07,Deferoxamine Mesylate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F08,D-(+)-Glucose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F09,N-Acetyl D-Glucosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F10,Thymine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F11,Glutathione (reduced form),weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,F12,Thymidine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G01,Oxaloacetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G02,D-Biotin,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G03,Cyano-Cobalamine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G04,p-Amino-Benzoic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G05,Folic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G06,Inosine + Thiamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G07,Thiamine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G08,Thiamine Pyrophosphate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G09,Riboflavin,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G10,Pyrrolo-Quinoline Quinone,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G11,Menadione,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,G12,myo-Inositol,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H01,Butyric Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H02,"D,L-α-Hydroxy-Butyric Acid",growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H03,α-Keto-Butyric Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H04,Caprylic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H05,"D,L-α-Lipoic Acid (oxidized form)",weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H06,DL-Mevalonic acid lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H07,"D,L-Carnitine",weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H08,Choline,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H09,Tween 20,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H10,Tween 40,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H11,Tween 60,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM5,H12,Tween 80,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A02,Positive Control: L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A03,Ala-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A04,Ala-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A05,Ala-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A06,Ala-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A07,Ala-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A08,Ala-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A09,Ala-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A10,Ala-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A11,Ala-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,A12,Ala-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B01,Ala-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B02,Ala-Thr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B03,Ala-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B04,Ala-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B05,Arg-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B06,Arg-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B07,Arg-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B08,Arg-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B09,Arg-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B10,Arg-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B11,Arg-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,B12,Arg-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C01,Arg-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C02,Arg-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C03,Arg-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C04,Arg-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C05,Arg-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C06,Arg-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C07,Asn-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C08,Asn-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C09,Asp-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C10,Asp-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C11,Asp-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,C12,Asp-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D01,Asp-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D02,Asp-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D03,Asp-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D04,Cys-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D05,Gln-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D06,Gln-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D07,Glu-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D08,Glu-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D09,Glu-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D10,Glu-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D11,Glu-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,D12,Glu-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E01,Glu-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E02,Gly-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E03,Gly-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E04,Gly-Cys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E05,Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E06,Gly-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E07,Gly-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E08,Gly-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E09,Gly-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E10,Gly-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E11,Gly-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,E12,Gly-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F01,Gly-Thr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F02,Gly-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F03,Gly-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F04,Gly-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F05,His-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F06,His-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F07,His-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F08,His-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F09,His-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F10,His-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F11,His-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,F12,His-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G01,His-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G02,His-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G03,Ile-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G04,Ile-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G05,Ile-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G06,Ile-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G07,Ile-His,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G08,Ile-Ile,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G09,Ile-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G10,Ile-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G11,Ile-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,G12,Ile-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H01,Ile-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H02,Ile-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H03,Ile-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H04,Leu-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H05,Leu-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H06,Leu-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H07,Leu-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H08,Leu-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H09,Leu-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H10,Leu-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H11,Leu-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM6,H12,Leu-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A02,Positive Control: L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A03,Leu-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A04,Leu-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A05,Leu-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A06,Lys-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A07,Lys-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A08,Lys-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A09,Lys-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A10,Lys-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A11,Lys-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,A12,Lys-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B01,Lys-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B02,Lys-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B03,Lys-Thr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B04,Lys-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B05,Lys-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B06,Lys-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B07,Met-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B08,Met-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B09,Met-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B10,Met-Glu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B11,Met-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,B12,Met-His,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C01,Met-Ile,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C02,Met-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C03,Met-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C04,Met-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C05,Met-Phe,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C06,Met-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C07,Met-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C08,Met-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C09,Phe-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C10,Phe-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C11,Phe-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,C12,Phe-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D01,Phe-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D02,Phe-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D03,Phe-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D04,Pro-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D05,Pro-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D06,Pro-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D07,Pro-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D08,Pro-Hyp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D09,Pro-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D10,Pro-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D11,Pro-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,D12,Pro-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E01,Ser-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E02,Ser-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E03,Ser-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E04,Ser-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E05,Ser-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E06,Ser-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E07,Ser-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E08,Ser-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E09,Ser-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E10,Ser-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E11,Thr-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,E12,Thr-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F01,Thr-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F02,Thr-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F03,Thr-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F04,Thr-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F05,Thr-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F06,Trp-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F07,Trp-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F08,Trp-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F09,Trp-Glu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F10,Trp-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F11,Trp-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,F12,Trp-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G01,Trp-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G02,Trp-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G03,Trp-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G04,Trp-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G05,Tyr-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G06,Tyr-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G07,Tyr-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G08,Tyr-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G09,Tyr-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G10,Tyr-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G11,Tyr-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,G12,Tyr-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H01,Tyr-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H02,Tyr-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H03,Val-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H04,Val-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H05,Val-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H06,Val-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H07,Val-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H08,Val-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H09,Val-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H10,Val-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H11,Val-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM7,H12,γ-Glu-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A02,Positive Control: L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A03,Ala-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A04,Ala-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A05,Ala-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A06,Ala-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A07,Ala-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A08,Asp-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A09,Asp-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A10,Asp-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A11,Glu-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,A12,Gly-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B01,Gly-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B02,Gly-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B03,His-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B04,His-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B05,His-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B06,Ile-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B07,Ile-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B08,Leu-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B09,Leu-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B10,Leu-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B11,Leu-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,B12,Lys-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C01,Lys-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C02,Lys-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C03,Met-Thr,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C04,Met-Tyr,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C05,Phe-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C06,Phe-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C07,Gln-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C08,Phe-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C09,Phe-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C10,Phe-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C11,Pro-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,C12,Pro-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D01,Pro-Glu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D02,Pro-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D03,Pro-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D04,Pro-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D05,Pro-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D06,Pro-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D07,Ser-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D08,Ser-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D09,Ser-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D10,Ser-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D11,Thr-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,D12,Thr-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E01,Thr-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E02,Thr-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E03,Trp-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E04,Tyr-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E05,Tyr-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E06,Val-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E07,Val-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E08,Val-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E09,Val-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E10,Val-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E11,Val-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,E12,Val-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F01,Val-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F02,β-Ala-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F03,β-Ala-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F04,β-Ala-His,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F05,Met-β-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F06,β-Ala-Phe,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F07,D-Ala-D-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F08,D-Ala-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F09,D-Ala-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F10,D-Leu-D-Leu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F11,D-Leu-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,F12,D-Leu-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G01,γ-Glu-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G02,γ-D-Glu-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G03,Gly-D-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G04,Gly-D-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G05,Gly-D-Ser,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G06,Gly-D-Thr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G07,Gly-D-Val,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G08,Leu-β-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G09,Leu-D-Leu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G10,Phe-β-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G11,Ala-Ala-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,G12,D-Ala-Gly-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H01,Gly-Gly-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H02,Gly-Gly-D-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H03,Gly-Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H04,Gly-Gly-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H05,Gly-Gly-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H06,Gly-Gly-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H07,Val-Tyr-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H08,Gly-Phe-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H09,Leu-Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H10,Leu-Leu-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H11,Phe-Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 opaque,variant_state,PM8,H12,Tyr-Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A03,N-Acetyl-D-Glucosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A04,D-Saccharic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A05,Succinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A06,D-Galactose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A07,L-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A08,L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A09,D-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A10,D-Trehalose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A11,D-Mannose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,A12,Dulcitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B01,D-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B02,D-Sorbitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B03,Glycerol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B04,L-Fucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B05,D-Glucuronic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B06,D-Gluconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B07,"D,L-α-Glycerol-Phosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B09,L-Lactic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B10,Formic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B11,D-Mannitol,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,B12,L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C01,D-Glucose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C02,D-Galactonic Acid-γ-Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C03,"D,L-Malic Acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C04,D-Ribose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C05,Tween 20,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C06,L-Rhamnose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C07,D-Fructose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C08,Acetic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C09,α-D-Glucose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C10,Maltose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C11,D-Melibiose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,C12,Thymidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D01,L-Asparagine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D02,D-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D03,D-Glucosaminic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D04,"1,2-Propanediol",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D05,Tween 40,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D06,α-Keto-Glutaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D07,α-Keto-Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D08,α-Methyl-D-Galactoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D11,Sucrose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,D12,Uridine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E01,L-Glutamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E02,m-Tartaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E03,D-Glucose-1-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E04,D-Fructose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E05,Tween 80,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E06,α-Hydroxy Glutaric Acid-γ-Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E07,α-Hydroxy Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E08,β-Methyl-D-Glucoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E09,Adonitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E10,Maltotriose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F01,Glycyl-L-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F02,Citric Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F03,myo-Inositol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F04,D-Threonine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F05,Fumaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F06,Bromo Succinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F07,Propionic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F08,Mucic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F09,Glycolic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F10,Glyoxylic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F11,D-Cellobiose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,F12,Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G01,Glycyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G02,Tricarballylic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G03,L-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G04,L-Threonine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G05,L-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G07,Acetoacetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G08,N-Acetyl-β-D-Mannosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G09,Mono Methyl Succinate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G10,Methyl Pyruvate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G11,D-Malic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,G12,L-Malic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H01,Glycyl-L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H02,p-Hydroxy Phenyl Acetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H03,m-Hydroxy Phenyl Acetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H04,Tyramine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H05,D-Psicose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H06,L-Lyxose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H07,Glucuronamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H08,Pyruvic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H09,L-Galactonic Acid-γ-Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H10,D-Galacturonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H11,Phenylethyl-amine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM1,H12,2-Aminoethanol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A02,Chondroitin Sulfate C,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A03,α-Cyclodextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A04,β-Cyclodextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A05,γ-Cyclodextrin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A06,Dextrin,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A07,Gelatin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A08,Glycogen,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A09,Inulin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A10,Laminarin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A11,Mannan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B01,N-Acetyl-D-Galactosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B02,N-Acetyl-Neuraminic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B03,β-D-Allose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B04,Amygdalin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B06,D-Arabitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B07,L-Arabitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B08,Arbutin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B09,2-Deoxy-D-Ribose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B10,i-Erythritol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B11,D-Fucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C01,Gentiobiose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C02,L-Glucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C03,Lactitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C04,D-Melezitose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C05,Maltitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C06,α-Methyl-D-Glucoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C07,β-Methyl-D-Galactoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C08,3-Methyl Glucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C09,β-Methyl-D-Glucuronic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C10,α-Methyl-D-Mannoside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C11,β-Methyl-D-Xyloside,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,C12,Palatinose,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D01,D-Raffinose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D02,Salicin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D03,Sedoheptulosan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D04,L-Sorbose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D05,Stachyose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D07,Turanose,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D08,Xylitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D09,N-Acetyl-D-Glucosaminitol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D10,γ-Amino Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D11,δ-Amino Valeric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,D12,Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E01,Capric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E02,Caproic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E03,Citraconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E04,Citramalic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E05,D-Glucosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E06,2-Hydroxy Benzoic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E07,4-Hydroxy Benzoic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E08,β-Hydroxy Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E09,γ-Hydroxybutyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E10,α-Keto-Valeric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E11,Itaconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,E12,5-Keto-D-Gluconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F01,D-Lactic Acid Methyl Ester,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F02,Malonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F03,Melibionic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F04,Oxalic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F05,Oxalomalic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F06,Quinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F07,"D-Ribono-1,4-Lactone",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F08,Sebacic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F09,Sorbic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F10,Succinamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F11,D-Tartaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,F12,L-Tartaric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G01,Acetamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G02,L-Alaninamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G03,N-Acetyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G04,L-Arginine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G05,Glycine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G06,L-Histidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G07,L-Homoserine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G08,Hydroxy-L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G09,L-Isoleucine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G10,L-Leucine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G11,L-Lysine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,G12,L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H01,L-Ornithine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H02,L-Phenylalanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H03,L-Pyroglutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H04,L-Valine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H05,"D,L-Carnitine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H06,Sec-Butylamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H07,"D,L-Octopamine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H08,Putrescine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H09,Dihydroxy Acetone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H10,"2,3-Butanediol",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM2A,H12,3-Hydroxy-2-Butanone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A02,Ammonium Formate,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A03,Sodium Nitrite,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A04,Sodium Nitrate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A05,Urea,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A06,Biuret,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A07,L-Alanine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A08,L-Arginine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A09,L-Asparagine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A10,L-Aspartic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A11,L-Cysteine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,A12,L-Glutamic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B01,L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B02,Glycine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B03,L-Histidine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B04,L-Isoleucine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B05,L-Leucine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B06,L-Lysine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B07,L-Methionine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B08,L-Phenylalanine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B09,L-Proline,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B10,L-Serine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B11,L-Threonine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,B12,L-Tryptophan,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C01,L-Tyrosine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C02,L-Valine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C03,D-Alanine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C04,D-Asparagine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C05,D-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C06,D-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C07,D-Lysine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C08,D-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C09,D-Valine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C10,L-Citrulline,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C11,L-Homoserine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,C12,L-Ornithine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D01,N-Acetyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D02,N-Phthaloyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D03,L-Pyroglutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D04,Hydroxylamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D05,Methylamine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D06,N-Amylamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D07,N-Butylamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D08,Ethylamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D09,Ethanolamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D10,Ethylenediamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D11,Putrescine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,D12,Agmatine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E01,Histamine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E02,β-Phenylethyl-amine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E03,Tyramine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E04,Acetamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E05,Formamide,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E06,Glucuronamide,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E07,"D,L-Lactamide",weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E08,D-Glucosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E09,D-Galactosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E10,D-Mannosamine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E11,N-Acetyl-D-Glucosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,E12,N-Acetyl-D-Galactosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F01,N-Acetyl-D-Mannosamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F02,Adenine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F03,Adenosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F04,Cytidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F05,Cytosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F06,Guanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F07,Guanosine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F08,Thymine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F09,Thymidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F10,Uracil,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F11,Uridine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,F12,Inosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G01,Xanthine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G02,Xanthosine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G03,Uric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G04,Alloxan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G05,Allantoin,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G06,Parabanic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G07,"D,L-α-Amino-N-Butyric Acid",growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G08,γ-Amino-N-Butyric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G09,ε-Amino-N-Caproic Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G10,"D,L-α-Amino-Caprylic Acid",growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G11,δ-Amino-N-Valeric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,G12,α-Amino-N-Valeric Acid,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H01,Ala-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H02,Ala-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H03,Ala-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H04,Ala-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H05,Ala-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H06,Ala-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H07,Ala-Thr,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H08,Gly-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H09,Gly-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H10,Gly-Glu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H11,Gly-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM3B,H12,Met-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A02,Sodium Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A03,Tetrasodium pyrophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A04,Trimeta Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A05,Tripoly Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A06,Triethyl Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A07,Hypophosphite,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A08,Adenosine-2'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A09,Adenosine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A10,Adenosine-5'-monophosphate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A11,"Adenosine-2',3'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,A12,"Adenosine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B01,Thiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B02,Dithiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B03,"D,L-α-Glycerol Phosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B04,β-Glycerol Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B05,Carbamyl Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B06,D-2-Phospho-Glyceric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B07,D-3-Phospho-Glyceric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B08,Guanosine-2'-monophosphate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B09,Guanosine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B10,Guanosine-5'-monophosphate,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B11,"Guanosine-2',3'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,B12,"Guanosine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C01,Phosphoenol Pyruvate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C02,Phospho-Glycolic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C03,D-Glucose-1-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C04,D-Glucose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C05,2-Deoxy-D-Glucose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C06,D-Glucosamine-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C07,6-Phospho-Gluconic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C08,Cytidine-2'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C09,Cytidine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C10,Cytidine-5'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C11,"Cytidine-2',3'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,C12,"Cytidine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D01,D-Mannose-1-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D02,D-Mannose-6-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D03,Cysteamine-S-Phosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D04,Phospho-L-Arginine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D05,O-Phospho-D-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D06,O-Phospho-L-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D07,O-Phospho-L-Threonine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D08,Uridine-2'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D09,Uridine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D10,Uridine-5'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D11,"Uridine-2',3'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,D12,"Uridine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E01,O-Phospho-D-Tyrosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E02,O-Phospho-L-Tyrosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E03,Phosphocreatine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E04,Phosphocholine chloride,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E05,O-Phosphoryl-Ethanolamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E06,Phosphono Acetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E07,2-Aminoethyl Phosphonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E08,Methylene Diphosphonic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E09,Thymidine-3'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E10,Thymidine-5'-monophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E11,Inositol Hexaphosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,E12,"Thymidine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F02,Sodium Sulfate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F03,Sodium thiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F04,Tetrathionate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F05,Thiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F06,Dithiophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F07,L-Cysteine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F08,D-Cysteine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F09,L-Cysteinyl-Glycine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F10,L-Cysteic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F11,Cysteamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,F12,L-Cysteine Sulfinic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G01,N-Acetyl-L-Cysteine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G02,S-Methyl-L-Cysteine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G03,Cystathionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G04,Lanthionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G05,Glutathione,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G06,"D,L-Ethionine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G07,L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G08,D-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G09,Glycyl-L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G10,"N-Acetyl-D,L-Methionine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G11,L-Methionine Sulfoxide,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,G12,L-Methionine Sulfone,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H01,L-Djenkolic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H02,Thiourea,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H03,1-Thio-β-D-Glucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H04,"D,L-Lipoamide",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H05,Taurocholic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H06,Taurine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H07,Hypotaurine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H08,m-Amino benzene sulfonic acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H09,Butane Sulfonic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H10,2-Hydroxyethane Sulfonic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H11,Methane Sulfonic Acid,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM4A,H12,Tetramethylene Sulfone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A02,Positive Control,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A03,L-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A04,L-Arginine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A05,L-Asparagine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A06,L-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A07,L-Cysteine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A08,L-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A09,"Adenosine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A10,Adenine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A11,Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,A12,2'-Deoxy Adenosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B01,L-Glutamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B02,Glycine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B03,L-Histidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B04,L-Isoleucine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B05,L-Leucine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B06,L-Lysine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B07,L-Methionine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B08,L-Phenylalanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B09,"Guanosine-3',5'-cyclic monophosphate",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B10,Guanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B11,Guanosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,B12,2'-Deoxy Guanosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C01,L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C02,L-Serine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C03,L-Threonine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C04,L-Tryptophan,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C05,L-Tyrosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C06,L-Valine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C07,L-Isoleucine + L-Valine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C08,trans-4-Hydroxy L-Proline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C09,5-Amino-4-imidazole-carboxamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C10,Hypoxanthine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C11,Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,C12,2'-Deoxy Inosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D01,L-Ornithine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D02,L-Citrulline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D03,Chorismic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D04,(-)Shikimic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D05,L-Homoserine Lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D06,D-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D07,D-Aspartic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D08,D-Glutamic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D09,"2,6-Diaminopimelic acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D10,Cytosine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D11,Cytidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,D12,2'-Deoxy Cytidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E01,Putrescine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E02,Spermidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E03,Spermine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E04,Pyridoxine,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E05,Pyridoxal,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E06,Pyridoxamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E07,β-Alanine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E08,D-Pantothenic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E09,Orotic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E10,Uracil,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E11,Uridine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,E12,2'-Deoxy Uridine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F01,Quinolinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F02,Nicotinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F03,Nicotinamide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F04,β-Nicotinamide Adenine Dinucleotide,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F05,δ-Amino-Levulinic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F06,Hematin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F07,Deferoxamine Mesylate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F08,D-(+)-Glucose,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F09,N-Acetyl D-Glucosamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F10,Thymine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F11,Glutathione (reduced form),no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,F12,Thymidine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G01,Oxaloacetic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G02,D-Biotin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G03,Cyano-Cobalamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G04,p-Amino-Benzoic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G05,Folic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G06,Inosine + Thiamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G07,Thiamine,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G08,Thiamine Pyrophosphate,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G09,Riboflavin,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G10,Pyrrolo-Quinoline Quinone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G11,Menadione,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,G12,myo-Inositol,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H01,Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H02,"D,L-α-Hydroxy-Butyric Acid",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H03,α-Keto-Butyric Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H04,Caprylic Acid,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H05,"D,L-α-Lipoic Acid (oxidized form)",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H06,DL-Mevalonic acid lactone,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H07,"D,L-Carnitine",no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H08,Choline,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H09,Tween 20,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H10,Tween 40,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H11,Tween 60,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM5,H12,Tween 80,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A02,Positive Control: L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A03,Ala-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A04,Ala-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A05,Ala-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A06,Ala-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A07,Ala-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A08,Ala-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A09,Ala-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A10,Ala-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A11,Ala-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,A12,Ala-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B01,Ala-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B02,Ala-Thr,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B03,Ala-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B04,Ala-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B05,Arg-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B06,Arg-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B07,Arg-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B08,Arg-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B09,Arg-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B10,Arg-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B11,Arg-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,B12,Arg-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C01,Arg-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C02,Arg-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C03,Arg-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C04,Arg-Trp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C05,Arg-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C06,Arg-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C07,Asn-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C08,Asn-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C09,Asp-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C10,Asp-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C11,Asp-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,C12,Asp-Lys,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D01,Asp-Phe,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D02,Asp-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D03,Asp-Val,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D04,Cys-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D05,Gln-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D06,Gln-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D07,Glu-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D08,Glu-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D09,Glu-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D10,Glu-Ser,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D11,Glu-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,D12,Glu-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E01,Glu-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E02,Gly-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E03,Gly-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E04,Gly-Cys,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E05,Gly-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E06,Gly-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E07,Gly-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E08,Gly-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E09,Gly-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E10,Gly-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E11,Gly-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,E12,Gly-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F01,Gly-Thr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F02,Gly-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F03,Gly-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F04,Gly-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F05,His-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F06,His-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F07,His-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F08,His-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F09,His-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F10,His-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F11,His-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,F12,His-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G01,His-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G02,His-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G03,Ile-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G04,Ile-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G05,Ile-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G06,Ile-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G07,Ile-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G08,Ile-Ile,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G09,Ile-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G10,Ile-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G11,Ile-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,G12,Ile-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H01,Ile-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H02,Ile-Tyr,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H03,Ile-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H04,Leu-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H05,Leu-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H06,Leu-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H07,Leu-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H08,Leu-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H09,Leu-Ile,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H10,Leu-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H11,Leu-Met,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM6,H12,Leu-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A02,Positive Control: L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A03,Leu-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A04,Leu-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A05,Leu-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A06,Lys-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A07,Lys-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A08,Lys-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A09,Lys-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A10,Lys-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A11,Lys-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,A12,Lys-Phe,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B01,Lys-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B02,Lys-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B03,Lys-Thr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B04,Lys-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B05,Lys-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B06,Lys-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B07,Met-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B08,Met-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B09,Met-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B10,Met-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B11,Met-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,B12,Met-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C01,Met-Ile,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C02,Met-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C03,Met-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C04,Met-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C05,Met-Phe,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C06,Met-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C07,Met-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C08,Met-Val,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C09,Phe-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C10,Phe-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C11,Phe-Ile,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,C12,Phe-Phe,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D01,Phe-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D02,Phe-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D03,Phe-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D04,Pro-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D05,Pro-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D06,Pro-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D07,Pro-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D08,Pro-Hyp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D09,Pro-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D10,Pro-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D11,Pro-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,D12,Pro-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E01,Ser-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E02,Ser-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E03,Ser-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E04,Ser-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E05,Ser-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E06,Ser-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E07,Ser-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E08,Ser-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E09,Ser-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E10,Ser-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E11,Thr-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,E12,Thr-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F01,Thr-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F02,Thr-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F03,Thr-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F04,Thr-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F05,Thr-Pro,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F06,Trp-Ala,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F07,Trp-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F08,Trp-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F09,Trp-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F10,Trp-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F11,Trp-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,F12,Trp-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G01,Trp-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G02,Trp-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G03,Trp-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G04,Trp-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G05,Tyr-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G06,Tyr-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G07,Tyr-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G08,Tyr-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G09,Tyr-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G10,Tyr-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G11,Tyr-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,G12,Tyr-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H01,Tyr-Trp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H02,Tyr-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H03,Val-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H04,Val-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H05,Val-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H06,Val-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H07,Val-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H08,Val-Ile,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H09,Val-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H10,Val-Tyr,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H11,Val-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM7,H12,γ-Glu-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A02,Positive Control: L-Glutamine,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A03,Ala-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A04,Ala-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A05,Ala-Ile,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A06,Ala-Met,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A07,Ala-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A08,Asp-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A09,Asp-Gln,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A10,Asp-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A11,Glu-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,A12,Gly-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B01,Gly-Asp,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B02,Gly-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B03,His-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B04,His-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B05,His-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B06,Ile-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B07,Ile-Leu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B08,Leu-Asn,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B09,Leu-His,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B10,Leu-Pro,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B11,Leu-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,B12,Lys-Asp,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C01,Lys-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C02,Lys-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C03,Met-Thr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C04,Met-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C05,Phe-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C06,Phe-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C07,Gln-Glu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C08,Phe-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C09,Phe-Tyr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C10,Phe-Val,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C11,Pro-Arg,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,C12,Pro-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D01,Pro-Glu,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D02,Pro-Ile,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D03,Pro-Lys,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D04,Pro-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D05,Pro-Trp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D06,Pro-Val,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D07,Ser-Asn,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D08,Ser-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D09,Ser-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D10,Ser-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D11,Thr-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,D12,Thr-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E01,Thr-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E02,Thr-Ser,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E03,Trp-Val,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E04,Tyr-Ile,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E05,Tyr-Val,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E06,Val-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E07,Val-Gln,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E08,Val-Glu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E09,Val-Lys,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E10,Val-Met,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E11,Val-Phe,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,E12,Val-Pro,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F01,Val-Ser,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F02,β-Ala-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F03,β-Ala-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F04,β-Ala-His,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F05,Met-β-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F06,β-Ala-Phe,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F07,D-Ala-D-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F08,D-Ala-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F09,D-Ala-Leu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F10,D-Leu-D-Leu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F11,D-Leu-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,F12,D-Leu-Tyr,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G01,γ-Glu-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G02,γ-D-Glu-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G03,Gly-D-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G04,Gly-D-Asp,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G05,Gly-D-Ser,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G06,Gly-D-Thr,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G07,Gly-D-Val,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G08,Leu-β-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G09,Leu-D-Leu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G10,Phe-β-Ala,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G11,Ala-Ala-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,G12,D-Ala-Gly-Gly,weak,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H01,Gly-Gly-Ala,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H02,Gly-Gly-D-Leu,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H03,Gly-Gly-Gly,no_color_change,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H04,Gly-Gly-Ile,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H05,Gly-Gly-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H06,Gly-Gly-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H07,Val-Tyr-Val,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H08,Gly-Phe-Phe,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H09,Leu-Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H10,Leu-Leu-Leu,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H11,Phe-Gly-Gly,growth,,,1,1,BPM0128
+Candida albicans,WO-1 white,variant_state,PM8,H12,Tyr-Gly-Gly,growth,,,1,1,BPM0128
+Listeria monocytogenes,EGDe,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,C10,Maltose,growth,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,B03,β-D-Allose,growth,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,C12,Palatinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,EGDe,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,B08,D-Xylose,growth,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,C10,Maltose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,B03,β-D-Allose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,LL195,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,C10,Maltose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,C12,Thymidine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,F12,Inosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,B03,β-D-Allose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,B05,D-Arabinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,B08,Arbutin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,D06,D-Tagatose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3136,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,A02,L-Arabinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,B08,D-Xylose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,B11,D-Mannitol,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,C10,Maltose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,D09,α-D-Lactose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,D10,Lactulose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,D11,Sucrose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,E11,2-Deoxy Adenosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,G04,L-Threonine,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,G06,L-Alanyl-Glycine,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM1,H08,Pyruvic Acid,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,A12,Pectin,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,B03,β-D-Allose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,B05,D-Arabinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,D06,D-Tagatose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,D07,Turanose,growth,,,1,1,BPM0264
+Listeria monocytogenes,Lm3163,wild_type,PM2A,H11,"2,3-Butanedione",growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,C10,Maltose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,A12,Pectin,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,B03,β-D-Allose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,B05,D-Arabinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,C12,Palatinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N11-1515,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,C10,Maltose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,B03,β-D-Allose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N14-0435,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,C10,Maltose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,D09,α-D-Lactose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,B03,β-D-Allose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N16-0044,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,A02,L-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,B08,D-Xylose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,B11,D-Mannitol,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,C10,Maltose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,C12,Thymidine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,D09,α-D-Lactose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,D10,Lactulose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,D11,Sucrose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,E11,2-Deoxy Adenosine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,E12,Adenosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,F12,Inosine,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,G04,L-Threonine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,G06,L-Alanyl-Glycine,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM1,H08,Pyruvic Acid,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,A12,Pectin,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,B03,β-D-Allose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,B05,D-Arabinose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,B08,Arbutin,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,C12,Palatinose,growth,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,D07,Turanose,no_color_change,,,1,1,BPM0264
+Listeria monocytogenes,N2306,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0264
+Mycobacterium bovis,BCG,wild_type,PM1,A03,N-Acetyl-D-Glucosamine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,A09,D-Alanine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,A10,D-Trehalose,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,A11,D-Mannose,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,B01,D-Serine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,B03,Glycerol,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,B09,L-Lactic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,B12,L-Glutamic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,C01,D-Glucose-6-Phosphate,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,C05,Tween 20,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,C08,Acetic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,C09,α-D-Glucose,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,D01,L-Asparagine,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,D05,Tween 40,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,D06,α-Keto-Glutaric Acid,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,E01,L-Glutamine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,E04,D-Fructose-6-Phosphate,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,E05,Tween 80,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,E12,Adenosine,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,F02,Citric Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,F07,Propionic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,G05,L-Alanine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,G07,Acetoacetic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,G09,Mono Methyl Succinate,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,G10,Methyl Pyruvate,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,G11,D-Malic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,G12,L-Malic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM1,H08,Pyruvic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM2A,D12,Butyric Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM2A,E02,Caproic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM2A,F05,Oxalomalic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,BCG,wild_type,PM2A,G05,Glycine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,A03,N-Acetyl-D-Glucosamine,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,A09,D-Alanine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,A10,D-Trehalose,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,A11,D-Mannose,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,B01,D-Serine,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,B03,Glycerol,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,B09,L-Lactic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,B12,L-Glutamic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,C01,D-Glucose-6-Phosphate,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,C05,Tween 20,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,C08,Acetic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,C09,α-D-Glucose,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,D01,L-Asparagine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,D05,Tween 40,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,D06,α-Keto-Glutaric Acid,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,E01,L-Glutamine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,E04,D-Fructose-6-Phosphate,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,E05,Tween 80,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,F02,Citric Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,F07,Propionic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,G05,L-Alanine,no_color_change,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,G07,Acetoacetic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,G09,Mono Methyl Succinate,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,G10,Methyl Pyruvate,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,G11,D-Malic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,G12,L-Malic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM1,H08,Pyruvic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM2A,D06,D-Tagatose,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM2A,D12,Butyric Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM2A,E02,Caproic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM2A,F05,Oxalomalic Acid,growth,,,1,1,BPM0089
+Mycobacterium bovis,Mycobacterium bovis (strain unspecified),unspecified,PM2A,G05,Glycine,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,A03,N-Acetyl-D-Glucosamine,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,A09,D-Alanine,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,A10,D-Trehalose,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,A11,D-Mannose,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,B01,D-Serine,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,B03,Glycerol,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,B09,L-Lactic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,B12,L-Glutamic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,C01,D-Glucose-6-Phosphate,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,C05,Tween 20,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,C08,Acetic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,C09,α-D-Glucose,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,D01,L-Asparagine,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,D05,Tween 40,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,D06,α-Keto-Glutaric Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,E01,L-Glutamine,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,E04,D-Fructose-6-Phosphate,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,E05,Tween 80,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,E12,Adenosine,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,F02,Citric Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,F07,Propionic Acid,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,G05,L-Alanine,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,G07,Acetoacetic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,G09,Mono Methyl Succinate,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,G10,Methyl Pyruvate,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,G11,D-Malic Acid,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,G12,L-Malic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM1,H08,Pyruvic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM2A,D06,D-Tagatose,no_color_change,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM2A,D12,Butyric Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM2A,E02,Caproic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM2A,F05,Oxalomalic Acid,growth,,,1,1,BPM0089
+Mycobacterium tuberculosis,H37Rv,wild_type,PM2A,G05,Glycine,growth,,,1,1,BPM0089
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM1,A06,D-Galactose,growth,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM1,B01,D-Serine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM1,B12,L-Glutamic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,A03,α-Cyclodextrin,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,B11,D-Fucose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,C08,3-Methyl Glucose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,C11,β-Methyl-D-Xyloside,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,D04,L-Sorbose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,D09,N-Acetyl-D-Glucosaminitol,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,D10,γ-Amino Butyric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,D11,δ-Amino Valeric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,D12,Butyric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,E03,Citraconic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,E08,β-Hydroxy Butyric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,F07,"D-Ribono-1,4-Lactone",no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,F08,Sebacic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,F09,Sorbic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,F11,D-Tartaric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G02,L-Alaninamide,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G03,N-Acetyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G04,L-Arginine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G05,Glycine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G07,L-Homoserine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G08,Hydroxy-L-Proline,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G11,L-Lysine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,G12,L-Methionine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,H02,L-Phenylalanine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,H03,L-Pyroglutamic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,H05,"D,L-Carnitine",no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,H08,Putrescine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,H11,"2,3-Butanedione",no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,Cheongdo,wild_type,PM2A,H12,3-Hydroxy-2-Butanone,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM1,A06,D-Galactose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM1,B01,D-Serine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM1,B12,L-Glutamic Acid,weak,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,A03,α-Cyclodextrin,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,B11,D-Fucose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,C08,3-Methyl Glucose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,C11,β-Methyl-D-Xyloside,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,C12,Palatinose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,D04,L-Sorbose,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,D09,N-Acetyl-D-Glucosaminitol,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,D10,γ-Amino Butyric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,D11,δ-Amino Valeric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,D12,Butyric Acid,weak,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,E03,Citraconic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,E08,β-Hydroxy Butyric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,F07,"D-Ribono-1,4-Lactone",no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,F08,Sebacic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,F09,Sorbic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,F11,D-Tartaric Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G02,L-Alaninamide,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G03,N-Acetyl-L-Glutamic Acid,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G04,L-Arginine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G05,Glycine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G07,L-Homoserine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G08,Hydroxy-L-Proline,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G11,L-Lysine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,G12,L-Methionine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,H02,L-Phenylalanine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,H03,L-Pyroglutamic Acid,weak,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,H05,"D,L-Carnitine",no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,H08,Putrescine,no_color_change,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,H11,"2,3-Butanedione",weak,,,1,1,BPM0498
+Saccharomyces cerevisiae,EC1118,wild_type,PM2A,H12,3-Hydroxy-2-Butanone,weak,,,1,1,BPM0498

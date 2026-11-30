@@ -1,0 +1,31 @@
+{
+  "name": "02_audit_labels",
+  "written_utc": "2026-10-12T06:31:14+00:00",
+  "git_commit": "4ee5723de3f5fbda4a8d28ba8c7365f674c2e614",
+  "params": {},
+  "inputs": {
+    "dataset_combined": {
+      "path": "analysis/putida/out/dataset_combined.csv",
+      "sha256": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052"
+    },
+    "dataset_biolog_only": {
+      "path": "analysis/putida/out/dataset_biolog_only.csv",
+      "sha256": "58c6e456ac4e58ca559417b7d31f7c8cdb00cb41ad0e3c1de0e350c454acda7d"
+    }
+  },
+  "outputs": {
+    "audit_stereo_groups": {
+      "path": "analysis/putida/out/audit_stereo_groups.csv",
+      "sha256": "f97ede810654ef460fc5880d48db26ae90af4ff8eab66f67dc3d472fd82ef217"
+    },
+    "activity_cliffs": {
+      "path": "analysis/putida/out/activity_cliffs.csv",
+      "sha256": "08ae7ad69988f693c62a1274b8c63d49ad52b48f771a67550376a76951e94b23"
+    },
+    "stereo_blind_ceiling": {
+      "path": "analysis/putida/out/stereo_blind_ceiling.json",
+      "sha256": "7698a7bb0b4be98d32cf1192746e13001bee7905dc6bca2e6abe6ded29ecab65"
+    }
+  },
+  "notes": "Stereo-blind Bayes-optimal ceiling per variant (FR-014); activity cliffs (FR-015)."
+}

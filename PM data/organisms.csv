@@ -1,0 +1,4 @@
+organism_id,scientific_name,strain,ncbi_taxid,genome_accession,domain,gram,notes
+ECOLI,Escherichia coli,,562,,Bacteria,negative,STRAIN UNCONFIRMED - source workbook sits alongside a table comparing Nissle 1917 vs K-12 MG1655; confirm which strain Sheet3 reports.
+PPUTIDA,Pseudomonas putida,KT2440,160488,,Bacteria,negative,"activity_putida.csv has 261 rows in an ordering that does NOT match the PM plate sequence - not ingested, see README 'Open questions'."
+SCEREVISIAE,Saccharomyces cerevisiae,,4932,,Eukaryota,,Ingested from activity_sacc.csv (383 rows = PM1 A02-H12 + PM2A + PM3B + PM4A).

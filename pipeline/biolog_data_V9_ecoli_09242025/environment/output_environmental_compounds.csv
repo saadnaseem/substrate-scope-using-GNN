@@ -1,0 +1,96 @@
+compound_name,smiles
+Malic acid,C(C(O)CC(=O)O)(=O)O
+Citric acid,C(CC(O)(C(=O)O)CC(=O)O)(=O)O
+Oxalic acid,C(C(=O)O)(=O)O
+Acetic acid,C(C)(=O)O
+Piscidic acid,OC(C(CC1=CC=C(C=C1)O)(C(O)=O)O)C(O)=O
+Glucose,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO
+Fructose,OCC(=O)[C@@H](O)[C@H](O)[C@H](O)CO
+Ribose,O=C[C@H](O)[C@H](O)[C@H](O)CO
+Xylose,O=C[C@H](O)[C@@H](O)[C@H](O)CO
+Mannose,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO
+Cysteine,N[C@@H](CS)C(=O)O
+Proline,N1[C@@H](CCC1)C(=O)O
+Glycine,NCC(=O)O
+Phenylalanine,N[C@@H](CC1=CC=CC=C1)C(=O)O
+Toluene,CC1=CC=CC=C1
+Benzene,C1=CC=CC=C1
+Ethylbenzene,C(C)C1=CC=CC=C1
+Xylene,C=1(C(=CC=CC1)C)C
+Formaldehyde,C=O
+Lead,[Pb]
+Cadmium,[Cd]
+Mercury,[Hg]
+Chromium,[Cr]
+Arsenic,[As]
+Trichloroethylene,ClC=C(Cl)Cl
+Perchloroethylene,ClC(=C(Cl)Cl)Cl
+Glyphosate,OC(CNCP(O)(O)=O)=O
+Atrazine,CCNC1=NC(NC(C)C)=NC(Cl)=N1
+indole acetic acid,C(C)(=O)O.N1C=CC2=CC=CC=C12
+2-methylisoborneol,CC1(C)C2(C)CCC1CC2(C)O
+lactic acid,C(C(O)C)(=O)O
+3-hydroxybutyric acid,CC(O)CC(O)=O
+3-hydroxy-decanoic acid,OC(CC(=O)O)CCCCCCC
+adipic acid,C(CCCCC(=O)O)(=O)O
+"2,3,7,8- tetrachlorodibenzo para dioxin ",ClC1=CC2=C(OC3=C(O2)C=C(C(=C3)Cl)Cl)C=C1Cl
+Dichlorodiphenyltrichloroethane,ClC(C(C1=CC=C(C=C1)Cl)C1=CC=C(C=C1)Cl)(Cl)Cl
+2-Chloro-4-(ethylamino)-6-(isopropylamino)-s-triazine,ClC1=NC(=NC(=N1)NCC)NC(C)C
+xylene,C=1(C(=CC=CC1)C)C
+toluene,CC1=CC=CC=C1
+ethylbenzene,C(C)C1=CC=CC=C1
+benzopyrene,C1=CC=C2C=CC=3C=CC=C4C5=C(C1=C2C43)C=CC=C5
+acenaphthylene,C1=CC2=CC=CC3=CC=CC1=C23
+anthracene,C1=CC=CC2=CC3=CC=CC=C3C=C12
+trichloroethylene,ClC=C(Cl)Cl
+fluoranthene,C1=CC=C2C=CC=C3C4=CC=CC=C4C1=C23
+hexabromocyclododecanes,BrC1(Br)C(Br)(Br)C(Br)(Br)CCCCCCCCC1
+"1,2,3-trichloropropane",ClCC(CCl)Cl
+Quercetin,O1C(=C(O)C(=O)C=2C(O)=CC(O)=CC12)C1=CC(O)=C(O)C=C1
+Juglone,O=C(C=C1)C(C=CC=C2O)=C2C1=O
+Catechin,OC1C(C2=CC=C(O)C(O)=C2)OC3=C(C(O)=CC(O)=C3)C1
+Caffeic acid,C(\C=C\C1=CC(O)=C(O)C=C1)(=O)O
+Serotonin,NCCC1=CNC2=CC=C(C=C12)O
+Acetylcholine,C(C)(=O)OCC[N+](C)(C)C
+Citrinin,CC(C(C(C(O)=O)=C1O)=O)=C2C1=COC(C)C2C
+Patulin,OC1C(C2=CCO1)=CC(O2)=O
+Zearalenone,C[C@H](OC(C1=C(O)C=C(O)C=C1/C=C/CCC2)=O)CCCC2=O
+Deoxynivalenol,C[C@@]1(CC2O)[C@]3(CO3)[C@H]2OC(C=C4C)[C@@]1(C(C4=O)O)CO
+Ochratoxin A,ClC1=C(CC(C)OC2=O)C2=C(O)C(C(N[C@H](C(O)=O)CC3=CC=CC=C3)=O)=C1
+Aflatoxin B1,O=C1OC2=C(C(CC3)=C1C3=O)C(OC)=CC(O4)=C2[C@@]([C@@]45[H])(C=CO5)[H]
+tartaric acid,C(C(O)C(O)C(=O)O)(=O)O
+L-malate,C([C@@H](O)CC(=O)[O-])(=O)[O-]
+malonic acid,C(CC(=O)O)(=O)O
+salicylic acid,C(C=1C(O)=CC=CC1)(=O)O
+genistein,O1C=C(C(=O)C=2C(O)=CC(O)=CC12)C1=CC=C(O)C=C1
+naringenin,O1[C@@H](CC(=O)C=2C(O)=CC(O)=CC12)C1=CC=C(O)C=C1
+Scopoletin,O=C1OC2=C(C=C(C(O)=C2)OC)C=C1
+Umbelliferone,O=C1C=CC2=C(O1)C=C(O)C=C2
+abscisic acid,C/C(C=CC(C(C)=C1)(O)C(CC1=O)(C)C)=C/C(O)=O
+Fluoranthene,C1=CC=C2C=CC=C3C4=CC=CC=C4C1=C23
+Trichloroethylene,ClC=C(Cl)Cl
+tetrachloroethylene,ClC(=C(Cl)Cl)Cl
+dichloromethane,ClCCl
+chloroform,C(Cl)(Cl)Cl
+"2,4-Dichlorophenol",ClC1=C(C=CC(=C1)Cl)O
+chlorobenzene,ClC1=CC=CC=C1
+pentachlorophenol,ClC1=C(C(=C(C(=C1O)Cl)Cl)Cl)Cl
+"2,4-Dichlorophenoxyacetic acid",O=C(O)COC1=CC=C(Cl)C=C1Cl
+octane,CCCCCCCC
+decane,CCCCCCCCCC
+hexadecane,CCCCCCCCCCCCCCCC
+acetone,CC(=O)C
+Parathion,S=P(OCC)(OCC)OC1=CC=C([N+]([O-])=O)C=C1
+Chlorpyrifos,ClC1=C(Cl)N=C(OP(OCC)(OCC)=S)C(Cl)=C1
+Endosulfan,O=S1OCC(C2(Cl)C(Cl)=C(Cl)C3(Cl)C2(Cl)Cl)C3CO1
+Carbofuran,O=C(NC)OC1=C(OC(C)(C)C2)C2=CC=C1
+Paraquat,C[N+]1=CC=C(C2=CC=[N+](C)C=C2)C=C1.[Cl-].[Cl-]
+"1,4-dioxane",O1CCOCC1
+styrene,C=CC1=CC=CC=C1
+benzylalcohol,C(C1=CC=CC=C1)O
+3-methylcatechol,CC1=C(C(O)=CC=C1)O
+"cis-2,3-dihydro-2,3-dihydroxybiphenyl",O[C@@H]1C(=CC=C[C@@H]1O)C1=CC=CC=C1
+"2-hydroxy-6-oxo-6-phenylhexa-2,4-dienoic acid",O=C(O)C(O)=CC=CC(C1=CC=CC=C1)=O
+p-nitrophenol,OC1=CC=C([N+]([O-])=O)C=C1
+diethyl thiophosphate,P(=S)(OCC)(OCC)[O-]
+phenanthrene,C1=CC=CC=2C3=CC=CC=C3C=CC12

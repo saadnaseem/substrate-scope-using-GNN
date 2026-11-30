@@ -1,0 +1,444 @@
+Command line
+python <HOME>/miniconda3/envs/chemprop/bin/chemprop_hyperopt --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 4 --num_iters 2 --search_parameter_keywords basic --hyperopt_seed 0 --config_save_path <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/best_config.json --save_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/trials --log_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined --hyperopt_checkpoint_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/hyperopt_checkpoints
+Args
+{'activation': 'ReLU',
+ 'adding_bond_types': True,
+ 'adding_h': False,
+ 'aggregation': 'mean',
+ 'aggregation_norm': 100,
+ 'atom_constraints': [],
+ 'atom_descriptor_scaling': True,
+ 'atom_descriptors': None,
+ 'atom_descriptors_path': None,
+ 'atom_descriptors_size': 0,
+ 'atom_features_size': 0,
+ 'atom_messages': False,
+ 'atom_targets': [],
+ 'batch_size': 50,
+ 'bias': False,
+ 'bias_solvent': False,
+ 'bond_constraints': [],
+ 'bond_descriptor_scaling': True,
+ 'bond_descriptors': None,
+ 'bond_descriptors_path': None,
+ 'bond_descriptors_size': 0,
+ 'bond_features_size': 0,
+ 'bond_targets': [],
+ 'cache_cutoff': 10000,
+ 'checkpoint_dir': None,
+ 'checkpoint_frzn': None,
+ 'checkpoint_path': None,
+ 'checkpoint_paths': None,
+ 'class_balance': False,
+ 'config_path': None,
+ 'config_save_path': '<DRIVE>/My '
+                     'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined/best_config.json',
+ 'constraints_path': None,
+ 'crossval_index_dir': None,
+ 'crossval_index_file': None,
+ 'crossval_index_sets': None,
+ 'cuda': False,
+ 'data_path': '<DRIVE>/My '
+              'Drive/GNN/analysis/putida/runs/smoke/data_40.csv',
+ 'data_weights_path': None,
+ 'dataset_type': 'classification',
+ 'depth': 5,
+ 'depth_solvent': 3,
+ 'device': device(type='cpu'),
+ 'dropout': 0.1,
+ 'empty_cache': False,
+ 'ensemble_size': 1,
+ 'epochs': 4,
+ 'evidential_regularization': 0,
+ 'explicit_h': False,
+ 'extra_metrics': [],
+ 'features_generator': ['rdkit_2d_normalized'],
+ 'features_only': False,
+ 'features_path': None,
+ 'features_scaling': False,
+ 'features_size': None,
+ 'ffn_hidden_size': 1700,
+ 'ffn_num_layers': 1,
+ 'final_lr': 0.0001,
+ 'folds_file': '<DRIVE>/My '
+               'Drive/GNN/analysis/putida/runs/smoke/folds_3explicit.pkl',
+ 'freeze_first_only': False,
+ 'frzn_ffn_layers': 0,
+ 'gpu': None,
+ 'grad_clip': None,
+ 'hidden_size': 1700,
+ 'hidden_size_solvent': 300,
+ 'hyperopt_checkpoint_dir': '<DRIVE>/My '
+                            'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined/hyperopt_checkpoints',
+ 'hyperopt_seed': 0,
+ 'ignore_columns': None,
+ 'ignore_nan_metrics': False,
+ 'init_lr': 0.0001,
+ 'is_atom_bond_targets': False,
+ 'keeping_atom_map': False,
+ 'linked_hidden_size': 1700,
+ 'log_dir': '<DRIVE>/My '
+            'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined',
+ 'log_frequency': 10,
+ 'loss_function': 'binary_cross_entropy',
+ 'manual_trial_dirs': None,
+ 'max_data_size': None,
+ 'max_lr': 0.001,
+ 'metric': 'auc',
+ 'metrics': ['auc'],
+ 'minimize_score': False,
+ 'mpn_shared': False,
+ 'multiclass_num_classes': 3,
+ 'no_adding_bond_types': False,
+ 'no_atom_descriptor_scaling': False,
+ 'no_bond_descriptor_scaling': False,
+ 'no_cache_mol': False,
+ 'no_cuda': True,
+ 'no_features_scaling': True,
+ 'no_shared_atom_bond_ffn': False,
+ 'num_folds': 1,
+ 'num_iters': 2,
+ 'num_lrs': 1,
+ 'num_tasks': 1,
+ 'num_workers': 0,
+ 'number_of_molecules': 1,
+ 'overwrite_default_atom_features': False,
+ 'overwrite_default_bond_features': False,
+ 'phase_features_path': None,
+ 'pytorch_seed': 0,
+ 'quantile_loss_alpha': 0.1,
+ 'quantiles': [],
+ 'quiet': False,
+ 'reaction': False,
+ 'reaction_mode': 'reac_diff',
+ 'reaction_solvent': False,
+ 'resume_experiment': False,
+ 'save_dir': '<DRIVE>/My '
+             'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined/trials/trial_seed_0',
+ 'save_preds': False,
+ 'save_smiles_splits': False,
+ 'search_parameter_keywords': ['basic'],
+ 'search_parameters': ['linked_hidden_size',
+                       'dropout',
+                       'depth',
+                       'ffn_num_layers'],
+ 'seed': 0,
+ 'separate_test_atom_descriptors_path': None,
+ 'separate_test_bond_descriptors_path': None,
+ 'separate_test_constraints_path': None,
+ 'separate_test_features_path': None,
+ 'separate_test_path': None,
+ 'separate_test_phase_features_path': None,
+ 'separate_val_atom_descriptors_path': None,
+ 'separate_val_bond_descriptors_path': None,
+ 'separate_val_constraints_path': None,
+ 'separate_val_features_path': None,
+ 'separate_val_path': None,
+ 'separate_val_phase_features_path': None,
+ 'shared_atom_bond_ffn': True,
+ 'show_individual_scores': False,
+ 'smiles_columns': ['SMILES'],
+ 'spectra_activation': 'exp',
+ 'spectra_phase_mask_path': None,
+ 'spectra_target_floor': 1e-08,
+ 'split_key_molecule': 0,
+ 'split_sizes': [0.8, 0.1, 0.1],
+ 'split_type': 'predetermined',
+ 'startup_random_iters': 1,
+ 'target_columns': None,
+ 'target_weights': None,
+ 'task_names': ['ACTIVITY'],
+ 'test': False,
+ 'test_fold_index': 2,
+ 'train_data_size': None,
+ 'undirected': False,
+ 'use_input_features': True,
+ 'val_fold_index': 1,
+ 'warmup_epochs': 2.0,
+ 'weights_ffn_num_layers': 2}
+Setting molecule featurization parameters to default.
+Loading data
+Number of tasks = 1
+Fold 0
+Splitting data with seed 0
+Label averages per scaffold, in decreasing order of scaffold frequency,capped at 10 scaffolds and 20 labels:
+Scaffold 0
+Task 0: count = 28 | target average = 0.500000
+
+
+Scaffold 1
+Task 0: count = 6 | target average = 0.666667
+
+
+Scaffold 2
+Task 0: count = 6 | target average = 0.333333
+
+
+Class sizes
+ACTIVITY 0: 50.00%, 1: 50.00%
+Total size = 40 | train size = 28 | val size = 6 | test size = 6
+Building model 0
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.1, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=1700, bias=False)
+        (W_h): Linear(in_features=1700, out_features=1700, bias=False)
+        (W_o): Linear(in_features=1833, out_features=1700, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.1, inplace=False)
+    (1): Linear(in_features=1900, out_features=1, bias=True)
+  )
+)
+Number of parameters = 6,261,301
+Epoch 0
+Loss = 7.1297e-01, PNorm = 61.1182, GNorm = 1.1545, lr_0 = 1.0000e-04
+Validation auc = 0.625000
+Epoch 1
+Validation auc = 0.625000
+Epoch 2
+Validation auc = 0.625000
+Epoch 3
+Validation auc = 0.625000
+Model 0 best validation auc = 0.625000 on epoch 0
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 0 test auc = 1.000000
+Ensemble test auc = 1.000000
+1-fold cross validation
+	Seed 0 ==> test auc = 1.000000
+Overall test auc = 1.000000 +/- 0.000000
+Elapsed time = 0:00:04
+Command line
+python <HOME>/miniconda3/envs/chemprop/bin/chemprop_hyperopt --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 4 --num_iters 2 --search_parameter_keywords basic --hyperopt_seed 0 --config_save_path <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/best_config.json --save_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/trials --log_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined --hyperopt_checkpoint_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/hyperopt_checkpoints
+Args
+{'activation': 'ReLU',
+ 'adding_bond_types': True,
+ 'adding_h': False,
+ 'aggregation': 'mean',
+ 'aggregation_norm': 100,
+ 'atom_constraints': [],
+ 'atom_descriptor_scaling': True,
+ 'atom_descriptors': None,
+ 'atom_descriptors_path': None,
+ 'atom_descriptors_size': 0,
+ 'atom_features_size': 0,
+ 'atom_messages': False,
+ 'atom_targets': [],
+ 'batch_size': 50,
+ 'bias': False,
+ 'bias_solvent': False,
+ 'bond_constraints': [],
+ 'bond_descriptor_scaling': True,
+ 'bond_descriptors': None,
+ 'bond_descriptors_path': None,
+ 'bond_descriptors_size': 0,
+ 'bond_features_size': 0,
+ 'bond_targets': [],
+ 'cache_cutoff': 10000,
+ 'checkpoint_dir': None,
+ 'checkpoint_frzn': None,
+ 'checkpoint_path': None,
+ 'checkpoint_paths': None,
+ 'class_balance': False,
+ 'config_path': None,
+ 'config_save_path': '<DRIVE>/My '
+                     'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined/best_config.json',
+ 'constraints_path': None,
+ 'crossval_index_dir': None,
+ 'crossval_index_file': None,
+ 'crossval_index_sets': None,
+ 'cuda': False,
+ 'data_path': '<DRIVE>/My '
+              'Drive/GNN/analysis/putida/runs/smoke/data_40.csv',
+ 'data_weights_path': None,
+ 'dataset_type': 'classification',
+ 'depth': 6,
+ 'depth_solvent': 3,
+ 'device': device(type='cpu'),
+ 'dropout': 0.05,
+ 'empty_cache': False,
+ 'ensemble_size': 1,
+ 'epochs': 4,
+ 'evidential_regularization': 0,
+ 'explicit_h': False,
+ 'extra_metrics': [],
+ 'features_generator': ['rdkit_2d_normalized'],
+ 'features_only': False,
+ 'features_path': None,
+ 'features_scaling': False,
+ 'features_size': None,
+ 'ffn_hidden_size': 1800,
+ 'ffn_num_layers': 1,
+ 'final_lr': 0.0001,
+ 'folds_file': '<DRIVE>/My '
+               'Drive/GNN/analysis/putida/runs/smoke/folds_3explicit.pkl',
+ 'freeze_first_only': False,
+ 'frzn_ffn_layers': 0,
+ 'gpu': None,
+ 'grad_clip': None,
+ 'hidden_size': 1800,
+ 'hidden_size_solvent': 300,
+ 'hyperopt_checkpoint_dir': '<DRIVE>/My '
+                            'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined/hyperopt_checkpoints',
+ 'hyperopt_seed': 0,
+ 'ignore_columns': None,
+ 'ignore_nan_metrics': False,
+ 'init_lr': 0.0001,
+ 'is_atom_bond_targets': False,
+ 'keeping_atom_map': False,
+ 'linked_hidden_size': 1800,
+ 'log_dir': '<DRIVE>/My '
+            'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined',
+ 'log_frequency': 10,
+ 'loss_function': 'binary_cross_entropy',
+ 'manual_trial_dirs': None,
+ 'max_data_size': None,
+ 'max_lr': 0.001,
+ 'metric': 'auc',
+ 'metrics': ['auc'],
+ 'minimize_score': False,
+ 'mpn_shared': False,
+ 'multiclass_num_classes': 3,
+ 'no_adding_bond_types': False,
+ 'no_atom_descriptor_scaling': False,
+ 'no_bond_descriptor_scaling': False,
+ 'no_cache_mol': False,
+ 'no_cuda': True,
+ 'no_features_scaling': True,
+ 'no_shared_atom_bond_ffn': False,
+ 'num_folds': 1,
+ 'num_iters': 2,
+ 'num_lrs': 1,
+ 'num_tasks': 1,
+ 'num_workers': 0,
+ 'number_of_molecules': 1,
+ 'overwrite_default_atom_features': False,
+ 'overwrite_default_bond_features': False,
+ 'phase_features_path': None,
+ 'pytorch_seed': 0,
+ 'quantile_loss_alpha': 0.1,
+ 'quantiles': [],
+ 'quiet': False,
+ 'reaction': False,
+ 'reaction_mode': 'reac_diff',
+ 'reaction_solvent': False,
+ 'resume_experiment': False,
+ 'save_dir': '<DRIVE>/My '
+             'Drive/GNN/analysis/putida/runs/smoke/hyperopt_predetermined/trials/trial_seed_1',
+ 'save_preds': False,
+ 'save_smiles_splits': False,
+ 'search_parameter_keywords': ['basic'],
+ 'search_parameters': ['linked_hidden_size',
+                       'dropout',
+                       'depth',
+                       'ffn_num_layers'],
+ 'seed': 0,
+ 'separate_test_atom_descriptors_path': None,
+ 'separate_test_bond_descriptors_path': None,
+ 'separate_test_constraints_path': None,
+ 'separate_test_features_path': None,
+ 'separate_test_path': None,
+ 'separate_test_phase_features_path': None,
+ 'separate_val_atom_descriptors_path': None,
+ 'separate_val_bond_descriptors_path': None,
+ 'separate_val_constraints_path': None,
+ 'separate_val_features_path': None,
+ 'separate_val_path': None,
+ 'separate_val_phase_features_path': None,
+ 'shared_atom_bond_ffn': True,
+ 'show_individual_scores': False,
+ 'smiles_columns': ['SMILES'],
+ 'spectra_activation': 'exp',
+ 'spectra_phase_mask_path': None,
+ 'spectra_target_floor': 1e-08,
+ 'split_key_molecule': 0,
+ 'split_sizes': [0.8, 0.1, 0.1],
+ 'split_type': 'predetermined',
+ 'startup_random_iters': 1,
+ 'target_columns': None,
+ 'target_weights': None,
+ 'task_names': ['ACTIVITY'],
+ 'test': False,
+ 'test_fold_index': 2,
+ 'train_data_size': None,
+ 'undirected': False,
+ 'use_input_features': True,
+ 'val_fold_index': 1,
+ 'warmup_epochs': 2.0,
+ 'weights_ffn_num_layers': 2}
+Setting molecule featurization parameters to default.
+Loading data
+Number of tasks = 1
+Fold 0
+Splitting data with seed 0
+Label averages per scaffold, in decreasing order of scaffold frequency,capped at 10 scaffolds and 20 labels:
+Scaffold 0
+Task 0: count = 28 | target average = 0.500000
+
+
+Scaffold 1
+Task 0: count = 6 | target average = 0.666667
+
+
+Scaffold 2
+Task 0: count = 6 | target average = 0.333333
+
+
+Class sizes
+ACTIVITY 0: 50.00%, 1: 50.00%
+Total size = 40 | train size = 28 | val size = 6 | test size = 6
+Building model 0
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.05, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=1800, bias=False)
+        (W_h): Linear(in_features=1800, out_features=1800, bias=False)
+        (W_o): Linear(in_features=1933, out_features=1800, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.05, inplace=False)
+    (1): Linear(in_features=2000, out_features=1, bias=True)
+  )
+)
+Number of parameters = 6,989,601
+Epoch 0
+Loss = 6.9872e-01, PNorm = 62.7588, GNorm = 1.3494, lr_0 = 1.0000e-04
+Validation auc = 0.625000
+Epoch 1
+Validation auc = 0.625000
+Epoch 2
+Validation auc = 0.625000
+Epoch 3
+Validation auc = 0.625000
+Model 0 best validation auc = 0.625000 on epoch 0
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 0 test auc = 1.000000
+Ensemble test auc = 1.000000
+1-fold cross validation
+	Seed 0 ==> test auc = 1.000000
+Overall test auc = 1.000000 +/- 0.000000
+Elapsed time = 0:00:03

@@ -1,0 +1,16 @@
+{
+  "pmcid": "PMC5421757",
+  "doi": "10.1371/journal.pone.0177611",
+  "locator": "table_3",
+  "orientation": "rows_are_compounds",
+  "compound_axis_index": 0,
+  "metric": "relative_utilization_marker",
+  "plate_hint": ["PM1", "PM2", "PM3", "PM4", "PM5", "PM6", "PM7", "PM8"],
+  "plate_source": "methods",
+  "skip_labels": ["substrate"],
+  "series": [
+    {"column": 1, "organism": "Salmonella enterica", "strain": "ST221_31B"},
+    {"column": 2, "organism": "Salmonella enterica", "strain": "SK222_32B"}
+  ],
+  "notes": "DELIBERATELY no call_rule. '*' marks significantly BETTER utilisation of one isolate versus the other by AUC -- it is a comparative marker, not a growth/no-growth call. Converting it to positive/negative would fabricate growth data. Rows are kept for provenance and are correctly excluded from the matrix for having no call."
+}

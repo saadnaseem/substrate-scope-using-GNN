@@ -1,0 +1,50 @@
+{
+  "name": "14_importance",
+  "written_utc": "2026-10-12T15:27:28+00:00",
+  "git_commit": "823ee7ca4fc04571fd436bf1afc576ef2c729d90",
+  "params": {
+    "rho": 0.8,
+    "lgbm": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "num_leaves": 15,
+      "min_child_samples": 5,
+      "subsample": 0.8,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "n_jobs": 4,
+      "verbose": -1
+    },
+    "seed": 30140,
+    "top": 10
+  },
+  "inputs": {
+    "morfeus3d": {
+      "path": "analysis/putida/out/features_morfeus3d.csv",
+      "sha256": "84d820eda2f50b99c49393a603af5a8c115b5b48f0e65cfd98de216ee485b987"
+    },
+    "combined": {
+      "path": "analysis/putida/out/features_combined.csv",
+      "sha256": "93d4ea86a64b63e5aee91ad9be4a3940e3b8f716b2d653f4b4c436e11304645b"
+    }
+  },
+  "outputs": {
+    "importance_clusters": {
+      "path": "analysis/putida/out/importance_clusters.csv",
+      "sha256": "f3f873c6ebb8199f780c255da775bf875ec07c4974faa20fa7ed2a3c4dd2015a"
+    },
+    "importance_shap": {
+      "path": "analysis/putida/out/importance_shap.csv",
+      "sha256": "7f174b08fc9947c4aa92924652f4dd9b2097bd6e1a6fdceb1ad4413081cc9a30"
+    },
+    "importance_loco": {
+      "path": "analysis/putida/out/importance_loco.csv",
+      "sha256": "af3a092365029425db6c67540bb34049b883529258832d1fa2eae4f874769f32"
+    },
+    "importance_agreement": {
+      "path": "analysis/putida/out/importance_agreement.csv",
+      "sha256": "356aac53d643fd7aae592812ab5a05c686cc4a84678623d33768e61ffb226bc9"
+    }
+  }
+}

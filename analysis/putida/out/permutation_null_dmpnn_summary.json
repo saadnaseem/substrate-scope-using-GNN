@@ -1,0 +1,90 @@
+{
+  "combined": {
+    "config": {
+      "0": {
+        "depth": 6,
+        "ffn_num_layers": 3,
+        "dropout": 0.1,
+        "hidden_size": 500
+      },
+      "1": {
+        "depth": 5,
+        "ffn_num_layers": 2,
+        "dropout": 0.35,
+        "hidden_size": 400
+      },
+      "2": {
+        "depth": 3,
+        "ffn_num_layers": 3,
+        "dropout": 0.05,
+        "hidden_size": 500
+      },
+      "3": {
+        "depth": 6,
+        "ffn_num_layers": 3,
+        "dropout": 0.4,
+        "hidden_size": 400
+      },
+      "4": {
+        "depth": 5,
+        "ffn_num_layers": 2,
+        "dropout": 0.1,
+        "hidden_size": 400
+      }
+    },
+    "arm": "rdkit",
+    "split_type": "random",
+    "folds": "fold_r0",
+    "observed_reduced_pipeline": 0.8386,
+    "n_shuffles": 50,
+    "null_mean": 0.4916,
+    "null_sd": 0.0529,
+    "null_q95": 0.5794,
+    "p": 0.0196078431372549,
+    "caveat": "hyperparameter search not repeated inside shuffles (ADR-024): p mildly anti-conservative"
+  },
+  "biolog_only": {
+    "config": {
+      "0": {
+        "depth": 3,
+        "ffn_num_layers": 3,
+        "dropout": 0.05,
+        "hidden_size": 300
+      },
+      "1": {
+        "depth": 6,
+        "ffn_num_layers": 2,
+        "dropout": 0.15,
+        "hidden_size": 400
+      },
+      "2": {
+        "depth": 6,
+        "ffn_num_layers": 1,
+        "dropout": 0.1,
+        "hidden_size": 400
+      },
+      "3": {
+        "depth": 4,
+        "ffn_num_layers": 2,
+        "dropout": 0.35,
+        "hidden_size": 300
+      },
+      "4": {
+        "depth": 6,
+        "ffn_num_layers": 3,
+        "dropout": 0.0,
+        "hidden_size": 300
+      }
+    },
+    "arm": "rdkit",
+    "split_type": "random",
+    "folds": "fold_r0",
+    "observed_reduced_pipeline": 0.7043,
+    "n_shuffles": 50,
+    "null_mean": 0.499,
+    "null_sd": 0.0738,
+    "null_q95": 0.594,
+    "p": 0.0392156862745098,
+    "caveat": "hyperparameter search not repeated inside shuffles (ADR-024): p mildly anti-conservative"
+  }
+}

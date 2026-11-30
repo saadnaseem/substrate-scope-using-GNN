@@ -1,0 +1,48 @@
+{
+  "name": "32_stratified_analysis",
+  "written_utc": "2026-10-12T07:41:44+00:00",
+  "git_commit": "69b1df018c6c2e60c502930e96b6bb3e4c142b07",
+  "params": {
+    "n_boot": 2000,
+    "seed": 20261011,
+    "headline": [
+      "dmpnn_rdkit",
+      "dmpnn_graph",
+      "knn_nested_best",
+      "lr_rdkit2d",
+      "gbm_ecfp4",
+      "ag_rdkit2d",
+      "ag_morfeus3d",
+      "ag_combined",
+      "source_prior_3level"
+    ]
+  },
+  "inputs": {
+    "oof_all": {
+      "path": "analysis/putida/out/oof_all_models.csv",
+      "sha256": "cf8fd421e9dd79a1cc626f3ffd1a944df8d35717825ec1a7915c52043607ad14"
+    },
+    "ad": {
+      "path": "analysis/putida/out/ad_report.csv",
+      "sha256": "acdbfc23302111ff1e5b51f0cc9e34c737be5fa84738c392aa85108e46ede88e"
+    }
+  },
+  "outputs": {
+    "stratified": {
+      "path": "analysis/putida/out/stratified_by_similarity.csv",
+      "sha256": "97e4c990fb600135a906f421555d5da65168018d21afde8ca9d65f60b1c9a3ca"
+    },
+    "subgroup": {
+      "path": "analysis/putida/out/subgroup_performance.csv",
+      "sha256": "5ff6fc75a21be0a7dfc2a129e71fb61c1466f4d7677d00002157bd8ade255622"
+    },
+    "deltas": {
+      "path": "analysis/putida/out/subgroup_deltas.csv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "cliffs": {
+      "path": "analysis/putida/out/activity_cliff_performance.csv",
+      "sha256": "36b2499ccd4633f5165f7c60e781337eea2edf68e4a92683184e27e6fdf2393e"
+    }
+  }
+}

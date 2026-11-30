@@ -1,0 +1,16 @@
+canonical,n,names,categories,plates,wells
+N[C@@H](CO)C(=O)O,6,D-Serine | L-Homoserine | L-Serine,Carbon;Nitrogen,PM1;PM1;PM2A;PM3B;PM3B;PM3B,B1;G3;G7;B10;C8;C11
+CC(C)C[C@H](N)C(=O)O,4,L-Leucine | L-Valine,Carbon;Nitrogen,PM2A;PM2A;PM3B;PM3B,G10;H4;B5;C2
+CSCC(N)C(=O)O,4,L-Methionine | S-Methyl-L- Cysteine,Carbon;Nitrogen;Phosphorus_Sulfur,PM2A;PM3B;PM4A;PM4A,G12;B7;G2;G7
+C[C@H](N)C(=O)O,4,D-Alanine | L-Alanine,Carbon;Nitrogen,PM1;PM1;PM3B;PM3B,A9;G5;A7;C3
+C[C@@H](CC(=O)O)C(=O)O,3,D-Glutamic Acid | L-Glutamic Acid,Carbon;Nitrogen,PM1;PM3B;PM3B,B12;A12;C6
+OCC(O)C(O)C(O)C(O)CO,3,D-Mannitol | D-Sorbitol | Dulcitol,Carbon,PM1;PM1;PM1,A12;B2;B11
+OCC(O)C(O)C(O)CO,3,Adonitol | L-Arabitol | Xylitol,Carbon,PM1;PM2A;PM2A,E9;B7;D8
+OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O,3,D-Galactose | L-Glucose | 𝛂-D-Glucose,Carbon,PM1;PM1;PM2A,A6;C9;C2
+CC(N)C(=O)NCC(=O)O,2,Ala-Gly | L-Alanyl-Glycine,Carbon;Nitrogen,PM1;PM3B,G6;H4
+C[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@H]1O,2,D-Fucose | L-Fucose,Carbon,PM1;PM2A,B4;B11
+C[C@H](O)C(=O)O,2,L-Lactic Acid | L-Malic Acid,Carbon,PM1;PM1,B9;G12
+O=CC1OC(O)C(O)C(O)C1O,2,D-Fructose | D-Xylose,Carbon,PM1;PM1,B8;C7
+OCC1OC(O)C(O)C(O)C1O,2,D-Ribose | L-Sorbose,Carbon,PM1;PM2A,C4;D4
+OC[C@@H]1O[C@H](O[C@@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@H](O)[C@H]1O,2,D-Cellobiose | Gentiobiose,Carbon,PM1;PM2A,F11;C1
+OC[C@@H]1[C@@H](O)[C@H](O)O[C@@H]1CO,2,2-Deoxy-D- Ribose | L-Lyxose,Carbon,PM1;PM2A,H6;B9

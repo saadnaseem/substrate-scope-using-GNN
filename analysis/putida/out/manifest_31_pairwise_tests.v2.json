@@ -1,0 +1,37 @@
+{
+  "name": "31_pairwise_tests",
+  "written_utc": "2026-11-23T07:14:47+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "4395209c51c9c23c7ddd65c9d91f5fbe087ee6c0fab2a574de484367ab65fe2f",
+  "params": {
+    "n_boot": 2000,
+    "seed": 20261011,
+    "primary": [
+      "dmpnn_rdkit",
+      "knn_nested_best",
+      "combined",
+      "random"
+    ]
+  },
+  "inputs": {
+    "oof_all": {
+      "path": "analysis/putida/out/oof_all_models.csv.gz",
+      "sha256": "a9a9d3115a64688de11bd5dd4c7c438c5aa77adc4cf5def8986fe3644075e06d"
+    },
+    "metrics_all": {
+      "path": "analysis/putida/out/metrics_all_models.v2.csv",
+      "sha256": "dae1f7ba530ba78df8e5e5296a966bfcf77dc6023bb2d70bba973747232cf8cf"
+    }
+  },
+  "outputs": {
+    "pairwise": {
+      "path": "analysis/putida/out/pairwise_tests.v2.csv",
+      "sha256": "41066ffc9449abbdf899459641ff7d697751eaf32fd2c10a28337ebb65d88f10"
+    },
+    "verdict": {
+      "path": "analysis/putida/out/primary_verdict.v2.json",
+      "sha256": "4567ed26d724facb3bf3826f1f119b59c4a4fecff5e5c2b9249226f58cff51fb"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "36_pm_panel_scope",
+  "written_utc": "2026-11-29T19:55:58+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "c8eae81c4a3ac9d1be4fbfc7d9336ffd19572aee914f28460c87a13c28d3b1b0",
+  "params": {
+    "panel_plates": [
+      "PM1",
+      "PM2A"
+    ],
+    "match": "normalised name or InChIKey"
+  },
+  "inputs": {
+    "plate_maps": {
+      "path": "PM data/pm_plate_maps.csv",
+      "sha256": "08a4a177442238dccef94a068b249ae0c52e80218de3ae5a30c947e7a85caee4"
+    },
+    "biolog_only": {
+      "path": "analysis/putida/out/dataset_biolog_only.csv",
+      "sha256": "58c6e456ac4e58ca559417b7d31f7c8cdb00cb41ad0e3c1de0e350c454acda7d"
+    }
+  },
+  "outputs": {
+    "wells": {
+      "path": "analysis/putida/out/pm_panel_scope.csv",
+      "sha256": "c999c5782e512943b438266f76a09ba8068b51a3fa654e68663483dc62a17c3a"
+    },
+    "summary": {
+      "path": "analysis/putida/out/pm_panel_scope.json",
+      "sha256": "63a8d938235704a8b0894716eff74450c8054b61d0db6f72040a5e3cba9f7dea"
+    }
+  },
+  "notes": "Measures the ceiling ADR-026 cites for pm_mining scale-up on a fixed PM panel."
+}

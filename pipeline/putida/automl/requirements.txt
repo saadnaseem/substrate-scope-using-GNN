@@ -1,0 +1,11 @@
+autogluon
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+shap
+scipy
+tqdm
+joblib
+rdkit

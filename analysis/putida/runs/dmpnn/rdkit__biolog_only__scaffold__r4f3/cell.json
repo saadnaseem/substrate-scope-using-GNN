@@ -1,0 +1,37 @@
+{
+  "cell": "rdkit__biolog_only__scaffold__r4f3",
+  "arm": "rdkit",
+  "variant": "biolog_only",
+  "split_type": "scaffold",
+  "repeat": 4,
+  "fold": 3,
+  "n_outer_train": 158,
+  "n_inner_train": 126,
+  "n_inner_val": 32,
+  "n_test": 14,
+  "selected_config": {
+    "depth": 6,
+    "ffn_num_layers": 3,
+    "dropout": 0.05,
+    "hidden_size": 400
+  },
+  "selected_inner_val_auroc": 0.78743961352657,
+  "config_at_boundary": {
+    "depth": true,
+    "ffn_num_layers": true,
+    "dropout": false,
+    "hidden_size": false
+  },
+  "n_trials": 20,
+  "n_startup": 10,
+  "ensemble_size": 5,
+  "epochs": 30,
+  "seed": 0,
+  "pytorch_seed_final": 4530,
+  "pytorch_seed_trials": "4030+trial",
+  "inner_seed": 31434,
+  "class_balance": false,
+  "cuda": false,
+  "outer_test_auroc": 0.6060606060606061,
+  "wall_seconds": 517.4
+}

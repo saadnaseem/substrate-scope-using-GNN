@@ -1,0 +1,882 @@
+﻿organism_name,plate_id,well,compound,call,conflict,calls_seen,n_strains,strains,n_papers,_warning
+Candida albicans,PM1,A02,L-Arabinose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A03,N-Acetyl-D-Glucosamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A04,D-Saccharic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A05,Succinic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A06,D-Galactose,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A07,L-Aspartic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A08,L-Proline,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A09,D-Alanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A10,D-Trehalose,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A11,D-Mannose,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,A12,Dulcitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B01,D-Serine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B02,D-Sorbitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B03,Glycerol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B04,L-Fucose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B05,D-Glucuronic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B06,D-Gluconic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B07,"D,L-α-Glycerol-Phosphate",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B08,D-Xylose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B09,L-Lactic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B10,Formic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B11,D-Mannitol,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,B12,L-Glutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C01,D-Glucose-6-Phosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C02,D-Galactonic Acid-γ-Lactone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C03,"D,L-Malic Acid",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C04,D-Ribose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C05,Tween 20,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C06,L-Rhamnose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C07,D-Fructose,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C08,Acetic Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C09,α-D-Glucose,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C10,Maltose,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C11,D-Melibiose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,C12,Thymidine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D01,L-Asparagine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D02,D-Aspartic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D03,D-Glucosaminic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D04,"1,2-Propanediol",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D05,Tween 40,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D06,α-Keto-Glutaric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D07,α-Keto-Butyric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D08,α-Methyl-D-Galactoside,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D09,α-D-Lactose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D10,Lactulose,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D11,Sucrose,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,D12,Uridine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E01,L-Glutamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E02,m-Tartaric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E03,D-Glucose-1-Phosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E04,D-Fructose-6-Phosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E05,Tween 80,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E06,α-Hydroxy Glutaric Acid-γ-Lactone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E07,α-Hydroxy Butyric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E08,β-Methyl-D-Glucoside,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E09,Adonitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E10,Maltotriose,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E11,2-Deoxy Adenosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,E12,Adenosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F01,Glycyl-L-Aspartic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F02,Citric Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F03,myo-Inositol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F04,D-Threonine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F05,Fumaric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F06,Bromo Succinic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F07,Propionic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F08,Mucic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F09,Glycolic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F10,Glyoxylic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F11,D-Cellobiose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,F12,Inosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G01,Glycyl-L-Glutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G02,Tricarballylic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G03,L-Serine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G04,L-Threonine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G05,L-Alanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G06,L-Alanyl-Glycine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G07,Acetoacetic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G08,N-Acetyl-β-D-Mannosamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G09,Mono Methyl Succinate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G10,Methyl Pyruvate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G11,D-Malic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,G12,L-Malic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H01,Glycyl-L-Proline,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H02,p-Hydroxy Phenyl Acetic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H03,m-Hydroxy Phenyl Acetic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H04,Tyramine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H05,D-Psicose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H06,L-Lyxose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H07,Glucuronamide,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H08,Pyruvic Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H09,L-Galactonic Acid-γ-Lactone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H10,D-Galacturonic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H11,Phenylethyl-amine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM1,H12,2-Aminoethanol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A02,Chondroitin Sulfate C,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A03,α-Cyclodextrin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A04,β-Cyclodextrin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A05,γ-Cyclodextrin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A06,Dextrin,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A07,Gelatin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A08,Glycogen,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A09,Inulin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A10,Laminarin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A11,Mannan,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,A12,Pectin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B01,N-Acetyl-D-Galactosamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B02,N-Acetyl-Neuraminic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B03,β-D-Allose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B04,Amygdalin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B05,D-Arabinose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B06,D-Arabitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B07,L-Arabitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B08,Arbutin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B09,2-Deoxy-D-Ribose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B10,i-Erythritol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B11,D-Fucose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C01,Gentiobiose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C02,L-Glucose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C03,Lactitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C04,D-Melezitose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C05,Maltitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C06,α-Methyl-D-Glucoside,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C07,β-Methyl-D-Galactoside,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C08,3-Methyl Glucose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C09,β-Methyl-D-Glucuronic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C10,α-Methyl-D-Mannoside,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C11,β-Methyl-D-Xyloside,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,C12,Palatinose,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D01,D-Raffinose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D02,Salicin,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D03,Sedoheptulosan,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D04,L-Sorbose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D05,Stachyose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D06,D-Tagatose,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D07,Turanose,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D08,Xylitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D09,N-Acetyl-D-Glucosaminitol,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D10,γ-Amino Butyric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D11,δ-Amino Valeric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,D12,Butyric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E01,Capric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E02,Caproic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E03,Citraconic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E04,Citramalic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E05,D-Glucosamine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E06,2-Hydroxy Benzoic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E07,4-Hydroxy Benzoic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E08,β-Hydroxy Butyric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E09,γ-Hydroxybutyric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E10,α-Keto-Valeric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E11,Itaconic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,E12,5-Keto-D-Gluconic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F01,D-Lactic Acid Methyl Ester,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F02,Malonic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F03,Melibionic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F04,Oxalic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F05,Oxalomalic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F06,Quinic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F07,"D-Ribono-1,4-Lactone",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F08,Sebacic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F09,Sorbic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F10,Succinamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F11,D-Tartaric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,F12,L-Tartaric Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G01,Acetamide,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G02,L-Alaninamide,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G03,N-Acetyl-L-Glutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G04,L-Arginine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G05,Glycine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G06,L-Histidine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G07,L-Homoserine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G08,Hydroxy-L-Proline,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G09,L-Isoleucine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G10,L-Leucine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G11,L-Lysine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,G12,L-Methionine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H01,L-Ornithine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H02,L-Phenylalanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H03,L-Pyroglutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H04,L-Valine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H05,"D,L-Carnitine",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H06,Sec-Butylamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H07,"D,L-Octopamine",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H08,Putrescine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H09,Dihydroxy Acetone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H10,"2,3-Butanediol",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H11,"2,3-Butanedione",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM2A,H12,3-Hydroxy-2-Butanone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A02,Ammonium Formate,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A03,Sodium Nitrite,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A04,Sodium Nitrate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A05,Urea,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A06,Biuret,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A07,L-Alanine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A08,L-Arginine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A09,L-Asparagine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A10,L-Aspartic Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A11,L-Cysteine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,A12,L-Glutamic Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B01,L-Glutamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B02,Glycine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B03,L-Histidine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B04,L-Isoleucine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B05,L-Leucine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B06,L-Lysine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B07,L-Methionine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B08,L-Phenylalanine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B09,L-Proline,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B10,L-Serine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B11,L-Threonine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,B12,L-Tryptophan,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C01,L-Tyrosine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C02,L-Valine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C03,D-Alanine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C04,D-Asparagine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C05,D-Aspartic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C06,D-Glutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C07,D-Lysine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C08,D-Serine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C09,D-Valine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C10,L-Citrulline,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C11,L-Homoserine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,C12,L-Ornithine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D01,N-Acetyl-L-Glutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D02,N-Phthaloyl-L-Glutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D03,L-Pyroglutamic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D04,Hydroxylamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D05,Methylamine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D06,N-Amylamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D07,N-Butylamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D08,Ethylamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D09,Ethanolamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D10,Ethylenediamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D11,Putrescine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,D12,Agmatine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E01,Histamine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E02,β-Phenylethyl-amine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E03,Tyramine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E04,Acetamide,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E05,Formamide,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E06,Glucuronamide,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E07,"D,L-Lactamide",conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E08,D-Glucosamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E09,D-Galactosamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E10,D-Mannosamine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E11,N-Acetyl-D-Glucosamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,E12,N-Acetyl-D-Galactosamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F01,N-Acetyl-D-Mannosamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F02,Adenine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F03,Adenosine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F04,Cytidine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F05,Cytosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F06,Guanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F07,Guanosine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F08,Thymine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F09,Thymidine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F10,Uracil,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F11,Uridine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,F12,Inosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G01,Xanthine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G02,Xanthosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G03,Uric Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G04,Alloxan,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G05,Allantoin,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G06,Parabanic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G07,"D,L-α-Amino-N-Butyric Acid",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G08,γ-Amino-N-Butyric Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G09,ε-Amino-N-Caproic Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G10,"D,L-α-Amino-Caprylic Acid",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G11,δ-Amino-N-Valeric Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,G12,α-Amino-N-Valeric Acid,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H01,Ala-Asp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H02,Ala-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H03,Ala-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H04,Ala-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H05,Ala-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H06,Ala-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H07,Ala-Thr,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H08,Gly-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H09,Gly-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H10,Gly-Glu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H11,Gly-Met,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM3B,H12,Met-Ala,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A02,Sodium Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A03,Tetrasodium pyrophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A04,Trimeta Phosphate,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A05,Tripoly Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A06,Triethyl Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A07,Hypophosphite,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A08,Adenosine-2'-monophosphate,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A09,Adenosine-3'-monophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A10,Adenosine-5'-monophosphate,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A11,"Adenosine-2',3'-cyclic monophosphate",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,A12,"Adenosine-3',5'-cyclic monophosphate",conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B01,Thiophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B02,Dithiophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B03,"D,L-α-Glycerol Phosphate",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B04,β-Glycerol Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B05,Carbamyl Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B06,D-2-Phospho-Glyceric Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B07,D-3-Phospho-Glyceric Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B08,Guanosine-2'-monophosphate,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B09,Guanosine-3'-monophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B10,Guanosine-5'-monophosphate,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B11,"Guanosine-2',3'-cyclic monophosphate",conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,B12,"Guanosine-3',5'-cyclic monophosphate",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C01,Phosphoenol Pyruvate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C02,Phospho-Glycolic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C03,D-Glucose-1-Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C04,D-Glucose-6-Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C05,2-Deoxy-D-Glucose-6-Phosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C06,D-Glucosamine-6-Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C07,6-Phospho-Gluconic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C08,Cytidine-2'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C09,Cytidine-3'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C10,Cytidine-5'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C11,"Cytidine-2',3'-cyclic monophosphate",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,C12,"Cytidine-3',5'-cyclic monophosphate",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D01,D-Mannose-1-Phosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D02,D-Mannose-6-Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D03,Cysteamine-S-Phosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D04,Phospho-L-Arginine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D05,O-Phospho-D-Serine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D06,O-Phospho-L-Serine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D07,O-Phospho-L-Threonine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D08,Uridine-2'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D09,Uridine-3'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D10,Uridine-5'-monophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D11,"Uridine-2',3'-cyclic monophosphate",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,D12,"Uridine-3',5'-cyclic monophosphate",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E01,O-Phospho-D-Tyrosine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E02,O-Phospho-L-Tyrosine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E03,Phosphocreatine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E04,Phosphocholine chloride,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E05,O-Phosphoryl-Ethanolamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E06,Phosphono Acetic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E07,2-Aminoethyl Phosphonic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E08,Methylene Diphosphonic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E09,Thymidine-3'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E10,Thymidine-5'-monophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E11,Inositol Hexaphosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,E12,"Thymidine-3',5'-cyclic monophosphate",conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F02,Sodium Sulfate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F03,Sodium thiophosphate,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F04,Tetrathionate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F05,Thiophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F06,Dithiophosphate,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F07,L-Cysteine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F08,D-Cysteine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F09,L-Cysteinyl-Glycine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F10,L-Cysteic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F11,Cysteamine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,F12,L-Cysteine Sulfinic Acid,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G01,N-Acetyl-L-Cysteine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G02,S-Methyl-L-Cysteine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G03,Cystathionine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G04,Lanthionine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G05,Glutathione,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G06,"D,L-Ethionine",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G07,L-Methionine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G08,D-Methionine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G09,Glycyl-L-Methionine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G10,"N-Acetyl-D,L-Methionine",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G11,L-Methionine Sulfoxide,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,G12,L-Methionine Sulfone,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H01,L-Djenkolic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H02,Thiourea,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H03,1-Thio-β-D-Glucose,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H04,"D,L-Lipoamide",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H05,Taurocholic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H06,Taurine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H07,Hypotaurine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H08,m-Amino benzene sulfonic acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H09,Butane Sulfonic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H10,2-Hydroxyethane Sulfonic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H11,Methane Sulfonic Acid,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM4A,H12,Tetramethylene Sulfone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A02,Positive Control,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A03,L-Alanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A04,L-Arginine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A05,L-Asparagine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A06,L-Aspartic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A07,L-Cysteine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A08,L-Glutamic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A09,"Adenosine-3',5'-cyclic monophosphate",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A10,Adenine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A11,Adenosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,A12,2'-Deoxy Adenosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B01,L-Glutamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B02,Glycine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B03,L-Histidine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B04,L-Isoleucine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B05,L-Leucine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B06,L-Lysine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B07,L-Methionine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B08,L-Phenylalanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B09,"Guanosine-3',5'-cyclic monophosphate",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B10,Guanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B11,Guanosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,B12,2'-Deoxy Guanosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C01,L-Proline,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C02,L-Serine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C03,L-Threonine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C04,L-Tryptophan,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C05,L-Tyrosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C06,L-Valine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C07,L-Isoleucine + L-Valine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C08,trans-4-Hydroxy L-Proline,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C09,5-Amino-4-imidazole-carboxamide,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C10,Hypoxanthine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C11,Inosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,C12,2'-Deoxy Inosine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D01,L-Ornithine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D02,L-Citrulline,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D03,Chorismic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D04,(-)Shikimic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D05,L-Homoserine Lactone,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D06,D-Alanine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D07,D-Aspartic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D08,D-Glutamic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D09,"2,6-Diaminopimelic acid",no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D10,Cytosine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D11,Cytidine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,D12,2'-Deoxy Cytidine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E01,Putrescine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E02,Spermidine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E03,Spermine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E04,Pyridoxine,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E05,Pyridoxal,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E06,Pyridoxamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E07,β-Alanine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E08,D-Pantothenic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E09,Orotic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E10,Uracil,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E11,Uridine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,E12,2'-Deoxy Uridine,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F01,Quinolinic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F02,Nicotinic Acid,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F03,Nicotinamide,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F04,β-Nicotinamide Adenine Dinucleotide,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F05,δ-Amino-Levulinic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F06,Hematin,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F07,Deferoxamine Mesylate,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F08,D-(+)-Glucose,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F09,N-Acetyl D-Glucosamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F10,Thymine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F11,Glutathione (reduced form),conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,F12,Thymidine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G01,Oxaloacetic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G02,D-Biotin,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G03,Cyano-Cobalamine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G04,p-Amino-Benzoic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G05,Folic Acid,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G06,Inosine + Thiamine,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G07,Thiamine,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G08,Thiamine Pyrophosphate,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G09,Riboflavin,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G10,Pyrrolo-Quinoline Quinone,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G11,Menadione,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,G12,myo-Inositol,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H01,Butyric Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H02,"D,L-α-Hydroxy-Butyric Acid",conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H03,α-Keto-Butyric Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H04,Caprylic Acid,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H05,"D,L-α-Lipoic Acid (oxidized form)",conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H06,DL-Mevalonic acid lactone,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H07,"D,L-Carnitine",conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H08,Choline,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H09,Tween 20,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H10,Tween 40,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H11,Tween 60,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM5,H12,Tween 80,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A02,Positive Control: L-Glutamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A03,Ala-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A04,Ala-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A05,Ala-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A06,Ala-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A07,Ala-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A08,Ala-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A09,Ala-Leu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A10,Ala-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A11,Ala-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,A12,Ala-Pro,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B01,Ala-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B02,Ala-Thr,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B03,Ala-Trp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B04,Ala-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B05,Arg-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B06,Arg-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B07,Arg-Asp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B08,Arg-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B09,Arg-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B10,Arg-Ile,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B11,Arg-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,B12,Arg-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C01,Arg-Met,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C02,Arg-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C03,Arg-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C04,Arg-Trp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C05,Arg-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C06,Arg-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C07,Asn-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C08,Asn-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C09,Asp-Asp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C10,Asp-Glu,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C11,Asp-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,C12,Asp-Lys,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D01,Asp-Phe,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D02,Asp-Trp,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D03,Asp-Val,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D04,Cys-Gly,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D05,Gln-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D06,Gln-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D07,Glu-Asp,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D08,Glu-Glu,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D09,Glu-Gly,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D10,Glu-Ser,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D11,Glu-Trp,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,D12,Glu-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E01,Glu-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E02,Gly-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E03,Gly-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E04,Gly-Cys,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E05,Gly-Gly,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E06,Gly-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E07,Gly-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E08,Gly-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E09,Gly-Met,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E10,Gly-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E11,Gly-Pro,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,E12,Gly-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F01,Gly-Thr,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F02,Gly-Trp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F03,Gly-Tyr,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F04,Gly-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F05,His-Asp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F06,His-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F07,His-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F08,His-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F09,His-Met,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F10,His-Pro,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F11,His-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,F12,His-Trp,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G01,His-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G02,His-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G03,Ile-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G04,Ile-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G05,Ile-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G06,Ile-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G07,Ile-His,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G08,Ile-Ile,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G09,Ile-Met,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G10,Ile-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G11,Ile-Pro,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,G12,Ile-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H01,Ile-Trp,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H02,Ile-Tyr,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H03,Ile-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H04,Leu-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H05,Leu-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H06,Leu-Asp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H07,Leu-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H08,Leu-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H09,Leu-Ile,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H10,Leu-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H11,Leu-Met,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM6,H12,Leu-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A02,Positive Control: L-Glutamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A03,Leu-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A04,Leu-Trp,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A05,Leu-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A06,Lys-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A07,Lys-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A08,Lys-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A09,Lys-Ile,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A10,Lys-Leu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A11,Lys-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,A12,Lys-Phe,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B01,Lys-Pro,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B02,Lys-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B03,Lys-Thr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B04,Lys-Trp,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B05,Lys-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B06,Lys-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B07,Met-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B08,Met-Asp,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B09,Met-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B10,Met-Glu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B11,Met-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,B12,Met-His,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C01,Met-Ile,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C02,Met-Leu,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C03,Met-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C04,Met-Met,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C05,Met-Phe,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C06,Met-Pro,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C07,Met-Trp,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C08,Met-Val,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C09,Phe-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C10,Phe-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C11,Phe-Ile,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,C12,Phe-Phe,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D01,Phe-Pro,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D02,Phe-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D03,Phe-Trp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D04,Pro-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D05,Pro-Asp,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D06,Pro-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D07,Pro-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D08,Pro-Hyp,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D09,Pro-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D10,Pro-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D11,Pro-Pro,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,D12,Pro-Tyr,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E01,Ser-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E02,Ser-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E03,Ser-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E04,Ser-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E05,Ser-Met,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E06,Ser-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E07,Ser-Pro,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E08,Ser-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E09,Ser-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E10,Ser-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E11,Thr-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,E12,Thr-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F01,Thr-Glu,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F02,Thr-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F03,Thr-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F04,Thr-Met,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F05,Thr-Pro,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F06,Trp-Ala,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F07,Trp-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F08,Trp-Asp,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F09,Trp-Glu,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F10,Trp-Gly,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F11,Trp-Leu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,F12,Trp-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G01,Trp-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G02,Trp-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G03,Trp-Trp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G04,Trp-Tyr,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G05,Tyr-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G06,Tyr-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G07,Tyr-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G08,Tyr-Gly,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G09,Tyr-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G10,Tyr-Leu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G11,Tyr-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,G12,Tyr-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H01,Tyr-Trp,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H02,Tyr-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H03,Val-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H04,Val-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H05,Val-Asp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H06,Val-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H07,Val-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H08,Val-Ile,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H09,Val-Leu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H10,Val-Tyr,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H11,Val-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM7,H12,γ-Glu-Gly,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A02,Positive Control: L-Glutamine,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A03,Ala-Asp,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A04,Ala-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A05,Ala-Ile,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A06,Ala-Met,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A07,Ala-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A08,Asp-Ala,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A09,Asp-Gln,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A10,Asp-Gly,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A11,Glu-Ala,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,A12,Gly-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B01,Gly-Asp,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B02,Gly-Ile,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B03,His-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B04,His-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B05,His-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B06,Ile-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B07,Ile-Leu,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B08,Leu-Asn,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B09,Leu-His,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B10,Leu-Pro,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B11,Leu-Tyr,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,B12,Lys-Asp,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C01,Lys-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C02,Lys-Met,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C03,Met-Thr,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C04,Met-Tyr,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C05,Phe-Asp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C06,Phe-Glu,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C07,Gln-Glu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C08,Phe-Met,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C09,Phe-Tyr,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C10,Phe-Val,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C11,Pro-Arg,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,C12,Pro-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D01,Pro-Glu,weak,,weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D02,Pro-Ile,conflicted,yes,growth; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D03,Pro-Lys,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D04,Pro-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D05,Pro-Trp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D06,Pro-Val,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D07,Ser-Asn,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D08,Ser-Asp,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D09,Ser-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D10,Ser-Glu,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D11,Thr-Asp,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,D12,Thr-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E01,Thr-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E02,Thr-Ser,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E03,Trp-Val,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E04,Tyr-Ile,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E05,Tyr-Val,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E06,Val-Ala,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E07,Val-Gln,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E08,Val-Glu,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E09,Val-Lys,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E10,Val-Met,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E11,Val-Phe,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,E12,Val-Pro,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F01,Val-Ser,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F02,β-Ala-Ala,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F03,β-Ala-Gly,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F04,β-Ala-His,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F05,Met-β-Ala,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F06,β-Ala-Phe,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F07,D-Ala-D-Ala,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F08,D-Ala-Gly,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F09,D-Ala-Leu,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F10,D-Leu-D-Leu,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F11,D-Leu-Gly,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,F12,D-Leu-Tyr,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G01,γ-Glu-Gly,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G02,γ-D-Glu-Gly,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G03,Gly-D-Ala,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G04,Gly-D-Asp,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G05,Gly-D-Ser,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G06,Gly-D-Thr,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G07,Gly-D-Val,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G08,Leu-β-Ala,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G09,Leu-D-Leu,no_color_change,,no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G10,Phe-β-Ala,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G11,Ala-Ala-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,G12,D-Ala-Gly-Gly,conflicted,yes,no_color_change; weak,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H01,Gly-Gly-Ala,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H02,Gly-Gly-D-Leu,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H03,Gly-Gly-Gly,conflicted,yes,growth; no_color_change,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H04,Gly-Gly-Ile,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H05,Gly-Gly-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H06,Gly-Gly-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H07,Val-Tyr-Val,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H08,Gly-Phe-Phe,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H09,Leu-Gly-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H10,Leu-Leu-Leu,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H11,Phe-Gly-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Candida albicans,PM8,H12,Tyr-Gly-Gly,growth,,growth,2,WO-1 opaque; WO-1 white,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,A02,L-Arabinose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,B08,D-Xylose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,B11,D-Mannitol,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,C10,Maltose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,C12,Thymidine,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,D09,α-D-Lactose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,D10,Lactulose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,D11,Sucrose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,E11,2-Deoxy Adenosine,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,E12,Adenosine,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,F12,Inosine,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,G04,L-Threonine,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,G06,L-Alanyl-Glycine,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM1,H08,Pyruvic Acid,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,A12,Pectin,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,B03,β-D-Allose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,B05,D-Arabinose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,B08,Arbutin,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,C12,Palatinose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,D06,D-Tagatose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,D07,Turanose,conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Listeria monocytogenes,PM2A,H11,"2,3-Butanedione",conflicted,yes,growth; no_color_change,8,EGDe; LL195; Lm3136; Lm3163; N11-1515; N14-0435; N16-0044; N2306,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,A03,N-Acetyl-D-Glucosamine,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,A09,D-Alanine,no_color_change,,no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,A10,D-Trehalose,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,A11,D-Mannose,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,B01,D-Serine,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,B03,Glycerol,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,B09,L-Lactic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,B12,L-Glutamic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,C01,D-Glucose-6-Phosphate,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,C05,Tween 20,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,C08,Acetic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,C09,α-D-Glucose,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,D01,L-Asparagine,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,D05,Tween 40,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,D06,α-Keto-Glutaric Acid,no_color_change,,no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,E01,L-Glutamine,no_color_change,,no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,E04,D-Fructose-6-Phosphate,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,E05,Tween 80,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,E12,Adenosine,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,F02,Citric Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,F07,Propionic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,G05,L-Alanine,no_color_change,,no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,G07,Acetoacetic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,G09,Mono Methyl Succinate,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,G10,Methyl Pyruvate,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,G11,D-Malic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,G12,L-Malic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM1,H08,Pyruvic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM2A,D06,D-Tagatose,conflicted,yes,growth; no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM2A,D12,Butyric Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM2A,E02,Caproic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM2A,F05,Oxalomalic Acid,growth,,growth,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium bovis,PM2A,G05,Glycine,no_color_change,,no_color_change,2,BCG; Mycobacterium bovis (strain unspecified),1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,A03,N-Acetyl-D-Glucosamine,no_color_change,,no_color_change,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,A09,D-Alanine,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,A10,D-Trehalose,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,A11,D-Mannose,no_color_change,,no_color_change,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,B01,D-Serine,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,B03,Glycerol,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,B09,L-Lactic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,B12,L-Glutamic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,C01,D-Glucose-6-Phosphate,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,C05,Tween 20,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,C08,Acetic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,C09,α-D-Glucose,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,D01,L-Asparagine,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,D05,Tween 40,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,D06,α-Keto-Glutaric Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,E01,L-Glutamine,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,E04,D-Fructose-6-Phosphate,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,E05,Tween 80,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,E12,Adenosine,no_color_change,,no_color_change,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,F02,Citric Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,F07,Propionic Acid,no_color_change,,no_color_change,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,G05,L-Alanine,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,G07,Acetoacetic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,G09,Mono Methyl Succinate,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,G10,Methyl Pyruvate,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,G11,D-Malic Acid,no_color_change,,no_color_change,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,G12,L-Malic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM1,H08,Pyruvic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM2A,D06,D-Tagatose,no_color_change,,no_color_change,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM2A,D12,Butyric Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM2A,E02,Caproic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM2A,F05,Oxalomalic Acid,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Mycobacterium tuberculosis,PM2A,G05,Glycine,growth,,growth,1,H37Rv,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM1,A06,D-Galactose,conflicted,yes,growth; no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM1,B01,D-Serine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM1,B12,L-Glutamic Acid,conflicted,yes,no_color_change; weak,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,A03,α-Cyclodextrin,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,B11,D-Fucose,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,C08,3-Methyl Glucose,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,C11,β-Methyl-D-Xyloside,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,C12,Palatinose,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,D04,L-Sorbose,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,D09,N-Acetyl-D-Glucosaminitol,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,D10,γ-Amino Butyric Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,D11,δ-Amino Valeric Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,D12,Butyric Acid,conflicted,yes,no_color_change; weak,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,E03,Citraconic Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,E08,β-Hydroxy Butyric Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,F07,"D-Ribono-1,4-Lactone",no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,F08,Sebacic Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,F09,Sorbic Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,F11,D-Tartaric Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G02,L-Alaninamide,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G03,N-Acetyl-L-Glutamic Acid,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G04,L-Arginine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G05,Glycine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G07,L-Homoserine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G08,Hydroxy-L-Proline,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G11,L-Lysine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,G12,L-Methionine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,H02,L-Phenylalanine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,H03,L-Pyroglutamic Acid,conflicted,yes,no_color_change; weak,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,H05,"D,L-Carnitine",no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,H08,Putrescine,no_color_change,,no_color_change,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,H11,"2,3-Butanedione",conflicted,yes,no_color_change; weak,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009
+Saccharomyces cerevisiae,PM2A,H12,3-Hydroxy-2-Butanone,conflicted,yes,no_color_change; weak,2,Cheongdo; EC1118,1,LOSSY VIEW -- strains of one species genuinely differ; see sdd/product/decisions.md ADR-009

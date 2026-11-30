@@ -1,0 +1,40 @@
+descriptor,cluster,members
+m3d_net_charge,19,m3d_net_charge
+m3d_n_charged_atoms,14,m3d_n_charged_atoms
+m3d_is_zwitterion,16,m3d_is_zwitterion
+m3d_sasa_area,10,m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume
+m3d_sasa_area_sd,1,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd
+m3d_sasa_volume,10,m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume
+m3d_sasa_volume_sd,1,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd
+m3d_disp_area,10,m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume
+m3d_disp_area_sd,1,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd
+m3d_disp_volume,10,m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume
+m3d_disp_volume_sd,1,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd
+m3d_disp_p_int,11,m3d_disp_p_int | m3d_disp_p_max
+m3d_disp_p_int_sd,3,m3d_disp_p_int_sd
+m3d_disp_p_max,11,m3d_disp_p_int | m3d_disp_p_max
+m3d_disp_p_max_sd,5,m3d_disp_p_max_sd
+m3d_disp_p_min,13,m3d_disp_p_min
+m3d_disp_p_min_sd,8,m3d_disp_p_min_sd
+m3d_buried_volume_frac,12,m3d_buried_volume_frac
+m3d_buried_volume_frac_sd,2,m3d_buried_volume_frac_sd
+m3d_xtb_homo_ev,18,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity
+m3d_xtb_homo_ev_sd,6,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd | m3d_xtb_electrofugality_sd
+m3d_xtb_lumo_ev,17,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality
+m3d_xtb_lumo_ev_sd,7,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd
+m3d_xtb_gap_ev,17,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality
+m3d_xtb_gap_ev_sd,7,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd
+m3d_xtb_ip_ev,18,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity
+m3d_xtb_ip_ev_sd,6,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd | m3d_xtb_electrofugality_sd
+m3d_xtb_ea_ev,17,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality
+m3d_xtb_ea_ev_sd,7,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd
+m3d_xtb_electrophilicity,17,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality
+m3d_xtb_electrophilicity_sd,9,m3d_xtb_electrophilicity_sd
+m3d_xtb_nucleophilicity,18,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity
+m3d_xtb_nucleophilicity_sd,6,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd | m3d_xtb_electrofugality_sd
+m3d_xtb_electrofugality,20,m3d_xtb_electrofugality
+m3d_xtb_electrofugality_sd,6,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd | m3d_xtb_electrofugality_sd
+m3d_xtb_nucleofugality,17,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality
+m3d_xtb_nucleofugality_sd,7,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd
+m3d_xtb_dipole_debye,15,m3d_xtb_dipole_debye
+m3d_xtb_dipole_debye_sd,4,m3d_xtb_dipole_debye_sd

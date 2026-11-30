@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC5120136",
+  "doi": "10.1128/mBio.01269-16",
+  "locator": "mbo006163081st1.xlsx!Table S1A",
+  "orientation": "rows_are_compounds",
+  "header_row": 0,
+  "data_start_row": 1,
+  "plate_column": 0,
+  "well_column": 1,
+  "compound_axis_index": 2,
+  "metric": "ductape_activity_index",
+  "plate_source": "stated",
+  "control_row_label": "Negative Control",
+  "skip_labels": ["chemical"],
+  "series": [
+    {"column": 5, "organism": "Candida albicans", "strain": "WO-1 white",
+     "organism_verbatim": "C. albicans white cells", "ncbi_taxid": "5476",
+     "condition_note": "white cell type, 25C"},
+    {"column": 6, "organism": "Candida albicans", "strain": "WO-1 opaque",
+     "organism_verbatim": "C. albicans opaque cells", "ncbi_taxid": "5476",
+     "condition_note": "opaque cell type, 25C"}
+  ],
+  "call_rule": {"kind": "control_delta", "delta": 1.0, "weak_delta": 0.5,
+    "note": "DuctApe activity index (0-9, combines lag/slope/height/AUC). Positive when AV >= this plate's own negative-control AV + 1. Rule is ours, not the authors'."},
+  "conditions": {"temperature_c": "25", "note": "activity index via DuctApe; plate and well stated explicitly in the source table"},
+  "notes": "Best-case supplementary format: plate id and well id are given outright, so the compound name is a cross-check rather than the lookup key. Spans PM1-PM25; only PM1-PM8 rows resolve against our reference, the rest are correctly left unmatched."
+}

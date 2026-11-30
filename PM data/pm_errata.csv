@@ -1,0 +1,61 @@
+well_key,pdf_label,normalised,fixes
+PM1:E08,ß-Methyl-D-Glucoside,β-Methyl-D-Glucoside,sharp-s -> beta
+PM1:G08,N-Acetyl-ß-D-Mannosamine,N-Acetyl-β-D-Mannosamine,sharp-s -> beta
+PM2A:A04,ß-Cyclodextrin,β-Cyclodextrin,sharp-s -> beta
+PM2A:B03,ß-D-Allose,β-D-Allose,sharp-s -> beta
+PM2A:B12,3-0-ß-D-Galactopyranosyl-D-Arabinose,3-O-β-D-Galactopyranosyl-D-Arabinose,sharp-s -> beta; digit zero -> letter O
+PM2A:C07,ß-Methyl-D-Galactoside,β-Methyl-D-Galactoside,sharp-s -> beta
+PM2A:C09,ß-Methyl-D-Glucuronic Acid,β-Methyl-D-Glucuronic Acid,sharp-s -> beta
+PM2A:C11,ß-Methyl-D-Xyloside,β-Methyl-D-Xyloside,sharp-s -> beta
+PM2A:E08,ß-Hydroxy Butyric Acid,β-Hydroxy Butyric Acid,sharp-s -> beta
+PM2A:G08,Hydroxy-LProline,Hydroxy-L-Proline,missing hyphen
+PM3B:E02,ß-Phenylethyl-amine,β-Phenylethyl-amine,sharp-s -> beta
+PM4A:A08,Adenosine-2’-monophosphate,Adenosine-2'-monophosphate,curly apostrophe -> ASCII
+PM4A:A09,Adenosine-3’-monophosphate,Adenosine-3'-monophosphate,curly apostrophe -> ASCII
+PM4A:A10,Adenosine-5’-monophosphate,Adenosine-5'-monophosphate,curly apostrophe -> ASCII
+PM4A:A11,"Adenosine-2’,3’-cyclic monophosphate","Adenosine-2',3'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:A12,"Adenosine-3’,5’-cyclic monophosphate","Adenosine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:B04,ß-Glycerol Phosphate,β-Glycerol Phosphate,sharp-s -> beta
+PM4A:B08,Guanosine-2’-monophosphate,Guanosine-2'-monophosphate,curly apostrophe -> ASCII
+PM4A:B09,Guanosine-3’-monophosphate,Guanosine-3'-monophosphate,curly apostrophe -> ASCII
+PM4A:B10,Guanosine-5’-monophosphate,Guanosine-5'-monophosphate,curly apostrophe -> ASCII
+PM4A:B11,"Guanosine-2’,3’-cyclic monophosphate","Guanosine-2',3'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:B12,"Guanosine-3’,5’-cyclic monophosphate","Guanosine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:C08,Cytidine-2-monophosphate,Cytidine-2'-monophosphate,missing prime
+PM4A:C09,Cytidine-3-monophosphate,Cytidine-3'-monophosphate,missing prime
+PM4A:C10,Cytidine-5’-monophosphate,Cytidine-5'-monophosphate,curly apostrophe -> ASCII
+PM4A:C11,"Cytidine-2’,3’-cyclic monophosphate","Cytidine-2',3'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:C12,"Cytidine-3’,5’-cyclic monophosphate","Cytidine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:D08,Uridine-2’-monophosphate,Uridine-2'-monophosphate,curly apostrophe -> ASCII
+PM4A:D09,Uridine-3’-monophosphate,Uridine-3'-monophosphate,curly apostrophe -> ASCII
+PM4A:D10,Uridine-5’-monophosphate,Uridine-5'-monophosphate,curly apostrophe -> ASCII
+PM4A:D11,"Uridine-2’,3’-cyclic monophosphate","Uridine-2',3'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:D12,"Uridine-3’,5’-cyclic monophosphate","Uridine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII
+PM4A:E09,Thymidine-3’-monophosphate,Thymidine-3'-monophosphate,curly apostrophe -> ASCII
+PM4A:E10,Thymidine-5’-monophosphate,Thymidine-5'-monophosphate,curly apostrophe -> ASCII
+PM4A:E12,"Thymidine 3’,5’-cyclic monophosphate","Thymidine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII; missing hyphen
+PM4A:H03,1-Thio-ß-D-Glucose,1-Thio-β-D-Glucose,sharp-s -> beta
+PM5:A09,"Adenosine-3’,5’-cyclic monophosphate","Adenosine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII
+PM5:A12,2’-Deoxy Adenosine,2'-Deoxy Adenosine,curly apostrophe -> ASCII
+PM5:B09,"Guanosine-3’,5’-cyclic monophosphate","Guanosine-3',5'-cyclic monophosphate",curly apostrophe -> ASCII
+PM5:B12,2’-Deoxy Guanosine,2'-Deoxy Guanosine,curly apostrophe -> ASCII
+PM5:C12,2’-Deoxy Inosine,2'-Deoxy Inosine,curly apostrophe -> ASCII
+PM5:D12,2’-Deoxy Cytidine,2'-Deoxy Cytidine,curly apostrophe -> ASCII
+PM5:E07,ß-Alanine,β-Alanine,sharp-s -> beta
+PM5:E12,2’-Deoxy Uridine,2'-Deoxy Uridine,curly apostrophe -> ASCII
+PM5:F04,ß-Nicotinamide Adenine Dinucleotide,β-Nicotinamide Adenine Dinucleotide,sharp-s -> beta
+PM6:H01,lle-Trp,Ile-Trp,lowercase-L typo 'lle' -> 'Ile'
+PM8:A05,Ala-lle,Ala-Ile,lowercase-L typo 'lle' -> 'Ile'
+PM8:B02,Gly-lle,Gly-Ile,lowercase-L typo 'lle' -> 'Ile'
+PM8:D02,Pro-lle,Pro-Ile,lowercase-L typo 'lle' -> 'Ile'
+PM8:E04,Tyr-lle,Tyr-Ile,lowercase-L typo 'lle' -> 'Ile'
+PM8:F02,ß-Ala-Ala,β-Ala-Ala,sharp-s -> beta
+PM8:F03,ß-Ala-Gly,β-Ala-Gly,sharp-s -> beta
+PM8:F04,ß-Ala-His,β-Ala-His,sharp-s -> beta
+PM8:F05,Met-ß-Ala,Met-β-Ala,sharp-s -> beta
+PM8:F06,ß-Ala-Phe,β-Ala-Phe,sharp-s -> beta
+PM8:G08,Leu-ß-Ala,Leu-β-Ala,sharp-s -> beta
+PM8:G10,Phe-ß-Ala,Phe-β-Ala,sharp-s -> beta
+PM8:H04,Gly-Gly-lle,Gly-Gly-Ile,lowercase-L typo 'lle' -> 'Ile'
+PM9:C05,NaCl 6% + γ–Amino-N-Butyric Acid,NaCl 6% + γ-Amino-N-Butyric Acid,en dash -> hyphen
+PM10:H02,X–α-D-Glucoside,X-α-D-Glucoside,en dash -> hyphen

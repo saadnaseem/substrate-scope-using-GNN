@@ -1,0 +1,17 @@
+fingerprint,chirality,chirality_supported,dim,count_based,median_on_bits,min_on_bits,n_all_zero,n_pairs_both_empty,n,low_resolution_statement,collision_max_abs_diff,collision_mean_abs_diff,collision_frac_pairs_changed
+ecfp4,achiral,True,2048,True,17.0,5,0,0,232,,0.1319,0.012075,0.8108
+ecfp4,chiral,True,2048,True,17.0,5,0,0,232,,0.1319,0.011167,0.8067
+ecfp6,achiral,True,2048,True,21.0,6,0,0,232,,0.1319,0.011243,0.8109
+ecfp6,chiral,True,2048,True,21.0,6,0,0,232,,0.1319,0.010729,0.8075
+fcfp4,achiral,True,2048,True,15.0,5,0,0,232,,0.0845,0.001014,0.7507
+fcfp4,chiral,True,2048,True,15.5,5,0,0,232,,0.0845,0.001544,0.7574
+rdkit_path,achiral,False,2048,True,105.5,6,0,0,232,,0.1506,0.010907,0.9097
+rdkit_path,chiral,False,2048,True,105.5,6,0,0,232,,0.1506,0.010907,0.9097
+atom_pair,achiral,True,2048,True,30.0,3,0,0,232,,0.1409,0.004895,0.621
+atom_pair,chiral,True,2048,True,31.5,3,0,0,232,,0.1409,0.006527,0.6966
+torsion,achiral,True,2048,True,8.0,0,6,15,232,median on-bit count 8 < 15: Tanimoto similarity is low-resolution on this chemotype (FR-016),0.5,0.002236,0.1994
+torsion,chiral,True,2048,True,8.0,0,6,15,232,median on-bit count 8 < 15: Tanimoto similarity is low-resolution on this chemotype (FR-016),0.5,0.002982,0.1633
+avalon,achiral,False,2048,True,48.0,4,0,0,232,,,,
+avalon,chiral,False,2048,True,48.0,4,0,0,232,,,,
+maccs,achiral,False,166,False,21.0,6,0,0,232,,,,
+maccs,chiral,False,166,False,21.0,6,0,0,232,,,,

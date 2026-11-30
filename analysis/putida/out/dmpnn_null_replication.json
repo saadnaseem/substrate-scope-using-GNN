@@ -1,0 +1,93 @@
+{
+  "what": "second run of the same null under identical seeds; chemprop sets no deterministic algorithms, so agreement is within tolerance, not by hash",
+  "seed": 31240,
+  "inner_seed": 31031,
+  "n_shuffles": 50,
+  "tolerance_auroc": 0.02,
+  "tolerance_p": 0.019588,
+  "p_step_size": 0.019608,
+  "p_tolerance_rationale": "p is discrete with 50 shuffles and moves in steps of 1/51 = 0.0196; the tolerance is just under one step, so the two runs must count the same null exceedances",
+  "hyperparameter_table_unchanged": true,
+  "variants": {
+    "combined": {
+      "observed_reduced_pipeline": {
+        "run_1": 0.8386,
+        "run_2": 0.8386,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "null_mean": {
+        "run_1": 0.4916,
+        "run_2": 0.4916,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "null_sd": {
+        "run_1": 0.0529,
+        "run_2": 0.0529,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "null_q95": {
+        "run_1": 0.5794,
+        "run_2": 0.5794,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "p": {
+        "run_1": 0.0196078431372549,
+        "run_2": 0.0196078431372549,
+        "abs_diff": 0.0,
+        "tolerance": 0.019588,
+        "within": true
+      },
+      "both_reject_at_0.05": true
+    },
+    "biolog_only": {
+      "observed_reduced_pipeline": {
+        "run_1": 0.7043,
+        "run_2": 0.7043,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "null_mean": {
+        "run_1": 0.499,
+        "run_2": 0.499,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "null_sd": {
+        "run_1": 0.0738,
+        "run_2": 0.0738,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "null_q95": {
+        "run_1": 0.594,
+        "run_2": 0.594,
+        "abs_diff": 0.0,
+        "tolerance": 0.02,
+        "within": true
+      },
+      "p": {
+        "run_1": 0.0392156862745098,
+        "run_2": 0.0392156862745098,
+        "abs_diff": 0.0,
+        "tolerance": 0.019588,
+        "within": true
+      },
+      "both_reject_at_0.05": true
+    }
+  },
+  "max_abs_diff": 0.0,
+  "failures": [],
+  "within_tolerance": true,
+  "conclusion": "the reported quantities reproduce within their stated tolerances and the test decision is unchanged"
+}

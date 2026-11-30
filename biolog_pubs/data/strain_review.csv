@@ -1,0 +1,25 @@
+﻿organism_name,strain_verbatim,strain_id,strain_role,reviewed_by,reviewed_on,reason
+Candida albicans,WO-1 opaque,WO-1 opaque,variant_state,curator,2026-09-08,"Phase 1 hand-verified: a heritable phenotypic state, not a genotype -- white and opaque disagree on 285 of 759 wells, which is the published switch (ADR-009)."
+Candida albicans,WO-1 white,WO-1 white,variant_state,curator,2026-09-08,"Phase 1 hand-verified: a heritable phenotypic state, not a genotype -- white and opaque disagree on 285 of 759 wells, which is the published switch (ADR-009)."
+Listeria monocytogenes,EGDe,EGDe,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,LL195,LL195,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,Lm3136,Lm3136,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,Lm3163,Lm3163,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,N11-1515,N11-1515,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,N14-0435,N14-0435,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,N16-0044,N16-0044,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Listeria monocytogenes,N2306,N2306,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Mycobacterium bovis,BCG,BCG,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Mycobacterium tuberculosis,H37Rv,H37Rv,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Ralstonia solanacearum,CFBP2957 WT,CFBP2957,wild_type,curator,2026-09-08,"Phase 1 hand-verified: the paper's own designation asserts wild type, so the rule determines this row on its own; the entry is kept as the record of review."
+Ralstonia solanacearum,CFBP2957 phcA mutant,CFBP2957 phcA,mutant,curator,2026-09-08,Phase 1 hand-verified: the designation names the disrupted gene.
+Ralstonia solanacearum,GMI1000 WT,GMI1000,wild_type,curator,2026-09-08,"Phase 1 hand-verified: the paper's own designation asserts wild type, so the rule determines this row on its own; the entry is kept as the record of review."
+Ralstonia solanacearum,GMI1000 phcA mutant,GMI1000 phcA,mutant,curator,2026-09-08,Phase 1 hand-verified: the designation names the disrupted gene.
+Ralstonia solanacearum,Psi07 WT,Psi07,wild_type,curator,2026-09-08,"Phase 1 hand-verified: the paper's own designation asserts wild type, so the rule determines this row on its own; the entry is kept as the record of review."
+Ralstonia solanacearum,Psi07 phcA mutant,Psi07 phcA,mutant,curator,2026-09-08,Phase 1 hand-verified: the designation names the disrupted gene.
+Ralstonia solanacearum,UW551 WT,UW551,wild_type,curator,2026-09-08,"Phase 1 hand-verified: the paper's own designation asserts wild type, so the rule determines this row on its own; the entry is kept as the record of review."
+Ralstonia solanacearum,UW551 phcA mutant,UW551 phcA,mutant,curator,2026-09-08,Phase 1 hand-verified: the designation names the disrupted gene.
+Saccharomyces cerevisiae,Cheongdo,Cheongdo,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Saccharomyces cerevisiae,EC1118,EC1118,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Salmonella enterica,SK222_32B,SK222_32B,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."
+Salmonella enterica,ST221_31B,ST221_31B,wild_type,curator,2026-09-08,"Phase 1 hand-verified against the source paper: a reference or collection isolate, with no genetic modification stated anywhere in the designation."

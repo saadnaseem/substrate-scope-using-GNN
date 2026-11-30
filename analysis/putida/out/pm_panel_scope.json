@@ -1,0 +1,66 @@
+{
+  "panel_plates": [
+    "PM1",
+    "PM2A"
+  ],
+  "n_test_wells": 190,
+  "n_distinct_compound_names": 189,
+  "n_wells_minus_distinct_note": "1 well(s) repeat a compound across the two plates, so the panel holds 189 distinct compounds in 190 test wells.",
+  "n_biolog_only_modelled": 172,
+  "n_panel_wells_covered": 173,
+  "n_panel_wells_uncovered": 17,
+  "uncovered_upper_bound_note": "Matching keeps D-/L-, alpha/beta, m-/p- and cis-/trans- prefixes, so two different wells never share a key. A strict match can only move a true variant from covered to uncovered, never the reverse, so n_panel_wells_uncovered is an upper bound on what a perfect mine could add.",
+  "uncovered_compounds": [
+    "2-Aminoethanol",
+    "Dextrin",
+    "Gelatin",
+    "Glucuronamide",
+    "Glycogen",
+    "Laminarin",
+    "Mannan",
+    "Pectin",
+    "Tween 20",
+    "Tween 40",
+    "Tween 80",
+    "\u03b1-Cyclodextrin",
+    "\u03b1-Hydroxy Butyric Acid",
+    "\u03b2-Cyclodextrin",
+    "\u03b2-Hydroxy Butyric Acid",
+    "\u03b3-Amino Butyric Acid",
+    "\u03b3-Cyclodextrin"
+  ],
+  "uncovered_classified": {
+    "polymer_or_mixture": [
+      "Dextrin",
+      "Gelatin",
+      "Glycogen",
+      "Laminarin",
+      "Mannan",
+      "Pectin",
+      "Tween 20",
+      "Tween 40",
+      "Tween 80"
+    ],
+    "cyclodextrin": [
+      "\u03b1-Cyclodextrin",
+      "\u03b2-Cyclodextrin",
+      "\u03b3-Cyclodextrin"
+    ],
+    "defined_structure": [
+      "2-Aminoethanol",
+      "Glucuronamide",
+      "\u03b1-Hydroxy Butyric Acid",
+      "\u03b2-Hydroxy Butyric Acid",
+      "\u03b3-Amino Butyric Acid"
+    ],
+    "other": []
+  },
+  "n_uncovered_polymer_or_mixture": 9,
+  "n_uncovered_cyclodextrin": 3,
+  "n_uncovered_defined_structure": 5,
+  "n_uncovered_other": 0,
+  "uncovered_classification_note": "Polymers and mixtures have no single structure and cannot enter a structure-based model at all; cyclodextrins are defined cyclic oligosaccharides and could be modelled, as could the other single structures (ADR-037 corrects ADR-026, which counted 12 of 17 as polymers). Classification is by explicit name list in 36_pm_panel_scope.classify_uncovered; a well matching neither list is counted under 'other' rather than defaulting into a class, so n_uncovered_other > 0 means the residual changed and the classification needs revisiting.",
+  "matching": "strict normalised name, matched against every ' | '-separated alias of a modelled compound: case, punctuation, spacing and the sharp-s/Greek spellings folded; D-/L-/DL-, alpha/beta, m-/p-, cis-/trans- and R-/S- kept",
+  "residual_is_loose_note": "The residual is an upper bound, and a visibly loose one: it is name-based, so a panel well present under a synonym this matcher does not know still counts as uncovered. Resolving the remainder to structures would only lower it.",
+  "source": "PM data/pm_plate_maps.csv (read-only input, ADR-021)"
+}

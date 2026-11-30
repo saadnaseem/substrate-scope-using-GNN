@@ -1,0 +1,3 @@
+variant,control,split_type,auroc,auroc_ci_low,auroc_ci_high,ci_contains_chance,density
+combined,random_fingerprint,random,0.5119,0.4698,0.5556,True,0.0091
+biolog_only,random_fingerprint,random,0.495,0.4488,0.5427,True,0.0096

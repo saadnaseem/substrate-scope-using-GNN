@@ -1,0 +1,14 @@
+smiles,activity
+CCCC(N)C(=O)O,0
+CCCCCC(=O)O,0
+CO[C@H]1O[C@@H](CO)[C@@H](O)[C@H](O)[C@H]1O,0
+N#CC(O[C@@H]1[C@@H](O)[C@@H](O)[C@H](O[C@@H]2[C@@H](O)[C@H](O)[C@@H](O)[C@H](CO)O[C@@H]2CO)O[C@@H]1CO)c1ccccc1,0
+NC(=O)CC[C@H](N)C(=O)O,0
+O=C(CO)C(O)C(O)C(O)CO,1
+O=C(O)C1COC(C(=O)O)C(O)C1O,0
+O=C(O)CC(C(=O)O)C(=O)O,0
+O=C(O)[C@H](O)[C@@H](O)C(=O)O,0
+O=CC1OC(O)C(O)C(O)C1O,1
+O=C[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO,0
+OCC(O)CO,0
+OCC1OC(n2cnc3[nH]cnc32)C(O)C1O,0

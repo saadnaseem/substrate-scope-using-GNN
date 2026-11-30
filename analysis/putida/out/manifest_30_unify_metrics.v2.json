@@ -1,0 +1,50 @@
+{
+  "name": "30_unify_metrics",
+  "written_utc": "2026-11-23T07:13:47+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "5e1e59773a61250f8e3984e3588b8ceac6e0ed97efb3d29f481cb690360bc93f",
+  "params": {
+    "primary_pair": [
+      "dmpnn_rdkit",
+      "knn_nested_best"
+    ],
+    "primary_variant": "combined"
+  },
+  "inputs": {
+    "metrics_baselines.csv": {
+      "path": "analysis/putida/out/metrics_baselines.csv",
+      "sha256": "78f08f4da92844e5816e32f5935649d4c414d1611fa4f5416521550ea0fc7a2d"
+    },
+    "oof_baselines.csv": {
+      "path": "analysis/putida/out/oof_baselines.csv",
+      "sha256": "2a613bd670fa13bb965be28218f8f015c0ed4164249a747aba8bb32cb70b5bb9"
+    },
+    "metrics_descriptors.csv": {
+      "path": "analysis/putida/out/metrics_descriptors.v2.csv",
+      "sha256": "b630ab7ff99b4efda703757d79c7df55ca760019ccc684be0008fa37b587b84d"
+    },
+    "oof_descriptors.csv": {
+      "path": "analysis/putida/out/oof_descriptors.v2.csv",
+      "sha256": "e87998add815a4d82a09c827734f44872cda4e0f511202578d620c74b55f89de"
+    },
+    "metrics_dmpnn.csv": {
+      "path": "analysis/putida/out/metrics_dmpnn.csv",
+      "sha256": "593a32ea367dd994b11a95454e0edff856a484f9b1dd3e6ba895e419f10ff3b1"
+    },
+    "oof_dmpnn.csv": {
+      "path": "analysis/putida/out/oof_dmpnn.csv",
+      "sha256": "8220042eadc90122fa6b43dbf1e45db5d104a0715787f4140bb857a704a4b622"
+    }
+  },
+  "outputs": {
+    "metrics_all_models": {
+      "path": "analysis/putida/out/metrics_all_models.v2.csv",
+      "sha256": "dae1f7ba530ba78df8e5e5296a966bfcf77dc6023bb2d70bba973747232cf8cf"
+    },
+    "oof_all_models": {
+      "path": "analysis/putida/out/oof_all_models.csv.gz",
+      "sha256": "a9a9d3115a64688de11bd5dd4c7c438c5aa77adc4cf5def8986fe3644075e06d"
+    }
+  }
+}

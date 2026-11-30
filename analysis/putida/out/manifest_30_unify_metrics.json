@@ -1,0 +1,40 @@
+{
+  "name": "30_unify_metrics",
+  "written_utc": "2026-10-12T07:27:46+00:00",
+  "git_commit": "69b1df018c6c2e60c502930e96b6bb3e4c142b07",
+  "params": {
+    "primary_pair": [
+      "dmpnn_rdkit",
+      "knn_nested_best"
+    ],
+    "primary_variant": "combined"
+  },
+  "inputs": {
+    "metrics_baselines.csv": {
+      "path": "analysis/putida/out/metrics_baselines.csv",
+      "sha256": "78f08f4da92844e5816e32f5935649d4c414d1611fa4f5416521550ea0fc7a2d"
+    },
+    "oof_baselines.csv": {
+      "path": "analysis/putida/out/oof_baselines.csv",
+      "sha256": "2a613bd670fa13bb965be28218f8f015c0ed4164249a747aba8bb32cb70b5bb9"
+    },
+    "metrics_descriptors.csv": {
+      "path": "analysis/putida/out/metrics_descriptors.csv",
+      "sha256": "d258274933779691b0c81298c2b6410016fe12f318ccfcb2537339032f679f9d"
+    },
+    "oof_descriptors.csv": {
+      "path": "analysis/putida/out/oof_descriptors.csv",
+      "sha256": "0d1beced3e7c2f4c2cfcaa17fb5e0e6e6cb8c25f4ade2c89e0040936cffbebf5"
+    }
+  },
+  "outputs": {
+    "metrics_all_models": {
+      "path": "analysis/putida/out/metrics_all_models.csv",
+      "sha256": "9aaa599b44e53f513b2c346d9544ca700491dd7d55c85ab855d98e5c513f4578"
+    },
+    "oof_all_models": {
+      "path": "analysis/putida/out/oof_all_models.csv",
+      "sha256": "cf8fd421e9dd79a1cc626f3ffd1a944df8d35717825ec1a7915c52043607ad14"
+    }
+  }
+}

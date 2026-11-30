@@ -1,0 +1,37 @@
+{
+  "cell": "rdkit__combined__tanimoto_cluster__r3f4",
+  "arm": "rdkit",
+  "variant": "combined",
+  "split_type": "tanimoto_cluster",
+  "repeat": 3,
+  "fold": 4,
+  "n_outer_train": 181,
+  "n_inner_train": 145,
+  "n_inner_val": 36,
+  "n_test": 45,
+  "selected_config": {
+    "depth": 2,
+    "ffn_num_layers": 3,
+    "dropout": 0.25,
+    "hidden_size": 600
+  },
+  "selected_inner_val_auroc": 0.9448051948051948,
+  "config_at_boundary": {
+    "depth": true,
+    "ffn_num_layers": true,
+    "dropout": false,
+    "hidden_size": true
+  },
+  "n_trials": 20,
+  "n_startup": 10,
+  "ensemble_size": 5,
+  "epochs": 30,
+  "seed": 0,
+  "pytorch_seed_final": 3540,
+  "pytorch_seed_trials": "3040+trial",
+  "inner_seed": 31335,
+  "class_balance": false,
+  "cuda": false,
+  "outer_test_auroc": 0.751984126984127,
+  "wall_seconds": 660.9
+}

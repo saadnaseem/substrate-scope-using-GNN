@@ -1,0 +1,126 @@
+{
+ "best_model": "WeightedEnsemble_L2",
+ "score_val_best": 0.7804878048780488,
+ "n_models_trained": 21,
+ "n_configs": 20,
+ "leaderboard": [
+  {
+   "model": "WeightedEnsemble_L2",
+   "score_val": 0.7805,
+   "fit_time": 10.3948
+  },
+  {
+   "model": "LightGBM_BAG_L1",
+   "score_val": 0.7785,
+   "fit_time": 5.0276
+  },
+  {
+   "model": "LightGBMSmall_BAG_L1",
+   "score_val": 0.7772,
+   "fit_time": 7.0249
+  },
+  {
+   "model": "LightGBMXT_BAG_L1",
+   "score_val": 0.7685,
+   "fit_time": 6.102
+  },
+  {
+   "model": "LightGBMLarge_BAG_L1",
+   "score_val": 0.7475,
+   "fit_time": 13.0511
+  },
+  {
+   "model": "XGBoostD3_BAG_L1",
+   "score_val": 0.7472,
+   "fit_time": 5.3205
+  },
+  {
+   "model": "XGBoostD10_BAG_L1",
+   "score_val": 0.7353,
+   "fit_time": 6.1009
+  },
+  {
+   "model": "CatBoost_BAG_L1",
+   "score_val": 0.7309,
+   "fit_time": 59.3895
+  },
+  {
+   "model": "CatBoostD8_BAG_L1",
+   "score_val": 0.7309,
+   "fit_time": 154.2766
+  },
+  {
+   "model": "CatBoostD4_BAG_L1",
+   "score_val": 0.7282,
+   "fit_time": 26.5049
+  },
+  {
+   "model": "XGBoost_BAG_L1",
+   "score_val": 0.7033,
+   "fit_time": 5.634
+  },
+  {
+   "model": "ExtraTreesEntr_BAG_L1",
+   "score_val": 0.6847,
+   "fit_time": 0.5861
+  },
+  {
+   "model": "KNeighborsDist_BAG_L1",
+   "score_val": 0.6819,
+   "fit_time": 0.0014
+  },
+  {
+   "model": "ExtraTreesGini_BAG_L1",
+   "score_val": 0.6778,
+   "fit_time": 0.575
+  },
+  {
+   "model": "KNeighborsUnif_BAG_L1",
+   "score_val": 0.6641,
+   "fit_time": 0.0019
+  },
+  {
+   "model": "RandomForestEntr_BAG_L1",
+   "score_val": 0.6613,
+   "fit_time": 0.8886
+  },
+  {
+   "model": "ExtraTreesGini50_BAG_L1",
+   "score_val": 0.6583,
+   "fit_time": 0.6176
+  },
+  {
+   "model": "RandomForestGini50_BAG_L1",
+   "score_val": 0.6468,
+   "fit_time": 0.8405
+  },
+  {
+   "model": "RandomForestGini_BAG_L1",
+   "score_val": 0.6374,
+   "fit_time": 0.7082
+  },
+  {
+   "model": "LinearModelL2_BAG_L1",
+   "score_val": 0.6212,
+   "fit_time": 2.2263
+  },
+  {
+   "model": "LinearModelL1_BAG_L1",
+   "score_val": 0.5843,
+   "fit_time": 25.8877
+  }
+ ],
+ "cell": "ag_rdkit2d__biolog_only__random__r3f3",
+ "rung": "ag_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "biolog_only",
+ "split_type": "random",
+ "repeat": 3,
+ "fold": 3,
+ "n_train": 137,
+ "n_test": 35,
+ "inner_seed": 30333,
+ "outer_auroc": 0.8768939393939394,
+ "wall_seconds": 325.9
+}

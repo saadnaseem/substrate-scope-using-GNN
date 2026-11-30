@@ -1,0 +1,43 @@
+{
+  "pmcid": "PMC8147183",
+  "doi": "10.3390/microorganisms9050982",
+  "locator": "table_1",
+  "orientation": "rows_are_compounds",
+  "compound_axis_index": 0,
+  "metric": "growth_rate",
+  "plate_hint": [
+    "PM1",
+    "PM2"
+  ],
+  "plate_source": "methods",
+  "skip_labels": [
+    "carbon source 2"
+  ],
+  "series": [
+    {
+      "column": 1,
+      "organism": "Saccharomyces cerevisiae",
+      "strain": "Cheongdo",
+      "organism_verbatim": "S. cerevisiae Cheongdo",
+      "ncbi_taxid": "4932"
+    },
+    {
+      "column": 2,
+      "organism": "Saccharomyces cerevisiae",
+      "strain": "EC1118",
+      "organism_verbatim": "S. cerevisiae EC1118",
+      "ncbi_taxid": "4932"
+    }
+  ],
+  "call_rule": {
+    "kind": "control_relative",
+    "factor": 2.0,
+    "weak_factor": 1.5,
+    "note": "positive when growth rate >= 2x this strain's own negative-control well; paper states no explicit growth threshold"
+  },
+  "conditions": {
+    "note": "PM1/PM2 carbon source panels; see Methods"
+  },
+  "notes": "Table reports only substrates with a significant Cheongdo-vs-EC1118 difference, so substrates absent from it are not_tested, NOT negative. Call rule is ours, not the authors'.",
+  "control_row_label": "Negative Control"
+}

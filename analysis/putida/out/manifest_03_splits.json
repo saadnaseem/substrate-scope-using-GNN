@@ -1,0 +1,69 @@
+{
+  "name": "03_splits",
+  "written_utc": "2026-10-12T06:33:24+00:00",
+  "git_commit": "4ee5723de3f5fbda4a8d28ba8c7365f674c2e614",
+  "params": {
+    "seed": 20261011,
+    "cluster_distance": 0.65
+  },
+  "inputs": {
+    "dataset_combined": {
+      "path": "analysis/putida/out/dataset_combined.csv",
+      "sha256": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052"
+    },
+    "dataset_biolog_only": {
+      "path": "analysis/putida/out/dataset_biolog_only.csv",
+      "sha256": "58c6e456ac4e58ca559417b7d31f7c8cdb00cb41ad0e3c1de0e350c454acda7d"
+    }
+  },
+  "outputs": {
+    "splits_combined_random.csv": {
+      "path": "analysis/putida/out/splits_combined_random.csv",
+      "sha256": "f5e4ce0445ba7b860334231ac351bd37a4494f459a2ed03f031e750c466be325"
+    },
+    "splits_combined_scaffold.csv": {
+      "path": "analysis/putida/out/splits_combined_scaffold.csv",
+      "sha256": "e6a859fe8b00d1e357c5ee382620bc0786a8fd2c4f161d12e40c621a4f6336eb"
+    },
+    "splits_combined_class_holdout.csv": {
+      "path": "analysis/putida/out/splits_combined_class_holdout.csv",
+      "sha256": "b8e0b12e579095241f191d15ff0642ce120b79f2c7406d426e31b60a03111ce0"
+    },
+    "splits_combined_tanimoto_cluster.csv": {
+      "path": "analysis/putida/out/splits_combined_tanimoto_cluster.csv",
+      "sha256": "993c4f919ebc445c085dad8406fd4ea3f3440fe61528b35d3867f815a6e4c963"
+    },
+    "splits_biolog_only_random.csv": {
+      "path": "analysis/putida/out/splits_biolog_only_random.csv",
+      "sha256": "75322745bb4ccb9c05bf8ae5b500e10749547a534dfa130c46748da717ccb135"
+    },
+    "splits_biolog_only_scaffold.csv": {
+      "path": "analysis/putida/out/splits_biolog_only_scaffold.csv",
+      "sha256": "b84e58ae6cd3a043086ea43ce0e69c4eda3c55f255b4d8763fba49d7a0f951a7"
+    },
+    "splits_biolog_only_class_holdout.csv": {
+      "path": "analysis/putida/out/splits_biolog_only_class_holdout.csv",
+      "sha256": "27da287454ccc92c21699e04b172bd73fe28824bfe26c687808ced3dfef773f9"
+    },
+    "splits_biolog_only_tanimoto_cluster.csv": {
+      "path": "analysis/putida/out/splits_biolog_only_tanimoto_cluster.csv",
+      "sha256": "3e2ff50162e70490ece1f6c2771d1b6e847774e16696c66510c7056449c5a8b6"
+    },
+    "leakage_report": {
+      "path": "analysis/putida/out/leakage_report.csv",
+      "sha256": "fff04d264ff2ed14bebbe3d85b5a184693305ca24d8f8af4501d0ebbf1b4ddb8"
+    },
+    "annotations": {
+      "path": "analysis/putida/out/annotations_putida.csv",
+      "sha256": "658813212ad15d1b1ce06b28aa7d2debf340406079f090ea308b23dc2ffee296"
+    },
+    "class_prevalence": {
+      "path": "analysis/putida/out/class_prevalence.csv",
+      "sha256": "e61ffc92195d87900720d68e673618b3f1a2d973dd16cf171b3b3d8a01af5158"
+    },
+    "splits_manifest": {
+      "path": "analysis/putida/out/splits_manifest.json",
+      "sha256": "f06cc516741a940eb6503a7c9f0afcb6f3baf8e75284af69f87c2a8eeff1d776"
+    }
+  }
+}

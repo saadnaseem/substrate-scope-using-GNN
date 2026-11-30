@@ -1,0 +1,136 @@
+{
+  "n_rows": 261,
+  "n_unparsable_smiles": 0,
+  "n_unique_structures": 233,
+  "n_unique_structures_stereo_stripped": 194,
+  "n_duplicate_rows": 28,
+  "n_conflicting_exact_structures": 7,
+  "n_stereo_groups_multi": 40,
+  "n_conflicting_stereo_groups": 13,
+  "boundary_sweep": [
+    {
+      "boundary": 176,
+      "unmatched": 0,
+      "n_biolog": 201,
+      "prevalence_biolog": 0.403,
+      "n_fitness": 60,
+      "prevalence_fitness": 0.9667,
+      "source_prior_auroc": 0.7004
+    },
+    {
+      "boundary": 177,
+      "unmatched": 0,
+      "n_biolog": 202,
+      "prevalence_biolog": 0.401,
+      "n_fitness": 59,
+      "prevalence_fitness": 0.9831,
+      "source_prior_auroc": 0.7045
+    },
+    {
+      "boundary": 178,
+      "unmatched": 0,
+      "n_biolog": 203,
+      "prevalence_biolog": 0.399,
+      "n_fitness": 58,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.7086
+    },
+    {
+      "boundary": 179,
+      "unmatched": 0,
+      "n_biolog": 203,
+      "prevalence_biolog": 0.399,
+      "n_fitness": 58,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.7086
+    },
+    {
+      "boundary": 180,
+      "unmatched": 0,
+      "n_biolog": 204,
+      "prevalence_biolog": 0.402,
+      "n_fitness": 57,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.705
+    },
+    {
+      "boundary": 181,
+      "unmatched": 0,
+      "n_biolog": 205,
+      "prevalence_biolog": 0.4049,
+      "n_fitness": 56,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.7014
+    },
+    {
+      "boundary": 182,
+      "unmatched": 0,
+      "n_biolog": 206,
+      "prevalence_biolog": 0.4078,
+      "n_fitness": 55,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.6978
+    },
+    {
+      "boundary": 183,
+      "unmatched": 0,
+      "n_biolog": 207,
+      "prevalence_biolog": 0.4106,
+      "n_fitness": 54,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.6942
+    },
+    {
+      "boundary": 184,
+      "unmatched": 0,
+      "n_biolog": 208,
+      "prevalence_biolog": 0.4135,
+      "n_fitness": 53,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.6906
+    },
+    {
+      "boundary": 185,
+      "unmatched": 0,
+      "n_biolog": 209,
+      "prevalence_biolog": 0.4163,
+      "n_fitness": 52,
+      "prevalence_fitness": 1.0,
+      "source_prior_auroc": 0.6871
+    }
+  ],
+  "source_prior_auroc_min": 0.6871,
+  "source_prior_auroc_max": 0.7086,
+  "plausible_min_boundary": 178,
+  "fitness_prevalence_is_one_at_plausible_boundaries": true,
+  "source_prior_auroc_min_plausible": 0.6871,
+  "source_prior_auroc_max_plausible": 0.7086,
+  "boundaries_ruled_out_by_negative_in_fitness_block": [
+    176,
+    177
+  ],
+  "plate_membership": {
+    "n_biolog": 202,
+    "prevalence_biolog": 0.401,
+    "n_fitness": 59,
+    "prevalence_fitness": 0.9831,
+    "source_prior_auroc": 0.7045
+  },
+  "adopted_boundary": 180,
+  "adopted": {
+    "n_biolog": 204,
+    "n_fitness": 57,
+    "source_prior_auroc": 0.705
+  },
+  "n_structures_shared_with_donor": 193,
+  "n_label_conflicts_with_donor": 7,
+  "label_conflict_compounds": [
+    "1,2-Propanediol",
+    "Glycine",
+    "L-Leucine",
+    "L-Methionine",
+    "L-Phenylalanine",
+    "L-Threonine",
+    "\u03b1-Hydroxy Butyric Acid"
+  ]
+}

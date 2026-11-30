@@ -1,0 +1,15 @@
+Escherichia coli
+Pseudomonas aeruginosa
+Staphylococcus aureus
+Saccharomyces cerevisiae
+Acinetobacter baumannii
+Salmonella enterica
+Klebsiella pneumoniae
+Mycobacterium tuberculosis
+Candida albicans
+Bacillus subtilis
+Vibrio cholerae
+Bacillus cereus
+Pseudomonas putida
+Mycobacterium smegmatis
+Azospirillum brasilense

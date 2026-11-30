@@ -1,0 +1,85 @@
+{
+  "name": "07_chemical_space",
+  "written_utc": "2026-10-12T06:44:00+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "ks": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "umap_nn": [
+      5,
+      10,
+      15,
+      30,
+      50
+    ],
+    "umap_md": [
+      0.0,
+      0.1,
+      0.5
+    ],
+    "main_umap_cell": [
+      15,
+      0.1
+    ],
+    "n_perm": 9999
+  },
+  "inputs": {
+    "similarity": {
+      "path": "analysis/putida/out/similarity_minmax.npz",
+      "sha256": "05d43f388e48711913c52c092798cee7ba475f8ee6b91fb1638f9625c9e4c636"
+    }
+  },
+  "outputs": {
+    "combined_pca": {
+      "path": "analysis/putida/out/embeddings/combined_pca.csv",
+      "sha256": "50c4c36b1c192b5d357bb0a32a4907c410fde980966abed87f76f4971d807bff"
+    },
+    "combined_mds": {
+      "path": "analysis/putida/out/embeddings/combined_mds.csv",
+      "sha256": "595bc544fd4cb3c67c120b1cbc946f923b9a569041fd0aaaa4d1482e4b480f58"
+    },
+    "biolog_only_pca": {
+      "path": "analysis/putida/out/embeddings/biolog_only_pca.csv",
+      "sha256": "cc92be90f458ab0c6b836d5d904b854e91819c7e661030c13d14500030341f57"
+    },
+    "biolog_only_mds": {
+      "path": "analysis/putida/out/embeddings/biolog_only_mds.csv",
+      "sha256": "9b38efc6294550cd41c74be67ec3f0aad2a77678b9106b495e14d8e555aeaa76"
+    },
+    "embedding_quality": {
+      "path": "analysis/putida/out/embedding_quality.csv",
+      "sha256": "78b6d2faa51c71202b23779b0a89e86a45554a159215495685dd22b1a6566f6a"
+    },
+    "lcmc_trace": {
+      "path": "analysis/putida/out/lcmc_trace.csv",
+      "sha256": "2e84c3f5855370c03ba89fb0dd69ff40ea1fa412aeb5237960675176dd79a9a5"
+    },
+    "lcmc_pointwise": {
+      "path": "analysis/putida/out/lcmc_pointwise.csv",
+      "sha256": "64190efecf271d6e4eec9134266b3c5bf502678ebdaec70acc7ef0c5b03562c9"
+    },
+    "shepard": {
+      "path": "analysis/putida/out/shepard.csv",
+      "sha256": "b4cb978b4c19e390be39b480caa9acf8f1523f1af7b0ca78cf197e3eb39a2cb7"
+    },
+    "separation_test": {
+      "path": "analysis/putida/out/separation_test.json",
+      "sha256": "eb3b99f13f59d2b90833f72c67c94f731e2ed4e823e5d2a02c291cf7a30c826d"
+    },
+    "embedding_notes": {
+      "path": "analysis/putida/out/embedding_notes.json",
+      "sha256": "c5a22786742b535c7c27a7dc94429199bb721e0af08e60b7a37a437d7b986725"
+    }
+  }
+}

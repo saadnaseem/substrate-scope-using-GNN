@@ -1,0 +1,11 @@
+model,variant,split_type,outer_auroc,internal_score_val_mean,internal_score_val_sd,gap_internal_minus_outer,mean_fold_outer_auroc
+ag_combined,biolog_only,random,0.688,0.8335,0.0287,0.1455,0.6979
+ag_combined,combined,random,0.8494,0.8929,0.0152,0.0435,0.8573
+ag_morfeus3d,biolog_only,random,0.6662,0.8221,0.0234,0.1559,0.6763
+ag_morfeus3d,combined,random,0.8073,0.8636,0.0141,0.0563,0.8108
+ag_morfeus3d_neutral,biolog_only,random,0.7131,0.8115,0.0306,0.0984,0.7215
+ag_morfeus3d_neutral,combined,random,0.8229,0.8739,0.017,0.051,0.8226
+ag_rdkit2d,biolog_only,random,0.6996,0.8195,0.0278,0.1199,0.7196
+ag_rdkit2d,combined,random,0.8509,0.8901,0.0121,0.0392,0.8592
+ag_nested_best,biolog_only,random,0.6653,0.8437,0.0213,0.1784,0.6743
+ag_nested_best,combined,random,0.8481,0.8948,0.0142,0.0467,0.8571

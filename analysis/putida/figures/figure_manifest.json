@@ -1,0 +1,313 @@
+{
+  "fig_dataset_composition": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:44:49+00:00",
+    "inputs": {
+      "analysis/putida/out/attrition_putida.csv": "f4b8295be8defccb575b6d43916f55c97913bce46a1377fd23e61b963d84ac6f",
+      "analysis/putida/out/labels_putida.csv": "9f76af206b5e7d138729a08045f601597d96238e867815c492bfe03b9afa3564",
+      "analysis/putida/out/dataset_combined.csv": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_dataset_composition.png",
+        "sha256": "e0dde8afe912aae7db305528184d8f4a4fe36b5df70752bbc942347f878d042e"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_dataset_composition.pdf",
+        "sha256": "4f5628a3ae8dd34582c461add0d0e10a8fef71c633096a4933db1835c28ebda4"
+      }
+    },
+    "legend": "(a) Rows retained at each step from the raw workbook (271 rows with a SMILES) to the two modelling tables: combined n=226 structures (prevalence 0.496) and Biolog-only n=172 (prevalence 0.302). Contradictory structures are dropped, never voted. (b) Combined table by evidence source: every Fitness Browser compound is a positive by construction (the source records growth only), so the source alone is a strong predictor of the label (ADR-023). No split or model is involved."
+  },
+  "fig_chemical_space_pca": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:44:54+00:00",
+    "inputs": {
+      "analysis/putida/out/lcmc_pointwise.csv": "64190efecf271d6e4eec9134266b3c5bf502678ebdaec70acc7ef0c5b03562c9",
+      "analysis/putida/out/embedding_quality.csv": "78b6d2faa51c71202b23779b0a89e86a45554a159215495685dd22b1a6566f6a",
+      "analysis/putida/out/separation_test.json": "eb3b99f13f59d2b90833f72c67c94f731e2ed4e823e5d2a02c291cf7a30c826d"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_chemical_space_pca.png",
+        "sha256": "50dadd026082dc12d020e1c0f1dba57867a38cd59926145d51a79878b69cd933"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_chemical_space_pca.pdf",
+        "sha256": "5e58019df81338fc216c354391b135f50765f66ea569152c0c38c3ce3a53fc29"
+      }
+    },
+    "legend": "PCA of log(1+x) ECFP4 count fingerprints (2048, achiral). (a, c) coloured by growth label; (b, d) the same coordinates coloured by pointwise chance-corrected LCMC at K=10 (Chen & Buja 2009, doi:10.1198/jasa.2009.0111): dark points have 2D neighbourhoods that match their fingerprint-space neighbourhoods; pale points are placed unreliably. Separation was tested in full fingerprint space, never on these coordinates: PERMANOVA (9,999 permutations) combined pseudo-F 10.2745, R² 0.0439, p 0.0001 with PERMDISP p 0.031 (112 growth vs 114 no growth, prevalence 0.4956); Biolog-only R² 0.0256, p 0.0001, PERMDISP p 0.119 (n=172, prevalence 0.3023). No split, fold or seed is involved (PCA is deterministic). Inter-cluster distances, cluster sizes and apparent densities in a 2D embedding are not quantitatively meaningful (Chari & Pachter 2023, doi:10.1371/journal.pcbi.1011288); the contrary position, that such embeddings do preserve interpretable structure, is argued by Lause et al. 2024 (doi:10.1101/2024.03.26.586728). The growth label is an independent experimental measurement, not a cluster assignment derived from these coordinates, so the selective-inference critique of clustering-then-testing does not apply."
+  },
+  "si_umap_sweep": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:44:58+00:00",
+    "inputs": {
+      "analysis/putida/out/embedding_quality.csv": "78b6d2faa51c71202b23779b0a89e86a45554a159215495685dd22b1a6566f6a",
+      "analysis/putida/out/umap_sweep/combined_nn5_md0.0_s0.csv": "dc5b7783945d3f3f47d9f603da2e3769861d6f1faf6bfb5fa3b04a78efe2486c",
+      "analysis/putida/out/umap_sweep/combined_nn10_md0.0_s0.csv": "03d51d3c2fdaa16a4a36354f867e575dcd90db7b688730c2353004df5beaa670",
+      "analysis/putida/out/umap_sweep/combined_nn15_md0.0_s0.csv": "30b97828be15ae4c284aa7f75bb8b09c367d8909e404ac7cb53cae927e50ce83",
+      "analysis/putida/out/umap_sweep/combined_nn30_md0.0_s0.csv": "5d7c62606dcd0c3e03b351cc83cefa7df658f51f6d571709e51d2389cfa366ac",
+      "analysis/putida/out/umap_sweep/combined_nn50_md0.0_s0.csv": "663c0e7408eab7a29c8d8a49529978ce44d43254bf628caa3dc7ce2b91b4f7a0",
+      "analysis/putida/out/umap_sweep/combined_nn5_md0.1_s0.csv": "c454d7ee646a8febd57e3e428774aee60ad17f8fd23f11414f5e23c0a048a994",
+      "analysis/putida/out/umap_sweep/combined_nn10_md0.1_s0.csv": "bc0e663815f3d8667d4d6f357536c630f8f56b3f5a97bb9a700adaef244c05ed",
+      "analysis/putida/out/umap_sweep/combined_nn15_md0.1_s0.csv": "a90163f5b012cfbfc1f7443ab359fac2b749db9faab2c123153db0d13f8df033",
+      "analysis/putida/out/umap_sweep/combined_nn30_md0.1_s0.csv": "236f56a1721da6f26f2a748f64fbf396c736a4696eb4278e1710367eacfb06bc",
+      "analysis/putida/out/umap_sweep/combined_nn50_md0.1_s0.csv": "c399cba5fc3ed473573c93f665fc7517dc6dadce13ef10a1c49a627406999416",
+      "analysis/putida/out/umap_sweep/combined_nn5_md0.5_s0.csv": "81c8ccfe89ef19e80ed70ca0aff28e8df9d4756cf83613b0854644cee3d28fb5",
+      "analysis/putida/out/umap_sweep/combined_nn10_md0.5_s0.csv": "eda89b2b33ed267d91ed202af98c3b4b69ba2984deee31653e0798db586f0e60",
+      "analysis/putida/out/umap_sweep/combined_nn15_md0.5_s0.csv": "c389dab3921d1b644cc9700347aec278b5fd05b579120bde421ecb6468bd81f0",
+      "analysis/putida/out/umap_sweep/combined_nn30_md0.5_s0.csv": "b840799861f3b5ce12f5ebc92104140c5d6e3105c7cd9439f23859bf7dc08c86",
+      "analysis/putida/out/umap_sweep/combined_nn50_md0.5_s0.csv": "aeabf33441ee27385ac6791331622bbf2562a180d65acbe4198c9589ebb65395"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_umap_sweep.png",
+        "sha256": "6443165e5658cb03fb28757923433bc0221574b429205e2aed74237bfba0c9df"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_umap_sweep.pdf",
+        "sha256": "b22c29d0f4fb3b4cf54bb2b4b14ea318e7b2c1b1422bda0985542b3f9a952f11"
+      }
+    },
+    "legend": "UMAP parameter sweep on the combined table (n=226, prevalence 0.496): n_neighbors x min_dist, random_state 0 shown; quality metrics (trustworthiness T and chance-corrected LCMC at k=10) are means over random_state 0-4. Input: precomputed MinMax distance on ECFP4 counts (umap-learn's jaccard would binarise counts); initialisation: classical-MDS coordinates passed as an array. The outlined cell (15, 0.1) is the pre-specified main-text cell. Blue = growth, orange = no growth. Inter-cluster distances, cluster sizes and apparent densities in a 2D embedding are not quantitatively meaningful (Chari & Pachter 2023, doi:10.1371/journal.pcbi.1011288); the contrary position, that such embeddings do preserve interpretable structure, is argued by Lause et al. 2024 (doi:10.1101/2024.03.26.586728). The growth label is an independent experimental measurement, not a cluster assignment derived from these coordinates, so the selective-inference critique of clustering-then-testing does not apply."
+  },
+  "si_lcmc_trace": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:45:02+00:00",
+    "inputs": {
+      "analysis/putida/out/lcmc_trace.csv": "2e84c3f5855370c03ba89fb0dd69ff40ea1fa412aeb5237960675176dd79a9a5",
+      "analysis/putida/out/embedding_notes.json": "c5a22786742b535c7c27a7dc94429199bb721e0af08e60b7a37a437d7b986725"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_lcmc_trace.png",
+        "sha256": "20d487c81b5f7b3a2bc38946781905bc0c7b3f8d26d30080d4f18f31cd50823d"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_lcmc_trace.pdf",
+        "sha256": "4462644efd218371b69c51ad85da8daf85fced9b71603e8b9190f554dae2ba9c"
+      }
+    },
+    "legend": "Chance-corrected LCMC trace for every embedding (grey: the other 14 UMAP sweep cells; UMAP values are means over random_state 0-4; PCA and MDS are deterministic). The better embedding is judged by dominance over a range of K, not at one K: on the combined table UMAP cells dominate up to K≈138 and PCA dominates over K 139-173. Combined n=226 (prevalence 0.496), Biolog-only n=172 (0.302). Fingerprint: ECFP4 counts, MinMax distance."
+  },
+  "si_shepard": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:45:04+00:00",
+    "inputs": {
+      "analysis/putida/out/shepard.csv": "b4cb978b4c19e390be39b480caa9acf8f1523f1af7b0ca78cf197e3eb39a2cb7",
+      "analysis/putida/out/embedding_quality.csv": "78b6d2faa51c71202b23779b0a89e86a45554a159215495685dd22b1a6566f6a"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_shepard.png",
+        "sha256": "3c51b2a5d260f2c489eebfc1be355d4d6bed3f2ae381837235fb516bd820c6f8"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_shepard.pdf",
+        "sha256": "a7714afbd744b35956993cd46df697ad3a410ec85b9c29328839bd9b2d4f89bd"
+      }
+    },
+    "legend": "Shepard diagrams (3,000 random compound pairs, seed 1) for the combined table (n=226, prevalence 0.496): full-space MinMax distance against embedding distance. ρ = Spearman correlation of all pair distances; stress-1 = Kruskal stress with optimal linear scaling. Deterministic for PCA/MDS; UMAP random_state 0 shown, statistics are means over 0-4."
+  },
+  "si_leakage": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:45:05+00:00",
+    "inputs": {
+      "analysis/putida/out/ad_report.csv": "acdbfc23302111ff1e5b51f0cc9e34c737be5fa84738c392aa85108e46ede88e",
+      "analysis/putida/out/leakage_report.csv": "fff04d264ff2ed14bebbe3d85b5a184693305ca24d8f8af4501d0ebbf1b4ddb8"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_leakage.png",
+        "sha256": "252eb8765bbdc8c4b147dc7415a3d5dacf29e7a21b60ce71f4026777c0fc900a"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_leakage.pdf",
+        "sha256": "779f60ac081a821523e02d651c25fefc7d0fb94a1287e6c0bbead5bc86c4ce30"
+      }
+    },
+    "legend": "Maximum ECFP4-count MinMax similarity of each held-out compound to its training fold, over all 25 folds (5x5 repeated stratified group CV, seeds 20261011-20261015). Dashed line: 0.7. Mean fraction of held-out compounds with similarity ≥0.999 / ≥0.7 (combined): random 0.051/0.255, scaffold 0.026/0.119, class_holdout 0.0/0.009, tanimoto_cluster 0.0/0.0. Values ≥0.999 under the random split are distinct structures whose 2048-bit count vectors collide (e.g. long homologous chains); stereoisomers are never split across folds. The scaffold split places every acyclic compound (67%) in one fold, so it is a ring vs no-ring partition."
+  },
+  "fig_similarity_floor": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:45:05+00:00",
+    "inputs": {
+      "analysis/putida/out/metrics_baselines.csv": "78f08f4da92844e5816e32f5935649d4c414d1611fa4f5416521550ea0fc7a2d"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_similarity_floor.png",
+        "sha256": "035a0faec3d40f620259e1a96ea1bd93cbdc3199076218af52bfef2e8bf2b56c"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_similarity_floor.pdf",
+        "sha256": "2e047684dba3ae61867635e3255dc5aa6fff68ddc9b330c43df9eb75de857bea"
+      }
+    },
+    "legend": "The similarity floor. kNN (similarity-weighted, k ∈ {1,3,5,7} chosen on inner folds) for every fingerprint × chirality setting, the nested-selected kNN whose fingerprint, chirality and k are all chosen on inner folds (the pre-registered baseline), a 1-NN label copy, the majority class and the no-molecule evidence-source prior (hatched band: its 95% CI). Random stratified group split, 5x5 repeated stratified group CV, seeds 20261011-20261015; CIs from 2,000 class-stratified bootstrap resamples of compounds (seed 20261011). On the combined table every kNN falls inside the source prior's CI (confounded); on Biolog-only the prior is uninformative by construction."
+  },
+  "si_null_controls": {
+    "script": "analysis/putida/scripts/09_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:45:06+00:00",
+    "inputs": {
+      "analysis/putida/out/permutation_null.csv": "9d61defacdc8efb4bd9e378a8fb382371b797c1eb8844271cfd4b6f928fb4983",
+      "analysis/putida/out/null_controls_summary.json": "b066e0c3e35be19ecb935fd067ab5eb8ca54703943f171954809b43f2be020ec"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_null_controls.png",
+        "sha256": "9c257a3eb4eb0bce8700948f8d1346fa26db5027bc25010e23aeecb5ce09638e"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_null_controls.pdf",
+        "sha256": "96fa947ebd014bc001350c3821c49acf22e6bb0c891fd9cbf057d8c615a5e7cb"
+      }
+    },
+    "legend": "Label-permutation null for the nested-selected kNN: 1,000 shuffles, the whole pipeline (inner-fold choice of fingerprint, chirality and k; outer scoring) re-run inside each, on the random split's repeat-0 folds (seed 20261011). Solid line: observed AUROC; dashed orange: the random-fingerprint negative control (structure-independent count vectors, all 5 repeats), whose 95% CI contains 0.5 in both variants (CK-34). Combined n=226 (prevalence 0.496); Biolog-only n=172 (0.302)."
+  },
+  "fig_model_comparison": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:49:44+00:00",
+    "inputs": {
+      "analysis/putida/out/metrics_all_models.csv": "9aaa599b44e53f513b2c346d9544ca700491dd7d55c85ab855d98e5c513f4578"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_model_comparison.png",
+        "sha256": "116c25364da341f3ff06cd1e7b31028cd73d09873beeff1177fc65ba0cfe8bee"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_model_comparison.pdf",
+        "sha256": "84562b32311c337300ad639efb6ee396f814c4e24510d7794a542d6f2a6d57f5"
+      }
+    },
+    "legend": "Every headline model on the identical committed folds: random stratified group split (primary), 5x5 repeated stratified group CV (seeds 20261011-20261015); 95% CIs: 2,000 class-stratified bootstrap resamples of compounds (seed 20261011). Hatched band: 95% CI of the evidence-source prior, which sees only which assay reported the compound. Open markers: point estimate inside that band (confounded, tech-stack §7.14). AutoGluon rows use a 20-model portfolio with 10x3 bagging; the D-MPNN 20 TPE trials and a 5-member ensemble; kNN 64 inner-selected candidates. Feature budgets: D-MPNN + 200 RDKit-2D descriptors = the logistic and AutoGluon RDKit-2D arms' 200 features."
+  },
+  "fig_roc_pr": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:49:51+00:00",
+    "inputs": {
+      "analysis/putida/out/oof_all_models.csv": "cf8fd421e9dd79a1cc626f3ffd1a944df8d35717825ec1a7915c52043607ad14",
+      "analysis/putida/out/metrics_all_models.csv": "9aaa599b44e53f513b2c346d9544ca700491dd7d55c85ab855d98e5c513f4578"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_roc_pr.png",
+        "sha256": "274cc6c9d6205581a5ac9c2fe4b4fac82cd725b497cbf7264a60186444f4dfcf"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_roc_pr.pdf",
+        "sha256": "56f29121a74701117b11340ccb5ebf604d6ddacff7d70b9baf3d5806c60a0dbb"
+      }
+    },
+    "legend": "ROC and precision-recall curves from out-of-fold predictions pooled over the 5 repeats (each compound appears once per repeat), random stratified group split, 5x5 repeated stratified group CV (seeds 20261011-20261015). Grey: chance (ROC diagonal; PR line at prevalence). The descriptor curve is the pre-registered best descriptor rung (logistic, RDKit 2D); dashed: the evidence-source prior. Pooling across folds can depress AUROC for scores that are constant within a fold (Forman & Scholz 2010, doi:10.1145/1882471.1882479)."
+  },
+  "fig_pairwise": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:49:51+00:00",
+    "inputs": {
+      "analysis/putida/out/pairwise_tests.csv": "836b94284272774582066b658a221f8eed3768184a5cbaa42ce56efa0bc0821c"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_pairwise.png",
+        "sha256": "df2f7d789f409647f2fdb4330e51c100511f9b35feded589f4bcde839171b13a"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_pairwise.pdf",
+        "sha256": "76e907664092182c3ccc4b17a0d77487db5964875e740648b74a8f29d421012f"
+      }
+    },
+    "legend": "Paired differences in repeat-averaged AUROC on shared out-of-fold predictions (random stratified group split, 5x5 repeated stratified group CV (seeds 20261011-20261015)): class-stratified paired bootstrap over compounds, B = 2,000 (seed 20261011), BCa interval. Diamond: the pre-registered primary comparison (D-MPNN + RDKit vs nested kNN, combined; sdd/specs/032 plan §1). Dark: CI excludes 0; light grey: CI spans 0. q: Benjamini–Hochberg-adjusted bootstrap p across the full comparison grid (all variants and split types). Nadeau–Bengio corrected t-tests are in out/pairwise_tests.csv."
+  },
+  "fig_confound": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:49:52+00:00",
+    "inputs": {
+      "analysis/putida/out/metrics_all_models.csv": "9aaa599b44e53f513b2c346d9544ca700491dd7d55c85ab855d98e5c513f4578"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_confound.png",
+        "sha256": "c20fdda78294465df058a8b5d851f875529d7550173dfcbb25eef88f95117407"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_confound.pdf",
+        "sha256": "cb35d3d624d377f5717a4220a4a9221c8fbdc8a78e709fe81e1ce75c02752e1e"
+      }
+    },
+    "legend": "The evidence-source confound. Each model's AUROC on the combined table (filled) and on the Biolog-only subset (open), where every compound comes from one assay and the no-molecule prior is uninformative by construction. Random stratified group split, 5x5 repeated stratified group CV (seeds 20261011-20261015). On the combined table the prior alone (it knows only whether the Fitness Browser, which records growth only, reported the compound) reaches the level of the structural models; the drop to the Biolog-only point is the share of apparent performance that the assembly of the dataset supplies (ADR-023)."
+  },
+  "fig_similarity_stratified": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "main",
+    "written_utc": "2026-10-12T07:49:52+00:00",
+    "inputs": {
+      "analysis/putida/out/stratified_by_similarity.csv": "97e4c990fb600135a906f421555d5da65168018d21afde8ca9d65f60b1c9a3ca",
+      "analysis/putida/out/metrics_all_models.csv": "9aaa599b44e53f513b2c346d9544ca700491dd7d55c85ab855d98e5c513f4578"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/fig_similarity_stratified.png",
+        "sha256": "247c41ec36e69ae47d51177c1c6df4f360a218690a71a74508f3149a3ce7da42"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/fig_similarity_stratified.pdf",
+        "sha256": "56b512e2ff6442203f9d6c95176ff493f8d5e81f8ca845c023a775b2f4591e6c"
+      }
+    },
+    "legend": "Performance binned by each held-out compound's maximum similarity to its own training fold (ECFP4 counts, 2048, achiral, MinMax). n under each bin: distinct compounds (a compound's bin can differ between repeats). Random stratified group split, 5x5 repeated stratified group CV (seeds 20261011-20261015); 95% CIs: 2,000 class-stratified bootstrap resamples of compounds (seed 20261011). Bins with few compounds, especially below 0.3, have wide or undefined intervals."
+  },
+  "si_split_types": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:49:53+00:00",
+    "inputs": {
+      "analysis/putida/out/metrics_all_models.csv": "9aaa599b44e53f513b2c346d9544ca700491dd7d55c85ab855d98e5c513f4578"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_split_types.png",
+        "sha256": "5cbe2720b18745b42cb46ae56413f23f996866fc87e8061b018a854d25ff433d"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_split_types.pdf",
+        "sha256": "927765bbb3e84e1c36f45aad3357873757306105ac60e86ba6d17344797e013a"
+      }
+    },
+    "legend": "AUROC under every committed split type, 5x5 repeated stratified group CV (seeds 20261011-20261015), 95% CIs: 2,000 class-stratified bootstrap resamples of compounds (seed 20261011). Scaffold: Bemis-Murcko groups, which on this chemotype (67% acyclic, one shared empty scaffold) is a ring vs no-ring partition, not evidence of scaffold generalization. Tanimoto cluster: average-linkage clusters cut at ECFP4 distance 0.65, the substantive leakage stress test. AutoGluon arms ran on the primary split only (ADR-025) and are not shown."
+  },
+  "si_nulls": {
+    "script": "analysis/putida/scripts/33_figures.py",
+    "placement": "SI",
+    "written_utc": "2026-10-12T07:49:54+00:00",
+    "inputs": {
+      "analysis/putida/out/permutation_null.csv": "9d61defacdc8efb4bd9e378a8fb382371b797c1eb8844271cfd4b6f928fb4983",
+      "analysis/putida/out/null_controls_summary.json": "b066e0c3e35be19ecb935fd067ab5eb8ca54703943f171954809b43f2be020ec"
+    },
+    "outputs": {
+      "png": {
+        "path": "analysis/putida/figures/si_nulls.png",
+        "sha256": "4c7eaeb856f86a76ad55374124941b0c84c57672fcb35c9a0f2703bc4dd4bccf"
+      },
+      "pdf": {
+        "path": "analysis/putida/figures/si_nulls.pdf",
+        "sha256": "2bf4ab762e27223a2e8d8254879d8e13ceff6ab1d07f815c016f1b6b5cbf1b90"
+      }
+    },
+    "legend": "Label-permutation nulls with the pipeline re-run inside every shuffle, random split, repeat-0 folds. kNN: full nested selection. Logistic: including inner-CV choice of C. LightGBM on 2D+3D features stands in for AutoGluon, whose full pipeline inside 100 shuffles is infeasible on this hardware (ADR-025). D-MPNN: modal selected configuration, one model per fold, no re-tuning inside shuffles, so its p is mildly anti-conservative (ADR-024). Black line: the same pipeline on the true labels."
+  }
+}

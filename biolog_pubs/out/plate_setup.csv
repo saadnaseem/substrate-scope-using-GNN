@@ -1,0 +1,961 @@
+﻿plate_id,plate_number,plate_name,catalog_number,assay_category,well,substrate_id,compound,compound_full,label_pdf,well_type,control_well,base_condition,conc_pct,conc_mM,ph,kegg_id,cas,nutrient_category
+PM1,1,Carbon Utilization Assays,12111,Carbon,A01,,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A02,1,L-Arabinose,L-Arabinose,L-Arabinose,test,A01,,,,,C00259,87-72-9,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A03,2,N-Acetyl-D-Glucosamine,N-Acetyl-D-Glucosamine,N-Acetyl-D-Glucosamine,test,A01,,,,,C00140,7512-17-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A04,3,D-Saccharic Acid,D-Saccharic Acid,D-Saccharic Acid,test,A01,,,,,C00818,576-42-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A05,4,Succinic Acid,Succinic Acid,Succinic Acid,test,A01,,,,,C00042,6106-21-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A06,5,D-Galactose,D-Galactose,D-Galactose,test,A01,,,,,C00124,59-23-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A07,6,L-Aspartic Acid,L-Aspartic Acid,L-Aspartic Acid,test,A01,,,,,C00049,3792-50-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A08,7,L-Proline,L-Proline,L-Proline,test,A01,,,,,C00148,147-85-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A09,8,D-Alanine,D-Alanine,D-Alanine,test,A01,,,,,C00133,338-69-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A10,9,D-Trehalose,D-Trehalose,D-Trehalose,test,A01,,,,,C01083,6138-23-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A11,10,D-Mannose,D-Mannose,D-Mannose,test,A01,,,,,C00159,3458-28-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,A12,11,Dulcitol,Dulcitol,Dulcitol,test,A01,,,,,C01697,608-66-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B01,12,D-Serine,D-Serine,D-Serine,test,A01,,,,,C00740,312-84-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B02,13,D-Sorbitol,D-Sorbitol,D-Sorbitol,test,A01,,,,,C00794,50-70-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B03,14,Glycerol,Glycerol,Glycerol,test,A01,,,,,C00116,56-81-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B04,15,L-Fucose,L-Fucose,L-Fucose,test,A01,,,,,C01019,2438-80-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B05,16,D-Glucuronic Acid,D-Glucuronic Acid,D-Glucuronic Acid,test,A01,,,,,C00191,14984-34-0,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B06,17,D-Gluconic Acid,D-Gluconic Acid,D-Gluconic Acid,test,A01,,,,,C00257,527-07-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B07,18,"D,L-α-Glycerol-Phosphate","D,L-α-Glycerol-Phosphate","D,L-α-Glycerol-Phosphate",test,A01,,,,,C00093,3325-00-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B08,19,D-Xylose,D-Xylose,D-Xylose,test,A01,,,,,C00181,58-86-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B09,20,L-Lactic Acid,L-Lactic Acid,L-Lactic Acid,test,A01,,,,,C01432,312-85-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B10,21,Formic Acid,Formic Acid,Formic Acid,test,A01,,,,,C00058,141-53-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B11,22,D-Mannitol,D-Mannitol,D-Mannitol,test,A01,,,,,C00392,69-65-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,B12,23,L-Glutamic Acid,L-Glutamic Acid,L-Glutamic Acid,test,A01,,,,,C00025,6106-04-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C01,24,D-Glucose-6-Phosphate,D-Glucose-6-Phosphate,D-Glucose-6-Phosphate,test,A01,,,,,C00092,3671-99-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C02,25,D-Galactonic Acid-γ-Lactone,D-Galactonic Acid-γ-Lactone,D-Galactonic Acid-γ-Lactone,test,A01,,,,,C03383,2782-07-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C03,26,"D,L-Malic Acid","D,L-Malic Acid","D,L-Malic Acid",test,A01,,,,,C00497,6915-15-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C04,27,D-Ribose,D-Ribose,D-Ribose,test,A01,,,,,C00121,50-69-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C05,28,Tween 20,Tween 20,Tween 20,test,A01,,,,,C11624,9005-64-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C06,29,L-Rhamnose,L-Rhamnose,L-Rhamnose,test,A01,,,,,C00507,3615-41-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C07,30,D-Fructose,D-Fructose,D-Fructose,test,A01,,,,,C00095,57-48-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C08,31,Acetic Acid,Acetic Acid,Acetic Acid,test,A01,,,,,C00033,127-09-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C09,32,α-D-Glucose,α-D-Glucose,α-D-Glucose,test,A01,,,,,C00031,50-99-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C10,33,Maltose,Maltose,Maltose,test,A01,,,,,C00208,6363-53-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C11,34,D-Melibiose,D-Melibiose,D-Melibiose,test,A01,,,,,C05402,585-99-9,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,C12,35,Thymidine,Thymidine,Thymidine,test,A01,,,,,C00214,50-89-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D01,36,L-Asparagine,L-Asparagine,L-Asparagine,test,A01,,,,,C00152,70-47-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D02,37,D-Aspartic Acid,D-Aspartic Acid,D-Aspartic Acid,test,A01,,,,,C00402,1783-96-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D03,38,D-Glucosaminic Acid,D-Glucosaminic Acid,D-Glucosaminic Acid,test,A01,,,,,C03752,3646-68-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D04,39,"1,2-Propanediol","1,2-Propanediol","1,2-Propanediol",test,A01,,,,,C00583,57-55-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D05,40,Tween 40,Tween 40,Tween 40,test,A01,,,,,,9005-66-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D06,41,α-Keto-Glutaric Acid,α-Keto-Glutaric Acid,α-Keto-Glutaric Acid,test,A01,,,,,C00026,22202-68-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D07,42,α-Keto-Butyric Acid,α-Keto-Butyric Acid,α-Keto-Butyric Acid,test,A01,,,,,C00109,2013-26-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D08,43,α-Methyl-D-Galactoside,α-Methyl-D-Galactoside,α-Methyl-D-Galactoside,test,A01,,,,,C03619,3396-99-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D09,44,α-D-Lactose,α-D-Lactose,α-D-Lactose,test,A01,,,,,C00243,5989-81-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D10,45,Lactulose,Lactulose,Lactulose,test,A01,,,,,C07064,4618-18-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D11,46,Sucrose,Sucrose,Sucrose,test,A01,,,,,C00089,57-50-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,D12,47,Uridine,Uridine,Uridine,test,A01,,,,,C00299,58-96-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E01,48,L-Glutamine,L-Glutamine,L-Glutamine,test,A01,,,,,C00064,56-85-9,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E02,49,m-Tartaric Acid,m-Tartaric Acid,m-Tartaric Acid,test,A01,,,,,C00552,147-73-9,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E03,50,D-Glucose-1-Phosphate,D-Glucose-1-Phosphate,D-Glucose-1-Phosphate,test,A01,,,,,C00103,56401-20-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E04,51,D-Fructose-6-Phosphate,D-Fructose-6-Phosphate,D-Fructose-6-Phosphate,test,A01,,,,,C00085,26177-86-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E05,52,Tween 80,Tween 80,Tween 80,test,A01,,,,,C11625,9005-65-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E06,53,α-Hydroxy Glutaric Acid-γ-Lactone,α-Hydroxy Glutaric Acid-γ-Lactone,α-Hydroxy Glutaric Acid-γ-Lactone,test,A01,,,,,,21461-84-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E07,54,α-Hydroxy Butyric Acid,α-Hydroxy Butyric Acid,α-Hydroxy Butyric Acid,test,A01,,,,,C05984,19054-57-0,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E08,55,β-Methyl-D-Glucoside,β-Methyl-D-Glucoside,ß-Methyl-D-Glucoside,test,A01,,,,,,709-50-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E09,56,Adonitol,Adonitol,Adonitol,test,A01,,,,,C00474,488-81-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E10,57,Maltotriose,Maltotriose,Maltotriose,test,A01,,,,,C01835,1109-28-0,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E11,58,2-Deoxy Adenosine,2-Deoxy Adenosine,2-Deoxy Adenosine,test,A01,,,,,C00559,16373-93-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,E12,59,Adenosine,Adenosine,Adenosine,test,A01,,,,,C00212,58-61-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F01,60,Glycyl-L-Aspartic Acid,Glycyl-L-Aspartic Acid,Glycyl-L-Aspartic Acid,test,A01,,,,,C02871,4685-12-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F02,61,Citric Acid,Citric Acid,Citric Acid,test,A01,,,,,C00158,6132-04-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F03,62,myo-Inositol,myo-Inositol,myo-Inositol,test,A01,,,,,C00137,87-89-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F04,63,D-Threonine,D-Threonine,D-Threonine,test,A01,,,,,C00820,632-20-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F05,64,Fumaric Acid,Fumaric Acid,Fumaric Acid,test,A01,,,,,C00122,17013-01-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F06,65,Bromo Succinic Acid,Bromo Succinic Acid,Bromo Succinic Acid,test,A01,,,,,,923-06-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F07,66,Propionic Acid,Propionic Acid,Propionic Acid,test,A01,,,,,C00163,137-40-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F08,67,Mucic Acid,Mucic Acid,Mucic Acid,test,A01,,,,,C01807,526-99-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F09,68,Glycolic Acid,Glycolic Acid,Glycolic Acid,test,A01,,,,,C00160,79-14-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F10,69,Glyoxylic Acid,Glyoxylic Acid,Glyoxylic Acid,test,A01,,,,,C00048,563-96-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F11,70,D-Cellobiose,D-Cellobiose,D-Cellobiose,test,A01,,,,,C00185,528-50-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,F12,71,Inosine,Inosine,Inosine,test,A01,,,,,C00294,58-63-9,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G01,72,Glycyl-L-Glutamic Acid,Glycyl-L-Glutamic Acid,Glycyl-L-Glutamic Acid,test,A01,,,,,,7412-78-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G02,73,Tricarballylic Acid,Tricarballylic Acid,Tricarballylic Acid,test,A01,,,,,,99-14-9,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G03,74,L-Serine,L-Serine,L-Serine,test,A01,,,,,C00065,56-45-1,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G04,75,L-Threonine,L-Threonine,L-Threonine,test,A01,,,,,C00188,72-19-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G05,76,L-Alanine,L-Alanine,L-Alanine,test,A01,,,,,C00041,56-41-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G06,77,L-Alanyl-Glycine,L-Alanyl-Glycine,L-Alanyl-Glycine,test,A01,,,,,,687-69-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G07,78,Acetoacetic Acid,Acetoacetic Acid,Acetoacetic Acid,test,A01,,,,,C00164,3483-11-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G08,79,N-Acetyl-β-D-Mannosamine,N-Acetyl-β-D-Mannosamine,N-Acetyl-ß-D-Mannosamine,test,A01,,,,,C00645,7772-94-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G09,80,Mono Methyl Succinate,Mono Methyl Succinate,Mono Methyl Succinate,test,A01,,,,,,3878-55-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G10,81,Methyl Pyruvate,Methyl Pyruvate,Methyl Pyruvate,test,A01,,,,,,600-22-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G11,82,D-Malic Acid,D-Malic Acid,D-Malic Acid,test,A01,,,,,C00497,636-61-3,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,G12,83,L-Malic Acid,L-Malic Acid,L-Malic Acid,test,A01,,,,,C00149,138-09-0,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H01,84,Glycyl-L-Proline,Glycyl-L-Proline,Glycyl-L-Proline,test,A01,,,,,,704-15-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H02,85,p-Hydroxy Phenyl Acetic Acid,p-Hydroxy Phenyl Acetic Acid,p-Hydroxy Phenyl Acetic Acid,test,A01,,,,,C00642,156-38-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H03,86,m-Hydroxy Phenyl Acetic Acid,m-Hydroxy Phenyl Acetic Acid,m-Hydroxy Phenyl Acetic Acid,test,A01,,,,,C05593,621-37-4,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H04,87,Tyramine,Tyramine,Tyramine,test,A01,,,,,C00483,60-19-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H05,88,D-Psicose,D-Psicose,D-Psicose,test,A01,,,,,C06468,551-68-8,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H06,89,L-Lyxose,L-Lyxose,L-Lyxose,test,A01,,,,,C01508,1949-78-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H07,90,Glucuronamide,Glucuronamide,Glucuronamide,test,A01,,,,,D01791,3789-97-7,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H08,91,Pyruvic Acid,Pyruvic Acid,Pyruvic Acid,test,A01,,,,,C00022,113-24-6,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H09,92,L-Galactonic Acid-γ-Lactone,L-Galactonic Acid-γ-Lactone,L-Galactonic Acid-γ-Lactone,test,A01,,,,,C01115,1668-08-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H10,93,D-Galacturonic Acid,D-Galacturonic Acid,D-Galacturonic Acid,test,A01,,,,,C00333,91510-62-2,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H11,94,Phenylethyl-amine,Phenylethyl-amine,Phenylethyl-amine,test,A01,,,,,C05332,156-28-5,carbon
+PM1,1,Carbon Utilization Assays,12111,Carbon,H12,95,2-Aminoethanol,2-Aminoethanol,2-Aminoethanol,test,A01,,,,,C00189,141-43-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A01,96,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A02,97,Chondroitin Sulfate C,Chondroitin Sulfate C,Chondroitin Sulfate C,test,A01,,,,,C00635,12678-07-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A03,98,α-Cyclodextrin,α-Cyclodextrin,α-Cyclodextrin,test,A01,,,,,,10016-20-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A04,99,β-Cyclodextrin,β-Cyclodextrin,ß-Cyclodextrin,test,A01,,,,,,7585-39-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A05,100,γ-Cyclodextrin,γ-Cyclodextrin,γ-Cyclodextrin,test,A01,,,,,,17465-86-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A06,101,Dextrin,Dextrin,Dextrin,test,A01,,,,,C00721,9004-53-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A07,102,Gelatin,Gelatin,Gelatin,test,A01,,,,,C01498,9000-70-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A08,103,Glycogen,Glycogen,Glycogen,test,A01,,,,,C00182,9005-79-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A09,104,Inulin,Inulin,Inulin,test,A01,,,,,C00368,9005-80-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A10,105,Laminarin,Laminarin,Laminarin,test,A01,,,,,C00771,9008-22-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A11,106,Mannan,Mannan,Mannan,test,A01,,,,,C00464,9036-88-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,A12,107,Pectin,Pectin,Pectin,test,A01,,,,,C00714,9000-69-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B01,108,N-Acetyl-D-Galactosamine,N-Acetyl-D-Galactosamine,N-Acetyl-D-Galactosamine,test,A01,,,,,C01074,14215-68-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B02,109,N-Acetyl-Neuraminic Acid,N-Acetyl-Neuraminic Acid,N-Acetyl-Neuraminic Acid,test,A01,,,,,C00270,131-48-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B03,110,β-D-Allose,β-D-Allose,ß-D-Allose,test,A01,,,,,C01487,2595-97-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B04,111,Amygdalin,Amygdalin,Amygdalin,test,A01,,,,,C08325,29883-15-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B05,112,D-Arabinose,D-Arabinose,D-Arabinose,test,A01,,,,,C00216,10323-20-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B06,113,D-Arabitol,D-Arabitol,D-Arabitol,test,A01,,,,,C01904,488-82-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B07,114,L-Arabitol,L-Arabitol,L-Arabitol,test,A01,,,,,C00532,7643-75-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B08,115,Arbutin,Arbutin,Arbutin,test,A01,,,,,C06186,497-76-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B09,116,2-Deoxy-D-Ribose,2-Deoxy-D-Ribose,2-Deoxy-D-Ribose,test,A01,,,,,C01801,533-67-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B10,117,i-Erythritol,i-Erythritol,i-Erythritol,test,A01,,,,,C00503,149-32-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B11,118,D-Fucose,D-Fucose,D-Fucose,test,A01,,,,,C01018,3615-37-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,B12,119,3-O-β-D-Galactopyranosyl-D-Arabinose,3-O-β-D-Galactopyranosyl-D-Arabinose,3-0-ß-D-Galactopyranosyl-D-Arabinose,test,A01,,,,,,6057-48-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C01,120,Gentiobiose,Gentiobiose,Gentiobiose,test,A01,,,,,C08240,554-91-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C02,121,L-Glucose,L-Glucose,L-Glucose,test,A01,,,,,,921-60-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C03,122,Lactitol,Lactitol,Lactitol,test,A01,,,,,,81025-04-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C04,123,D-Melezitose,D-Melezitose,D-Melezitose,test,A01,,,,,C08243,10030-67-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C05,124,Maltitol,Maltitol,Maltitol,test,A01,,,,,G00275,585-88-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C06,125,α-Methyl-D-Glucoside,α-Methyl-D-Glucoside,α-Methyl-D-Glucoside,test,A01,,,,,,97-30-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C07,126,β-Methyl-D-Galactoside,β-Methyl-D-Galactoside,ß-Methyl-D-Galactoside,test,A01,,,,,C03619,1824-94-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C08,127,3-Methyl Glucose,3-Methyl Glucose,3-Methyl Glucose,test,A01,,,,,,13224-94-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C09,128,β-Methyl-D-Glucuronic Acid,β-Methyl-D-Glucuronic Acid,ß-Methyl-D-Glucuronic Acid,test,A01,,,,,C08350,134253-42-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C10,129,α-Methyl-D-Mannoside,α-Methyl-D-Mannoside,α-Methyl-D-Mannoside,test,A01,,,,,,617-04-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C11,130,β-Methyl-D-Xyloside,β-Methyl-D-Xyloside,ß-Methyl-D-Xyloside,test,A01,,,,,,612-05-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,C12,131,Palatinose,Palatinose,Palatinose,test,A01,,,,,C01742,13718-94-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D01,132,D-Raffinose,D-Raffinose,D-Raffinose,test,A01,,,,,C00492,17629-30-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D02,133,Salicin,Salicin,Salicin,test,A01,,,,,C01451,138-52-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D03,134,Sedoheptulosan,Sedoheptulosan,Sedoheptulosan,test,A01,,,,,,469-90-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D04,135,L-Sorbose,L-Sorbose,L-Sorbose,test,A01,,,,,C00247,87-79-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D05,136,Stachyose,Stachyose,Stachyose,test,A01,,,,,C01613,54261-98-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D06,137,D-Tagatose,D-Tagatose,D-Tagatose,test,A01,,,,,C00795,87-81-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D07,138,Turanose,Turanose,Turanose,test,A01,,,,,G03588,547-25-1,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D08,139,Xylitol,Xylitol,Xylitol,test,A01,,,,,C00379,87-99-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D09,140,N-Acetyl-D-Glucosaminitol,N-Acetyl-D-Glucosaminitol,N-Acetyl-D-Glucosaminitol,test,A01,,,,,,4271-28-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D10,141,γ-Amino Butyric Acid,γ-Amino Butyric Acid,γ-Amino Butyric Acid,test,A01,,,,,C00334,56-12-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D11,142,δ-Amino Valeric Acid,δ-Amino Valeric Acid,δ-Amino Valeric Acid,test,A01,,,,,C00431,5451-09-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,D12,143,Butyric Acid,Butyric Acid,Butyric Acid,test,A01,,,,,C00246,156-54-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E01,144,Capric Acid,Capric Acid,Capric Acid,test,A01,,,,,C01571,1002-62-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E02,145,Caproic Acid,Caproic Acid,Caproic Acid,test,A01,,,,,C01585,10051-44-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E03,146,Citraconic Acid,Citraconic Acid,Citraconic Acid,test,A01,,,,,C02226,207-858-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E04,147,Citramalic Acid,Citramalic Acid,Citramalic Acid,test,A01,,,,,C00815,6236-10-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E05,148,D-Glucosamine,D-Glucosamine,D-Glucosamine,test,A01,,,,,C00329,66-84-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E06,149,2-Hydroxy Benzoic Acid,2-Hydroxy Benzoic Acid,2-Hydroxy Benzoic Acid,test,A01,,,,,C00805,54-21-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E07,150,4-Hydroxy Benzoic Acid,4-Hydroxy Benzoic Acid,4-Hydroxy Benzoic Acid,test,A01,,,,,C00156,114-63-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E08,151,β-Hydroxy Butyric Acid,β-Hydroxy Butyric Acid,ß-Hydroxy Butyric Acid,test,A01,,,,,C01089,150-83-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E09,152,γ-Hydroxybutyric Acid,γ-Hydroxybutyric Acid,Glycolic Acid,test,A01,,,,,C00989,502-85-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E10,153,α-Keto-Valeric Acid,α-Keto-Valeric Acid,α-Keto-Valeric Acid,test,A01,,,,,C00567,1821-02-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E11,154,Itaconic Acid,Itaconic Acid,Itaconic Acid,test,A01,,,,,C00490,97-65-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,E12,155,5-Keto-D-Gluconic Acid,5-Keto-D-Gluconic Acid,5-Keto-D-Gluconic Acid,test,A01,,,,,C01062,91446-96-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F01,156,D-Lactic Acid Methyl Ester,D-Lactic Acid Methyl Ester,D-Lactic Acid Methyl Ester,test,A01,,,,,,17392-83-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F02,157,Malonic Acid,Malonic Acid,Malonic Acid,test,A01,,,,,C00383,26522-85-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F03,158,Melibionic Acid,Melibionic Acid,Melibionic Acid,test,A01,,,,,,70803-54-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F04,159,Oxalic Acid,Oxalic Acid,Oxalic Acid,test,A01,,,,,C00209,62-76-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F05,160,Oxalomalic Acid,Oxalomalic Acid,Oxalomalic Acid,test,A01,,,,,C01990,89304-26-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F06,161,Quinic Acid,Quinic Acid,Quinic Acid,test,A01,,,,,C00296,77-95-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F07,162,"D-Ribono-1,4-Lactone","D-Ribono-1,4-Lactone","D-Ribono-1,4-Lactone",test,A01,,,,,,5336-08-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F08,163,Sebacic Acid,Sebacic Acid,Sebacic Acid,test,A01,,,,,C08277,111-20-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F09,164,Sorbic Acid,Sorbic Acid,Sorbic Acid,test,A01,,,,,,110-44-1,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F10,165,Succinamic Acid,Succinamic Acid,Succinamic Acid,test,A01,,,,,,638-32-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F11,166,D-Tartaric Acid,D-Tartaric Acid,D-Tartaric Acid,test,A01,,,,,C02107,57341-16-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,F12,167,L-Tartaric Acid,L-Tartaric Acid,L-Tartaric Acid,test,A01,,,,,C00898,6106-24-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G01,168,Acetamide,Acetamide,Acetamide,test,A01,,,,,C06244,60-35-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G02,169,L-Alaninamide,L-Alaninamide,L-Alaninamide,test,A01,,,,,,33208-99-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G03,170,N-Acetyl-L-Glutamic Acid,N-Acetyl-L-Glutamic Acid,N-Acetyl-L-Glutamic Acid,test,A01,,,,,C00624,1188-37-0,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G04,171,L-Arginine,L-Arginine,L-Arginine,test,A01,,,,,C00062,1119-34-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G05,172,Glycine,Glycine,Glycine,test,A01,,,,,C00037,6000-43-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G06,173,L-Histidine,L-Histidine,L-Histidine,test,A01,,,,,C00135,5934-29-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G07,174,L-Homoserine,L-Homoserine,L-Homoserine,test,A01,,,,,C00263,672-15-1,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G08,175,Hydroxy-L-Proline,Hydroxy-L-Proline,Hydroxy-LProline,test,A01,,,,,C01015,51-35-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G09,176,L-Isoleucine,L-Isoleucine,L-Isoleucine,test,A01,,,,,C00407,73-32-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G10,177,L-Leucine,L-Leucine,L-Leucine,test,A01,,,,,C00123,61-90-5,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G11,178,L-Lysine,L-Lysine,L-Lysine,test,A01,,,,,C00047,657-27-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,G12,179,L-Methionine,L-Methionine,L-Methionine,test,A01,,,,,C00073,63-68-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H01,180,L-Ornithine,L-Ornithine,L-Ornithine,test,A01,,,,,C00077,3184-13-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H02,181,L-Phenylalanine,L-Phenylalanine,L-Phenylalanine,test,A01,,,,,C00079,63-91-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H03,182,L-Pyroglutamic Acid,L-Pyroglutamic Acid,L-Pyroglutamic Acid,test,A01,,,,,C02238,98-79-3,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H04,183,L-Valine,L-Valine,L-Valine,test,A01,,,,,C00183,72-18-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H05,184,"D,L-Carnitine","D,L-Carnitine","D,L-Carnitine",test,A01,,,,,C00487,461-05-2,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H06,185,Sec-Butylamine,Sec-Butylamine,Sec-Butylamine,test,A01,,,,,,13952-84-6,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H07,186,"D,L-Octopamine","D,L-Octopamine","D,L-Octopamine",test,A01,,,,,C04227,770-05-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H08,187,Putrescine,Putrescine,Putrescine,test,A01,,,,,C00134,333-93-7,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H09,188,Dihydroxy Acetone,Dihydroxy Acetone,Dihydroxy Acetone,test,A01,,,,,C00184,96-26-4,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H10,189,"2,3-Butanediol","2,3-Butanediol","2,3-Butanediol",test,A01,,,,,C03044,513-85-9,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H11,190,"2,3-Butanedione","2,3-Butanedione","2,3-Butanedione",test,A01,,,,,C00741,431-03-8,carbon
+PM2A,2,Carbon Utilization Assays,12112,Carbon,H12,191,3-Hydroxy-2-Butanone,3-Hydroxy-2-Butanone,3-Hydroxy-2-Butanone,test,A01,,,,,C00466,513-86-0,carbon
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A01,192,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A02,193,Ammonium Formate,Ammonium Formate,Ammonium Formate,test,A01,,,,,C00014,540-69-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A03,194,Sodium Nitrite,Sodium Nitrite,Sodium Nitrite,test,A01,,,,,C00088,7632-00-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A04,195,Sodium Nitrate,Sodium Nitrate,Sodium Nitrate,test,A01,,,,,C00244,7631-99-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A05,196,Urea,Urea,Urea,test,A01,,,,,C00086,57-13-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A06,197,Biuret,Biuret,Biuret,test,A01,,,,,C06555,108-19-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A07,198,L-Alanine,L-Alanine,L-Alanine,test,A01,,,,,C00041,56-41-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A08,199,L-Arginine,L-Arginine,L-Arginine,test,A01,,,,,C00062,1119-34-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A09,200,L-Asparagine,L-Asparagine,L-Asparagine,test,A01,,,,,C00152,70-47-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A10,201,L-Aspartic Acid,L-Aspartic Acid,L-Aspartic Acid,test,A01,,,,,C00049,3792-50-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A11,202,L-Cysteine,L-Cysteine,L-Cysteine,test,A01,,,,,C00097,7048-04-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,A12,203,L-Glutamic Acid,L-Glutamic Acid,L-Glutamic Acid,test,A01,,,,,C00025,6106-04-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B01,204,L-Glutamine,L-Glutamine,L-Glutamine,test,A01,,,,,C00064,56-85-9,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B02,205,Glycine,Glycine,Glycine,test,A01,,,,,C00037,6000-43-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B03,206,L-Histidine,L-Histidine,L-Histidine,test,A01,,,,,C00135,5934-29-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B04,207,L-Isoleucine,L-Isoleucine,L-Isoleucine,test,A01,,,,,C00407,73-32-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B05,208,L-Leucine,L-Leucine,L-Leucine,test,A01,,,,,C00123,61-90-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B06,209,L-Lysine,L-Lysine,L-Lysine,test,A01,,,,,C00047,657-27-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B07,210,L-Methionine,L-Methionine,L-Methionine,test,A01,,,,,C00073,63-68-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B08,211,L-Phenylalanine,L-Phenylalanine,L-Phenylalanine,test,A01,,,,,C00079,63-91-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B09,212,L-Proline,L-Proline,L-Proline,test,A01,,,,,C00148,147-85-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B10,213,L-Serine,L-Serine,L-Serine,test,A01,,,,,C00065,56-45-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B11,214,L-Threonine,L-Threonine,L-Threonine,test,A01,,,,,C00188,72-19-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,B12,215,L-Tryptophan,L-Tryptophan,L-Tryptophan,test,A01,,,,,C00078,73-22-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C01,216,L-Tyrosine,L-Tyrosine,L-Tyrosine,test,A01,,,,,C00082,69847-45-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C02,217,L-Valine,L-Valine,L-Valine,test,A01,,,,,C00183,72-18-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C03,218,D-Alanine,D-Alanine,D-Alanine,test,A01,,,,,C00133,338-69-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C04,219,D-Asparagine,D-Asparagine,D-Asparagine,test,A01,,,,,C01905,5794-24-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C05,220,D-Aspartic Acid,D-Aspartic Acid,D-Aspartic Acid,test,A01,,,,,C00402,1783-96-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C06,221,D-Glutamic Acid,D-Glutamic Acid,D-Glutamic Acid,test,A01,,,,,C00217,6893-26-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C07,222,D-Lysine,D-Lysine,D-Lysine,test,A01,,,,,C00739,923-27-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C08,223,D-Serine,D-Serine,D-Serine,test,A01,,,,,C00740,312-84-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C09,224,D-Valine,D-Valine,D-Valine,test,A01,,,,,C06417,640-68-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C10,225,L-Citrulline,L-Citrulline,L-Citrulline,test,A01,,,,,C00327,372-75-8,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C11,226,L-Homoserine,L-Homoserine,L-Homoserine,test,A01,,,,,C00263,672-15-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,C12,227,L-Ornithine,L-Ornithine,L-Ornithine,test,A01,,,,,C00077,3184-13-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D01,228,N-Acetyl-L-Glutamic Acid,N-Acetyl-L-Glutamic Acid,N-Acetyl-L-Glutamic Acid,test,A01,,,,,C00624,1188-37-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D02,229,N-Phthaloyl-L-Glutamic Acid,N-Phthaloyl-L-Glutamic Acid,N-Phthaloyl-L-Glutamic Acid,test,A01,,,,,,340-90-9,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D03,230,L-Pyroglutamic Acid,L-Pyroglutamic Acid,L-Pyroglutamic Acid,test,A01,,,,,C02238,98-79-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D04,231,Hydroxylamine,Hydroxylamine,Hydroxylamine,test,A01,,,,,C00192,5470-11-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D05,232,Methylamine,Methylamine,Methylamine,test,A01,,,,,C00218,593-51-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D06,233,N-Amylamine,N-Amylamine,N-Amylamine,test,A01,,,,,,110-58-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D07,234,N-Butylamine,N-Butylamine,N-Butylamine,test,A01,,,,,,109-73-9,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D08,235,Ethylamine,Ethylamine,Ethylamine,test,A01,,,,,C00797,75-04-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D09,236,Ethanolamine,Ethanolamine,Ethanolamine,test,A01,,,,,C00189,2002-24-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D10,237,Ethylenediamine,Ethylenediamine,Ethylenediamine,test,A01,,,,,C12511,333-18-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D11,238,Putrescine,Putrescine,Putrescine,test,A01,,,,,C00134,333-93-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,D12,239,Agmatine,Agmatine,Agmatine,test,A01,,,,,C00179,2482-00-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E01,240,Histamine,Histamine,Histamine,test,A01,,,,,C00388,56-92-8,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E02,241,β-Phenylethyl-amine,β-Phenylethyl-amine,ß-Phenylethyl-amine,test,A01,,,,,C05332,156-28-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E03,242,Tyramine,Tyramine,Tyramine,test,A01,,,,,C00483,60-19-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E04,243,Acetamide,Acetamide,Acetamide,test,A01,,,,,C06244,60-35-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E05,244,Formamide,Formamide,Formamide,test,A01,,,,,C00488,75-12-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E06,245,Glucuronamide,Glucuronamide,Glucuronamide,test,A01,,,,,D01791,3789-97-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E07,246,"D,L-Lactamide","D,L-Lactamide","D,L-Lactamide",test,A01,,,,,,65144-02-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E08,247,D-Glucosamine,D-Glucosamine,D-Glucosamine,test,A01,,,,,C00329,66-84-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E09,248,D-Galactosamine,D-Galactosamine,D-Galactosamine,test,A01,,,,,C02262,1772-03-8,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E10,249,D-Mannosamine,D-Mannosamine,D-Mannosamine,test,A01,,,,,C03570,5505-63-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E11,250,N-Acetyl-D-Glucosamine,N-Acetyl-D-Glucosamine,N-Acetyl-D-Glucosamine,test,A01,,,,,C00140,7512-17-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,E12,251,N-Acetyl-D-Galactosamine,N-Acetyl-D-Galactosamine,N-Acetyl-D-Galactosamine,test,A01,,,,,C01074,14215-68-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F01,252,N-Acetyl-D-Mannosamine,N-Acetyl-D-Mannosamine,N-Acetyl-D-Mannosamine,test,A01,,,,,C00645,7772-94-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F02,253,Adenine,Adenine,Adenine,test,A01,,,,,C00147,6055-72-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F03,254,Adenosine,Adenosine,Adenosine,test,A01,,,,,C00212,64503-27-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F04,255,Cytidine,Cytidine,Cytidine,test,A01,,,,,C00475,6018-48-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F05,256,Cytosine,Cytosine,Cytosine,test,A01,,,,,C00380,71-30-7,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F06,257,Guanine,Guanine,Guanine,test,A01,,,,,C00242,635-39-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F07,258,Guanosine,Guanosine,Guanosine,test,A01,,,,,C00387,118-00-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F08,259,Thymine,Thymine,Thymine,test,A01,,,,,C00178,65-71-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F09,260,Thymidine,Thymidine,Thymidine,test,A01,,,,,C00214,50-89-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F10,261,Uracil,Uracil,Uracil,test,A01,,,,,C00106,66-22-8,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F11,262,Uridine,Uridine,Uridine,test,A01,,,,,C00299,58-96-8,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,F12,263,Inosine,Inosine,Inosine,test,A01,,,,,C00294,58-63-9,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G01,264,Xanthine,Xanthine,Xanthine,test,A01,,,,,C00385,1196-43-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G02,265,Xanthosine,Xanthosine,Xanthosine,test,A01,,,,,C01762,5968-90-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G03,266,Uric Acid,Uric Acid,Uric Acid,test,A01,,,,,C00366,1198-77-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G04,267,Alloxan,Alloxan,Alloxan,test,A01,,,,,C07599,2244-11-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G05,268,Allantoin,Allantoin,Allantoin,test,A01,,,,,C01551,97-59-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G06,269,Parabanic Acid,Parabanic Acid,Parabanic Acid,test,A01,,,,,,120-89-8,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G07,270,"D,L-α-Amino-N-Butyric Acid","D,L-α-Amino-N-Butyric Acid","D,L-α-Amino-N-Butyric Acid",test,A01,,,,,C02261,2835-81-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G08,271,γ-Amino-N-Butyric Acid,γ-Amino-N-Butyric Acid,γ-Amino-N-Butyric Acid,test,A01,,,,,C00334,56-12-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G09,272,ε-Amino-N-Caproic Acid,ε-Amino-N-Caproic Acid,ε-Amino-N-Caproic Acid,test,A01,,,,,C02378,60-32-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G10,273,"D,L-α-Amino-Caprylic Acid","D,L-α-Amino-Caprylic Acid","D,L-α-Amino-Caprylic Acid",test,A01,,,,,,644-90-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G11,274,δ-Amino-N-Valeric Acid,δ-Amino-N-Valeric Acid,δ-Amino-N-Valeric Acid,test,A01,,,,,C00431,627-95-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,G12,275,α-Amino-N-Valeric Acid,α-Amino-N-Valeric Acid,α-Amino-N-Valeric Acid,test,A01,,,,,C01826,6600-40-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H01,276,Ala-Asp,Ala-Asp,Ala-Asp,test,A01,,,,,C02871,20727-65-5,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H02,277,Ala-Gln,Ala-Gln,Ala-Gln,test,A01,,,,,,39537-23-0,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H03,278,Ala-Glu,Ala-Glu,Ala-Glu,test,A01,,,,,,13187-90-1,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H04,279,Ala-Gly,Ala-Gly,Ala-Gly,test,A01,,,,,,687-69-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H05,280,Ala-His,Ala-His,Ala-His,test,A01,,,,,,3253-17-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H06,281,Ala-Leu,Ala-Leu,Ala-Leu,test,A01,,,,,C05035,3303-34-2,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H07,282,Ala-Thr,Ala-Thr,Ala-Thr,test,A01,,,,,,24032-50-6,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H08,283,Gly-Asn,Gly-Asn,Gly-Asn,test,A01,,,,,,1999-33-3,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H09,284,Gly-Gln,Gly-Gln,Gly-Gln,test,A01,,,,,,13115-71-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H10,285,Gly-Glu,Gly-Glu,Gly-Glu,test,A01,,,,,,7412-78-4,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H11,286,Gly-Met,Gly-Met,Gly-Met,test,A01,,,,,,554-94-9,nitrogen
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,H12,287,Met-Ala,Met-Ala,Met-Ala,test,A01,,,,,,3061-96-9,nitrogen
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A01,288,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A02,289,Sodium Phosphate,Sodium Phosphate,Sodium Phosphate,test,A01,,,,,C00009,10049-21-5,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A03,290,Tetrasodium pyrophosphate,Tetrasodium pyrophosphate,Tetrasodium pyrophosphate,test,A01,,,,,C00013,13472-36-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A04,291,Trimeta Phosphate,Trimeta Phosphate,Trimeta Phosphate,test,A01,,,,,C02466,7785-84-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A05,292,Tripoly Phosphate,Tripoly Phosphate,Tripoly Phosphate,test,A01,,,,,C00536,15091-98-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A06,293,Triethyl Phosphate,Triethyl Phosphate,Triethyl Phosphate,test,A01,,,,,,78-40-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A07,294,Hypophosphite,Hypophosphite,Hypophosphite,test,A01,,,,,,10039-56-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A08,295,Adenosine-2'-monophosphate,Adenosine-2'-monophosphate,Adenosine-2’-monophosphate,test,A01,,,,,C00946,,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A09,296,Adenosine-3'-monophosphate,Adenosine-3'-monophosphate,Adenosine-3’-monophosphate,test,A01,,,,,C01367,84-21-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A10,297,Adenosine-5'-monophosphate,Adenosine-5'-monophosphate,Adenosine-5’-monophosphate,test,A01,,,,,C00020,18422-05-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A11,298,"Adenosine-2',3'-cyclic monophosphate","Adenosine-2',3'-cyclic monophosphate","Adenosine-2’,3’-cyclic monophosphate",test,A01,,,,,,37063-35-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,A12,299,"Adenosine-3',5'-cyclic monophosphate","Adenosine-3',5'-cyclic monophosphate","Adenosine-3’,5’-cyclic monophosphate",test,A01,,,,,C00575,37839-81-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B01,300,Thiophosphate,Thiophosphate,Thiophosphate,test,A01,,,,,,10489-48-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B02,301,Dithiophosphate,Dithiophosphate,Dithiophosphate,test,A01,,,,,,13473-25-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B03,302,"D,L-α-Glycerol Phosphate","D,L-α-Glycerol Phosphate","D,L-α-Glycerol Phosphate",test,A01,,,,,C00093,3325-00-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B04,303,β-Glycerol Phosphate,β-Glycerol Phosphate,ß-Glycerol Phosphate,test,A01,,,,,C02979,154804-51-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B05,304,Carbamyl Phosphate,Carbamyl Phosphate,Carbamyl Phosphate,test,A01,,,,,C00169,72461-86-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B06,305,D-2-Phospho-Glyceric Acid,D-2-Phospho-Glyceric Acid,D-2-Phospho-Glyceric Acid,test,A01,,,,,C00631,70195-25-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B07,306,D-3-Phospho-Glyceric Acid,D-3-Phospho-Glyceric Acid,D-3-Phospho-Glyceric Acid,test,A01,,,,,C00197,80731-10-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B08,307,Guanosine-2'-monophosphate,Guanosine-2'-monophosphate,Guanosine-2’-monophosphate,test,A01,,,,,,6027-83-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B09,308,Guanosine-3'-monophosphate,Guanosine-3'-monophosphate,Guanosine-3’-monophosphate,test,A01,,,,,C06193,,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B10,309,Guanosine-5'-monophosphate,Guanosine-5'-monophosphate,Guanosine-5’-monophosphate,test,A01,,,,,C00144,5550-12-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B11,310,"Guanosine-2',3'-cyclic monophosphate","Guanosine-2',3'-cyclic monophosphate","Guanosine-2’,3’-cyclic monophosphate",test,A01,,,,,,15718-49-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,B12,311,"Guanosine-3',5'-cyclic monophosphate","Guanosine-3',5'-cyclic monophosphate","Guanosine-3’,5’-cyclic monophosphate",test,A01,,,,,C00942,40732-48-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C01,312,Phosphoenol Pyruvate,Phosphoenol Pyruvate,Phosphoenol Pyruvate,test,A01,,,,,C00074,5541-93-5,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C02,313,Phospho-Glycolic Acid,Phospho-Glycolic Acid,Phospho-Glycolic Acid,test,A01,,,,,C00988,,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C03,314,D-Glucose-1-Phosphate,D-Glucose-1-Phosphate,D-Glucose-1-Phosphate,test,A01,,,,,C00103,56401-20-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C04,315,D-Glucose-6-Phosphate,D-Glucose-6-Phosphate,D-Glucose-6-Phosphate,test,A01,,,,,C00092,3671-99-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C05,316,2-Deoxy-D-Glucose-6-Phosphate,2-Deoxy-D-Glucose-6-Phosphate,2-Deoxy-D-Glucose-6-Phosphate,test,A01,,,,,C06369,33068-19-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C06,317,D-Glucosamine-6-Phosphate,D-Glucosamine-6-Phosphate,D-Glucosamine-6-Phosphate,test,A01,,,,,C00352,70442-23-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C07,318,6-Phospho-Gluconic Acid,6-Phospho-Gluconic Acid,6-Phospho-Gluconic Acid,test,A01,,,,,,53411-70-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C08,319,Cytidine-2'-monophosphate,Cytidine-2'-monophosphate,Cytidine-2-monophosphate,test,A01,,,,,C03104,85-94-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C09,320,Cytidine-3'-monophosphate,Cytidine-3'-monophosphate,Cytidine-3-monophosphate,test,A01,,,,,C05822,84-52-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C10,321,Cytidine-5'-monophosphate,Cytidine-5'-monophosphate,Cytidine-5’-monophosphate,test,A01,,,,,C00055,6757-06-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C11,322,"Cytidine-2',3'-cyclic monophosphate","Cytidine-2',3'-cyclic monophosphate","Cytidine-2’,3’-cyclic monophosphate",test,A01,,,,,,15718-51-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,C12,323,"Cytidine-3',5'-cyclic monophosphate","Cytidine-3',5'-cyclic monophosphate","Cytidine-3’,5’-cyclic monophosphate",test,A01,,,,,C00941,3616-08-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D01,324,D-Mannose-1-Phosphate,D-Mannose-1-Phosphate,D-Mannose-1-Phosphate,test,A01,,,,,C00636,99749-54-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D02,325,D-Mannose-6-Phosphate,D-Mannose-6-Phosphate,D-Mannose-6-Phosphate,test,A01,,,,,C00275,33068-18-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D03,326,Cysteamine-S-Phosphate,Cysteamine-S-Phosphate,Cysteamine-S-Phosphate,test,A01,,,,,,3724-89-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D04,327,Phospho-L-Arginine,Phospho-L-Arginine,Phospho-L-Arginine,test,A01,,,,,C05945,108321-86-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D05,328,O-Phospho-D-Serine,O-Phospho-D-Serine,O-Phospho-D-Serine,test,A01,,,,,C02532,73913-63-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D06,329,O-Phospho-L-Serine,O-Phospho-L-Serine,O-Phospho-L-Serine,test,A01,,,,,C01005,407-41-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D07,330,O-Phospho-L-Threonine,O-Phospho-L-Threonine,O-Phospho-L-Threonine,test,A01,,,,,,1114-81-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D08,331,Uridine-2'-monophosphate,Uridine-2'-monophosphate,Uridine-2’-monophosphate,test,A01,,,,,C03031,56070-25-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D09,332,Uridine-3'-monophosphate,Uridine-3'-monophosphate,Uridine-3’-monophosphate,test,A01,,,,,C01368,35170-03-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D10,333,Uridine-5'-monophosphate,Uridine-5'-monophosphate,Uridine-5’-monophosphate,test,A01,,,,,C00105,3387-36-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D11,334,"Uridine-2',3'-cyclic monophosphate","Uridine-2',3'-cyclic monophosphate","Uridine-2’,3’-cyclic monophosphate",test,A01,,,,,C02355,15718-50-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,D12,335,"Uridine-3',5'-cyclic monophosphate","Uridine-3',5'-cyclic monophosphate","Uridine-3’,5’-cyclic monophosphate",test,A01,,,,,,56632-58-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E01,336,O-Phospho-D-Tyrosine,O-Phospho-D-Tyrosine,O-Phospho-D-Tyrosine,test,A01,,,,,C06501,108321-25-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E02,337,O-Phospho-L-Tyrosine,O-Phospho-L-Tyrosine,O-Phospho-L-Tyrosine,test,A01,,,,,C06501,21820-51-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E03,338,Phosphocreatine,Phosphocreatine,Phosphocreatine,test,A01,,,,,C02305,19333-65-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E04,339,Phosphocholine chloride,Phosphocholine chloride,Phosphocholine chloride,test,A01,,,,,C00588,4826-71-5,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E05,340,O-Phosphoryl-Ethanolamine,O-Phosphoryl-Ethanolamine,O-Phosphoryl-Ethanolamine,test,A01,,,,,C00346,1071-23-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E06,341,Phosphono Acetic Acid,Phosphono Acetic Acid,Phosphono Acetic Acid,test,A01,,,,,C05682,4408-78-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E07,342,2-Aminoethyl Phosphonic Acid,2-Aminoethyl Phosphonic Acid,2-Aminoethyl Phosphonic Acid,test,A01,,,,,C03557,2041-14-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E08,343,Methylene Diphosphonic Acid,Methylene Diphosphonic Acid,Methylene Diphosphonic Acid,test,A01,,,,,,39478-93-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E09,344,Thymidine-3'-monophosphate,Thymidine-3'-monophosphate,Thymidine-3’-monophosphate,test,A01,,,,,,108320-91-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E10,345,Thymidine-5'-monophosphate,Thymidine-5'-monophosphate,Thymidine-5’-monophosphate,test,A01,,,,,C00364,33430-62-5,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E11,346,Inositol Hexaphosphate,Inositol Hexaphosphate,Inositol Hexaphosphate,test,A01,,,,,C01204,14306-25-3,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus,E12,347,"Thymidine-3',5'-cyclic monophosphate","Thymidine-3',5'-cyclic monophosphate","Thymidine 3’,5’-cyclic monophosphate",test,A01,,,,,,76567-90-3,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F01,348,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F02,349,Sodium Sulfate,Sodium Sulfate,Sodium Sulfate,test,F01,,,,,C00059,7727-73-3,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F03,350,Sodium thiophosphate,Sodium thiophosphate,Sodium thiophosphate,test,F01,,,,,C00320,10102-17-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F04,351,Tetrathionate,Tetrathionate,Tetrathionate,test,F01,,,,,C02084,13721-29-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F05,352,Thiophosphate,Thiophosphate,Thiophosphate,test,F01,,,,,,10489-48-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F06,353,Dithiophosphate,Dithiophosphate,Dithiophosphate,test,F01,,,,,,13473-25-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F07,354,L-Cysteine,L-Cysteine,L-Cysteine,test,F01,,,,,C00097,7048-04-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F08,355,D-Cysteine,D-Cysteine,D-Cysteine,test,F01,,,,,C00793,207121-46-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F09,356,L-Cysteinyl-Glycine,L-Cysteinyl-Glycine,L-Cysteinyl-Glycine,test,F01,,,,,,19246-18-5,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F10,357,L-Cysteic Acid,L-Cysteic Acid,L-Cysteic Acid,test,F01,,,,,C00506,23537-25-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F11,358,Cysteamine,Cysteamine,Cysteamine,test,F01,,,,,C01678,156-57-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,F12,359,L-Cysteine Sulfinic Acid,L-Cysteine Sulfinic Acid,L-Cysteine Sulfinic Acid,test,F01,,,,,C00606,1115-65-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G01,360,N-Acetyl-L-Cysteine,N-Acetyl-L-Cysteine,N-Acetyl-L-Cysteine,test,F01,,,,,C06809,616-91-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G02,361,S-Methyl-L-Cysteine,S-Methyl-L-Cysteine,S-Methyl-L-Cysteine,test,F01,,,,,C03540,1187-84-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G03,362,Cystathionine,Cystathionine,Cystathionine,test,F01,,,,,C00542,535-34-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G04,363,Lanthionine,Lanthionine,Lanthionine,test,F01,,,,,,922-55-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G05,364,Glutathione,Glutathione,Glutathione,test,F01,,,,,C00051,70-18-8,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G06,365,"D,L-Ethionine","D,L-Ethionine","D,L-Ethionine",test,F01,,,,,C11227,67-21-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G07,366,L-Methionine,L-Methionine,L-Methionine,test,F01,,,,,C00073,63-68-3,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G08,367,D-Methionine,D-Methionine,D-Methionine,test,F01,,,,,C00855,348-67-4,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G09,368,Glycyl-L-Methionine,Glycyl-L-Methionine,Glycyl-L-Methionine,test,F01,,,,,,554-94-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G10,369,"N-Acetyl-D,L-Methionine","N-Acetyl-D,L-Methionine","N-Acetyl-D,L-Methionine",test,F01,,,,,C02712,71463-44-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G11,370,L-Methionine Sulfoxide,L-Methionine Sulfoxide,L-Methionine Sulfoxide,test,F01,,,,,C02989,3226-65-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,G12,371,L-Methionine Sulfone,L-Methionine Sulfone,L-Methionine Sulfone,test,F01,,,,,,7314-32-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H01,372,L-Djenkolic Acid,L-Djenkolic Acid,L-Djenkolic Acid,test,F01,,,,,C08275,28052-93-9,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H02,373,Thiourea,Thiourea,Thiourea,test,F01,,,,,C14415,62-56-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H03,374,1-Thio-β-D-Glucose,1-Thio-β-D-Glucose,1-Thio-ß-D-Glucose,test,F01,,,,,,10593-29-0,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H04,375,"D,L-Lipoamide","D,L-Lipoamide","D,L-Lipoamide",test,F01,,,,,C00248,940-69-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H05,376,Taurocholic Acid,Taurocholic Acid,Taurocholic Acid,test,F01,,,,,C05122,145-42-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H06,377,Taurine,Taurine,Taurine,test,F01,,,,,C00245,107-35-7,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H07,378,Hypotaurine,Hypotaurine,Hypotaurine,test,F01,,,,,C00519,300-84-5,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H08,379,m-Amino benzene sulfonic acid,m-Amino benzene sulfonic acid,m-Amino benzene sulfonic acid,test,F01,,,,,C00568,555-06-6,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H09,380,Butane Sulfonic Acid,Butane Sulfonic Acid,Butane Sulfonic Acid,test,F01,,,,,,2386-54-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H10,381,2-Hydroxyethane Sulfonic Acid,2-Hydroxyethane Sulfonic Acid,2-Hydroxyethane Sulfonic Acid,test,F01,,,,,C05123,1562-00-1,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H11,382,Methane Sulfonic Acid,Methane Sulfonic Acid,Methane Sulfonic Acid,test,F01,,,,,C11145,75-75-2,phosphate & sulphur
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Sulfur,H12,383,Tetramethylene Sulfone,Tetramethylene Sulfone,Tetramethylene Sulfone,test,F01,,,,,,126-33-0,phosphate & sulphur
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A01,384,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A02,385,Positive Control,Positive Control,Positive Control,positive_control,A01,,,,,,,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A03,386,L-Alanine,L-Alanine,L-Alanine,test,A01,,,,,C00041,56-41-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A04,387,L-Arginine,L-Arginine,L-Arginine,test,A01,,,,,C00062,1119-34-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A05,388,L-Asparagine,L-Asparagine,L-Asparagine,test,A01,,,,,C00152,70-47-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A06,389,L-Aspartic Acid,L-Aspartic Acid,L-Aspartic Acid,test,A01,,,,,C00049,3792-50-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A07,390,L-Cysteine,L-Cysteine,L-Cysteine,test,A01,,,,,C00097,7048-04-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A08,391,L-Glutamic Acid,L-Glutamic Acid,L-Glutamic Acid,test,A01,,,,,C00025,6106-04-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A09,392,"Adenosine-3',5'-cyclic monophosphate","Adenosine-3',5'-cyclic monophosphate","Adenosine-3’,5’-cyclic monophosphate",test,A01,,,,,C00575,37839-81-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A10,393,Adenine,Adenine,Adenine,test,A01,,,,,C00147,6055-72-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A11,394,Adenosine,Adenosine,Adenosine,test,A01,,,,,C00212,58-61-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,A12,395,2'-Deoxy Adenosine,2'-Deoxy Adenosine,2’-Deoxy Adenosine,test,A01,,,,,C00559,16373-93-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B01,396,L-Glutamine,L-Glutamine,L-Glutamine,test,A01,,,,,C00064,56-85-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B02,397,Glycine,Glycine,Glycine,test,A01,,,,,C00037,56-40-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B03,398,L-Histidine,L-Histidine,L-Histidine,test,A01,,,,,C00135,5934-29-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B04,399,L-Isoleucine,L-Isoleucine,L-Isoleucine,test,A01,,,,,C00407,73-32-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B05,400,L-Leucine,L-Leucine,L-Leucine,test,A01,,,,,C00123,61-90-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B06,401,L-Lysine,L-Lysine,L-Lysine,test,A01,,,,,C00047,657-27-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B07,402,L-Methionine,L-Methionine,L-Methionine,test,A01,,,,,C00073,63-68-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B08,403,L-Phenylalanine,L-Phenylalanine,L-Phenylalanine,test,A01,,,,,C00079,63-91-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B09,404,"Guanosine-3',5'-cyclic monophosphate","Guanosine-3',5'-cyclic monophosphate","Guanosine-3’,5’-cyclic monophosphate",test,A01,,,,,C00942,40732-48-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B10,405,Guanine,Guanine,Guanine,test,A01,,,,,C00242,10333-92-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B11,406,Guanosine,Guanosine,Guanosine,test,A01,,,,,C00387,118-00-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,B12,407,2'-Deoxy Guanosine,2'-Deoxy Guanosine,2’-Deoxy Guanosine,test,A01,,,,,C00330,961-07-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C01,408,L-Proline,L-Proline,L-Proline,test,A01,,,,,C00148,147-85-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C02,409,L-Serine,L-Serine,L-Serine,test,A01,,,,,C00065,56-45-1,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C03,410,L-Threonine,L-Threonine,L-Threonine,test,A01,,,,,C00188,72-19-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C04,411,L-Tryptophan,L-Tryptophan,L-Tryptophan,test,A01,,,,,C00078,73-22-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C05,412,L-Tyrosine,L-Tyrosine,L-Tyrosine,test,A01,,,,,C00082,60-18-4,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C06,413,L-Valine,L-Valine,L-Valine,test,A01,,,,,C00183,72-18-4,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C07,414,L-Isoleucine + L-Valine,L-Isoleucine + L-Valine,L-Isoleucine + L-Valine,test,A01,,,,,,,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C08,415,trans-4-Hydroxy L-Proline,trans-4-Hydroxy L-Proline,trans-4-Hydroxy L-Proline,test,A01,,,,,C01015,51-35-4,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C09,416,5-Amino-4-imidazole-carboxamide,5-Amino-4-imidazole-carboxamide,5-Amino-4-imidazole-carboxamide,test,A01,,,,,C04051,72-40-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C10,417,Hypoxanthine,Hypoxanthine,Hypoxanthine,test,A01,,,,,C00262,68-94-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C11,418,Inosine,Inosine,Inosine,test,A01,,,,,C00294,58-63-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,C12,419,2'-Deoxy Inosine,2'-Deoxy Inosine,2’-Deoxy Inosine,test,A01,,,,,C05512,890-38-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D01,420,L-Ornithine,L-Ornithine,L-Ornithine,test,A01,,,,,C00077,3184-13-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D02,421,L-Citrulline,L-Citrulline,L-Citrulline,test,A01,,,,,C00327,372-75-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D03,422,Chorismic Acid,Chorismic Acid,Chorismic Acid,test,A01,,,,,C00251,617-12-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D04,423,(-)Shikimic Acid,(-)Shikimic Acid,(-)Shikimic Acid,test,A01,,,,,C00493,138-59-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D05,424,L-Homoserine Lactone,L-Homoserine Lactone,L-Homoserine Lactone,test,A01,,,,,,2185-02-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D06,425,D-Alanine,D-Alanine,D-Alanine,test,A01,,,,,C00133,338-69-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D07,426,D-Aspartic Acid,D-Aspartic Acid,D-Aspartic Acid,test,A01,,,,,C00402,1783-96-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D08,427,D-Glutamic Acid,D-Glutamic Acid,D-Glutamic Acid,test,A01,,,,,C00217,6893-26-1,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D09,428,"2,6-Diaminopimelic acid","2,6-Diaminopimelic acid","2,6-Diaminopimelic acid",test,A01,,,,,C00680,2577-62-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D10,429,Cytosine,Cytosine,Cytosine,test,A01,,,,,C00380,71-30-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D11,430,Cytidine,Cytidine,Cytidine,test,A01,,,,,C00475,6018-48-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,D12,431,2'-Deoxy Cytidine,2'-Deoxy Cytidine,2’-Deoxy Cytidine,test,A01,,,,,C00881,951-77-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E01,432,Putrescine,Putrescine,Putrescine,test,A01,,,,,C00134,333-93-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E02,433,Spermidine,Spermidine,Spermidine,test,A01,,,,,C00315,334-50-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E03,434,Spermine,Spermine,Spermine,test,A01,,,,,C00750,306-67-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E04,435,Pyridoxine,Pyridoxine,Pyridoxine,test,A01,,,,,C00314,58-56-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E05,436,Pyridoxal,Pyridoxal,Pyridoxal,test,A01,,,,,C00250,65-22-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E06,437,Pyridoxamine,Pyridoxamine,Pyridoxamine,test,A01,,,,,C00534,524-36-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E07,438,β-Alanine,β-Alanine,ß-Alanine,test,A01,,,,,C00099,107-95-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E08,439,D-Pantothenic Acid,D-Pantothenic Acid,D-Pantothenic Acid,test,A01,,,,,C00864,137-08-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E09,440,Orotic Acid,Orotic Acid,Orotic Acid,test,A01,,,,,C00295,154-85-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E10,441,Uracil,Uracil,Uracil,test,A01,,,,,C00106,66-22-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E11,442,Uridine,Uridine,Uridine,test,A01,,,,,C00299,58-96-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,E12,443,2'-Deoxy Uridine,2'-Deoxy Uridine,2’-Deoxy Uridine,test,A01,,,,,C00526,951-78-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F01,444,Quinolinic Acid,Quinolinic Acid,Quinolinic Acid,test,A01,,,,,C03722,89-00-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F02,445,Nicotinic Acid,Nicotinic Acid,Nicotinic Acid,test,A01,,,,,C00253,59-67-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F03,446,Nicotinamide,Nicotinamide,Nicotinamide,test,A01,,,,,C00153,98-92-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F04,447,β-Nicotinamide Adenine Dinucleotide,β-Nicotinamide Adenine Dinucleotide,ß-Nicotinamide Adenine Dinucleotide,test,A01,,,,,C00003,53-84-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F05,448,δ-Amino-Levulinic Acid,δ-Amino-Levulinic Acid,δ-Amino-Levulinic Acid,test,A01,,,,,C00431,627-95-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F06,449,Hematin,Hematin,Hematin,test,A01,,,,,,15489-90-4,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F07,450,Deferoxamine Mesylate,Deferoxamine Mesylate,Deferoxamine Mesylate,test,A01,,,,,C06940,138-14-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F08,451,D-(+)-Glucose,D-(+)-Glucose,D-(+)-Glucose,test,A01,,,,,C00031,50-99-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F09,452,N-Acetyl D-Glucosamine,N-Acetyl D-Glucosamine,N-Acetyl D-Glucosamine,test,A01,,,,,C00140,7512-17-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F10,453,Thymine,Thymine,Thymine,test,A01,,,,,C00178,65-71-4,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F11,454,Glutathione (reduced form),Glutathione (reduced form),Glutathione (reduced form),test,A01,,,,,C00051,70-18-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,F12,455,Thymidine,Thymidine,Thymidine,test,A01,,,,,C00214,50-89-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G01,456,Oxaloacetic Acid,Oxaloacetic Acid,Oxaloacetic Acid,test,A01,,,,,C00036,328-42-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G02,457,D-Biotin,D-Biotin,D-Biotin,test,A01,,,,,C00120,58-85-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G03,458,Cyano-Cobalamine,Cyano-Cobalamine,Cyano-Cobalamine,test,A01,,,,,C02823,68-19-9,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G04,459,p-Amino-Benzoic Acid,p-Amino-Benzoic Acid,p-Amino-Benzoic Acid,test,A01,,,,,C00568,555-06-6,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G05,460,Folic Acid,Folic Acid,Folic Acid,test,A01,,,,,C00504,59-30-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G06,461,Inosine + Thiamine,Inosine + Thiamine,Inosine + Thiamine,test,A01,,,,,,,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G07,462,Thiamine,Thiamine,Thiamine,test,A01,,,,,C00378,67-03-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G08,463,Thiamine Pyrophosphate,Thiamine Pyrophosphate,Thiamine Pyrophosphate,test,A01,,,,,C00068,154-87-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G09,464,Riboflavin,Riboflavin,Riboflavin,test,A01,,,,,C00255,83-88-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G10,465,Pyrrolo-Quinoline Quinone,Pyrrolo-Quinoline Quinone,Pyrrolo-Quinoline Quinone,test,A01,,,,,C00113,72909-34-3,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G11,466,Menadione,Menadione,Menadione,test,A01,,,,,C05377,57414-02-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,G12,467,myo-Inositol,myo-Inositol,myo-Inositol,test,A01,,,,,C00137,87-89-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H01,468,Butyric Acid,Butyric Acid,Butyric Acid,test,A01,,,,,C00246,156-54-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H02,469,"D,L-α-Hydroxy-Butyric Acid","D,L-α-Hydroxy-Butyric Acid","D,L-α-Hydroxy-Butyric Acid",test,A01,,,,,C05984,19054-57-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H03,470,α-Keto-Butyric Acid,α-Keto-Butyric Acid,α-Keto-Butyric Acid,test,A01,,,,,C00109,2013-26-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H04,471,Caprylic Acid,Caprylic Acid,Caprylic Acid,test,A01,,,,,C06423,1984-06-1,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H05,472,"D,L-α-Lipoic Acid (oxidized form)","D,L-α-Lipoic Acid (oxidized form)","D,L-α-Lipoic Acid (oxidized form)",test,A01,,,,,C00725,1077-28-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H06,473,DL-Mevalonic acid lactone,DL-Mevalonic acid lactone,DL-Mevalonic acid lactone,test,A01,,,,,C02104,674-26-0,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H07,474,"D,L-Carnitine","D,L-Carnitine","D,L-Carnitine",test,A01,,,,,C00487,461-05-2,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H08,475,Choline,Choline,Choline,test,A01,,,,,C00114,77-91-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H09,476,Tween 20,Tween 20,Tween 20,test,A01,,,,,C11624,9005-64-5,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H10,477,Tween 40,Tween 40,Tween 40,test,A01,,,,,,9005-66-7,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H11,478,Tween 60,Tween 60,Tween 60,test,A01,,,,,,9005-67-8,nutrient stimulation
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,H12,479,Tween 80,Tween 80,Tween 80,test,A01,,,,,C11625,9005-65-6,nutrient stimulation
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A01,480,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A02,481,Positive Control: L-Glutamine,Positive Control: L-Glutamine,Positive Control: L-Glutamine,positive_control,A01,,,,,C00064,56-85-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A03,482,Ala-Ala,Ala-Ala,Ala-Ala,test,A01,,,,,,1948-31-8,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A04,483,Ala-Arg,Ala-Arg,Ala-Arg,test,A01,,,,,C05034,16709-12-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A05,484,Ala-Asn,Ala-Asn,Ala-Asn,test,A01,,,,,,31796-57-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A06,485,Ala-Glu,Ala-Glu,Ala-Glu,test,A01,,,,,,13187-90-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A07,486,Ala-Gly,Ala-Gly,Ala-Gly,test,A01,,,,,,687-69-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A08,487,Ala-His,Ala-His,Ala-His,test,A01,,,,,,3253-17-6,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A09,488,Ala-Leu,Ala-Leu,Ala-Leu,test,A01,,,,,C05035,3303-34-2,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A10,489,Ala-Lys,Ala-Lys,Ala-Lys,test,A01,,,,,C05036,68973-27-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A11,490,Ala-Phe,Ala-Phe,Ala-Phe,test,A01,,,,,,3061-90-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),A12,491,Ala-Pro,Ala-Pro,Ala-Pro,test,A01,,,,,,13485-59-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B01,492,Ala-Ser,Ala-Ser,Ala-Ser,test,A01,,,,,,3303-41-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B02,493,Ala-Thr,Ala-Thr,Ala-Thr,test,A01,,,,,,24032-50-6,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B03,494,Ala-Trp,Ala-Trp,Ala-Trp,test,A01,,,,,C02732,16305-75-2,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B04,495,Ala-Tyr,Ala-Tyr,Ala-Tyr,test,A01,,,,,C05039,3061-88-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B05,496,Arg-Ala,Arg-Ala,Arg-Ala,test,A01,,,,,,40968-45-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B06,497,Arg-Arg,Arg-Arg,Arg-Arg,test,A01,,,,,C05034,15483-27-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B07,498,Arg-Asp,Arg-Asp,Arg-Asp,test,A01,,,,,C02871,15706-88-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B08,499,Arg-Gln,Arg-Gln,Arg-Gln,test,A01,,,,,,2483-17-2,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B09,500,Arg-Glu,Arg-Glu,Arg-Glu,test,A01,,,,,,15706-89-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B10,501,Arg-Ile,Arg-Ile,Arg-Ile,test,A01,,,,,,62632-70-6,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B11,502,Arg-Leu,Arg-Leu,Arg-Leu,test,A01,,,,,C05035,1188-24-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),B12,503,Arg-Lys,Arg-Lys,Arg-Lys,test,A01,,,,,C05036,40968-46-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C01,504,Arg-Met,Arg-Met,Arg-Met,test,A01,,,,,,,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C02,505,Arg-Phe,Arg-Phe,Arg-Phe,test,A01,,,,,,2047-13-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C03,506,Arg-Ser,Arg-Ser,Arg-Ser,test,A01,,,,,,70921-62-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C04,507,Arg-Trp,Arg-Trp,Arg-Trp,test,A01,,,,,C02732,25615-38-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C05,508,Arg-Tyr,Arg-Tyr,Arg-Tyr,test,A01,,,,,C05039,74863-12-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C06,509,Arg-Val,Arg-Val,Arg-Val,test,A01,,,,,,2896-20-0+D558,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C07,510,Asn-Glu,Asn-Glu,Asn-Glu,test,A01,,,,,,20917-58-2,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C08,511,Asn-Val,Asn-Val,Asn-Val,test,A01,,,,,,145314-87-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C09,512,Asp-Asp,Asp-Asp,Asp-Asp,test,A01,,,,,C02871,58471-53-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C10,513,Asp-Glu,Asp-Glu,Asp-Glu,test,A01,,,,,,6157-06-8,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C11,514,Asp-Leu,Asp-Leu,Asp-Leu,test,A01,,,,,C05035,3062-14-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),C12,515,Asp-Lys,Asp-Lys,Asp-Lys,test,A01,,,,,C05036,5891-51-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D01,516,Asp-Phe,Asp-Phe,Asp-Phe,test,A01,,,,,,13433-09-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D02,517,Asp-Trp,Asp-Trp,Asp-Trp,test,A01,,,,,C02732,71835-79-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D03,518,Asp-Val,Asp-Val,Asp-Val,test,A01,,,,,,13433-04-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D04,519,Cys-Gly,Cys-Gly,Cys-Gly,test,A01,,,,,,19246-18-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D05,520,Gln-Gln,Gln-Gln,Gln-Gln,test,A01,,,,,,54419-93-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D06,521,Gln-Gly,Gln-Gly,Gln-Gly,test,A01,,,,,,2650-65-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D07,522,Glu-Asp,Glu-Asp,Glu-Asp,test,A01,,,,,C02871,3918-84-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D08,523,Glu-Glu,Glu-Glu,Glu-Glu,test,A01,,,,,,3929-61-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D09,524,Glu-Gly,Glu-Gly,Glu-Gly,test,A01,,,,,,13716-89-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D10,525,Glu-Ser,Glu-Ser,Glu-Ser,test,A01,,,,,,5875-38-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D11,526,Glu-Trp,Glu-Trp,Glu-Trp,test,A01,,,,,C02732,38101-59-6,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),D12,527,Glu-Tyr,Glu-Tyr,Glu-Tyr,test,A01,,,,,C05039,3422-39-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E01,528,Glu-Val,Glu-Val,Glu-Val,test,A01,,,,,,5879-06-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E02,529,Gly-Ala,Gly-Ala,Gly-Ala,test,A01,,,,,,3695-73-6,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E03,530,Gly-Arg,Gly-Arg,Gly-Arg,test,A01,,,,,C05034,18635-55-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E04,531,Gly-Cys,Gly-Cys,Gly-Cys,test,A01,,,,,,57281-78-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E05,532,Gly-Gly,Gly-Gly,Gly-Gly,test,A01,,,,,,556-50-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E06,533,Gly-His,Gly-His,Gly-His,test,A01,,,,,,2489-13-6,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E07,534,Gly-Leu,Gly-Leu,Gly-Leu,test,A01,,,,,C05035,869-19-2,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E08,535,Gly-Lys,Gly-Lys,Gly-Lys,test,A01,,,,,C05036,31461-63-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E09,536,Gly-Met,Gly-Met,Gly-Met,test,A01,,,,,,554-94-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E10,537,Gly-Phe,Gly-Phe,Gly-Phe,test,A01,,,,,,3321-03-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E11,538,Gly-Pro,Gly-Pro,Gly-Pro,test,A01,,,,,,704-15-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),E12,539,Gly-Ser,Gly-Ser,Gly-Ser,test,A01,,,,,,7361-43-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F01,540,Gly-Thr,Gly-Thr,Gly-Thr,test,A01,,,,,,7093-70-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F02,541,Gly-Trp,Gly-Trp,Gly-Trp,test,A01,,,,,C02732,2390-74-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F03,542,Gly-Tyr,Gly-Tyr,Gly-Tyr,test,A01,,,,,C05039,658-79-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F04,543,Gly-Val,Gly-Val,Gly-Val,test,A01,,,,,,1963-21-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F05,544,His-Asp,His-Asp,His-Asp,test,A01,,,,,C02871,41658-60-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F06,545,His-Gly,His-Gly,His-Gly,test,A01,,,,,,2578-58-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F07,546,His-Leu,His-Leu,His-Leu,test,A01,,,,,C05035,7763-65-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F08,547,His-Lys,His-Lys,His-Lys,test,A01,,,,,C05036,151151-29-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F09,548,His-Met,His-Met,His-Met,test,A01,,,,,,2488-11-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F10,549,His-Pro,His-Pro,His-Pro,test,A01,,,,,,658-79-7,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F11,550,His-Ser,His-Ser,His-Ser,test,A01,,,,,,21438-60-8,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),F12,551,His-Trp,His-Trp,His-Trp,test,A01,,,,,C02732,23403-90-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G01,552,His-Tyr,His-Tyr,His-Tyr,test,A01,,,,,C05039,35979-00-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G02,553,His-Val,His-Val,His-Val,test,A01,,,,,,76019-15-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G03,554,Ile-Ala,Ile-Ala,Ile-Ala,test,A01,,,,,,24787-73-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G04,555,Ile-Arg,Ile-Arg,Ile-Arg,test,A01,,,,,C05034,55715-01-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G05,556,Ile-Gln,Ile-Gln,Ile-Gln,test,A01,,,,,,,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G06,557,Ile-Gly,Ile-Gly,Ile-Gly,test,A01,,,,,,868-28-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G07,558,Ile-His,Ile-His,Ile-His,test,A01,,,,,,97284-12-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G08,559,Ile-Ile,Ile-Ile,Ile-Ile,test,A01,,,,,,42537-99-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G09,560,Ile-Met,Ile-Met,Ile-Met,test,A01,,,,,,42384-14-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G10,561,Ile-Phe,Ile-Phe,Ile-Phe,test,A01,,,,,,22951-98-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G11,562,Ile-Pro,Ile-Pro,Ile-Pro,test,A01,,,,,,37462-92-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),G12,563,Ile-Ser,Ile-Ser,Ile-Ser,test,A01,,,,,,6403-14-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H01,564,Ile-Trp,Ile-Trp,lle-Trp,test,A01,,,,,C02732,13589-06-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H02,565,Ile-Tyr,Ile-Tyr,Ile-Tyr,test,A01,,,,,C05039,38579-21-4,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H03,566,Ile-Val,Ile-Val,Ile-Val,test,A01,,,,,,41017-96-3,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H04,567,Leu-Ala,Leu-Ala,Leu-Ala,test,A01,,,,,,7298-84-2,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H05,568,Leu-Arg,Leu-Arg,Leu-Arg,test,A01,,,,,C05034,26607-15-8+D617,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H06,569,Leu-Asp,Leu-Asp,Leu-Asp,test,A01,,,,,C02871,32949-40-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H07,570,Leu-Glu,Leu-Glu,Leu-Glu,test,A01,,,,,,16364-31-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H08,571,Leu-Gly,Leu-Gly,Leu-Gly,test,A01,,,,,,686-50-0,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H09,572,Leu-Ile,Leu-Ile,Leu-Ile,test,A01,,,,,,36077-41-5,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H10,573,Leu-Leu,Leu-Leu,Leu-Leu,test,A01,,,,,C05035,3303-31-9,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H11,574,Leu-Met,Leu-Met,Leu-Met,test,A01,,,,,,36077-39-1,nitrogen peptides
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),H12,575,Leu-Phe,Leu-Phe,Leu-Phe,test,A01,,,,,,3063-05-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A01,576,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A02,577,Positive Control: L-Glutamine,Positive Control: L-Glutamine,Positive Control: L-Glutamine,positive_control,A01,,,,,C00064,56-85-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A03,578,Leu-Ser,Leu-Ser,Leu-Ser,test,A01,,,,,,6209-12-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A04,579,Leu-Trp,Leu-Trp,Leu-Trp,test,A01,,,,,C02732,5156-22-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A05,580,Leu-Val,Leu-Val,Leu-Val,test,A01,,,,,,13588-95-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A06,581,Lys-Ala,Lys-Ala,Lys-Ala,test,A01,,,,,,17043-71-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A07,582,Lys-Arg,Lys-Arg,Lys-Arg,test,A01,,,,,C05034,29586-66-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A08,583,Lys-Glu,Lys-Glu,Lys-Glu,test,A01,,,,,,45234-02-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A09,584,Lys-Ile,Lys-Ile,Lys-Ile,test,A01,,,,,,20556-13-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A10,585,Lys-Leu,Lys-Leu,Lys-Leu,test,A01,,,,,C05035,7369-79-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A11,586,Lys-Lys,Lys-Lys,Lys-Lys,test,A01,,,,,C05036,13184-13-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),A12,587,Lys-Phe,Lys-Phe,Lys-Phe,test,A01,,,,,,4078-58-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B01,588,Lys-Pro,Lys-Pro,Lys-Pro,test,A01,,,,,,52766-27-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B02,589,Lys-Ser,Lys-Ser,Lys-Ser,test,A01,,,,,,275366-32-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B03,590,Lys-Thr,Lys-Thr,Lys-Thr,test,A01,,,,,,97791-84-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B04,591,Lys-Trp,Lys-Trp,Lys-Trp,test,A01,,,,,C02732,50674-18-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B05,592,Lys-Tyr,Lys-Tyr,Lys-Tyr,test,A01,,,,,C05039,35978-98-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B06,593,Lys-Val,Lys-Val,Lys-Val,test,A01,,,,,,20556-11-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B07,594,Met-Arg,Met-Arg,Met-Arg,test,A01,,,,,C05034,60461-10-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B08,595,Met-Asp,Met-Asp,Met-Asp,test,A01,,,,,C02871,14595-65-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B09,596,Met-Gln,Met-Gln,Met-Gln,test,A01,,,,,,36261-62-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B10,597,Met-Glu,Met-Glu,Met-Glu,test,A01,,,,,,14517-44-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B11,598,Met-Gly,Met-Gly,Met-Gly,test,A01,,,,,,14486-03-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),B12,599,Met-His,Met-His,Met-His,test,A01,,,,,,14486-12-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C01,600,Met-Ile,Met-Ile,Met-Ile,test,A01,,,,,,40883-17-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C02,601,Met-Leu,Met-Leu,Met-Leu,test,A01,,,,,C05035,14486-16-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C03,602,Met-Lys,Met-Lys,Met-Lys,test,A01,,,,,C05036,45214-88-8+D651,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C04,603,Met-Met,Met-Met,Met-Met,test,A01,,,,,,7349-78-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C05,604,Met-Phe,Met-Phe,Met-Phe,test,A01,,,,,,14492-14-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C06,605,Met-Pro,Met-Pro,Met-Pro,test,A01,,,,,,142702-34-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C07,606,Met-Trp,Met-Trp,Met-Trp,test,A01,,,,,C02732,60535-02-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C08,607,Met-Val,Met-Val,Met-Val,test,A01,,,,,,14486-13-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C09,608,Phe-Ala,Phe-Ala,Phe-Ala,test,A01,,,,,,3918-87-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C10,609,Phe-Gly,Phe-Gly,Phe-Gly,test,A01,,,,,,721-90-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C11,610,Phe-Ile,Phe-Ile,Phe-Ile,test,A01,,,,,,22951-94-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),C12,611,Phe-Phe,Phe-Phe,Phe-Phe,test,A01,,,,,,2577-40-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D01,612,Phe-Pro,Phe-Pro,Phe-Pro,test,A01,,,,,,7669-65-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D02,613,Phe-Ser,Phe-Ser,Phe-Ser,test,A01,,,,,,16053-39-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D03,614,Phe-Trp,Phe-Trp,Phe-Trp,test,A01,,,,,C02732,24587-41-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D04,615,Pro-Ala,Pro-Ala,Pro-Ala,test,A01,,,,,,6422-36-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D05,616,Pro-Asp,Pro-Asp,Pro-Asp,test,A01,,,,,C02871,85227-98-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D06,617,Pro-Gln,Pro-Gln,Pro-Gln,test,A01,,,,,,18668-08-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D07,618,Pro-Gly,Pro-Gly,Pro-Gly,test,A01,,,,,,2578-57-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D08,619,Pro-Hyp,Pro-Hyp,Pro-Hyp,test,A01,,,,,,18684-24-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D09,620,Pro-Leu,Pro-Leu,Pro-Leu,test,A01,,,,,C05035,52899-07-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D10,621,Pro-Phe,Pro-Phe,Pro-Phe,test,A01,,,,,,13589-02-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D11,622,Pro-Pro,Pro-Pro,Pro-Pro,test,A01,,,,,,76932-06-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),D12,623,Pro-Tyr,Pro-Tyr,Pro-Tyr,test,A01,,,,,C05039,19786-36-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E01,624,Ser-Ala,Ser-Ala,Ser-Ala,test,A01,,,,,,6403-17-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E02,625,Ser-Gly,Ser-Gly,Ser-Gly,test,A01,,,,,,687-63-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E03,626,Ser-His,Ser-His,Ser-His,test,A01,,,,,,67726-09-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E04,627,Ser-Leu,Ser-Leu,Ser-Leu,test,A01,,,,,C05035,6665-16-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E05,628,Ser-Met,Ser-Met,Ser-Met,test,A01,,,,,,3227-09-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E06,629,Ser-Phe,Ser-Phe,Ser-Phe,test,A01,,,,,,16875-28-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E07,630,Ser-Pro,Ser-Pro,Ser-Pro,test,A01,,,,,,23827-93-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E08,631,Ser-Ser,Ser-Ser,Ser-Ser,test,A01,,,,,,6620-95-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E09,632,Ser-Tyr,Ser-Tyr,Ser-Tyr,test,A01,,,,,C05039,21435-27-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E10,633,Ser-Val,Ser-Val,Ser-Val,test,A01,,,,,,51782-06-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E11,634,Thr-Ala,Thr-Ala,Thr-Ala,test,A01,,,,,,56217-50-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),E12,635,Thr-Arg,Thr-Arg,Thr-Arg,test,A01,,,,,C05034,13448-26-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F01,636,Thr-Glu,Thr-Glu,Thr-Glu,test,A01,,,,,,54532-73-9,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F02,637,Thr-Gly,Thr-Gly,Thr-Gly,test,A01,,,,,,686-44-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F03,638,Thr-Leu,Thr-Leu,Thr-Leu,test,A01,,,,,C05035,50299-12-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F04,639,Thr-Met,Thr-Met,Thr-Met,test,A01,,,,,,90729-28-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F05,640,Thr-Pro,Thr-Pro,Thr-Pro,test,A01,,,,,,281670-51-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F06,641,Trp-Ala,Trp-Ala,Trp-Ala,test,A01,,,,,,24046-71-7,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F07,642,Trp-Arg,Trp-Arg,Trp-Arg,test,A01,,,,,C05034,88831-09-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F08,643,Trp-Asp,Trp-Asp,Trp-Asp,test,A01,,,,,C02871,71835-78-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F09,644,Trp-Glu,Trp-Glu,Trp-Glu,test,A01,,,,,,36099-95-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F10,645,Trp-Gly,Trp-Gly,Trp-Gly,test,A01,,,,,,7360-09-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F11,646,Trp-Leu,Trp-Leu,Trp-Leu,test,A01,,,,,C05035,13123-35-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),F12,647,Trp-Lys,Trp-Lys,Trp-Lys,test,A01,,,,,C05036,51790-14-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G01,648,Trp-Phe,Trp-Phe,Trp-Phe,test,A01,,,,,,6686-02-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G02,649,Trp-Ser,Trp-Ser,Trp-Ser,test,A01,,,,,,133101-40-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G03,650,Trp-Trp,Trp-Trp,Trp-Trp,test,A01,,,,,C02732,20696-60-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G04,651,Trp-Tyr,Trp-Tyr,Trp-Tyr,test,A01,,,,,C05039,19653-76-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G05,652,Tyr-Ala,Tyr-Ala,Tyr-Ala,test,A01,,,,,,730-08-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G06,653,Tyr-Gln,Tyr-Gln,Tyr-Gln,test,A01,,,,,,28252-40-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G07,654,Tyr-Glu,Tyr-Glu,Tyr-Glu,test,A01,,,,,,2545-89-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G08,655,Tyr-Gly,Tyr-Gly,Tyr-Gly,test,A01,,,,,,673-08-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G09,656,Tyr-His,Tyr-His,Tyr-His,test,A01,,,,,,3788-44-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G10,657,Tyr-Leu,Tyr-Leu,Tyr-Leu,test,A01,,,,,C05035,17355-10-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G11,658,Tyr-Lys,Tyr-Lys,Tyr-Lys,test,A01,,,,,C05036,54925-88-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),G12,659,Tyr-Phe,Tyr-Phe,Tyr-Phe,test,A01,,,,,,17355-11-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H01,660,Tyr-Trp,Tyr-Trp,Tyr-Trp,test,A01,,,,,C02732,60815-41-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H02,661,Tyr-Tyr,Tyr-Tyr,Tyr-Tyr,test,A01,,,,,C05039,1050-28-8,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H03,662,Val-Arg,Val-Arg,Val-Arg,test,A01,,,,,C05034,37682-75-0,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H04,663,Val-Asn,Val-Asn,Val-Asn,test,A01,,,,,,66170-00-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H05,664,Val-Asp,Val-Asp,Val-Asp,test,A01,,,,,C02871,20556-16-5,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H06,665,Val-Gly,Val-Gly,Val-Gly,test,A01,,,,,,686-43-1,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H07,666,Val-His,Val-His,Val-His,test,A01,,,,,,13589-07-6,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H08,667,Val-Ile,Val-Ile,Val-Ile,test,A01,,,,,,20556-14-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H09,668,Val-Leu,Val-Leu,Val-Leu,test,A01,,,,,C05035,95977-55-2,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H10,669,Val-Tyr,Val-Tyr,Val-Tyr,test,A01,,,,,C05039,3061-91-4,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H11,670,Val-Val,Val-Val,Val-Val,test,A01,,,,,,3918-94-3,nitrogen peptides
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),H12,671,γ-Glu-Gly,γ-Glu-Gly,γ-Glu-Gly,test,A01,,,,,,1948-29-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A01,672,Negative Control,Negative Control,Negative Control,negative_control,,,,,,,,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A02,673,Positive Control: L-Glutamine,Positive Control: L-Glutamine,Positive Control: L-Glutamine,positive_control,A01,,,,,C00064,56-85-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A03,674,Ala-Asp,Ala-Asp,Ala-Asp,test,A01,,,,,C02871,20727-65-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A04,675,Ala-Gln,Ala-Gln,Ala-Gln,test,A01,,,,,,39537-23-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A05,676,Ala-Ile,Ala-Ile,Ala-lle,test,A01,,,,,,29727-65-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A06,677,Ala-Met,Ala-Met,Ala-Met,test,A01,,,,,,14486-05-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A07,678,Ala-Val,Ala-Val,Ala-Val,test,A01,,,,,,3303-45-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A08,679,Asp-Ala,Asp-Ala,Asp-Ala,test,A01,,,,,,13433-02-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A09,680,Asp-Gln,Asp-Gln,Asp-Gln,test,A01,,,,,,13433-13-1,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A10,681,Asp-Gly,Asp-Gly,Asp-Gly,test,A01,,,,,,3790-51-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A11,682,Glu-Ala,Glu-Ala,Glu-Ala,test,A01,,,,,,21064-18-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),A12,683,Gly-Asn,Gly-Asn,Gly-Asn,test,A01,,,,,,1999-33-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B01,684,Gly-Asp,Gly-Asp,Gly-Asp,test,A01,,,,,C02871,4685-12-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B02,685,Gly-Ile,Gly-Ile,Gly-lle,test,A01,,,,,,19461-38-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B03,686,His-Ala,His-Ala,His-Ala,test,A01,,,,,,16874-75-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B04,687,His-Glu,His-Glu,His-Glu,test,A01,,,,,,53634-28-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B05,688,His-His,His-His,His-His,test,A01,,,,,,306-14-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B06,689,Ile-Asn,Ile-Asn,Ile-Asn,test,A01,,,,,,59652-59-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B07,690,Ile-Leu,Ile-Leu,Ile-Leu,test,A01,,,,,C05035,26462-22-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B08,691,Leu-Asn,Leu-Asn,Leu-Asn,test,A01,,,,,,14608-81-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B09,692,Leu-His,Leu-His,Leu-His,test,A01,,,,,,38062-72-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B10,693,Leu-Pro,Leu-Pro,Leu-Pro,test,A01,,,,,,87178-63-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B11,694,Leu-Tyr,Leu-Tyr,Leu-Tyr,test,A01,,,,,C05039,968-21-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),B12,695,Lys-Asp,Lys-Asp,Lys-Asp,test,A01,,,,,C02871,20556-18-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C01,696,Lys-Gly,Lys-Gly,Lys-Gly,test,A01,,,,,,40719-58-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C02,697,Lys-Met,Lys-Met,Lys-Met,test,A01,,,,,,97729-52-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C03,698,Met-Thr,Met-Thr,Met-Thr,test,A01,,,,,,40883-16-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C04,699,Met-Tyr,Met-Tyr,Met-Tyr,test,A01,,,,,C05039,13589-04-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C05,700,Phe-Asp,Phe-Asp,Phe-Asp,test,A01,,,,,C02871,22828-05-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C06,701,Phe-Glu,Phe-Glu,Phe-Glu,test,A01,,,,,,3617-45-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C07,702,Gln-Glu,Gln-Glu,Gln-Glu,test,A01,,,,,,88830-90-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C08,703,Phe-Met,Phe-Met,Phe-Met,test,A01,,,,,,15080-84-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C09,704,Phe-Tyr,Phe-Tyr,Phe-Tyr,test,A01,,,,,C05039,17355-18-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C10,705,Phe-Val,Phe-Val,Phe-Val,test,A01,,,,,,3918-90-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C11,706,Pro-Arg,Pro-Arg,Pro-Arg,test,A01,,,,,C05034,2418-74-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),C12,707,Pro-Asn,Pro-Asn,Pro-Asn,test,A01,,,,,,107856-82-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D01,708,Pro-Glu,Pro-Glu,Pro-Glu,test,A01,,,,,,67644-00-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D02,709,Pro-Ile,Pro-Ile,Pro-lle,test,A01,,,,,,51926-51-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D03,710,Pro-Lys,Pro-Lys,Pro-Lys,test,A01,,,,,C05036,71227-70-8+D759,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D04,711,Pro-Ser,Pro-Ser,Pro-Ser,test,A01,,,,,,76932-06-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D05,712,Pro-Trp,Pro-Trp,Pro-Trp,test,A01,,,,,C02732,35310-39-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D06,713,Pro-Val,Pro-Val,Pro-Val,test,A01,,,,,,52899-09-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D07,714,Ser-Asn,Ser-Asn,Ser-Asn,test,A01,,,,,,81466-41-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D08,715,Ser-Asp,Ser-Asp,Ser-Asp,test,A01,,,,,C02871,2543-31-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D09,716,Ser-Gln,Ser-Gln,Ser-Gln,test,A01,,,,,,94421-66-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D10,717,Ser-Glu,Ser-Glu,Ser-Glu,test,A01,,,,,,6403-16-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D11,718,Thr-Asp,Thr-Asp,Thr-Asp,test,A01,,,,,C02871,108320-97-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),D12,719,Thr-Gln,Thr-Gln,Thr-Gln,test,A01,,,,,,96337-79-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E01,720,Thr-Phe,Thr-Phe,Thr-Phe,test,A01,,,,,,16875-27-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E02,721,Thr-Ser,Thr-Ser,Thr-Ser,test,A01,,,,,,61043-86-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E03,722,Trp-Val,Trp-Val,Trp-Val,test,A01,,,,,,24613-12-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E04,723,Tyr-Ile,Tyr-Ile,Tyr-lle,test,A01,,,,,,40829-32-1,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E05,724,Tyr-Val,Tyr-Val,Tyr-Val,test,A01,,,,,,17355-09-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E06,725,Val-Ala,Val-Ala,Val-Ala,test,A01,,,,,,27493-61-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E07,726,Val-Gln,Val-Gln,Val-Gln,test,A01,,,,,,42854-54-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E08,727,Val-Glu,Val-Glu,Val-Glu,test,A01,,,,,,3062-07-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E09,728,Val-Lys,Val-Lys,Val-Lys,test,A01,,,,,C05036,22677-62-9+D777,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E10,729,Val-Met,Val-Met,Val-Met,test,A01,,,,,,14486-09-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E11,730,Val-Phe,Val-Phe,Val-Phe,test,A01,,,,,,3918-92-1,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),E12,731,Val-Pro,Val-Pro,Val-Pro,test,A01,,,,,,105931-64-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F01,732,Val-Ser,Val-Ser,Val-Ser,test,A01,,,,,,13588-94-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F02,733,β-Ala-Ala,β-Ala-Ala,ß-Ala-Ala,test,A01,,,,,,34322-87-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F03,734,β-Ala-Gly,β-Ala-Gly,ß-Ala-Gly,test,A01,,,,,,2672-88-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F04,735,β-Ala-His,β-Ala-His,ß-Ala-His,test,A01,,,,,,305-84-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F05,736,Met-β-Ala,Met-β-Ala,Met-ß-Ala,test,A01,,,,,,17136-27-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F06,737,β-Ala-Phe,β-Ala-Phe,ß-Ala-Phe,test,A01,,,,,,17136-28-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F07,738,D-Ala-D-Ala,D-Ala-D-Ala,D-Ala-D-Ala,test,A01,,,,,,923-16-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F08,739,D-Ala-Gly,D-Ala-Gly,D-Ala-Gly,test,A01,,,,,,3997-90-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F09,740,D-Ala-Leu,D-Ala-Leu,D-Ala-Leu,test,A01,,,,,C05035,67113-60-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F10,741,D-Leu-D-Leu,D-Leu-D-Leu,D-Leu-D-Leu,test,A01,,,,,,38689-30-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F11,742,D-Leu-Gly,D-Leu-Gly,D-Leu-Gly,test,A01,,,,,,997-05-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),F12,743,D-Leu-Tyr,D-Leu-Tyr,D-Leu-Tyr,test,A01,,,,,C05039,3303-29-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G01,744,γ-Glu-Gly,γ-Glu-Gly,γ-Glu-Gly,test,A01,,,,,,1948-29-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G02,745,γ-D-Glu-Gly,γ-D-Glu-Gly,γ-D-Glu-Gly,test,A01,,,,,,6729-55-1,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G03,746,Gly-D-Ala,Gly-D-Ala,Gly-D-Ala,test,A01,,,,,,691-81-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G04,747,Gly-D-Asp,Gly-D-Asp,Gly-D-Asp,test,A01,,,,,,17343-03-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G05,748,Gly-D-Ser,Gly-D-Ser,Gly-D-Ser,test,A01,,,,,,82660-87-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G06,749,Gly-D-Thr,Gly-D-Thr,Gly-D-Thr,test,A01,,,,,,7361-42-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G07,750,Gly-D-Val,Gly-D-Val,Gly-D-Val,test,A01,,,,,,10521-49-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G08,751,Leu-β-Ala,Leu-β-Ala,Leu-ß-Ala,test,A01,,,,,,30806-09-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G09,752,Leu-D-Leu,Leu-D-Leu,Leu-D-Leu,test,A01,,,,,,17665-02-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G10,753,Phe-β-Ala,Phe-β-Ala,Phe-ß-Ala,test,A01,,,,,,54745-27-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G11,754,Ala-Ala-Ala,Ala-Ala-Ala,Ala-Ala-Ala,test,A01,,,,,,5874-90-8,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),G12,755,D-Ala-Gly-Gly,D-Ala-Gly-Gly,D-Ala-Gly-Gly,test,A01,,,,,,77286-90-9,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H01,756,Gly-Gly-Ala,Gly-Gly-Ala,Gly-Gly-Ala,test,A01,,,,,,19729-30-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H02,757,Gly-Gly-D-Leu,Gly-Gly-D-Leu,Gly-Gly-D-Leu,test,A01,,,,,,71184-74-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H03,758,Gly-Gly-Gly,Gly-Gly-Gly,Gly-Gly-Gly,test,A01,,,,,,556-33-2,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H04,759,Gly-Gly-Ile,Gly-Gly-Ile,Gly-Gly-lle,test,A01,,,,,,17355-10-1,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H05,760,Gly-Gly-Leu,Gly-Gly-Leu,Gly-Gly-Leu,test,A01,,,,,C05035,14857-82-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H06,761,Gly-Gly-Phe,Gly-Gly-Phe,Gly-Gly-Phe,test,A01,,,,,,6234-26-0,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H07,762,Val-Tyr-Val,Val-Tyr-Val,Val-Tyr-Val,test,A01,,,,,,17355-22-5,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H08,763,Gly-Phe-Phe,Gly-Phe-Phe,Gly-Phe-Phe,test,A01,,,,,,13116-21-7,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H09,764,Leu-Gly-Gly,Leu-Gly-Gly,Leu-Gly-Gly,test,A01,,,,,,1187-50-4,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H10,765,Leu-Leu-Leu,Leu-Leu-Leu,Leu-Leu-Leu,test,A01,,,,,C05035,10329-75-6,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H11,766,Phe-Gly-Gly,Phe-Gly-Gly,Phe-Gly-Gly,test,A01,,,,,,23576-42-3,nitrogen peptides
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),H12,767,Tyr-Gly-Gly,Tyr-Gly-Gly,Tyr-Gly-Gly,test,A01,,,,,,21778-69-8,nitrogen peptides
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A01,768,NaCl,NaCl 1%,NaCl 1%,test,,,1,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A02,769,NaCl,NaCl 2%,NaCl 2%,test,,,2,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A03,770,NaCl,NaCl 3%,NaCl 3%,test,,,3,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A04,771,NaCl,NaCl 4%,NaCl 4%,test,,,4,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A05,772,NaCl,NaCl 5%,NaCl 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A06,773,NaCl,NaCl 5.5%,NaCl 5.5%,test,,,5.5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A07,774,NaCl,NaCl 6%,NaCl 6%,test,,,6,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A08,775,NaCl,NaCl 6.5%,NaCl 6.5%,test,,,6.5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A09,776,NaCl,NaCl 7%,NaCl 7%,test,,,7,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A10,777,NaCl,NaCl 8%,NaCl 8%,test,,,8,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A11,778,NaCl,NaCl 9%,NaCl 9%,test,,,9,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte (NaCl dose),A12,779,NaCl,NaCl 10%,NaCl 10%,test,,,10,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B01,780,,NaCl 6%,NaCl 6%,reference,,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B02,781,Betaine,NaCl 6% + Betaine,NaCl 6% + Betaine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B03,782,N-N Dimethyl Glycine,NaCl 6% + N-N Dimethyl Glycine,NaCl 6% + N-N Dimethyl Glycine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B04,783,Sarcosine,NaCl 6% + Sarcosine,NaCl 6% + Sarcosine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B05,784,Dimethyl sulphonyl propionate,NaCl 6% + Dimethyl sulphonyl propionate,NaCl 6% + Dimethyl sulphonyl propionate,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B06,785,MOPS,NaCl 6% + MOPS,NaCl 6% + MOPS,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B07,786,Ectoine,NaCl 6% + Ectoine,NaCl 6% + Ectoine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B08,787,Choline,NaCl 6% + Choline,NaCl 6% + Choline,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B09,788,Phosphoryl Choline,NaCl 6% + Phosphoryl Choline,NaCl 6% + Phosphoryl Choline,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B10,789,Creatine,NaCl 6% + Creatine,NaCl 6% + Creatine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B11,790,Creatinine,NaCl 6% + Creatinine,NaCl 6% + Creatinine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,B12,791,L-Carnitine,NaCl 6% + L-Carnitine,NaCl 6% + L-Carnitine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C01,792,KCl,NaCl 6% + KCl,NaCl 6% + KCl,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C02,793,L-Proline,NaCl 6% + L-Proline,NaCl 6% + L-Proline,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C03,794,N-Acetyl L-Glutamine,NaCl 6% + N-Acetyl L-Glutamine,NaCl 6% + N-Acetyl L-Glutamine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C04,795,β-Glutamic Acid,NaCl 6% + β-Glutamic Acid,NaCl 6% + β-Glutamic Acid,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C05,796,γ-Amino-N-Butyric Acid,NaCl 6% + γ-Amino-N-Butyric Acid,NaCl 6% + γ–Amino-N-Butyric Acid,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C06,797,Glutathione,NaCl 6% + Glutathione,NaCl 6% + Glutathione,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C07,798,Glycerol,NaCl 6% + Glycerol,NaCl 6% + Glycerol,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C08,799,Trehalose,NaCl 6% + Trehalose,NaCl 6% + Trehalose,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C09,800,Trimethylamine-N-oxide,NaCl 6% + Trimethylamine-N-oxide,NaCl 6% + Trimethylamine-N-oxide,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C10,801,Trimethylamine,NaCl 6% + Trimethylamine,NaCl 6% + Trimethylamine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C11,802,Octopine,NaCl 6% + Octopine,NaCl 6% + Octopine,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmoprotectant,C12,803,Trigonelline,NaCl 6% + Trigonelline,NaCl 6% + Trigonelline,test,B01,NaCl 6%,,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D01,804,Potassium chloride,Potassium chloride 3%,Potassium chloride 3%,test,,,3,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D02,805,Potassium chloride,Potassium chloride 4%,Potassium chloride 4%,test,,,4,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D03,806,Potassium chloride,Potassium chloride 5%,Potassium chloride 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D04,807,Potassium chloride,Potassium chloride 6%,Potassium chloride 6%,test,,,6,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D05,808,Sodium sulfate,Sodium sulfate 2%,Sodium sulfate 2%,test,,,2,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D06,809,Sodium sulfate,Sodium sulfate 3%,Sodium sulfate 3%,test,,,3,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D07,810,Sodium sulfate,Sodium sulfate 4%,Sodium sulfate 4%,test,,,4,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D08,811,Sodium sulfate,Sodium sulfate 5%,Sodium sulfate 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D09,812,Ethylene glycol,Ethylene glycol 5%,Ethylene glycol 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D10,813,Ethylene glycol,Ethylene glycol 10%,Ethylene glycol 10%,test,,,10,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D11,814,Ethylene glycol,Ethylene glycol 15%,Ethylene glycol 15%,test,,,15,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,D12,815,Ethylene glycol,Ethylene glycol 20%,Ethylene glycol 20%,test,,,20,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E01,816,Sodium formate,Sodium formate 1%,Sodium formate 1%,test,,,1,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E02,817,Sodium formate,Sodium formate 2%,Sodium formate 2%,test,,,2,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E03,818,Sodium formate,Sodium formate 3%,Sodium formate 3%,test,,,3,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E04,819,Sodium formate,Sodium formate 4%,Sodium formate 4%,test,,,4,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E05,820,Sodium formate,Sodium formate 5%,Sodium formate 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E06,821,Sodium formate,Sodium formate 6%,Sodium formate 6%,test,,,6,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E07,822,Urea,Urea 2%,Urea 2%,test,,,2,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E08,823,Urea,Urea 3%,Urea 3%,test,,,3,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E09,824,Urea,Urea 4%,Urea 4%,test,,,4,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E10,825,Urea,Urea 5%,Urea 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E11,826,Urea,Urea 6%,Urea 6%,test,,,6,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,E12,827,Urea,Urea 7%,Urea 7%,test,,,7,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F01,828,Sodium Lactate,Sodium Lactate 1%,Sodium Lactate 1%,test,,,1,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F02,829,Sodium Lactate,Sodium Lactate 2%,Sodium Lactate 2%,test,,,2,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F03,830,Sodium Lactate,Sodium Lactate 3%,Sodium Lactate 3%,test,,,3,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F04,831,Sodium Lactate,Sodium Lactate 4%,Sodium Lactate 4%,test,,,4,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F05,832,Sodium Lactate,Sodium Lactate 5%,Sodium Lactate 5%,test,,,5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F06,833,Sodium Lactate,Sodium Lactate 6%,Sodium Lactate 6%,test,,,6,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F07,834,Sodium Lactate,Sodium Lactate 6.5%,Sodium Lactate 6.5%,test,,,6.5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F08,835,Sodium Lactate,Sodium Lactate 7%,Sodium Lactate 7%,test,,,7,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F09,836,Sodium Lactate,Sodium Lactate 7.5%,Sodium Lactate 7.5%,test,,,7.5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F10,837,Sodium Lactate,Sodium Lactate 8%,Sodium Lactate 8%,test,,,8,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F11,838,Sodium Lactate,Sodium Lactate 8.5%,Sodium Lactate 8.5%,test,,,8.5,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,F12,839,Sodium Lactate,Sodium Lactate 9%,Sodium Lactate 9%,test,,,9,,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G01,840,Sodium Phosphate,Sodium Phosphate pH 7 20 mM,Sodium Phosphate pH 7 20 mM,test,,,,20,7,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G02,841,Sodium Phosphate,Sodium Phosphate pH 7 50 mM,Sodium Phosphate pH 7 50 mM,test,,,,50,7,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G03,842,Sodium Phosphate,Sodium Phosphate pH 7 100 mM,Sodium Phosphate pH 7 100 mM,test,,,,100,7,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G04,843,Sodium Phosphate,Sodium Phosphate pH 7 200 mM,Sodium Phosphate pH 7 200 mM,test,,,,200,7,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G05,844,Sodium Benzoate,Sodium Benzoate pH 5.2 20 mM,Sodium Benzoate pH 5.2 20 mM,test,,,,20,5.2,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G06,845,Sodium Benzoate,Sodium Benzoate pH 5.2 50 mM,Sodium Benzoate pH 5.2 50 mM,test,,,,50,5.2,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G07,846,Sodium Benzoate,Sodium Benzoate pH 5.2 100 mM,Sodium Benzoate pH 5.2 100 mM,test,,,,100,5.2,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G08,847,Sodium Benzoate,Sodium Benzoate pH 5.2 200 mM,Sodium Benzoate pH 5.2 200 mM,test,,,,200,5.2,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G09,848,Ammonium sulfate,Ammonium sulfate pH 8 10 mM,Ammonium sulfate pH 8 10 mM,test,,,,10,8,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G10,849,Ammonium sulfate,Ammonium sulfate pH 8 20 mM,Ammonium sulfate pH 8 20 mM,test,,,,20,8,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G11,850,Ammonium sulfate,Ammonium sulfate pH 8 50 mM,Ammonium sulfate pH 8 50 mM,test,,,,50,8,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion/Buffer,G12,851,Ammonium sulfate,Ammonium sulfate pH 8 100 mM,Ammonium sulfate pH 8 100 mM,test,,,,100,8,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H01,852,Sodium Nitrate,Sodium Nitrate 10 mM,Sodium Nitrate 10 mM,test,,,,10,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H02,853,Sodium Nitrate,Sodium Nitrate 20 mM,Sodium Nitrate 20 mM,test,,,,20,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H03,854,Sodium Nitrate,Sodium Nitrate 40 mM,Sodium Nitrate 40 mM,test,,,,40,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H04,855,Sodium Nitrate,Sodium Nitrate 60 mM,Sodium Nitrate 60 mM,test,,,,60,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H05,856,Sodium Nitrate,Sodium Nitrate 80 mM,Sodium Nitrate 80 mM,test,,,,80,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H06,857,Sodium Nitrate,Sodium Nitrate 100 mM,Sodium Nitrate 100 mM,test,,,,100,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H07,858,Sodium Nitrite,Sodium Nitrite 10 mM,Sodium Nitrite 10 mM,test,,,,10,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H08,859,Sodium Nitrite,Sodium Nitrite 20 mM,Sodium Nitrite 20 mM,test,,,,20,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H09,860,Sodium Nitrite,Sodium Nitrite 40 mM,Sodium Nitrite 40 mM,test,,,,40,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H10,861,Sodium Nitrite,Sodium Nitrite 60 mM,Sodium Nitrite 60 mM,test,,,,60,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H11,862,Sodium Nitrite,Sodium Nitrite 80 mM,Sodium Nitrite 80 mM,test,,,,80,,,,
+PM9,9,Osmotic/Ionic Response Assays,12161,Ion (N-oxide),H12,863,Sodium Nitrite,Sodium Nitrite 100 mM,Sodium Nitrite 100 mM,test,,,,100,,,,
+PM10,10,pH Response Assays,12162,pH (dose),A01,864,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 3.5","Triethanolamine + Glutaric Acid, pH 3.5",test,,,,,3.5,,,
+PM10,10,pH Response Assays,12162,pH (dose),A02,865,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 4","Triethanolamine + Glutaric Acid, pH 4",test,,,,,4,,,
+PM10,10,pH Response Assays,12162,pH (dose),A03,866,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 4.5","Triethanolamine + Glutaric Acid, pH 4.5",test,,,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH (dose),A04,867,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 5","Triethanolamine + Glutaric Acid, pH 5",test,,,,,5,,,
+PM10,10,pH Response Assays,12162,pH (dose),A05,868,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 5.5","Triethanolamine + Glutaric Acid, pH 5.5",test,,,,,5.5,,,
+PM10,10,pH Response Assays,12162,pH (dose),A06,869,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 6","Triethanolamine + Glutaric Acid, pH 6",test,,,,,6,,,
+PM10,10,pH Response Assays,12162,pH (dose),A07,870,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 7","Triethanolamine + Glutaric Acid, pH 7",test,,,,,7,,,
+PM10,10,pH Response Assays,12162,pH (dose),A08,871,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 8","Triethanolamine + Glutaric Acid, pH 8",test,,,,,8,,,
+PM10,10,pH Response Assays,12162,pH (dose),A09,872,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 8.5","Triethanolamine + Glutaric Acid, pH 8.5",test,,,,,8.5,,,
+PM10,10,pH Response Assays,12162,pH (dose),A10,873,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 9","Triethanolamine + Glutaric Acid, pH 9",test,,,,,9,,,
+PM10,10,pH Response Assays,12162,pH (dose),A11,874,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 9.5","Triethanolamine + Glutaric Acid, pH 9.5",test,,,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH (dose),A12,875,Triethanolamine + Glutaric Acid,"Triethanolamine + Glutaric Acid, pH 10","Triethanolamine + Glutaric Acid, pH 10",test,,,,,10,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B01,876,,pH 4.5,pH 4.5,reference,,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B02,877,L-Alanine,pH 4.5 + L-Alanine,pH 4.5 + L-Alanine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B03,878,L-Arginine,pH 4.5 + L-Arginine,pH 4.5 + L-Arginine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B04,879,L-Asparagine,pH 4.5 + L-Asparagine,pH 4.5 + L-Asparagine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B05,880,L-Aspartic Acid,pH 4.5 + L-Aspartic Acid,pH 4.5 + L-Aspartic Acid,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B06,881,L-Glutamic Acid,pH 4.5 + L-Glutamic Acid,pH 4.5 + L-Glutamic Acid,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B07,882,L-Glutamine,pH 4.5 + L-Glutamine,pH 4.5 + L-Glutamine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B08,883,Glycine,pH 4.5 + Glycine,pH 4.5 + Glycine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B09,884,L-Histidine,pH 4.5 + L-Histidine,pH 4.5 + L-Histidine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B10,885,L-Isoleucine,pH 4.5 + L-Isoleucine,pH 4.5 + L-Isoleucine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B11,886,L-Leucine,pH 4.5 + L-Leucine,pH 4.5 + L-Leucine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,B12,887,L-Lysine,pH 4.5 + L-Lysine,pH 4.5 + L-Lysine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C01,888,L-Methionine,pH 4.5 + L-Methionine,pH 4.5 + L-Methionine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C02,889,L-Phenylalanine,pH 4.5 + L-Phenylalanine,pH 4.5 + L-Phenylalanine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C03,890,L-Proline,pH 4.5 + L-Proline,pH 4.5 + L-Proline,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C04,891,L-Serine,pH 4.5 + L-Serine,pH 4.5 + L-Serine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C05,892,L-Threonine,pH 4.5 + L-Threonine,pH 4.5 + L-Threonine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C06,893,L-Tryptophan,pH 4.5 + L-Tryptophan,pH 4.5 + L-Tryptophan,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C07,894,L-Citrulline,pH 4.5 + L-Citrulline,pH 4.5 + L-Citrulline,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C08,895,L-Valine,pH 4.5 + L-Valine,pH 4.5 + L-Valine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C09,896,Hydroxy-L-Proline,pH 4.5 + Hydroxy-L-Proline,pH 4.5 + Hydroxy-L-Proline,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C10,897,L-Ornithine,pH 4.5 + L-Ornithine,pH 4.5 + L-Ornithine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C11,898,L-Homoarginine,pH 4.5 + L-Homoarginine,pH 4.5 + L-Homoarginine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,C12,899,L-Homoserine,pH 4.5 + L-Homoserine,pH 4.5 + L-Homoserine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D01,900,Anthranilic Acid,pH 4.5 + Anthranilic Acid,pH 4.5 + Anthranilic Acid,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D02,901,L-Norleucine,pH 4.5 + L-Norleucine,pH 4.5 + L-Norleucine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D03,902,L-Norvaline,pH 4.5 + L-Norvaline,pH 4.5 + L-Norvaline,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D04,903,α-Amino-N-Butyric Acid,pH 4.5 + α-Amino-N-Butyric Acid,pH 4.5 + α-Amino-N-Butyric Acid,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D05,904,p-Amino-Benzoic Acid,pH 4.5 + p-Amino-Benzoic Acid,pH 4.5 + p-Amino-Benzoic Acid,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D06,905,L-Cysteic Acid,pH 4.5 + L-Cysteic Acid,pH 4.5 + L-Cysteic Acid,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D07,906,D-Lysine,pH 4.5 + D-Lysine,pH 4.5 + D-Lysine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D08,907,5-Hydroxy Lysine,pH 4.5 + 5-Hydroxy Lysine,pH 4.5 + 5-Hydroxy Lysine,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D09,908,5-Hydroxy Tryptophan,pH 4.5 + 5-Hydroxy Tryptophan,pH 4.5 + 5-Hydroxy Tryptophan,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D10,909,"D,L-Diamino-Pimelic Acid","pH 4.5 + D,L-Diamino-Pimelic Acid","pH 4.5 + D,L-Diamino-Pimelic Acid",test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D11,910,Trimethylamine-N-oxide,pH 4.5 + Trimethylamine-N-oxide,pH 4.5 + Trimethylamine-N-oxide,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH decarboxylase,D12,911,Urea,pH 4.5 + Urea,pH 4.5 + Urea,test,B01,pH 4.5,,,4.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E01,912,,pH 9.5,pH 9.5,reference,,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E02,913,L-Alanine,pH 9.5 + L-Alanine,pH 9.5 + L-Alanine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E03,914,L-Arginine,pH 9.5 + L-Arginine,pH 9.5 + L-Arginine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E04,915,L-Asparagine,pH 9.5 + L-Asparagine,pH 9.5 + L-Asparagine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E05,916,L-Aspartic Acid,pH 9.5 + L-Aspartic Acid,pH 9.5 + L-Aspartic Acid,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E06,917,L-Glutamic Acid,pH 9.5 + L-Glutamic Acid,pH 9.5 + L-Glutamic Acid,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E07,918,L-Glutamine,pH 9.5 + L-Glutamine,pH 9.5 + L-Glutamine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E08,919,Glycine,pH 9.5 + Glycine,pH 9.5 + Glycine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E09,920,L-Histidine,pH 9.5 + L-Histidine,pH 9.5 + L-Histidine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E10,921,L-Isoleucine,pH 9.5 + L-Isoleucine,pH 9.5 + L-Isoleucine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E11,922,L-Leucine,pH 9.5 + L-Leucine,pH 9.5 + L-Leucine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,E12,923,L-Lysine,pH 9.5 + L-Lysine,pH 9.5 + L-Lysine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F01,924,L-Methionine,pH 9.5 + L-Methionine,pH 9.5 + L-Methionine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F02,925,L-Phenylalanine,pH 9.5 + L-Phenylalanine,pH 9.5 + L-Phenylalanine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F03,926,L-Proline,pH 9.5 + L-Proline,pH 9.5 + L-Proline,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F04,927,L-Serine,pH 9.5 + L-Serine,pH 9.5 + L-Serine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F05,928,L-Threonine,pH 9.5 + L-Threonine,pH 9.5 + L-Threonine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F06,929,L-Tryptophan,pH 9.5 + L-Tryptophan,pH 9.5 + L-Tryptophan,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F07,930,L-Tyrosine,pH 9.5 + L-Tyrosine,pH 9.5 + L-Tyrosine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F08,931,L-Valine,pH 9.5 + L-Valine,pH 9.5 + L-Valine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F09,932,Hydroxy-L-Proline,pH 9.5 + Hydroxy-L-Proline,pH 9.5 + Hydroxy-L-Proline,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F10,933,L-Ornithine,pH 9.5 + L-Ornithine,pH 9.5 + L-Ornithine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F11,934,L-Homoarginine,pH 9.5 + L-Homoarginine,pH 9.5 + L-Homoarginine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,F12,935,L-Homoserine,pH 9.5 + L-Homoserine,pH 9.5 + L-Homoserine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G01,936,Anthranilic Acid,pH 9.5 + Anthranilic Acid,pH 9.5 + Anthranilic Acid,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G02,937,L-Norleucine,pH 9.5 + L-Norleucine,pH 9.5 + L-Norleucine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G03,938,L-Norvaline,pH 9.5 + L-Norvaline,pH 9.5 + L-Norvaline,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G04,939,Agmatine,pH 9.5 + Agmatine,pH 9.5 + Agmatine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G05,940,Cadaverine,pH 9.5 + Cadaverine,pH 9.5 + Cadaverine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G06,941,Putrescine,pH 9.5 + Putrescine,pH 9.5 + Putrescine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G07,942,Histamine,pH 9.5 + Histamine,pH 9.5 + Histamine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G08,943,Phenylethylamine,pH 9.5 + Phenylethylamine,pH 9.5 + Phenylethylamine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G09,944,Tyramine,pH 9.5 + Tyramine,pH 9.5 + Tyramine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G10,945,Creatine,pH 9.5 + Creatine,pH 9.5 + Creatine,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G11,946,Trimethylamine-N-oxide,pH 9.5 + Trimethylamine-N-oxide,pH 9.5 + Trimethylamine-N-oxide,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,pH deaminase,G12,947,Urea,pH 9.5 + Urea,pH 9.5 + Urea,test,E01,pH 9.5,,,9.5,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H01,948,X-Caprylate,X-Caprylate,X-Caprylate,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H02,949,X-α-D-Glucoside,X-α-D-Glucoside,X–α-D-Glucoside,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H03,950,X-β-D-Glucoside,X-β-D-Glucoside,X-β-D-Glucoside,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H04,951,X-α-D-Galactoside,X-α-D-Galactoside,X-α-D-Galactoside,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H05,952,X-β-D-Galactoside,X-β-D-Galactoside,X-β-D-Galactoside,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H06,953,X-α-D-Glucuronide,X-α-D-Glucuronide,X-α-D-Glucuronide,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H07,954,X-β-D-Glucuronide,X-β-D-Glucuronide,X-β-D-Glucuronide,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H08,955,X-β-D-Glucosaminide,X-β-D-Glucosaminide,X-β-D-Glucosaminide,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H09,956,X-β-D-Galactosaminide,X-β-D-Galactosaminide,X-β-D-Galactosaminide,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H10,957,X-α-D-Mannoside,X-α-D-Mannoside,X-α-D-Mannoside,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H11,958,X-PO4,X-PO4,X-PO4,test,,,,,,,,
+PM10,10,pH Response Assays,12162,Chromogenic substrate,H12,959,X-SO4,X-SO4,X-SO4,test,,,,,,,,

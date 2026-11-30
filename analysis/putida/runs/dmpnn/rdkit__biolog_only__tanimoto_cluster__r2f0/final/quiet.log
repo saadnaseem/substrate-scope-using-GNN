@@ -1,0 +1,24 @@
+Fold 0
+Model 0 best validation auc = 0.909091 on epoch 10
+Model 0 test auc = 0.909091
+Model 0 test prc-auc = 0.824306
+Model 1 best validation auc = 0.886364 on epoch 20
+Model 1 test auc = 0.886364
+Model 1 test prc-auc = 0.731052
+Model 2 best validation auc = 0.916667 on epoch 21
+Model 2 test auc = 0.916667
+Model 2 test prc-auc = 0.828373
+Model 3 best validation auc = 0.878788 on epoch 11
+Model 3 test auc = 0.878788
+Model 3 test prc-auc = 0.704663
+Model 4 best validation auc = 0.863636 on epoch 7
+Model 4 test auc = 0.863636
+Model 4 test prc-auc = 0.665344
+Ensemble test auc = 0.878788
+Ensemble test prc-auc = 0.704663
+1-fold cross validation
+	Seed 0 ==> test auc = 0.878788
+	Seed 0 ==> test prc-auc = 0.704663
+Overall test auc = 0.878788 +/- 0.000000
+Overall test prc-auc = 0.704663 +/- 0.000000
+Elapsed time = 0:00:28

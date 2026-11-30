@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.0018329807108324356
+ },
+ "inner_auroc": 0.7579093567251463,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__biolog_only__random__r4f4",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "biolog_only",
+ "split_type": "random",
+ "repeat": 4,
+ "fold": 4,
+ "n_train": 138,
+ "n_test": 34,
+ "inner_seed": 30434,
+ "outer_auroc": 0.7964426877470355,
+ "wall_seconds": 1.4
+}

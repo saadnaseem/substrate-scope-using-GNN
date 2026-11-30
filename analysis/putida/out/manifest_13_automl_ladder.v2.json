@@ -1,0 +1,202 @@
+{
+  "name": "13_automl_ladder",
+  "written_utc": "2026-11-29T20:21:42+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "3b636b889174a23b5a4cdd25b27199e4863838541293d5b70e68950d37f96f47",
+  "params": {
+    "portfolio": {
+      "GBM": [
+        {
+          "extra_trees": true,
+          "ag_args": {
+            "name_suffix": "XT"
+          }
+        },
+        {},
+        {
+          "learning_rate": 0.03,
+          "num_leaves": 128,
+          "feature_fraction": 0.9,
+          "min_data_in_leaf": 3,
+          "ag_args": {
+            "name_suffix": "Large"
+          }
+        },
+        {
+          "num_leaves": 7,
+          "min_data_in_leaf": 5,
+          "ag_args": {
+            "name_suffix": "Small"
+          }
+        }
+      ],
+      "CAT": [
+        {},
+        {
+          "depth": 4,
+          "ag_args": {
+            "name_suffix": "D4"
+          }
+        },
+        {
+          "depth": 8,
+          "ag_args": {
+            "name_suffix": "D8"
+          }
+        }
+      ],
+      "XGB": [
+        {},
+        {
+          "max_depth": 3,
+          "ag_args": {
+            "name_suffix": "D3"
+          }
+        },
+        {
+          "max_depth": 10,
+          "ag_args": {
+            "name_suffix": "D10"
+          }
+        }
+      ],
+      "RF": [
+        {
+          "criterion": "gini",
+          "ag_args": {
+            "name_suffix": "Gini"
+          }
+        },
+        {
+          "criterion": "entropy",
+          "ag_args": {
+            "name_suffix": "Entr"
+          }
+        },
+        {
+          "criterion": "gini",
+          "max_features": 0.5,
+          "ag_args": {
+            "name_suffix": "Gini50"
+          }
+        }
+      ],
+      "XT": [
+        {
+          "criterion": "gini",
+          "ag_args": {
+            "name_suffix": "Gini"
+          }
+        },
+        {
+          "criterion": "entropy",
+          "ag_args": {
+            "name_suffix": "Entr"
+          }
+        },
+        {
+          "criterion": "gini",
+          "max_features": 0.5,
+          "ag_args": {
+            "name_suffix": "Gini50"
+          }
+        }
+      ],
+      "KNN": [
+        {
+          "weights": "uniform",
+          "ag_args": {
+            "name_suffix": "Unif"
+          }
+        },
+        {
+          "weights": "distance",
+          "ag_args": {
+            "name_suffix": "Dist"
+          }
+        }
+      ],
+      "LR": [
+        {
+          "penalty": "L2",
+          "ag_args": {
+            "name_suffix": "L2"
+          }
+        },
+        {
+          "penalty": "L1",
+          "ag_args": {
+            "name_suffix": "L1"
+          }
+        }
+      ]
+    },
+    "ag_fit": {
+      "num_bag_folds": 10,
+      "num_bag_sets": 3,
+      "num_stack_levels": 0,
+      "dynamic_stacking": true,
+      "fit_weighted_ensemble": true,
+      "ag_args_fit": {
+        "num_cpus": 1,
+        "num_gpus": 0
+      },
+      "ag_args_ensemble": {
+        "fold_fitting_strategy": "sequential_local"
+      }
+    },
+    "inner_seed": 30030,
+    "n_configs": 20,
+    "ag_fit_seeded": false,
+    "inner_seed_note": "inner_seed governs the RandomizedSearch rungs only. The AutoGluon fit is NOT seeded (fit_ag), so the `inner_seed` recorded in every runs/automl/*/*.json cell did not control that fit; the cells predate this correction and are left as written (ADR-021). See runs/automl/README_SEEDS.md and ADR-040: the remedy is a seeded re-run of all 200 cells."
+  },
+  "inputs": {
+    "splits_manifest": {
+      "path": "analysis/putida/out/splits_manifest.json",
+      "sha256": "f06cc516741a940eb6503a7c9f0afcb6f3baf8e75284af69f87c2a8eeff1d776"
+    },
+    "features_rdkit2d": {
+      "path": "analysis/putida/out/features_rdkit2d.csv",
+      "sha256": "daa23ae837b536d79a73d792402f448049cf60082b2b5cbe30111291110d5f43"
+    },
+    "features_ecfp4": {
+      "path": "analysis/putida/out/features_ecfp4.csv",
+      "sha256": "dc623a89f9abd69d6d4f65917cabf91cbefeab4a61d334fab17c514de261c329"
+    },
+    "features_morfeus3d": {
+      "path": "analysis/putida/out/features_morfeus3d.csv",
+      "sha256": "84d820eda2f50b99c49393a603af5a8c115b5b48f0e65cfd98de216ee485b987"
+    },
+    "features_combined": {
+      "path": "analysis/putida/out/features_combined.csv",
+      "sha256": "93d4ea86a64b63e5aee91ad9be4a3940e3b8f716b2d653f4b4c436e11304645b"
+    },
+    "features_morfeus3d_neutral": {
+      "path": "analysis/putida/out/descriptors_neutral_ablation.csv",
+      "sha256": "3133dfb67815a385c47ee1f5e9d06cfbcb51ccfebf953b250b8abc141893af89"
+    },
+    "features_morfeus3d_minconf": {
+      "path": "analysis/putida/out/descriptors_minconf_ablation.csv",
+      "sha256": "938c912211bb4d857e0e0ed549cce1279ea1bf68f44bd376b6c6f57f615a059f"
+    }
+  },
+  "outputs": {
+    "oof_descriptors": {
+      "path": "analysis/putida/out/oof_descriptors.v2.csv",
+      "sha256": "e87998add815a4d82a09c827734f44872cda4e0f511202578d620c74b55f89de"
+    },
+    "metrics_descriptors": {
+      "path": "analysis/putida/out/metrics_descriptors.v2.csv",
+      "sha256": "b630ab7ff99b4efda703757d79c7df55ca760019ccc684be0008fa37b587b84d"
+    },
+    "automl_optimism_gap": {
+      "path": "analysis/putida/out/automl_optimism_gap.v2.csv",
+      "sha256": "786c4296d1797d547f9c6311ca546322a6b71953735659e3e17cb558e27c0a1c"
+    },
+    "descriptor_fold_selection": {
+      "path": "analysis/putida/out/descriptor_fold_selection.v2.csv",
+      "sha256": "7250cb2c66d2d33c8038ada126df275a1801771318a4f2c824e1778ead9746e5"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "11_descriptor_ablations",
+  "written_utc": "2026-10-12T07:09:54+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "window_kcal": 10.0,
+    "max_xtb_confs": 50,
+    "seed": 20261011
+  },
+  "inputs": {
+    "labels": {
+      "path": "Data/Data with SMILES/activity_putida.csv",
+      "sha256": "2097d8ae9bf190907d5c5c2ed9eac63cf2f7e1f1b4086a7be3edee6231a3d09a"
+    }
+  },
+  "outputs": {
+    "neutral": {
+      "path": "analysis/putida/out/descriptors_neutral_ablation.csv",
+      "sha256": "3133dfb67815a385c47ee1f5e9d06cfbcb51ccfebf953b250b8abc141893af89"
+    },
+    "minconf": {
+      "path": "analysis/putida/out/descriptors_minconf_ablation.csv",
+      "sha256": "938c912211bb4d857e0e0ed549cce1279ea1bf68f44bd376b6c6f57f615a059f"
+    },
+    "summary": {
+      "path": "analysis/putida/out/descriptors_ablations_summary.json",
+      "sha256": "e0b4f2b9bfbe3ced7ac3b89aaacac7fc21c9e5ece9246891dfe507f52518ab5a"
+    }
+  }
+}

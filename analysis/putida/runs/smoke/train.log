@@ -1,0 +1,258 @@
+$ <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 2 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/train --save_smiles_splits --extra_metrics prc-auc
+
+
+--- stderr ---
+Command line
+python <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 2 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/train --save_smiles_splits --extra_metrics prc-auc
+Args
+{'activation': 'ReLU',
+ 'adding_bond_types': True,
+ 'adding_h': False,
+ 'aggregation': 'mean',
+ 'aggregation_norm': 100,
+ 'atom_constraints': [],
+ 'atom_descriptor_scaling': True,
+ 'atom_descriptors': None,
+ 'atom_descriptors_path': None,
+ 'atom_descriptors_size': 0,
+ 'atom_features_size': 0,
+ 'atom_messages': False,
+ 'atom_targets': [],
+ 'batch_size': 50,
+ 'bias': False,
+ 'bias_solvent': False,
+ 'bond_constraints': [],
+ 'bond_descriptor_scaling': True,
+ 'bond_descriptors': None,
+ 'bond_descriptors_path': None,
+ 'bond_descriptors_size': 0,
+ 'bond_features_size': 0,
+ 'bond_targets': [],
+ 'cache_cutoff': 10000,
+ 'checkpoint_dir': None,
+ 'checkpoint_frzn': None,
+ 'checkpoint_path': None,
+ 'checkpoint_paths': None,
+ 'class_balance': False,
+ 'config_path': None,
+ 'constraints_path': None,
+ 'crossval_index_dir': None,
+ 'crossval_index_file': None,
+ 'crossval_index_sets': None,
+ 'cuda': False,
+ 'data_path': '<DRIVE>/My '
+              'Drive/GNN/analysis/putida/runs/smoke/data_40.csv',
+ 'data_weights_path': None,
+ 'dataset_type': 'classification',
+ 'depth': 3,
+ 'depth_solvent': 3,
+ 'device': device(type='cpu'),
+ 'dropout': 0.0,
+ 'empty_cache': False,
+ 'ensemble_size': 1,
+ 'epochs': 2,
+ 'evidential_regularization': 0,
+ 'explicit_h': False,
+ 'extra_metrics': ['prc-auc'],
+ 'features_generator': ['rdkit_2d_normalized'],
+ 'features_only': False,
+ 'features_path': None,
+ 'features_scaling': False,
+ 'features_size': None,
+ 'ffn_hidden_size': 300,
+ 'ffn_num_layers': 2,
+ 'final_lr': 0.0001,
+ 'folds_file': '<DRIVE>/My '
+               'Drive/GNN/analysis/putida/runs/smoke/folds_3explicit.pkl',
+ 'freeze_first_only': False,
+ 'frzn_ffn_layers': 0,
+ 'gpu': None,
+ 'grad_clip': None,
+ 'hidden_size': 300,
+ 'hidden_size_solvent': 300,
+ 'ignore_columns': None,
+ 'ignore_nan_metrics': False,
+ 'init_lr': 0.0001,
+ 'is_atom_bond_targets': False,
+ 'keeping_atom_map': False,
+ 'log_frequency': 10,
+ 'loss_function': 'binary_cross_entropy',
+ 'max_data_size': None,
+ 'max_lr': 0.001,
+ 'metric': 'auc',
+ 'metrics': ['auc', 'prc-auc'],
+ 'minimize_score': False,
+ 'mpn_shared': False,
+ 'multiclass_num_classes': 3,
+ 'no_adding_bond_types': False,
+ 'no_atom_descriptor_scaling': False,
+ 'no_bond_descriptor_scaling': False,
+ 'no_cache_mol': False,
+ 'no_cuda': True,
+ 'no_features_scaling': True,
+ 'no_shared_atom_bond_ffn': False,
+ 'num_folds': 1,
+ 'num_lrs': 1,
+ 'num_tasks': 1,
+ 'num_workers': 0,
+ 'number_of_molecules': 1,
+ 'overwrite_default_atom_features': False,
+ 'overwrite_default_bond_features': False,
+ 'phase_features_path': None,
+ 'pytorch_seed': 0,
+ 'quantile_loss_alpha': 0.1,
+ 'quantiles': [],
+ 'quiet': False,
+ 'reaction': False,
+ 'reaction_mode': 'reac_diff',
+ 'reaction_solvent': False,
+ 'resume_experiment': False,
+ 'save_dir': '<DRIVE>/My '
+             'Drive/GNN/analysis/putida/runs/smoke/train',
+ 'save_preds': False,
+ 'save_smiles_splits': True,
+ 'seed': 0,
+ 'separate_test_atom_descriptors_path': None,
+ 'separate_test_bond_descriptors_path': None,
+ 'separate_test_constraints_path': None,
+ 'separate_test_features_path': None,
+ 'separate_test_path': None,
+ 'separate_test_phase_features_path': None,
+ 'separate_val_atom_descriptors_path': None,
+ 'separate_val_bond_descriptors_path': None,
+ 'separate_val_constraints_path': None,
+ 'separate_val_features_path': None,
+ 'separate_val_path': None,
+ 'separate_val_phase_features_path': None,
+ 'shared_atom_bond_ffn': True,
+ 'show_individual_scores': False,
+ 'smiles_columns': ['SMILES'],
+ 'spectra_activation': 'exp',
+ 'spectra_phase_mask_path': None,
+ 'spectra_target_floor': 1e-08,
+ 'split_key_molecule': 0,
+ 'split_sizes': [0.8, 0.1, 0.1],
+ 'split_type': 'predetermined',
+ 'target_columns': None,
+ 'target_weights': None,
+ 'task_names': ['ACTIVITY'],
+ 'test': False,
+ 'test_fold_index': 2,
+ 'train_data_size': None,
+ 'undirected': False,
+ 'use_input_features': True,
+ 'val_fold_index': 1,
+ 'warmup_epochs': 2.0,
+ 'weights_ffn_num_layers': 2}
+Setting molecule featurization parameters to default.
+Loading data
+
+0it [00:00, ?it/s]
+40it [00:00, 16814.21it/s]
+
+  0%|          | 0/40 [00:00<?, ?it/s]
+ 18%|█▊        | 7/40 [00:00<00:00, 66.97it/s]
+ 42%|████▎     | 17/40 [00:00<00:00, 84.52it/s]
+ 68%|██████▊   | 27/40 [00:00<00:00, 88.21it/s]
+ 92%|█████████▎| 37/40 [00:00<00:00, 89.98it/s]
+100%|██████████| 40/40 [00:00<00:00, 82.50it/s]
+
+  0%|          | 0/40 [00:00<?, ?it/s]
+100%|██████████| 40/40 [00:00<00:00, 261735.04it/s]
+Number of tasks = 1
+Fold 0
+Splitting data with seed 0
+Label averages per scaffold, in decreasing order of scaffold frequency,capped at 10 scaffolds and 20 labels:
+Scaffold 0
+Task 0: count = 28 | target average = 0.500000
+
+
+Scaffold 1
+Task 0: count = 6 | target average = 0.666667
+
+
+Scaffold 2
+Task 0: count = 6 | target average = 0.333333
+
+
+Class sizes
+ACTIVITY 0: 50.00%, 1: 50.00%
+
+0it [00:00, ?it/s]
+40it [00:00, 314769.53it/s]
+Total size = 40 | train size = 28 | val size = 6 | test size = 6
+Building model 0
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.0, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=300, bias=False)
+        (W_h): Linear(in_features=300, out_features=300, bias=False)
+        (W_o): Linear(in_features=433, out_features=300, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.0, inplace=False)
+    (1): Linear(in_features=500, out_features=300, bias=True)
+    (2): ReLU()
+    (3): Dropout(p=0.0, inplace=False)
+    (4): Linear(in_features=300, out_features=1, bias=True)
+  )
+)
+Number of parameters = 415,201
+
+  0%|          | 0/2 [00:00<?, ?it/s]Epoch 0
+
+
+  0%|          | 0/1 [00:00<?, ?it/s][ALoss = 6.9300e-01, PNorm = 35.0661, GNorm = 1.1195, lr_0 = 1.0000e-04
+
+
+100%|██████████| 1/1 [00:00<00:00,  7.63it/s][A
+
+                                             [A
+
+  0%|          | 0/1 [00:00<?, ?it/s][A
+
+                                     [AValidation auc = 0.750000
+Validation prc-auc = 0.908333
+
+ 50%|█████     | 1/2 [00:00<00:00,  6.98it/s]Epoch 1
+
+
+  0%|          | 0/1 [00:00<?, ?it/s][A
+
+                                     [A
+
+  0%|          | 0/1 [00:00<?, ?it/s][A
+
+                                     [AValidation auc = 0.750000
+Validation prc-auc = 0.908333
+
+100%|██████████| 2/2 [00:00<00:00, 11.81it/s]
+Model 0 best validation auc = 0.750000 on epoch 0
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Loading pretrained parameter "readout.4.weight".
+Loading pretrained parameter "readout.4.bias".
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+                                     
+Model 0 test auc = 0.750000
+Model 0 test prc-auc = 0.708333
+Ensemble test auc = 0.750000
+Ensemble test prc-auc = 0.708333
+1-fold cross validation
+	Seed 0 ==> test auc = 0.750000
+	Seed 0 ==> test prc-auc = 0.708333
+Overall test auc = 0.750000 +/- 0.000000
+Overall test prc-auc = 0.708333 +/- 0.000000
+Elapsed time = 0:00:02

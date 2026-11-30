@@ -1,0 +1,39 @@
+{
+  "name": "08_null_controls",
+  "written_utc": "2026-11-23T08:28:23+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "88f0a735b29398e5bfc2b0e5376b790d55f4d831c0786c3077ceb9429fe4d7a7",
+  "params": {
+    "n_label": 1000,
+    "n_within": 200,
+    "seed": 20261011,
+    "within_class_seed_scheme": "np.random.default_rng([SEED, 20000, shuffle, SITE[site], *tag]) with SITE={'inner': 0, 'outer': 1}; integers only, so it is reproducible across processes",
+    "inner_seed": 7001,
+    "within_class_permutation": "fold_correct (ADR-030 fix): training-fold rows and labels only; held-out features untouched"
+  },
+  "inputs": {
+    "similarity": {
+      "path": "analysis/putida/out/similarity_minmax.npz",
+      "sha256": "05d43f388e48711913c52c092798cee7ba475f8ee6b91fb1638f9625c9e4c636"
+    }
+  },
+  "outputs": {
+    "permutation_null": {
+      "path": "analysis/putida/out/permutation_null.csv",
+      "sha256": "9d61defacdc8efb4bd9e378a8fb382371b797c1eb8844271cfd4b6f928fb4983"
+    },
+    "within_class_null": {
+      "path": "analysis/putida/out/within_class_null.v2.csv",
+      "sha256": "1645dc6b594f9b187694086b2bbcaa43cfcd575032c7d965f7017877b90acf59"
+    },
+    "scrambled_control": {
+      "path": "analysis/putida/out/scrambled_control.csv",
+      "sha256": "af7b797080209832a7f3a5c393bc6eac14940cd90ddb05fc6da5b64ab22122d5"
+    },
+    "summary": {
+      "path": "analysis/putida/out/null_controls_summary.v2.json",
+      "sha256": "a8cb8991fd3c5a0e3a459c29d017f86fa1e5f4aba7cba01031f8f6662a69e160"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "32_stratified_analysis",
+  "written_utc": "2026-11-29T20:23:07+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "568fb45b401baf8a944b56c445733789e94cfb44b7cfd9b01afb405c9ea983f2",
+  "params": {
+    "n_boot": 2000,
+    "seed": 20261011,
+    "headline": [
+      "dmpnn_rdkit",
+      "dmpnn_graph",
+      "knn_nested_best",
+      "lr_rdkit2d",
+      "gbm_ecfp4",
+      "ag_rdkit2d",
+      "ag_morfeus3d",
+      "ag_combined",
+      "source_prior_3level"
+    ]
+  },
+  "inputs": {
+    "oof_all": {
+      "path": "analysis/putida/out/oof_all_models.csv.gz",
+      "sha256": "a9a9d3115a64688de11bd5dd4c7c438c5aa77adc4cf5def8986fe3644075e06d"
+    },
+    "ad": {
+      "path": "analysis/putida/out/ad_report.csv",
+      "sha256": "acdbfc23302111ff1e5b51f0cc9e34c737be5fa84738c392aa85108e46ede88e"
+    },
+    "annotations": {
+      "path": "analysis/putida/out/annotations_putida.csv",
+      "sha256": "658813212ad15d1b1ce06b28aa7d2debf340406079f090ea308b23dc2ffee296"
+    },
+    "stereo_ceiling": {
+      "path": "analysis/putida/out/stereo_blind_ceiling.json",
+      "sha256": "7698a7bb0b4be98d32cf1192746e13001bee7905dc6bca2e6abe6ded29ecab65"
+    },
+    "activity_cliffs": {
+      "path": "analysis/putida/out/activity_cliffs.csv",
+      "sha256": "08ae7ad69988f693c62a1274b8c63d49ad52b48f771a67550376a76951e94b23"
+    },
+    "labels": {
+      "path": "analysis/putida/out/labels_putida.csv",
+      "sha256": "9f76af206b5e7d138729a08045f601597d96238e867815c492bfe03b9afa3564"
+    }
+  },
+  "outputs": {
+    "stratified": {
+      "path": "analysis/putida/out/stratified_by_similarity.v2.csv",
+      "sha256": "a638e8e71f0985932e997ec6a2e9bcffd4eb8c13c9316d0a72b70be6e089ea7f"
+    },
+    "subgroup": {
+      "path": "analysis/putida/out/subgroup_performance.v2.csv",
+      "sha256": "ec3a355a7bcf76c007ba646e147d5699009e0044beb5d4faaf966655ebf5e0a9"
+    },
+    "deltas": {
+      "path": "analysis/putida/out/subgroup_deltas.v2.csv",
+      "sha256": "4eeda5a99bfbe628517fbd1bec762b717f60256ea48ccbf3aac2acd815f9f54d"
+    },
+    "cliff_pairs": {
+      "path": "analysis/putida/out/activity_cliffs_classified.csv",
+      "sha256": "e24a19166ae12ef2c6f3b9a34f5ed1788f25be4b75205826cfcca58c136e597f"
+    },
+    "cliffs": {
+      "path": "analysis/putida/out/activity_cliff_performance.v2.csv",
+      "sha256": "65a5c6413b8546fd0d6366db3a8b476eb1d2ae432256ef0014375cd1abafe11b"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+Fold 0
+Model 0 best validation auc = 0.835979 on epoch 9
+Model 0 test auc = 0.929231
+Model 1 best validation auc = 0.841270 on epoch 29
+Model 1 test auc = 0.903077
+Model 2 best validation auc = 0.825397 on epoch 18
+Model 2 test auc = 0.915385
+Model 3 best validation auc = 0.846561 on epoch 23
+Model 3 test auc = 0.904615
+Model 4 best validation auc = 0.830688 on epoch 19
+Model 4 test auc = 0.909231
+Ensemble test auc = 0.916923
+1-fold cross validation
+	Seed 0 ==> test auc = 0.916923
+Overall test auc = 0.916923 +/- 0.000000
+Elapsed time = 0:02:26

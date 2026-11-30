@@ -1,0 +1,83 @@
+{
+  "splits_merged_as_published_random.csv": {
+    "sha256": "c1a70094a7e169f9ddb2657378686b1d385bb4f456ec45c0c4d1eaa5f5561942",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 271,
+    "prevalence": 0.3653,
+    "n_scaffold_groups": 205,
+    "n_class_groups": 12
+  },
+  "splits_merged_as_published_scaffold.csv": {
+    "sha256": "cc532d55112722a83b811145c549b9a609fb0c4e433e0f1c6a55fd2065d649f8",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 271,
+    "prevalence": 0.3653,
+    "n_scaffold_groups": 205,
+    "n_class_groups": 12
+  },
+  "splits_merged_as_published_class.csv": {
+    "sha256": "a6c7c71c2a74e6ed924243d11befc887305aa15955351446da52dbf32e019709",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 271,
+    "prevalence": 0.3653,
+    "n_scaffold_groups": 205,
+    "n_class_groups": 12
+  },
+  "splits_carbon_only_random.csv": {
+    "sha256": "0c0afa343fa5556f613cc1f2e0fdaeffea79b0fc112a12690791e80448a330c9",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 156,
+    "prevalence": 0.1282,
+    "n_scaffold_groups": 112,
+    "n_class_groups": 12
+  },
+  "splits_carbon_only_scaffold.csv": {
+    "sha256": "507bdacbfac49dc109ae1c532d555b5b70f011cc68b9eaf00159a68e43d29d78",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 156,
+    "prevalence": 0.1282,
+    "n_scaffold_groups": 112,
+    "n_class_groups": 12
+  },
+  "splits_carbon_only_class.csv": {
+    "sha256": "58806350dc3e1b820abec88b65846ab476685212d27768f441ea86112b3fde5e",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 156,
+    "prevalence": 0.1282,
+    "n_scaffold_groups": 112,
+    "n_class_groups": 12
+  },
+  "splits_carbon_only_strict_random.csv": {
+    "sha256": "d62fde00533a0f5fffafaf7ae9b310f19d0861b6fd5e4b9c2365e847dd2e3c0e",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 144,
+    "prevalence": 0.125,
+    "n_scaffold_groups": 104,
+    "n_class_groups": 11
+  },
+  "splits_carbon_only_strict_scaffold.csv": {
+    "sha256": "a85b6c95672b389965ddf896d7a1dab949098c9ec331081748c5a5f12e5998d9",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 144,
+    "prevalence": 0.125,
+    "n_scaffold_groups": 104,
+    "n_class_groups": 11
+  },
+  "splits_carbon_only_strict_class.csv": {
+    "sha256": "c2fb74c7f68ad8576636575075bbaeeeb6777750f0b2c675f3a4b9b4b1afd5a3",
+    "seed": 20260908,
+    "n_folds": 5,
+    "n": 144,
+    "prevalence": 0.125,
+    "n_scaffold_groups": 104,
+    "n_class_groups": 11
+  }
+}

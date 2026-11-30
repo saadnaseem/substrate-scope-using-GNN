@@ -1,0 +1,15 @@
+model,family,feature_set,variant,split_type,repeat,fold,inchikey,y_true,y_score
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,AAWZDTNXLSGCEK-WYWMIBKRSA-N,1,0.2953355611483387
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,BJRNKVDFDLYUGJ-RMPHRYRLSA-N,0,0.17577306369237747
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,BVZWHKDKWJZNOW-UHFFFAOYSA-N,1,0.3220545268966317
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,CDAISMWEOUEBRE-GPIVLXJGSA-N,0,0.2109090277026709
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,CUOKHACJLGPRHD-BXXZVTAOSA-N,1,0.25991223874253166
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,DLRVVLDZNNYCBX-LIZSDCNHSA-N,0,0.12904805530804278
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,DLRVVLDZNNYCBX-ZZFZYMBESA-N,0,0.12904805530804278
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,FLDFNEBHEXLZRX-DLQNOBSRSA-N,0,0.052585153688694916
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,JCQLYHFGKNRPGE-FCVZTGTOSA-N,0,0.12552175950294508
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,MUPFEKGTMRGPLJ-BQCSWRFHSA-N,0,0.06939382257223763
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,NGFMICBWJRZIBI-UJPOAAIJSA-N,0,0.14885994887638465
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,SXZYCXMUPBBULW-AIHAYLRMSA-N,0,0.2504771418095294
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,SXZYCXMUPBBULW-NEEWWZBLSA-N,1,0.2504771418095294
+lr_rdkit2d,descriptor,rdkit2d,biolog_only,scaffold,1,4,XUCIJNAGGSZNQT-JHSLDZJXSA-N,0,0.09546097706415677

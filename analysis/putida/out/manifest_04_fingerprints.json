@@ -1,0 +1,33 @@
+{
+  "name": "04_fingerprints",
+  "written_utc": "2026-10-12T06:36:11+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "fp_size": 2048,
+    "similarity": "MinMax"
+  },
+  "inputs": {
+    "dataset_combined": {
+      "path": "analysis/putida/out/dataset_combined.csv",
+      "sha256": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052"
+    },
+    "dataset_biolog_only": {
+      "path": "analysis/putida/out/dataset_biolog_only.csv",
+      "sha256": "58c6e456ac4e58ca559417b7d31f7c8cdb00cb41ad0e3c1de0e350c454acda7d"
+    }
+  },
+  "outputs": {
+    "fingerprints": {
+      "path": "analysis/putida/out/fingerprints.npz",
+      "sha256": "d2863b5817c1e33a92186e1824b20ed0ced014e895c068052fae439c58a636cb"
+    },
+    "similarity": {
+      "path": "analysis/putida/out/similarity_minmax.npz",
+      "sha256": "05d43f388e48711913c52c092798cee7ba475f8ee6b91fb1638f9625c9e4c636"
+    },
+    "fingerprint_stats": {
+      "path": "analysis/putida/out/fingerprint_stats.csv",
+      "sha256": "6181d0ba287694362d24fbd3f7bcd76a83d117196bb10919cd6ee911fe773d3e"
+    }
+  }
+}

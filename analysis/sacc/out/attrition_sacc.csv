@@ -1,0 +1,10 @@
+step,n
+wells on the four plates,384
+rows in the resolved-name table,383
+"name-aligned to a (plate, well)",382
+SMILES resolved (Resolve_Status == ok),361
+non-null SMILES,363
+carbon-source wells (mission scope),191
+carbon wells with a SMILES,178
+unique carbon structures,161
+"unique carbon structures, positive",23

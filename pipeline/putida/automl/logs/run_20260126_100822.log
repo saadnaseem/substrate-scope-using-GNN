@@ -1,0 +1,97 @@
+Warning: path already exists! This predictor may overwrite an existing predictor! path="substrate_prediction_results/models/best_model"
+Metric balanced_accuracy is not supported by this model - using log_loss instead
+Disabling decision threshold calibration for metric `balanced_accuracy` due to having fewer than 50 rows of validation data for calibration to avoid overfitting (39 rows). Force calibration via specifying `calibrate_decision_threshold=True`.
+
+============================================================
+SUBSTRATE PREDICTION MODEL - FULL PIPELINE
+============================================================
+
+============================================================
+LOADING AND VALIDATING DATA
+============================================================
+Loaded 244 compounds from output.csv
+
+Warning: Found missing values in features:
+ip                  3
+ea                  3
+homo                3
+lumo                3
+electrophilicity    3
+nucleophilicity     3
+electrofugality     3
+nucleofugality      3
+dipole_x            3
+dipole_y            3
+dipole_z            3
+sasa_area           3
+sasa_volume         3
+disp_area           3
+disp_volume         3
+disp_p_int          3
+disp_p_max          3
+disp_p_min          3
+dtype: int64
+Dropped 3 rows with missing features
+
+Class distribution:
+  - Substrates (1): 119 (49.4%)
+  - Non-substrates (0): 122 (50.6%)
+
+============================================================
+STEP 1: TRAINING HIGH-QUALITY MODEL
+============================================================
+
+Single Run Performance:
+  accuracy: 0.6939
+  balanced_accuracy: 0.6942
+  precision: 0.6800
+  recall: 0.7083
+  f1_score: 0.6939
+  mcc: 0.3883
+  specificity: 0.6800
+  npv: 0.7083
+  ppv: 0.6800
+  roc_auc: 0.7450
+  pr_auc: 0.7344
+  brier_score: 0.2121
+  log_loss: 0.6204
+
+Calculating feature importance...
+
+============================================================
+STEP 2: BOOTSTRAP VALIDATION
+============================================================
+
+============================================================
+RUNNING BOOTSTRAP VALIDATION (10 iterations)
+============================================================
+  Iteration 0/10...
+
+Bootstrap Results (Mean ± Std):
+  balanced_accuracy: 0.6956 ± 0.0402
+  roc_auc: 0.7697 ± 0.0397
+  f1_score: 0.6819 ± 0.0625
+  mcc: 0.3968 ± 0.0808
+
+============================================================
+STEP 3: GENERATING VISUALIZATIONS
+============================================================
+  - Metrics distributions saved
+  - ROC and PR curves saved
+  - Calibration plot saved
+  - Compound analysis plots saved
+  - Feature importance plot saved
+
+============================================================
+STEP 4: GENERATING COMPREHENSIVE REPORT
+============================================================
+Report saved to: substrate_prediction_results/reports/analysis_report.md
+
+============================================================
+PIPELINE COMPLETE
+============================================================
+
+Results saved to: substrate_prediction_results
+  - Models: substrate_prediction_results/models
+  - Figures: substrate_prediction_results/figures
+  - Reports: substrate_prediction_results/reports

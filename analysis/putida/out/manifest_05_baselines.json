@@ -1,0 +1,66 @@
+{
+  "name": "05_baselines",
+  "written_utc": "2026-10-12T06:39:58+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "k_grid": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "n_inner": 5,
+    "inner_seed": 7001,
+    "candidates": [
+      "ecfp4__achiral",
+      "ecfp4__chiral",
+      "ecfp6__achiral",
+      "ecfp6__chiral",
+      "fcfp4__achiral",
+      "fcfp4__chiral",
+      "rdkit_path__achiral",
+      "rdkit_path__chiral",
+      "atom_pair__achiral",
+      "atom_pair__chiral",
+      "torsion__achiral",
+      "torsion__chiral",
+      "avalon__achiral",
+      "avalon__chiral",
+      "maccs__achiral",
+      "maccs__chiral"
+    ],
+    "threshold": 0.5
+  },
+  "inputs": {
+    "similarity": {
+      "path": "analysis/putida/out/similarity_minmax.npz",
+      "sha256": "05d43f388e48711913c52c092798cee7ba475f8ee6b91fb1638f9625c9e4c636"
+    },
+    "splits_manifest": {
+      "path": "analysis/putida/out/splits_manifest.json",
+      "sha256": "f06cc516741a940eb6503a7c9f0afcb6f3baf8e75284af69f87c2a8eeff1d776"
+    }
+  },
+  "outputs": {
+    "oof_baselines": {
+      "path": "analysis/putida/out/oof_baselines.csv",
+      "sha256": "2a613bd670fa13bb965be28218f8f015c0ed4164249a747aba8bb32cb70b5bb9"
+    },
+    "metrics_baselines": {
+      "path": "analysis/putida/out/metrics_baselines.csv",
+      "sha256": "78f08f4da92844e5816e32f5935649d4c414d1611fa4f5416521550ea0fc7a2d"
+    },
+    "knn_selection": {
+      "path": "analysis/putida/out/knn_selection.csv",
+      "sha256": "da200d5fca335302f50951db528d78bd50c42c093725f65237c70752a6048506"
+    },
+    "class_performance": {
+      "path": "analysis/putida/out/class_performance_baselines.csv",
+      "sha256": "996ed7c81356f3af13320133743dae17858ca517ca34eb839f2952e13c4b8ba4"
+    },
+    "activity_cliff_performance": {
+      "path": "analysis/putida/out/activity_cliff_performance_baselines.csv",
+      "sha256": "843a45dd7ccaffac7818e76f41a644230b8ffb6ef1274821b4ac6946c9c40f39"
+    }
+  }
+}

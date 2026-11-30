@@ -1,0 +1,41 @@
+﻿organism_name,strain_id,plate,well,compound,our_call,bacdive_calls,agrees,paper_doi
+Ralstonia solanacearum,Psi07 WT,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,Psi07 phcA mutant,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,CFBP2957 WT,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,CFBP2957 phcA mutant,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,UW551 WT,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,UW551 phcA mutant,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,GMI1000 WT,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,GMI1000 phcA mutant,PM1,G12,L-Malic acid,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,Psi07 WT,PM1,C09,a-D-Glucose,negative,positive,no,10.1128/spectrum.00567-23
+Ralstonia solanacearum,Psi07 phcA mutant,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,CFBP2957 WT,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,CFBP2957 phcA mutant,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,UW551 WT,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,UW551 phcA mutant,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,GMI1000 WT,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,GMI1000 phcA mutant,PM1,C09,a-D-Glucose,positive,positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,Psi07 WT,PM1,B06,D-Gluconic acid,negative,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,Psi07 phcA mutant,PM1,B06,D-Gluconic acid,positive,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,CFBP2957 WT,PM1,B06,D-Gluconic acid,negative,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,CFBP2957 phcA mutant,PM1,B06,D-Gluconic acid,positive,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,UW551 WT,PM1,B06,D-Gluconic acid,negative,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,UW551 phcA mutant,PM1,B06,D-Gluconic acid,positive,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,GMI1000 WT,PM1,B06,D-Gluconic acid,negative,negative;positive,yes,10.1128/spectrum.00567-23
+Ralstonia solanacearum,GMI1000 phcA mutant,PM1,B06,D-Gluconic acid,positive,negative;positive,yes,10.1128/spectrum.00567-23
+Listeria monocytogenes,LL195,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N2306,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N16-0044,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N14-0435,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,EGDe,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,Lm3136,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,Lm3163,PM1,A02,L-Arabinose,positive,negative,no,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N11-1515,PM1,A02,L-Arabinose,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,LL195,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N2306,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N16-0044,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N14-0435,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,EGDe,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,Lm3136,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957
+Listeria monocytogenes,Lm3163,PM1,B11,D-Mannitol,positive,negative,no,10.3389/fmicb.2019.00957
+Listeria monocytogenes,N11-1515,PM1,B11,D-Mannitol,negative,negative,yes,10.3389/fmicb.2019.00957

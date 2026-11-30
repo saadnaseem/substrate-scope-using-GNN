@@ -1,0 +1,9 @@
+Model Performance Results
+==============================
+
+AUPRC: 0.6046345082507237
+AUROC: 0.7529761904761905
+Num_Samples: 73
+Class_Distribution: {0: 49, 1: 24}
+Mean_Prediction: 0.35775407385994284
+Std_Prediction: 0.1745457683640872

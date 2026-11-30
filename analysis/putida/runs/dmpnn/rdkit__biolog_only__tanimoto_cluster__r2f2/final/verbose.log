@@ -1,0 +1,813 @@
+Command line
+python <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f2/data.csv --dataset_type classification --metric auc --extra_metrics prc-auc --no_cuda --num_workers 0 --quiet --split_type predetermined --folds_file <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f2/inner_folds.pkl --val_fold_index 1 --test_fold_index 2 --epochs 30 --hidden_size 500 --depth 4 --ffn_num_layers 1 --dropout 0.1 --ensemble_size 5 --seed 0 --pytorch_seed 2520 --save_smiles_splits --save_dir <TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f2/final --features_generator rdkit_2d_normalized --no_features_scaling
+Args
+{'activation': 'ReLU',
+ 'adding_bond_types': True,
+ 'adding_h': False,
+ 'aggregation': 'mean',
+ 'aggregation_norm': 100,
+ 'atom_constraints': [],
+ 'atom_descriptor_scaling': True,
+ 'atom_descriptors': None,
+ 'atom_descriptors_path': None,
+ 'atom_descriptors_size': 0,
+ 'atom_features_size': 0,
+ 'atom_messages': False,
+ 'atom_targets': [],
+ 'batch_size': 50,
+ 'bias': False,
+ 'bias_solvent': False,
+ 'bond_constraints': [],
+ 'bond_descriptor_scaling': True,
+ 'bond_descriptors': None,
+ 'bond_descriptors_path': None,
+ 'bond_descriptors_size': 0,
+ 'bond_features_size': 0,
+ 'bond_targets': [],
+ 'cache_cutoff': 10000,
+ 'checkpoint_dir': None,
+ 'checkpoint_frzn': None,
+ 'checkpoint_path': None,
+ 'checkpoint_paths': None,
+ 'class_balance': False,
+ 'config_path': None,
+ 'constraints_path': None,
+ 'crossval_index_dir': None,
+ 'crossval_index_file': None,
+ 'crossval_index_sets': None,
+ 'cuda': False,
+ 'data_path': '<TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f2/data.csv',
+ 'data_weights_path': None,
+ 'dataset_type': 'classification',
+ 'depth': 4,
+ 'depth_solvent': 3,
+ 'device': device(type='cpu'),
+ 'dropout': 0.1,
+ 'empty_cache': False,
+ 'ensemble_size': 5,
+ 'epochs': 30,
+ 'evidential_regularization': 0,
+ 'explicit_h': False,
+ 'extra_metrics': ['prc-auc'],
+ 'features_generator': ['rdkit_2d_normalized'],
+ 'features_only': False,
+ 'features_path': None,
+ 'features_scaling': False,
+ 'features_size': None,
+ 'ffn_hidden_size': 500,
+ 'ffn_num_layers': 1,
+ 'final_lr': 0.0001,
+ 'folds_file': '<TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f2/inner_folds.pkl',
+ 'freeze_first_only': False,
+ 'frzn_ffn_layers': 0,
+ 'gpu': None,
+ 'grad_clip': None,
+ 'hidden_size': 500,
+ 'hidden_size_solvent': 300,
+ 'ignore_columns': None,
+ 'ignore_nan_metrics': False,
+ 'init_lr': 0.0001,
+ 'is_atom_bond_targets': False,
+ 'keeping_atom_map': False,
+ 'log_frequency': 10,
+ 'loss_function': 'binary_cross_entropy',
+ 'max_data_size': None,
+ 'max_lr': 0.001,
+ 'metric': 'auc',
+ 'metrics': ['auc', 'prc-auc'],
+ 'minimize_score': False,
+ 'mpn_shared': False,
+ 'multiclass_num_classes': 3,
+ 'no_adding_bond_types': False,
+ 'no_atom_descriptor_scaling': False,
+ 'no_bond_descriptor_scaling': False,
+ 'no_cache_mol': False,
+ 'no_cuda': True,
+ 'no_features_scaling': True,
+ 'no_shared_atom_bond_ffn': False,
+ 'num_folds': 1,
+ 'num_lrs': 1,
+ 'num_tasks': 1,
+ 'num_workers': 0,
+ 'number_of_molecules': 1,
+ 'overwrite_default_atom_features': False,
+ 'overwrite_default_bond_features': False,
+ 'phase_features_path': None,
+ 'pytorch_seed': 2520,
+ 'quantile_loss_alpha': 0.1,
+ 'quantiles': [],
+ 'quiet': True,
+ 'reaction': False,
+ 'reaction_mode': 'reac_diff',
+ 'reaction_solvent': False,
+ 'resume_experiment': False,
+ 'save_dir': '<TMPDIR>/d01c207c-b05b-4a85-b673-aa91bacce77f/scratchpad/dmpnn/rdkit__biolog_only__tanimoto_cluster__r2f2/final',
+ 'save_preds': False,
+ 'save_smiles_splits': True,
+ 'seed': 0,
+ 'separate_test_atom_descriptors_path': None,
+ 'separate_test_bond_descriptors_path': None,
+ 'separate_test_constraints_path': None,
+ 'separate_test_features_path': None,
+ 'separate_test_path': None,
+ 'separate_test_phase_features_path': None,
+ 'separate_val_atom_descriptors_path': None,
+ 'separate_val_bond_descriptors_path': None,
+ 'separate_val_constraints_path': None,
+ 'separate_val_features_path': None,
+ 'separate_val_path': None,
+ 'separate_val_phase_features_path': None,
+ 'shared_atom_bond_ffn': True,
+ 'show_individual_scores': False,
+ 'smiles_columns': ['smiles'],
+ 'spectra_activation': 'exp',
+ 'spectra_phase_mask_path': None,
+ 'spectra_target_floor': 1e-08,
+ 'split_key_molecule': 0,
+ 'split_sizes': [0.8, 0.1, 0.1],
+ 'split_type': 'predetermined',
+ 'target_columns': None,
+ 'target_weights': None,
+ 'task_names': ['activity'],
+ 'test': False,
+ 'test_fold_index': 2,
+ 'train_data_size': None,
+ 'undirected': False,
+ 'use_input_features': True,
+ 'val_fold_index': 1,
+ 'warmup_epochs': 2.0,
+ 'weights_ffn_num_layers': 2}
+Setting molecule featurization parameters to default.
+Loading data
+Number of tasks = 1
+Fold 0
+Splitting data with seed 0
+Label averages per scaffold, in decreasing order of scaffold frequency,capped at 10 scaffolds and 20 labels:
+Scaffold 0
+Task 0: count = 117 | target average = 0.290598
+
+
+Scaffold 1
+Task 0: count = 20 | target average = 0.300000
+
+
+Scaffold 2
+Task 0: count = 20 | target average = 0.300000
+
+
+Class sizes
+activity 0: 69.77%, 1: 30.23%
+Total size = 172 | train size = 117 | val size = 20 | test size = 20
+Building model 0
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.1, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=500, bias=False)
+        (W_h): Linear(in_features=500, out_features=500, bias=False)
+        (W_o): Linear(in_features=633, out_features=500, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.1, inplace=False)
+    (1): Linear(in_features=700, out_features=1, bias=True)
+  )
+)
+Number of parameters = 641,701
+Epoch 0
+Validation auc = 0.595238
+Validation prc-auc = 0.459371
+Epoch 1
+Validation auc = 0.654762
+Validation prc-auc = 0.354744
+Epoch 2
+Validation auc = 0.678571
+Validation prc-auc = 0.491252
+Epoch 3
+Validation auc = 0.666667
+Validation prc-auc = 0.366252
+Epoch 4
+Loss = 4.7799e-01, PNorm = 35.9212, GNorm = 0.2972, lr_0 = 6.6287e-04
+Validation auc = 0.666667
+Validation prc-auc = 0.366252
+Epoch 5
+Validation auc = 0.678571
+Validation prc-auc = 0.491252
+Epoch 6
+Validation auc = 0.666667
+Validation prc-auc = 0.479744
+Epoch 7
+Validation auc = 0.690476
+Validation prc-auc = 0.496014
+Epoch 8
+Loss = 5.1181e-01, PNorm = 35.9621, GNorm = 0.4020, lr_0 = 3.8841e-04
+Validation auc = 0.690476
+Validation prc-auc = 0.496014
+Epoch 9
+Validation auc = 0.690476
+Validation prc-auc = 0.496014
+Epoch 10
+Validation auc = 0.702381
+Validation prc-auc = 0.511291
+Epoch 11
+Validation auc = 0.714286
+Validation prc-auc = 0.539069
+Epoch 12
+Loss = 4.8196e-01, PNorm = 35.9829, GNorm = 0.3071, lr_0 = 2.3714e-04
+Loss = 5.4284e-01, PNorm = 35.9842, GNorm = 0.7436, lr_0 = 2.2758e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.539069
+Epoch 13
+Validation auc = 0.714286
+Validation prc-auc = 0.539069
+Epoch 14
+Validation auc = 0.714286
+Validation prc-auc = 0.539069
+Epoch 15
+Validation auc = 0.726190
+Validation prc-auc = 0.608514
+Epoch 16
+Validation auc = 0.726190
+Validation prc-auc = 0.608514
+Epoch 17
+Loss = 5.0770e-01, PNorm = 35.9986, GNorm = 0.4025, lr_0 = 1.3335e-04
+Validation auc = 0.726190
+Validation prc-auc = 0.608514
+Epoch 18
+Validation auc = 0.726190
+Validation prc-auc = 0.608514
+Epoch 19
+Validation auc = 0.726190
+Validation prc-auc = 0.608514
+Epoch 20
+Validation auc = 0.714286
+Validation prc-auc = 0.602327
+Epoch 21
+Loss = 4.1072e-01, PNorm = 36.0074, GNorm = 0.4677, lr_0 = 1.0000e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.602327
+Epoch 22
+Validation auc = 0.726190
+Validation prc-auc = 0.606997
+Epoch 23
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 24
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 25
+Loss = 4.8693e-01, PNorm = 36.0154, GNorm = 0.8525, lr_0 = 1.0000e-04
+Loss = 3.4248e-01, PNorm = 36.0161, GNorm = 0.4744, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 26
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 27
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 28
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 29
+Loss = 4.0483e-01, PNorm = 36.0244, GNorm = 0.9501, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Model 0 best validation auc = 0.738095 on epoch 23
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 0 test auc = 0.738095
+Model 0 test prc-auc = 0.612415
+Building model 1
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.1, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=500, bias=False)
+        (W_h): Linear(in_features=500, out_features=500, bias=False)
+        (W_o): Linear(in_features=633, out_features=500, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.1, inplace=False)
+    (1): Linear(in_features=700, out_features=1, bias=True)
+  )
+)
+Number of parameters = 641,701
+Epoch 0
+Validation auc = 0.559524
+Validation prc-auc = 0.436790
+Epoch 1
+Validation auc = 0.642857
+Validation prc-auc = 0.466943
+Epoch 2
+Validation auc = 0.666667
+Validation prc-auc = 0.349687
+Epoch 3
+Validation auc = 0.678571
+Validation prc-auc = 0.358119
+Epoch 4
+Loss = 5.5630e-01, PNorm = 35.9280, GNorm = 0.4902, lr_0 = 6.6287e-04
+Validation auc = 0.690476
+Validation prc-auc = 0.375684
+Epoch 5
+Validation auc = 0.654762
+Validation prc-auc = 0.345525
+Epoch 6
+Validation auc = 0.654762
+Validation prc-auc = 0.343999
+Epoch 7
+Validation auc = 0.678571
+Validation prc-auc = 0.361869
+Epoch 8
+Loss = 5.4744e-01, PNorm = 35.9774, GNorm = 0.3161, lr_0 = 3.8841e-04
+Validation auc = 0.690476
+Validation prc-auc = 0.368813
+Epoch 9
+Validation auc = 0.702381
+Validation prc-auc = 0.375989
+Epoch 10
+Validation auc = 0.702381
+Validation prc-auc = 0.375989
+Epoch 11
+Validation auc = 0.726190
+Validation prc-auc = 0.398972
+Epoch 12
+Loss = 4.9487e-01, PNorm = 35.9980, GNorm = 0.2655, lr_0 = 2.3714e-04
+Loss = 5.1489e-01, PNorm = 35.9993, GNorm = 0.7608, lr_0 = 2.2758e-04
+Validation auc = 0.726190
+Validation prc-auc = 0.512464
+Epoch 13
+Validation auc = 0.738095
+Validation prc-auc = 0.549158
+Epoch 14
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 15
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 16
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 17
+Loss = 5.0056e-01, PNorm = 36.0119, GNorm = 0.4074, lr_0 = 1.3335e-04
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 18
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 19
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 20
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 21
+Loss = 3.9237e-01, PNorm = 36.0198, GNorm = 0.4472, lr_0 = 1.0000e-04
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 22
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 23
+Validation auc = 0.750000
+Validation prc-auc = 0.618602
+Epoch 24
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 25
+Loss = 4.6702e-01, PNorm = 36.0276, GNorm = 0.4388, lr_0 = 1.0000e-04
+Loss = 5.1394e-01, PNorm = 36.0282, GNorm = 0.3821, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 26
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 27
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 28
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Epoch 29
+Loss = 4.6805e-01, PNorm = 36.0365, GNorm = 0.4159, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Model 1 best validation auc = 0.750000 on epoch 14
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 1 test auc = 0.750000
+Model 1 test prc-auc = 0.618602
+Building model 2
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.1, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=500, bias=False)
+        (W_h): Linear(in_features=500, out_features=500, bias=False)
+        (W_o): Linear(in_features=633, out_features=500, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.1, inplace=False)
+    (1): Linear(in_features=700, out_features=1, bias=True)
+  )
+)
+Number of parameters = 641,701
+Epoch 0
+Validation auc = 0.571429
+Validation prc-auc = 0.439667
+Epoch 1
+Validation auc = 0.630952
+Validation prc-auc = 0.329876
+Epoch 2
+Validation auc = 0.630952
+Validation prc-auc = 0.327602
+Epoch 3
+Validation auc = 0.630952
+Validation prc-auc = 0.330148
+Epoch 4
+Loss = 5.3170e-01, PNorm = 35.9642, GNorm = 0.3332, lr_0 = 6.6287e-04
+Validation auc = 0.642857
+Validation prc-auc = 0.345418
+Epoch 5
+Validation auc = 0.654762
+Validation prc-auc = 0.352594
+Epoch 6
+Validation auc = 0.666667
+Validation prc-auc = 0.361688
+Epoch 7
+Validation auc = 0.666667
+Validation prc-auc = 0.361688
+Epoch 8
+Loss = 5.0601e-01, PNorm = 36.0159, GNorm = 0.5756, lr_0 = 3.8841e-04
+Validation auc = 0.678571
+Validation prc-auc = 0.368633
+Epoch 9
+Validation auc = 0.666667
+Validation prc-auc = 0.366216
+Epoch 10
+Validation auc = 0.666667
+Validation prc-auc = 0.366216
+Epoch 11
+Validation auc = 0.678571
+Validation prc-auc = 0.402686
+Epoch 12
+Loss = 4.9571e-01, PNorm = 36.0396, GNorm = 0.5775, lr_0 = 2.3714e-04
+Loss = 4.4016e-01, PNorm = 36.0412, GNorm = 0.3951, lr_0 = 2.2758e-04
+Validation auc = 0.690476
+Validation prc-auc = 0.527686
+Epoch 13
+Validation auc = 0.690476
+Validation prc-auc = 0.527686
+Epoch 14
+Validation auc = 0.702381
+Validation prc-auc = 0.597131
+Epoch 15
+Validation auc = 0.714286
+Validation prc-auc = 0.602327
+Epoch 16
+Validation auc = 0.702381
+Validation prc-auc = 0.597131
+Epoch 17
+Loss = 4.4034e-01, PNorm = 36.0558, GNorm = 0.5979, lr_0 = 1.3335e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.601801
+Epoch 18
+Validation auc = 0.726190
+Validation prc-auc = 0.606997
+Epoch 19
+Validation auc = 0.726190
+Validation prc-auc = 0.606997
+Epoch 20
+Validation auc = 0.738095
+Validation prc-auc = 0.613184
+Epoch 21
+Loss = 5.6346e-01, PNorm = 36.0645, GNorm = 0.5614, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.613184
+Epoch 22
+Validation auc = 0.726190
+Validation prc-auc = 0.606997
+Epoch 23
+Validation auc = 0.738095
+Validation prc-auc = 0.613184
+Epoch 24
+Validation auc = 0.738095
+Validation prc-auc = 0.613184
+Epoch 25
+Loss = 4.5484e-01, PNorm = 36.0732, GNorm = 0.9008, lr_0 = 1.0000e-04
+Loss = 4.9452e-01, PNorm = 36.0738, GNorm = 1.2311, lr_0 = 1.0000e-04
+Validation auc = 0.750000
+Validation prc-auc = 0.620676
+Epoch 26
+Validation auc = 0.750000
+Validation prc-auc = 0.620676
+Epoch 27
+Validation auc = 0.750000
+Validation prc-auc = 0.620676
+Epoch 28
+Validation auc = 0.750000
+Validation prc-auc = 0.620676
+Epoch 29
+Loss = 4.3692e-01, PNorm = 36.0815, GNorm = 0.5367, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.611582
+Model 2 best validation auc = 0.750000 on epoch 25
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 2 test auc = 0.750000
+Model 2 test prc-auc = 0.620676
+Building model 3
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.1, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=500, bias=False)
+        (W_h): Linear(in_features=500, out_features=500, bias=False)
+        (W_o): Linear(in_features=633, out_features=500, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.1, inplace=False)
+    (1): Linear(in_features=700, out_features=1, bias=True)
+  )
+)
+Number of parameters = 641,701
+Epoch 0
+Validation auc = 0.619048
+Validation prc-auc = 0.333027
+Epoch 1
+Validation auc = 0.607143
+Validation prc-auc = 0.314051
+Epoch 2
+Validation auc = 0.630952
+Validation prc-auc = 0.329118
+Epoch 3
+Validation auc = 0.630952
+Validation prc-auc = 0.325844
+Epoch 4
+Loss = 5.3621e-01, PNorm = 35.9787, GNorm = 0.3345, lr_0 = 6.6287e-04
+Validation auc = 0.654762
+Validation prc-auc = 0.350089
+Epoch 5
+Validation auc = 0.702381
+Validation prc-auc = 0.378139
+Epoch 6
+Validation auc = 0.678571
+Validation prc-auc = 0.357537
+Epoch 7
+Validation auc = 0.666667
+Validation prc-auc = 0.350361
+Epoch 8
+Loss = 5.3604e-01, PNorm = 36.0169, GNorm = 1.5052, lr_0 = 3.8841e-04
+Validation auc = 0.678571
+Validation prc-auc = 0.361869
+Epoch 9
+Validation auc = 0.678571
+Validation prc-auc = 0.361869
+Epoch 10
+Validation auc = 0.678571
+Validation prc-auc = 0.357537
+Epoch 11
+Validation auc = 0.678571
+Validation prc-auc = 0.357537
+Epoch 12
+Loss = 5.1353e-01, PNorm = 36.0363, GNorm = 0.3583, lr_0 = 2.3714e-04
+Loss = 4.1278e-01, PNorm = 36.0375, GNorm = 1.0766, lr_0 = 2.2758e-04
+Validation auc = 0.678571
+Validation prc-auc = 0.357305
+Epoch 13
+Validation auc = 0.702381
+Validation prc-auc = 0.373575
+Epoch 14
+Validation auc = 0.726190
+Validation prc-auc = 0.402742
+Epoch 15
+Validation auc = 0.726190
+Validation prc-auc = 0.402742
+Epoch 16
+Validation auc = 0.714286
+Validation prc-auc = 0.396380
+Epoch 17
+Loss = 4.3489e-01, PNorm = 36.0498, GNorm = 0.8106, lr_0 = 1.3335e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.396380
+Epoch 18
+Validation auc = 0.726190
+Validation prc-auc = 0.521380
+Epoch 19
+Validation auc = 0.726190
+Validation prc-auc = 0.521380
+Epoch 20
+Validation auc = 0.726190
+Validation prc-auc = 0.521380
+Epoch 21
+Loss = 4.4291e-01, PNorm = 36.0577, GNorm = 0.5245, lr_0 = 1.0000e-04
+Validation auc = 0.726190
+Validation prc-auc = 0.521380
+Epoch 22
+Validation auc = 0.726190
+Validation prc-auc = 0.521380
+Epoch 23
+Validation auc = 0.726190
+Validation prc-auc = 0.521380
+Epoch 24
+Validation auc = 0.738095
+Validation prc-auc = 0.528872
+Epoch 25
+Loss = 4.6480e-01, PNorm = 36.0660, GNorm = 1.1044, lr_0 = 1.0000e-04
+Loss = 4.0806e-01, PNorm = 36.0667, GNorm = 0.8366, lr_0 = 1.0000e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.515193
+Epoch 26
+Validation auc = 0.714286
+Validation prc-auc = 0.515193
+Epoch 27
+Validation auc = 0.714286
+Validation prc-auc = 0.515193
+Epoch 28
+Validation auc = 0.714286
+Validation prc-auc = 0.515193
+Epoch 29
+Loss = 4.3942e-01, PNorm = 36.0741, GNorm = 0.3844, lr_0 = 1.0000e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.612415
+Model 3 best validation auc = 0.738095 on epoch 24
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 3 test auc = 0.738095
+Model 3 test prc-auc = 0.528872
+Building model 4
+MoleculeModel(
+  (sigmoid): Sigmoid()
+  (encoder): MPN(
+    (encoder): ModuleList(
+      (0): MPNEncoder(
+        (dropout): Dropout(p=0.1, inplace=False)
+        (act_func): ReLU()
+        (W_i): Linear(in_features=147, out_features=500, bias=False)
+        (W_h): Linear(in_features=500, out_features=500, bias=False)
+        (W_o): Linear(in_features=633, out_features=500, bias=True)
+      )
+    )
+  )
+  (readout): Sequential(
+    (0): Dropout(p=0.1, inplace=False)
+    (1): Linear(in_features=700, out_features=1, bias=True)
+  )
+)
+Number of parameters = 641,701
+Epoch 0
+Validation auc = 0.595238
+Validation prc-auc = 0.441712
+Epoch 1
+Validation auc = 0.654762
+Validation prc-auc = 0.482619
+Epoch 2
+Validation auc = 0.666667
+Validation prc-auc = 0.349687
+Epoch 3
+Validation auc = 0.678571
+Validation prc-auc = 0.356049
+Epoch 4
+Loss = 5.9388e-01, PNorm = 35.9747, GNorm = 0.3312, lr_0 = 6.6287e-04
+Validation auc = 0.690476
+Validation prc-auc = 0.369937
+Epoch 5
+Validation auc = 0.666667
+Validation prc-auc = 0.358158
+Epoch 6
+Validation auc = 0.666667
+Validation prc-auc = 0.352701
+Epoch 7
+Validation auc = 0.714286
+Validation prc-auc = 0.390043
+Epoch 8
+Loss = 5.1920e-01, PNorm = 36.0250, GNorm = 0.2965, lr_0 = 3.8841e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.390043
+Epoch 9
+Validation auc = 0.726190
+Validation prc-auc = 0.396988
+Epoch 10
+Validation auc = 0.714286
+Validation prc-auc = 0.399717
+Epoch 11
+Validation auc = 0.714286
+Validation prc-auc = 0.399717
+Epoch 12
+Loss = 5.1339e-01, PNorm = 36.0450, GNorm = 0.3614, lr_0 = 2.3714e-04
+Loss = 3.7453e-01, PNorm = 36.0462, GNorm = 0.5336, lr_0 = 2.2758e-04
+Validation auc = 0.714286
+Validation prc-auc = 0.401701
+Epoch 13
+Validation auc = 0.726190
+Validation prc-auc = 0.418368
+Epoch 14
+Validation auc = 0.726190
+Validation prc-auc = 0.418368
+Epoch 15
+Validation auc = 0.726190
+Validation prc-auc = 0.418368
+Epoch 16
+Validation auc = 0.738095
+Validation prc-auc = 0.446146
+Epoch 17
+Loss = 4.4910e-01, PNorm = 36.0589, GNorm = 0.3011, lr_0 = 1.3335e-04
+Validation auc = 0.738095
+Validation prc-auc = 0.446146
+Epoch 18
+Validation auc = 0.738095
+Validation prc-auc = 0.446146
+Epoch 19
+Validation auc = 0.738095
+Validation prc-auc = 0.446146
+Epoch 20
+Validation auc = 0.738095
+Validation prc-auc = 0.446146
+Epoch 21
+Loss = 5.1268e-01, PNorm = 36.0660, GNorm = 0.2801, lr_0 = 1.0000e-04
+Validation auc = 0.750000
+Validation prc-auc = 0.571146
+Epoch 22
+Validation auc = 0.750000
+Validation prc-auc = 0.571146
+Epoch 23
+Validation auc = 0.750000
+Validation prc-auc = 0.571146
+Epoch 24
+Validation auc = 0.761905
+Validation prc-auc = 0.640590
+Epoch 25
+Loss = 4.8731e-01, PNorm = 36.0737, GNorm = 0.2864, lr_0 = 1.0000e-04
+Loss = 3.1068e-01, PNorm = 36.0744, GNorm = 1.8313, lr_0 = 1.0000e-04
+Validation auc = 0.761905
+Validation prc-auc = 0.640590
+Epoch 26
+Validation auc = 0.761905
+Validation prc-auc = 0.640590
+Epoch 27
+Validation auc = 0.761905
+Validation prc-auc = 0.640590
+Epoch 28
+Validation auc = 0.750000
+Validation prc-auc = 0.635172
+Epoch 29
+Loss = 4.6433e-01, PNorm = 36.0821, GNorm = 1.1936, lr_0 = 1.0000e-04
+Validation auc = 0.750000
+Validation prc-auc = 0.635172
+Model 4 best validation auc = 0.761905 on epoch 24
+Loading pretrained parameter "encoder.encoder.0.cached_zero_vector".
+Loading pretrained parameter "encoder.encoder.0.W_i.weight".
+Loading pretrained parameter "encoder.encoder.0.W_h.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.weight".
+Loading pretrained parameter "encoder.encoder.0.W_o.bias".
+Loading pretrained parameter "readout.1.weight".
+Loading pretrained parameter "readout.1.bias".
+Model 4 test auc = 0.761905
+Model 4 test prc-auc = 0.640590
+Ensemble test auc = 0.738095
+Ensemble test prc-auc = 0.612415
+1-fold cross validation
+	Seed 0 ==> test auc = 0.738095
+	Seed 0 ==> test prc-auc = 0.612415
+Overall test auc = 0.738095 +/- 0.000000
+Overall test prc-auc = 0.612415 +/- 0.000000
+Elapsed time = 0:01:10

@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.03359818286283781
+ },
+ "inner_auroc": 0.8266827198715744,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__combined__random__r4f0",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "combined",
+ "split_type": "random",
+ "repeat": 4,
+ "fold": 0,
+ "n_train": 180,
+ "n_test": 46,
+ "inner_seed": 30430,
+ "outer_auroc": 0.8969754253308129,
+ "wall_seconds": 4.2
+}

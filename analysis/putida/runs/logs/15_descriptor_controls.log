@@ -1,0 +1,10 @@
+=== 2026-10-26 11:55:23 15_descriptor_controls start
+pre-registered best descriptor rung (combined/random): ag_rdkit2d
+combined lr_rdkit2d {'observed_auroc_r0': 0.8195, 'n_shuffles': 100, 'null_mean': 0.4943, 'null_sd': 0.0462, 'null_q95': 0.5619, 'p': 0.009900990099009901, 'note': 'whole pipeline incl. inner-CV C selection'}
+combined lgbm_combined {'observed_auroc_r0': 0.8468, 'n_shuffles': 100, 'null_mean': 0.4962, 'null_sd': 0.0499, 'null_q95': 0.5648, 'p': 0.009900990099009901, 'note': 'fixed-config LightGBM on combined 2D+3D features: AutoGluon proxy (ADR-025)'}
+biolog_only lr_rdkit2d {'observed_auroc_r0': 0.6978, 'n_shuffles': 100, 'null_mean': 0.485, 'null_sd': 0.0533, 'null_q95': 0.577, 'p': 0.009900990099009901, 'note': 'whole pipeline incl. inner-CV C selection'}
+biolog_only lgbm_combined {'observed_auroc_r0': 0.7288, 'n_shuffles': 100, 'null_mean': 0.4828, 'null_sd': 0.0605, 'null_q95': 0.5791, 'p': 0.009900990099009901, 'note': 'fixed-config LightGBM on combined 2D+3D features: AutoGluon proxy (ADR-025)'}
+     model     variant split_type  ece_mean  ece_sd  brier_mean  brier_sd  n_bins  prevalence
+ag_rdkit2d    combined     random    0.0725  0.0227      0.1589    0.0073      10      0.4956
+ag_rdkit2d biolog_only     random    0.0906  0.0268      0.1927    0.0095      10      0.3023
+=== 2026-10-26 12:08:03 15 exit=0

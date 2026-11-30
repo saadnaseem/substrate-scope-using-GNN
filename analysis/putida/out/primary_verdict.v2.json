@@ -1,0 +1,28 @@
+{
+  "verdict": "weakened",
+  "comparison": "AUROC(dmpnn_rdkit) - AUROC(knn_nested_best)",
+  "variant": "combined",
+  "split_type": "random",
+  "n": 226,
+  "prevalence": 0.4956,
+  "auroc_dmpnn": 0.8384,
+  "auroc_knn": 0.8254,
+  "delta": 0.0131,
+  "ci95_bca": [
+    -0.01,
+    0.0371
+  ],
+  "bootstrap_p": 0.27886056971514245,
+  "nadeau_bengio_p": 0.3327903656476383,
+  "nadeau_bengio_t": 0.9885,
+  "decision_rule": "upheld if BCa CI excludes 0 in D-MPNN favour; weakened if CI contains 0 but point favours D-MPNN; withdrawn if baseline >= D-MPNN",
+  "pre_registered": "sdd/specs/032-putida-model-comparison/plan.md \u00a71 (ADR-022)",
+  "best_descriptor_rung": "ag_nested_best",
+  "confounded": true,
+  "source_prior_auroc": 0.8314,
+  "source_prior_ci95": [
+    0.7794,
+    0.8803
+  ],
+  "confound_note": "the primary table is `combined`, where a comparator with no molecular input (evidence source only) reaches the AUROC above; the D-MPNN point estimate lies inside its 95% CI. The Biolog-only rows in pairwise_tests.v2.csv are the de-confounded reading (ADR-016, ADR-023)."
+}

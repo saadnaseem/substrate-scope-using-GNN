@@ -1,0 +1,159 @@
+{
+  "train": {
+    "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 2 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/train --save_smiles_splits --extra_metrics prc-auc",
+    "rc": 0,
+    "seconds": 5.57,
+    "splits_match_intended": {
+      "train": true,
+      "val": true,
+      "test": true
+    },
+    "split_indices_match": [
+      true,
+      true,
+      true
+    ],
+    "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc,Mean prc-auc,Standard deviation prc-auc,Fold 0 prc-auc\nACTIVITY,0.75,0.0,0.75,0.7083333333333333,0.0,0.7083333333333333\n",
+    "predict": {
+      "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_predict --test_path <REPO>/analysis/putida/runs/smoke/test_fold.csv --checkpoint_dir <REPO>/analysis/putida/runs/smoke/train --preds_path <REPO>/analysis/putida/runs/smoke/preds_test_fold.csv --features_generator rdkit_2d_normalized --no_features_scaling --no_cuda --num_workers 0",
+      "rc": 0,
+      "seconds": 2.69,
+      "n_preds": 6
+    }
+  },
+  "guards": {
+    "rdkit_norm_without_no_features_scaling": {
+      "rc": 1,
+      "raises": true
+    },
+    "val_fold_index_0_default_sizes": {
+      "rc": 1,
+      "raises": true
+    },
+    "val_fold_index_0_with_split_sizes_0.8_0.2_0": {
+      "rc": 0
+    }
+  },
+  "hyperopt": {
+    "predetermined": {
+      "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_hyperopt --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 4 --num_iters 2 --search_parameter_keywords basic --hyperopt_seed 0 --config_save_path <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/best_config.json --save_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/trials --log_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined --hyperopt_checkpoint_dir <REPO>/analysis/putida/runs/smoke/hyperopt_predetermined/hyperopt_checkpoints",
+      "rc": 0,
+      "seconds": 11.18,
+      "best_config": {
+        "depth": 5,
+        "dropout": 0.1,
+        "ffn_hidden_size": 1700,
+        "ffn_num_layers": 1,
+        "hidden_size": 1700
+      },
+      "files": [
+        "best_config.json",
+        "hyperopt_checkpoints/0.pkl",
+        "hyperopt_checkpoints/1.pkl",
+        "hyperopt_checkpoints/hyperopt_seeds.txt",
+        "quiet.log",
+        "trials/trial_seed_0/args.json",
+        "trials/trial_seed_0/fold_0/model_0/events.out.tfevents.1791787312.SNaseem-M06.local",
+        "trials/trial_seed_0/fold_0/model_0/model.pt",
+        "trials/trial_seed_0/fold_0/test_scores.json",
+        "trials/trial_seed_0/quiet.log",
+        "trials/trial_seed_0/test_scores.csv",
+        "trials/trial_seed_0/verbose.log",
+        "trials/trial_seed_1/args.json",
+        "trials/trial_seed_1/fold_0/model_0/events.out.tfevents.1791787315.SNaseem-M06.local",
+        "trials/trial_seed_1/fold_0/model_0/model.pt",
+        "trials/trial_seed_1/fold_0/test_scores.json",
+        "trials/trial_seed_1/test_scores.csv",
+        "verbose.log"
+      ]
+    },
+    "index_predetermined": {
+      "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_hyperopt --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type index_predetermined --crossval_index_file <REPO>/analysis/putida/runs/smoke/crossval_index_inner3.pkl --features_generator rdkit_2d_normalized --no_features_scaling --epochs 4 --num_iters 2 --search_parameter_keywords basic --hyperopt_seed 0 --config_save_path <REPO>/analysis/putida/runs/smoke/hyperopt_index_predetermined/best_config.json --save_dir <REPO>/analysis/putida/runs/smoke/hyperopt_index_predetermined/trials --log_dir <REPO>/analysis/putida/runs/smoke/hyperopt_index_predetermined --hyperopt_checkpoint_dir <REPO>/analysis/putida/runs/smoke/hyperopt_index_predetermined/hyperopt_checkpoints",
+      "rc": 0,
+      "seconds": 17.14,
+      "best_config": {
+        "depth": 6,
+        "dropout": 0.05,
+        "ffn_hidden_size": 1800,
+        "ffn_num_layers": 1,
+        "hidden_size": 1800
+      },
+      "n_trial_dirs": 1,
+      "folds_per_trial": [
+        6
+      ]
+    }
+  },
+  "interpret": {
+    "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_interpret --data_path <REPO>/analysis/putida/runs/smoke/interpret_5.csv --checkpoint_dir <REPO>/analysis/putida/runs/smoke/train --property_id 1 --features_generator rdkit_2d_normalized --no_features_scaling --rollout 2 --min_atoms 8 --max_atoms 20 --prop_delta 0.5 --no_cuda > analysis/putida/runs/smoke/interpret_5_out.csv",
+    "rc": 0,
+    "seconds": 51.96,
+    "stdout_tail": [
+      "['N[C@@H](CC(O)=O)C(O)=O'],0.480,,",
+      "['O=C([C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO)O'],0.473,,",
+      "['O=C(O)CCC/N=C(N)\\\\N'],0.431,,",
+      "['OC(CO)COP(O)(O)=O'],0.440,,",
+      "['O[C@H]1[C@H](O[C@@H]([C@@H]([C@H]1O)O)OC[C@H]2O[C@@H]([C@@H]([C@H]([C@H]2O)O)O)O[C@H]3[C@H](O[C@@H]([C@H]([C@@H]3O)O)CO)O[C@@]4(O[C@@H]([C@H]([C@@H]4O)O)CO)CO)CO'],0.430,,",
+      "Elapsed time = 0:00:47"
+    ]
+  },
+  "timing": {
+    "threads_unset__hidden300_depth3_ffn2": {
+      "rc": 0,
+      "wall_seconds": 20.11,
+      "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 300 --depth 3 --ffn_num_layers 2 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_unset__hidden300_depth3_ffn2 --quiet",
+      "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc\nACTIVITY,0.9292307692307692,0.0,0.9292307692307692\n"
+    },
+    "threads_1__hidden300_depth3_ffn2": {
+      "rc": 0,
+      "wall_seconds": 17.0,
+      "cmd": "OMP_NUM_THREADS=1 <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 300 --depth 3 --ffn_num_layers 2 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_1__hidden300_depth3_ffn2 --quiet",
+      "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc\nACTIVITY,0.9292307692307692,0.0,0.9292307692307692\n"
+    },
+    "threads_2__hidden300_depth3_ffn2": {
+      "rc": 0,
+      "wall_seconds": 19.57,
+      "cmd": "OMP_NUM_THREADS=2 <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 300 --depth 3 --ffn_num_layers 2 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_2__hidden300_depth3_ffn2 --quiet",
+      "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc\nACTIVITY,0.9292307692307692,0.0,0.9292307692307692\n"
+    },
+    "threads_4__hidden300_depth3_ffn2": {
+      "rc": 0,
+      "wall_seconds": 20.15,
+      "cmd": "OMP_NUM_THREADS=4 <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 300 --depth 3 --ffn_num_layers 2 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_4__hidden300_depth3_ffn2 --quiet",
+      "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc\nACTIVITY,0.9292307692307692,0.0,0.9292307692307692\n"
+    },
+    "threads_unset__hidden600_depth6_ffn3": {
+      "rc": 0,
+      "wall_seconds": 37.33,
+      "cmd": "<HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 600 --depth 6 --ffn_num_layers 3 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_unset__hidden600_depth6_ffn3 --quiet",
+      "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc\nACTIVITY,0.9046153846153846,0.0,0.9046153846153846\n"
+    },
+    "threads_1__hidden600_depth6_ffn3": {
+      "rc": 0,
+      "wall_seconds": 41.69,
+      "cmd": "OMP_NUM_THREADS=1 <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/timing_data_261.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/timing_folds.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --no_features_scaling --epochs 30 --hidden_size 600 --depth 6 --ffn_num_layers 3 --ensemble_size 1 --seed 0 --pytorch_seed 0 --save_dir <REPO>/analysis/putida/runs/smoke/timing_threads_1__hidden600_depth6_ffn3 --quiet",
+      "test_scores": "Task,Mean auc,Standard deviation auc,Fold 0 auc\nACTIVITY,0.9076923076923077,0.0,0.9076923076923077\n"
+    }
+  },
+  "timing_manual_shell": {
+    "parallel8_threads1_hidden300_depth3": {
+      "wall_seconds_for_8_fits": 42,
+      "per_process_elapsed_s": [
+        31,
+        30,
+        32,
+        26,
+        27,
+        25,
+        30,
+        27
+      ],
+      "note": "8 concurrent chemprop_train processes, OMP_NUM_THREADS=1, --pytorch_seed 0..7, runs/smoke/parallel8_threads1/"
+    },
+    "ensemble5_single_process_threads_unset_hidden300_depth3": {
+      "wall_seconds": 152,
+      "note": "runs/smoke/ens5_threads_unset/; slower than 5 x single fits, other Phase P jobs were sharing the CPU"
+    },
+    "caveat": "machine (M1 Max, 10 cores) was shared with other concurrently running analysis jobs; timings are indicative, +-30%"
+  }
+}

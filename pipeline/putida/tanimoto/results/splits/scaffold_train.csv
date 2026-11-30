@@ -1,0 +1,194 @@
+compound,activity,smiles_original,smiles_canonical,mol_valid,salt_flag,MW,num_atoms,num_heavy_atoms,num_rings,num_hbd,num_hba,logp,chem_class,mw_flag
+L-Arabinose,0,O=C[C@H](O)[C@@H](O)[C@@H](O)CO,O=C[C@H](O)[C@@H](O)[C@@H](O)CO,True,False,150.053,10,10,0,4,5,-2.74,Sugar/Polyol,ok
+D-Saccharic Acid,1,OC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O,O=C(O)[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)C(=O)O,True,False,210.038,14,14,0,6,6,-3.401,Sugar/Polyol,ok
+Succinic Acid,1,C(CCC(=O)O)(=O)O,O=C(O)CCC(=O)O,True,False,118.027,8,8,0,2,2,-0.064,Organic Acid,ok
+D-Galactose,0,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,True,False,180.063,12,12,0,5,6,-3.379,Sugar/Polyol,ok
+L-Aspartic Acid,1,N[C@@H](CC(=O)O)C(=O)O,N[C@@H](CC(=O)O)C(=O)O,True,False,133.038,9,9,0,3,3,-1.127,Amino Acid,ok
+D-Alanine,1,N[C@H](C)C(=O)O,C[C@@H](N)C(=O)O,True,False,89.048,6,6,0,2,2,-0.582,Amino Acid,ok
+D-Mannose,1,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,True,False,180.063,12,12,0,5,6,-3.379,Sugar/Polyol,ok
+Dulcitol,0,C([C@H]([C@@H]([C@@H]([C@H](CO)O)O)O)O)O,OC[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)CO,True,False,182.079,12,12,0,6,6,-3.585,Sugar/Polyol,ok
+D-Serine,0,N[C@H](CO)C(=O)O,N[C@H](CO)C(=O)O,True,False,105.043,7,7,0,3,3,-1.609,Amino Acid,ok
+D-Sorbitol,0,OC[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,OC[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)CO,True,False,182.079,12,12,0,6,6,-3.585,Sugar/Polyol,ok
+Glycerol,1,C(C(CO)O)O,OCC(O)CO,True,False,92.047,6,6,0,3,3,-1.668,Sugar/Polyol,ok
+L-Fucose,0,O=C[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)C,C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)C=O,True,False,164.068,11,11,0,4,5,-2.351,Sugar/Polyol,ok
+D-Glucuronic Acid,1,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O,True,False,194.043,13,13,0,5,6,-3.287,Sugar/Polyol,ok
+D-Gluconic Acid,1,O=C([C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO)O,O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,True,False,196.058,13,13,0,6,6,-3.493,Sugar/Polyol,ok
+"D,L-_-Glycerol-Phosphate",0,C(C(COP(=O)(O)O)O)O,O=P(O)(O)OCC(O)CO,True,False,172.014,10,10,0,4,4,-1.551,Sugar/Polyol,ok
+D-Xylose,0,O=C[C@H](O)[C@@H](O)[C@H](O)CO,O=C[C@H](O)[C@@H](O)[C@H](O)CO,True,False,150.053,10,10,0,4,5,-2.74,Sugar/Polyol,ok
+L-Lactic Acid,1,C([C@@H](O)C)(=O)O,C[C@H](O)C(=O)O,True,False,90.032,6,6,0,2,2,-0.548,Organic Acid,ok
+Formic Acid,0,C(=O)O,O=CO,True,False,46.005,3,3,0,1,1,-0.299,Organic Acid,ok
+D-Mannitol,0,C([C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO)O,OC[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,True,False,182.079,12,12,0,6,6,-3.585,Sugar/Polyol,ok
+L-Glutamic Acid,1,N[C@@H](CCC(=O)O)C(=O)O,N[C@@H](CCC(=O)O)C(=O)O,True,False,147.053,10,10,0,3,3,-0.737,Amino Acid,ok
+D-Glucose-6-Phosphate,0,P(=O)(O)(O)OC[C@H]([C@H]([C@@H]([C@H](C=O)O)O)O)O,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O,True,False,260.03,16,16,0,6,7,-3.262,Sugar/Polyol,ok
+"D,L-Malic Acid",1,C(C(C(=O)O)O)C(=O)O,O=C(O)CC(O)C(=O)O,True,False,134.022,9,9,0,3,3,-1.093,Organic Acid,ok
+D-Ribose,0,O=C[C@H](O)[C@H](O)[C@H](O)CO,O=C[C@H](O)[C@H](O)[C@H](O)CO,True,False,150.053,10,10,0,4,5,-2.74,Sugar/Polyol,ok
+L-Rhamnose,0,O=C[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)C,C[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)C=O,True,False,164.068,11,11,0,4,5,-2.351,Sugar/Polyol,ok
+D-Fructose,1,OCC(=O)[C@@H](O)[C@H](O)[C@H](O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,True,False,180.063,12,12,0,5,6,-3.377,Sugar/Polyol,ok
+Acetic Acid,1,C(C)(=O)O,CC(=O)O,True,False,60.021,4,4,0,1,1,0.091,Organic Acid,ok
+L-Asparagine,1,N[C@@H](CC(N)=O)C(=O)O,NC(=O)C[C@H](N)C(=O)O,True,False,132.053,9,9,0,3,3,-1.726,Amino Acid,ok
+D-Aspartic Acid,0,N[C@H](CC(=O)O)C(=O)O,N[C@H](CC(=O)O)C(=O)O,True,False,133.038,9,9,0,3,3,-1.127,Amino Acid,ok
+D-Glucosaminic Acid,0,C([C@H]([C@H]([C@@H]([C@H](C(=O)O)N)O)O)O)O,N[C@@H](C(=O)O)[C@@H](O)[C@H](O)[C@H](O)CO,True,False,195.074,13,13,0,6,6,-3.527,Sugar/Polyol,ok
+"1,2-Propanediol",0,C(C(C)O)O,CC(O)CO,True,False,76.052,5,5,0,2,2,-0.64,Sugar/Polyol,ok
+α-Keto-Glutaric Acid,0,O=C(C(=O)O)CCC(=O)O,O=C(O)CCC(=O)C(=O)O,True,False,146.022,10,10,0,2,3,-0.495,Organic Acid,ok
+α-Keto-Butyric Acid,0,O=C(C(=O)O)CC,CCC(=O)C(=O)O,True,False,102.032,7,7,0,1,2,0.05,Organic Acid,ok
+L-Glutamine,1,N[C@@H](CCC(N)=O)C(=O)O,NC(=O)CC[C@H](N)C(=O)O,True,False,146.069,10,10,0,3,3,-1.336,Amino Acid,ok
+m-Tartaric Acid,0,[C@@H]([C@@H](C(=O)O)O)(C(=O)O)O,O=C(O)[C@@H](O)[C@@H](O)C(=O)O,True,False,150.016,10,10,0,4,4,-2.123,Sugar/Polyol,ok
+D-Fructose-6-Phosphate,0,P(=O)(O)(O)OC[C@H]([C@H]([C@@H](C(CO)=O)O)O)O,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O,True,False,260.03,16,16,0,6,7,-3.26,Sugar/Polyol,ok
+α-Hydroxy Butyric Acid,0,OC(C(=O)O)CC,CCC(O)C(=O)O,True,False,104.047,7,7,0,2,2,-0.158,Organic Acid,ok
+Adonitol,0,C([C@H](C([C@H](CO)O)O)O)O,OC[C@@H](O)C(O)[C@@H](O)CO,True,False,152.068,10,10,0,5,5,-2.946,Sugar/Polyol,ok
+Glycyl-L-Aspartic Acid,0,NCC(=O)N[C@@H](CC(=O)O)C(=O)O,NCC(=O)N[C@@H](CC(=O)O)C(=O)O,True,False,190.059,13,13,0,4,4,-2.011,Amino Acid,ok
+Citric Acid,1,C(CC(O)(C(=O)O)CC(=O)O)(=O)O,O=C(O)CC(O)(CC(=O)O)C(=O)O,True,False,192.027,13,13,0,4,4,-1.248,Organic Acid,ok
+D-Threonine,0,N[C@H]([C@@H](O)C)C(=O)O,C[C@H](O)[C@@H](N)C(=O)O,True,False,119.058,8,8,0,3,3,-1.221,Amino Acid,ok
+Fumaric Acid,1,C(\C=C\C(=O)O)(=O)O,O=C(O)/C=C/C(=O)O,True,False,116.011,8,8,0,2,2,-0.288,Organic Acid,ok
+Bromo Succinic Acid,0,BrC(C(=O)O)CC(=O)O,O=C(O)CC(Br)C(=O)O,True,False,195.937,9,9,0,2,2,0.309,Organic Acid,ok
+Propionic Acid,1,C(CC)(=O)O,CCC(=O)O,True,False,74.037,5,5,0,1,1,0.481,Organic Acid,ok
+Mucic Acid,1,[C@@H]([C@@H]([C@H](C(=O)O)O)O)([C@@H](C(=O)O)O)O,O=C(O)[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)C(=O)O,True,False,210.038,14,14,0,6,6,-3.401,Sugar/Polyol,ok
+Glycolic Acid,0,C(CO)(=O)O,O=C(O)CO,True,False,76.016,5,5,0,2,2,-0.937,Organic Acid,ok
+Glyoxylic Acid,0,C(C=O)(=O)O,O=CC(=O)O,True,False,74.0,5,5,0,1,2,-0.73,Organic Acid,ok
+Glycyl-L-Glutamic Acid,1,NCC(=O)N[C@@H](CCC(=O)O)C(=O)O,NCC(=O)N[C@@H](CCC(=O)O)C(=O)O,True,False,204.075,14,14,0,4,4,-1.621,Amino Acid,ok
+Tricarballylic Acid,0,C(CC(C(=O)O)CC(=O)O)(=O)O,O=C(O)CC(CC(=O)O)C(=O)O,True,False,176.032,12,12,0,3,3,-0.363,Organic Acid,ok
+L-Serine,1,N[C@@H](CO)C(=O)O,N[C@@H](CO)C(=O)O,True,False,105.043,7,7,0,3,3,-1.609,Amino Acid,ok
+L-Threonine,0,N[C@@H]([C@H](O)C)C(=O)O,C[C@@H](O)[C@H](N)C(=O)O,True,False,119.058,8,8,0,3,3,-1.221,Amino Acid,ok
+L-Alanine,1,N[C@@H](C)C(=O)O,C[C@H](N)C(=O)O,True,False,89.048,6,6,0,2,2,-0.582,Amino Acid,ok
+L-Alanyl-Glycine,1,N[C@@H](C)C(=O)NCC(=O)O,C[C@H](N)C(=O)NCC(=O)O,True,False,146.069,10,10,0,3,3,-1.466,Amino Acid,ok
+Acetoacetic Acid,0,C(CC(=O)C)(=O)O,CC(=O)CC(=O)O,True,False,102.032,7,7,0,1,2,0.05,Organic Acid,ok
+Mono Methyl Succinate,0,C(CCC(=O)[O-])(=O)OC,COC(=O)CCC(=O)[O-],True,False,131.035,9,9,0,0,4,-1.31,Other,ok
+Methyl Pyruvate,1,C(C(=O)C)(=O)OC,COC(=O)C(C)=O,True,False,102.032,7,7,0,0,3,-0.252,Other,ok
+D-Malic Acid,0,C([C@H](O)CC(=O)O)(=O)O,O=C(O)C[C@@H](O)C(=O)O,True,False,134.022,9,9,0,3,3,-1.093,Organic Acid,ok
+L-Malic Acid,1,C([C@@H](O)CC(=O)O)(=O)O,O=C(O)C[C@H](O)C(=O)O,True,False,134.022,9,9,0,3,3,-1.093,Organic Acid,ok
+D-Psicose,0,OCC(=O)[C@H](O)[C@H](O)[C@H](O)CO,O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,True,False,180.063,12,12,0,5,6,-3.377,Sugar/Polyol,ok
+L-Lyxose,0,O=C[C@H](O)[C@H](O)[C@@H](O)CO,O=C[C@H](O)[C@H](O)[C@@H](O)CO,True,False,150.053,10,10,0,4,5,-2.74,Sugar/Polyol,ok
+Glucronamide,0,C(=O)[C@@H]([C@H]([C@@H]([C@@H](C(=O)N)O)O)O)O,NC(=O)[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)C=O,True,False,193.059,13,13,0,5,6,-3.886,Sugar/Polyol,ok
+Pyruvic Acid,1,C(C(=O)C)(=O)O,CC(=O)C(=O)O,True,False,88.016,6,6,0,1,2,-0.34,Organic Acid,ok
+D-Galacturonic Acid,1,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)C(=O)O,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)C(=O)O,True,False,194.043,13,13,0,5,6,-3.287,Sugar/Polyol,ok
+2-Aminoethanol,1,NCCO,NCCO,True,False,61.053,4,4,0,2,2,-1.063,Amine,ok
+D-Arabinose,0,O=C[C@@H](O)[C@H](O)[C@H](O)CO,O=C[C@@H](O)[C@H](O)[C@H](O)CO,True,False,150.053,10,10,0,4,5,-2.74,Sugar/Polyol,ok
+D-Arabitol,0,C([C@H](C([C@@H](CO)O)O)O)O,OC[C@@H](O)C(O)[C@H](O)CO,True,False,152.068,10,10,0,5,5,-2.946,Sugar/Polyol,ok
+L-Arabitol,0,C([C@@H](C([C@H](CO)O)O)O)O,OC[C@H](O)C(O)[C@@H](O)CO,True,False,152.068,10,10,0,5,5,-2.946,Sugar/Polyol,ok
+2-Deoxy-D-Ribose,0,O=CC[C@H](O)[C@H](O)CO,O=CC[C@H](O)[C@H](O)CO,True,False,134.058,9,9,0,3,4,-1.71,Sugar/Polyol,ok
+i-Erythritol,0,C([C@H]([C@H](CO)O)O)O,OC[C@@H](O)[C@@H](O)CO,True,False,122.058,8,8,0,4,4,-2.307,Sugar/Polyol,ok
+D-Fucose,0,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)C,C[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)C=O,True,False,164.068,11,11,0,4,5,-2.351,Sugar/Polyol,ok
+L-Glucose,0,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,True,False,180.063,12,12,0,5,6,-3.379,Sugar/Polyol,ok
+3-Methyl Glucose,0,C[C@]([C@H](C=O)O)(O)[C@H](O)[C@H](O)CO,C[C@](O)([C@H](O)[C@H](O)CO)[C@@H](O)C=O,True,False,194.079,13,13,0,5,6,-2.989,Sugar/Polyol,ok
+L-Sorbose,0,OCC(=O)[C@@H](O)[C@H](O)[C@@H](O)CO,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO,True,False,180.063,12,12,0,5,6,-3.377,Sugar/Polyol,ok
+D-Tagatose,0,OCC(=O)[C@@H](O)[C@@H](O)[C@H](O)CO,O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO,True,False,180.063,12,12,0,5,6,-3.377,Sugar/Polyol,ok
+N-Acetyl-D-Glucosaminitol,0,CC(=O)N[C@@H](CO)[C@H]([C@@H]([C@@H](CO)O)O)O,CC(=O)N[C@@H](CO)[C@@H](O)[C@H](O)[C@H](O)CO,True,False,223.106,15,15,0,6,6,-3.442,Sugar/Polyol,ok
+γ-Amino Butyric Acid,1,NCCCC(=O)O,NCCCC(=O)O,True,False,103.063,7,7,0,2,2,-0.19,Organic Acid,ok
+δ-Amino Valeric Acid,1,NCCCCC(=O)O,NCCCCC(=O)O,True,False,117.079,8,8,0,2,2,0.2,Organic Acid,ok
+Butyric Acid,1,C(CCC)(=O)O,CCCC(=O)O,True,False,88.052,6,6,0,1,1,0.871,Organic Acid,ok
+Capric Acid,1,OC(=O)CCCCCCCCC,CCCCCCCCCC(=O)O,True,False,172.146,12,12,0,1,1,3.212,Organic Acid,ok
+Caproic Acid,1,C(CCCCC)(=O)O,CCCCCC(=O)O,True,False,116.084,8,8,0,1,1,1.651,Organic Acid,ok
+citraconic acid,0,C(\C(\C)=C/C(=O)O)(=O)O,C/C(=C/C(=O)O)C(=O)O,True,False,130.027,9,9,0,2,2,0.102,Organic Acid,ok
+Citramalic Acid,0,C(CC(C)(O)C(=O)O)(=O)O,CC(O)(CC(=O)O)C(=O)O,True,False,148.037,10,10,0,3,3,-0.703,Organic Acid,ok
+ß-Hydroxy Butyric Acid,1,OC(CC(=O)O)C,CC(O)CC(=O)O,True,False,104.047,7,7,0,2,2,-0.158,Organic Acid,ok
+α-Keto-Valeric Acid,0,O=C(C(=O)O)CCC,CCCC(=O)C(=O)O,True,False,116.047,8,8,0,1,2,0.44,Organic Acid,ok
+Itaconic Acid,0,C(C(=C)CC(=O)O)(=O)O,C=C(CC(=O)O)C(=O)O,True,False,130.027,9,9,0,2,2,0.102,Organic Acid,ok
+5-Keto-D-Gluconic Acid,0,C(C(=O)[C@H]([C@@H]([C@H](C(=O)O)O)O)O)O,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)C(=O)O,True,False,194.043,13,13,0,5,6,-3.285,Sugar/Polyol,ok
+D-Lactic Acid Methyl Ester,0,COC([C@H](O)C)=O,COC(=O)[C@@H](C)O,True,False,104.047,7,7,0,1,3,-0.46,Other,ok
+Malonic Acid,0,C(CC(=O)O)(=O)O,O=C(O)CC(=O)O,True,False,104.011,7,7,0,2,2,-0.454,Organic Acid,ok
+Oxalic Acid,0,C(C(=O)O)(=O)O,O=C(O)C(=O)O,True,False,89.995,6,6,0,2,2,-0.844,Organic Acid,ok
+Oxalomalic Acid,0,C(C(=O)O)C(C(=O)C(=O)O)(C(=O)O)O,O=C(O)CC(O)(C(=O)O)C(=O)C(=O)O,True,False,206.006,14,14,0,4,5,-2.07,Organic Acid,ok
+Sebacic Acid,0,C(CCCCCCCCC(=O)O)(=O)O,O=C(O)CCCCCCCCC(=O)O,True,False,202.121,14,14,0,2,2,2.276,Organic Acid,ok
+Sorbic Acid,0,C(\C=C\C=C\C)(=O)O,C/C=C/C=C/C(=O)O,True,False,112.052,8,8,0,1,1,1.203,Organic Acid,ok
+Succinamic Acid,0,C(CCC(=O)N)(=O)O,NC(=O)CCC(=O)O,True,False,117.043,8,8,0,2,2,-0.663,Organic Acid,ok
+D-Tartaric Acid,0,C([C@@H](O)[C@H](O)C(=O)O)(=O)O,O=C(O)[C@@H](O)[C@H](O)C(=O)O,True,False,150.016,10,10,0,4,4,-2.123,Sugar/Polyol,ok
+L-Tartaric Acid,0,C([C@H](O)[C@@H](O)C(=O)O)(=O)O,O=C(O)[C@H](O)[C@@H](O)C(=O)O,True,False,150.016,10,10,0,4,4,-2.123,Sugar/Polyol,ok
+Acetamide,0,CC(=O)N,CC(N)=O,True,False,59.037,4,4,0,1,1,-0.508,Other,ok
+L-Alaninamide,0,N[C@@H](C)C(=O)N,C[C@H](N)C(N)=O,True,False,88.064,6,6,0,2,2,-1.181,Amine,ok
+N-Acetyl-L-Glutamic Acid,0,C(C)(=O)N[C@@H](CCC(=O)O)C(=O)O,CC(=O)N[C@@H](CCC(=O)O)C(=O)O,True,False,189.064,13,13,0,3,3,-0.559,Amino Acid,ok
+L-Arginine,1,N[C@@H](CCCNC(N)=N)C(=O)O,N=C(N)NCCC[C@H](N)C(=O)O,True,False,174.112,12,12,0,5,3,-1.338,Amino Acid,ok
+Glycine,0,C(C(=O)O)N,NCC(=O)O,True,False,75.032,5,5,0,2,2,-0.97,Amino Acid,ok
+L-Homoserine,0,N[C@@H](CCO)C(=O)O,N[C@@H](CCO)C(=O)O,True,False,119.058,8,8,0,3,3,-1.219,Amino Acid,ok
+L-Isoleucine,1,N[C@@H]([C@@H](C)CC)C(=O)O,CC[C@H](C)[C@H](N)C(=O)O,True,False,131.095,9,9,0,2,2,0.444,Amino Acid,ok
+L-Leucine,0,N[C@@H](CC(C)C)C(=O)O,CC(C)C[C@H](N)C(=O)O,True,False,131.095,9,9,0,2,2,0.444,Amino Acid,ok
+L-Lysine,1,N[C@@H](CCCCN)C(=O)O,NCCCC[C@H](N)C(=O)O,True,False,146.106,10,10,0,3,3,-0.473,Amino Acid,ok
+L-Methionine,0,N[C@@H](CCSC)C(=O)O,CSCC[C@H](N)C(=O)O,True,False,149.051,9,9,0,2,3,0.151,Amino Acid,ok
+L-Ornithine,1,N[C@@H](CCCN)C(=O)O,NCCC[C@H](N)C(=O)O,True,False,132.09,9,9,0,3,3,-0.863,Amino Acid,ok
+L-Valine,1,N[C@@H](C(C)C)C(=O)O,CC(C)[C@H](N)C(=O)O,True,False,117.079,8,8,0,2,2,0.054,Amino Acid,ok
+"D,L-Carnitine",1,C[N+](C)(C)CC(CC(=O)[O-])O,C[N+](C)(C)CC(O)CC(=O)[O-],True,False,161.105,11,11,0,1,3,-1.806,Other,ok
+Sec-Butylamine,0,C(C)(CC)N,CCC(C)N,True,False,73.089,5,5,0,1,1,0.744,Amine,ok
+Putrescine,1,C(CCN)CN,NCCCCN,True,False,88.1,6,6,0,2,2,-0.316,Amine,ok
+Dihydroxy Acetone,0,OC(C(C)=O)O,CC(=O)C(O)O,True,False,90.032,6,6,0,2,3,-1.114,Other,ok
+"2,3-Butanediol",0,CC(C(C)O)O,CC(O)C(C)O,True,False,90.068,6,6,0,2,2,-0.252,Sugar/Polyol,ok
+"2,3-Butanedione",0,CC(C(C)=O)=O,CC(=O)C(C)=O,True,False,86.037,6,6,0,0,2,0.164,Other,ok
+3-Hydroxy-2-Butanone,0,OC(C(C)=O)C,CC(=O)C(C)O,True,False,88.052,6,6,0,1,2,-0.044,Other,ok
+"1,3-butandiol",1,C(CC(C)O)O,CC(O)CCO,True,False,90.068,6,6,0,2,2,-0.25,Other,ok
+"1,4-butandiol",1,C(CCCO)O,OCCCCO,True,False,90.068,6,6,0,2,2,-0.249,Other,ok
+"1,5-pentanediol",1,C(CCCCO)O,OCCCCCO,True,False,104.084,7,7,0,2,2,0.141,Other,ok
+1-pentanol,1,C(CCCC)O,CCCCCO,True,False,88.089,6,6,0,1,1,1.169,Other,ok
+2-methyl-1-butanol,1,CC(CO)CC,CCC(C)CO,True,False,88.089,6,6,0,1,1,1.025,Other,ok
+3-methyl-1-butanol,1,CC(CCO)C,CC(C)CCO,True,False,88.089,6,6,0,1,1,1.025,Other,ok
+3-methyl-2-oxobutanoic acid,1,CC(C(C(=O)O)=O)C,CC(C)C(=O)C(=O)O,True,False,116.047,8,8,0,1,2,0.296,Organic Acid,ok
+3-methyl-2-oxopentanoic acid,1,CC(C(C(=O)O)=O)CC,CCC(C)C(=O)C(=O)O,True,False,130.063,9,9,0,1,2,0.686,Organic Acid,ok
+3-methyl-3-butenol,1,CC(CCO)=C,C=C(C)CCO,True,False,86.073,6,6,0,1,1,0.945,Other,ok
+3-hydroxyvalerate,1,OC(CC(=O)[O-])CC,CCC(O)CC(=O)[O-],True,False,117.056,8,8,0,1,3,-1.103,Other,ok
+4-methyl-2-oxopentanoic acid,1,CC(CC(C(=O)O)=O)C,CC(C)CC(=O)C(=O)O,True,False,130.063,9,9,0,1,2,0.686,Organic Acid,ok
+butanol,1,CCCCO,CCCCO,True,False,74.073,5,5,0,1,1,0.779,Other,ok
+butyl stearate,1,CCCCCCCCCCCCCCCCCC(=O)OCCCC,CCCCCCCCCCCCCCCCCC(=O)OCCCC,True,False,340.334,24,24,0,0,2,7.591,Fatty Acid,ok
+D-lysine,1,N[C@H](CCCCN)C(=O)O,NCCCC[C@@H](N)C(=O)O,True,False,146.106,10,10,0,3,3,-0.473,Amino Acid,ok
+ethanol,1,CCO,CCO,True,False,46.042,3,3,0,1,1,-0.001,Other,ok
+heptanoic acid,1,C(CCCCCC)(=O)O,CCCCCCC(=O)O,True,False,130.099,9,9,0,1,1,2.041,Organic Acid,ok
+Lauric acid,1,C(CCCCCCCCCCC)(=O)O,CCCCCCCCCCCC(=O)O,True,False,200.178,14,14,0,1,1,3.992,Organic Acid,ok
+Levulinic acid,1,C(CCC(=O)C)(=O)O,CC(=O)CCC(=O)O,True,False,116.047,8,8,0,1,2,0.44,Organic Acid,ok
+myristic,1,CCCCCCCCCCCCCC(=O)O,CCCCCCCCCCCCCC(=O)O,True,False,228.209,16,16,0,1,1,4.772,Organic Acid,ok
+nonanoic,1,CCCCCCCCC(=O)O,CCCCCCCCC(=O)O,True,False,158.131,11,11,0,1,1,2.822,Organic Acid,ok
+octanoic,1,CCCCCCCC(=O)O,CCCCCCCC(=O)O,True,False,144.115,10,10,0,1,1,2.431,Organic Acid,ok
+oleic,1,CCCCCCCC/C=C\CCCCCCCC(=O)O,CCCCCCCC/C=C\CCCCCCCC(=O)O,True,False,282.256,20,20,0,1,1,6.109,Organic Acid,ok
+acetate,1,CC(=O)[O-],CC(=O)[O-],True,False,59.014,4,4,0,0,2,-1.244,Other,ok
+butyrate,1,CCCC(=O)[O-],CCCC(=O)[O-],True,False,87.045,6,6,0,0,2,-0.464,Other,ok
+propionate,1,CCC(=O)[O-],CCC(=O)[O-],True,False,73.03,5,5,0,0,2,-0.854,Other,ok
+succinate,1,C(CC(=O)[O-])C(=O)[O-],O=C([O-])CCC(=O)[O-],True,False,116.012,8,8,0,0,4,-2.734,Other,ok
+valeric,1,CCCCC(O)=O,CCCCC(=O)O,True,False,102.068,7,7,0,1,1,1.261,Organic Acid,ok
+"1,6-Hexanediamine",1,C(CCCCCN)N,NCCCCCCN,True,False,116.131,8,8,0,2,2,0.464,Amine,ok
+3-aminobutyric,1,CC(CC(=O)O)N,CC(N)CC(=O)O,True,False,103.063,7,7,0,2,2,-0.192,Organic Acid,ok
+4-Guanidinobutyric,1,C(CC(=O)[O-])C[NH+]=C(N)N,NC(N)=[NH+]CCCC(=O)[O-],True,False,145.085,10,10,0,3,2,-4.129,Amine,ok
+Beta-alanine,1,NCCC(=O)O,NCCC(=O)O,True,False,89.048,6,6,0,2,2,-0.58,Organic Acid,ok
+Betaine,1,C[N+](C)(C)CC(=O)[O-],C[N+](C)(C)CC(=O)[O-],True,False,117.079,8,8,0,0,2,-1.557,Other,ok
+Cadaverine,1,C(CCN)CCN,NCCCCCN,True,False,102.116,7,7,0,2,2,0.074,Amine,ok
+Carnitine Hydrochloride,1,C[N+](C)(C)CC(CC(=O)O)O.[Cl-],C[N+](C)(C)CC(O)CC(=O)O,True,True,162.112,11,11,0,2,2,-0.472,Organic Acid,ok
+Choline chloride,1,C[N+](C)(C)CCO.[Cl-],C[N+](C)(C)CCO,True,True,104.107,7,7,0,1,1,-0.315,Other,ok
+DL-2-Aminobutyric,1,CCC(N)C(O)=O,CCC(N)C(=O)O,True,False,103.063,7,7,0,2,2,-0.192,Amino Acid,ok
+DL-3-Aminoisobutyric,1,CC(CN)C(=O)O,CC(CN)C(=O)O,True,False,103.063,7,7,0,2,2,-0.334,Organic Acid,ok
+6-aminocaproic,1,C(CCC(=O)O)CCN,NCCCCCC(=O)O,True,False,131.095,9,9,0,2,2,0.59,Organic Acid,ok
+L-cysteine,1,N[C@@H](CS)C(=O)O,N[C@@H](CS)C(=O)O,True,False,121.02,7,7,0,3,3,-0.672,Amino Acid,ok
+spermidine,1,C(CCNCCCN)CN,NCCCCNCCCN,True,False,145.158,10,10,0,3,3,-0.336,Amine,ok
+urea,1,C(=O)(N)N,NC(N)=O,True,False,60.032,4,4,0,2,1,-0.976,Other,ok
+N-Acetyl-D-Glucosamine,0,C(C)(=O)N[C@H]1C(O)O[C@@H]([C@H]([C@@H]1O)O)CO,CC(=O)N[C@H]1C(O)O[C@H](CO)[C@@H](O)[C@@H]1O,True,False,221.09,15,15,1,5,6,-3.078,Sugar/Polyol,ok
+α-D-Glucose,1,O[C@@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O1)CO,OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O,True,False,180.063,12,12,1,5,6,-3.221,Sugar/Polyol,ok
+α-Methyl-D-Galactoside,0,CO[C@@H]1[C@@H]([C@H]([C@H]([C@H](O1)CO)O)O)O,CO[C@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O,True,False,194.079,13,13,1,4,6,-2.567,Sugar/Polyol,ok
+D-Glucose-1-Phosphate,0,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)OP(=O)(O)O)O)O)O)O,O=P(O)(O)O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,True,False,260.03,16,16,1,6,7,-3.104,Sugar/Polyol,ok
+β-Methyl-D-Glucoside,0,CO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O,CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,True,False,194.079,13,13,1,4,6,-2.567,Sugar/Polyol,ok
+N-Acetyl-ß-D-Mannosamine,0,C(C)(=O)N[C@@H]1[C@H](O)O[C@@H]([C@H]([C@@H]1O)O)CO,CC(=O)N[C@H]1[C@@H](O)[C@H](O)[C@@H](CO)O[C@H]1O,True,False,221.09,15,15,1,5,6,-3.078,Sugar/Polyol,ok
+N-Acetyl-D-Galactosamine,0,C(C)(=O)N[C@H]1C(O)O[C@@H]([C@@H]([C@@H]1O)O)CO,CC(=O)N[C@H]1C(O)O[C@H](CO)[C@H](O)[C@@H]1O,True,False,221.09,15,15,1,5,6,-3.078,Sugar/Polyol,ok
+N-Acetyl-Neuraminic Acid,0,C(C)(=O)N[C@@H]1[C@H](CC(C(O)=O)(O)O[C@H]1[C@H](O)[C@H](O)CO)O,CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(O)(C(=O)O)C[C@@H]1O,True,False,309.106,21,21,1,7,8,-3.872,Sugar/Polyol,ok
+ß-D-Allose,0,O[C@H]1[C@H](O)[C@H](O)[C@H](O)[C@H](O1)CO,OC[C@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O,True,False,180.063,12,12,1,5,6,-3.221,Sugar/Polyol,ok
+3-O-ß-D-Galactopyranosyl-D-Arabinose,0,[C@@H]1([C@H](O)[C@@H](O)[C@@H](O)[C@H](O1)CO)O[C@@H]([C@@H](C=O)O)[C@H](O)CO,O=C[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO,True,False,312.106,21,21,1,7,10,-4.915,Sugar/Polyol,ok
+Gentiobiose,0,C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)OC[C@H]([C@H]([C@@H]([C@H](C=O)O)O)O)O)O)O)O)O,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,True,False,342.116,23,23,1,8,11,-5.555,Sugar/Polyol,ok
+Lactitol,0,C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@H]([C@@H](CO)O)[C@@H]([C@H](CO)O)O)O)O)O)O,OC[C@@H](O)[C@@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO,True,False,344.132,23,23,1,9,11,-5.761,Sugar/Polyol,ok
+Maltitol,0,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@H]([C@@H](CO)O)[C@@H]([C@H](CO)O)O)O)O)O)O,OC[C@@H](O)[C@@H](O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO,True,False,344.132,23,23,1,9,11,-5.761,Sugar/Polyol,ok
+α-Methyl-D-Glucoside,0,CO[C@@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O,CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,True,False,194.079,13,13,1,4,6,-2.567,Sugar/Polyol,ok
+ß-Methyl-D-Galactoside,0,CO[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O,CO[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O,True,False,194.079,13,13,1,4,6,-2.567,Sugar/Polyol,ok
+ß-Methyl-D-Glucuronic Acid,0,CO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)C(=O)[O-])O)O)O,CO[C@@H]1O[C@H](C(=O)[O-])[C@@H](O)[C@H](O)[C@H]1O,True,False,207.051,14,14,1,3,7,-3.81,Sugar/Polyol,ok
+α-Methyl-D-Mannoside,0,CO[C@@H]1[C@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O,CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@@H]1O,True,False,194.079,13,13,1,4,6,-2.567,Sugar/Polyol,ok
+ß-Methyl-D-Xyloside,0,CO[C@H]1[C@@H]([C@H]([C@@H](CO1)O)O)O,CO[C@@H]1OC[C@@H](O)[C@H](O)[C@H]1O,True,False,164.068,11,11,1,3,5,-1.928,Sugar/Polyol,ok
+Palatinose,0,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)OC[C@H]([C@H]([C@@H](C(=O)CO)O)O)O)O)O)O)O,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,True,False,342.116,23,23,1,8,11,-5.553,Sugar/Polyol,ok
+Turanose,0,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]([C@@H]([C@@H](CO)O)O)C(=O)CO)O)O)O)O,O=C(CO)[C@@H](O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@H](O)CO,True,False,342.116,23,23,1,8,11,-5.553,Sugar/Polyol,ok
+D-Glucosamine,0,OC1[C@H](N)[C@@H](O)[C@H](O)[C@H](O1)CO,N[C@H]1C(O)O[C@H](CO)[C@@H](O)[C@@H]1O,True,False,179.079,12,12,1,5,6,-3.255,Sugar/Polyol,ok
+Melibionic Acid,0,C([C@@H]1[C@@H]([C@@H]([C@H]([C@H](O1)OC[C@H]([C@H]([C@@H]([C@H](C(=O)O)O)O)O)O)O)O)O)O,O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO[C@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O,True,False,358.111,24,24,1,9,11,-5.669,Sugar/Polyol,ok
+glucose,1,C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O,OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O,True,False,180.063,12,12,1,5,6,-3.221,Sugar/Polyol,ok
+p-Hydroxy Phenyl Acetic Acid,0,OC1=CC=C(C=C1)CC(=O)O,O=C(O)Cc1ccc(O)cc1,True,False,152.047,11,11,1,2,2,1.019,Organic Acid,ok
+m-Hydroxy Phenyl Acetic Acid,0,OC=1C=C(C=CC1)CC(=O)O,O=C(O)Cc1cccc(O)c1,True,False,152.047,11,11,1,2,2,1.019,Organic Acid,ok
+Tyramine,0,C1=CC(=CC=C1CCN)O,NCCc1ccc(O)cc1,True,False,137.084,10,10,1,2,2,0.893,Aromatic,ok
+Phenylethylamine,1,C1(=CC=CC=C1)CCN,NCCc1ccccc1,True,False,121.089,9,9,1,1,1,1.188,Aromatic,ok
+2-Hydroxy Benzoic Acid,0,OC1=C(C(=O)O)C=CC=C1,O=C(O)c1ccccc1O,True,False,138.032,10,10,1,2,2,1.09,Organic Acid,ok
+4-Hydroxy Benzoic Acid,1,OC1=CC=C(C(=O)O)C=C1,O=C(O)c1ccc(O)cc1,True,False,138.032,10,10,1,2,2,1.09,Organic Acid,ok
+L-Phenylalanine,0,N[C@@H](CC1=CC=CC=C1)C(=O)O,N[C@@H](Cc1ccccc1)C(=O)O,True,False,165.079,12,12,1,2,2,0.641,Amino Acid,ok
+"D,L-Octopamine",0,C1=CC(=CC=C1C(C[NH3+])O)O,[NH3+]CC(O)c1ccc(O)cc1,True,False,154.086,11,11,1,3,2,-0.333,Aromatic,ok
+3-hydroxybenzoic acid,1,OC=1C=C(C(=O)O)C=CC1,O=C(O)c1cccc(O)c1,True,False,138.032,10,10,1,2,2,1.09,Organic Acid,ok
+benzoic acid,1,C(C1=CC=CC=C1)(=O)O,O=C(O)c1ccccc1,True,False,122.037,9,9,1,1,1,1.385,Organic Acid,ok
+ferulic acid,1,C(\C=C\C1=CC(OC)=C(O)C=C1)(=O)O,COc1cc(/C=C/C(=O)O)ccc1O,True,False,194.058,14,14,1,2,3,1.499,Organic Acid,ok
+p-coumaric,1,C1=CC(=CC=C1/C=C/C(=O)O)O,O=C(O)/C=C/c1ccc(O)cc1,True,False,164.047,12,12,1,2,2,1.49,Organic Acid,ok
+phenylacetic,1,C1=CC=C(C=C1)CC(=O)O,O=C(O)Cc1ccccc1,True,False,136.052,10,10,1,1,1,1.314,Organic Acid,ok
+protocatechuic acid,1,C(C1=CC(O)=C(O)C=C1)(=O)O,O=C(O)c1ccc(O)c(O)c1,True,False,154.027,11,11,1,3,3,0.796,Organic Acid,ok
+vanillic acid,1,C(C1=CC(OC)=C(O)C=C1)(=O)O,COc1cc(C(=O)O)ccc1O,True,False,168.042,12,12,1,2,3,1.099,Organic Acid,ok
+vanillin,1,COC1=C(C=CC(=C1)C=O)O,COc1cc(C=O)ccc1O,True,False,152.047,11,11,1,1,3,1.213,Aromatic,ok

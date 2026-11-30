@@ -1,0 +1,111 @@
+{
+ "best_model": "WeightedEnsemble_L2",
+ "score_val_best": 0.8817632850241546,
+ "n_models_trained": 18,
+ "n_configs": 20,
+ "leaderboard": [
+  {
+   "model": "WeightedEnsemble_L2",
+   "score_val": 0.8818,
+   "fit_time": 31.5934
+  },
+  {
+   "model": "CatBoostD4_BAG_L1",
+   "score_val": 0.8796,
+   "fit_time": 31.1631
+  },
+  {
+   "model": "CatBoost_BAG_L1",
+   "score_val": 0.8678,
+   "fit_time": 64.963
+  },
+  {
+   "model": "LightGBMXT_BAG_L1",
+   "score_val": 0.8645,
+   "fit_time": 3.3743
+  },
+  {
+   "model": "CatBoostD8_BAG_L1",
+   "score_val": 0.861,
+   "fit_time": 208.8785
+  },
+  {
+   "model": "XGBoostD3_BAG_L1",
+   "score_val": 0.8518,
+   "fit_time": 8.5459
+  },
+  {
+   "model": "LightGBM_BAG_L1",
+   "score_val": 0.8464,
+   "fit_time": 3.4416
+  },
+  {
+   "model": "KNeighborsUnif_BAG_L1",
+   "score_val": 0.8458,
+   "fit_time": 0.014
+  },
+  {
+   "model": "LightGBMLarge_BAG_L1",
+   "score_val": 0.84,
+   "fit_time": 10.9177
+  },
+  {
+   "model": "XGBoostD10_BAG_L1",
+   "score_val": 0.8347,
+   "fit_time": 8.3549
+  },
+  {
+   "model": "XGBoost_BAG_L1",
+   "score_val": 0.8326,
+   "fit_time": 9.4884
+  },
+  {
+   "model": "KNeighborsDist_BAG_L1",
+   "score_val": 0.8289,
+   "fit_time": 0.0102
+  },
+  {
+   "model": "ExtraTreesGini_BAG_L1",
+   "score_val": 0.8232,
+   "fit_time": 1.1053
+  },
+  {
+   "model": "RandomForestEntr_BAG_L1",
+   "score_val": 0.8151,
+   "fit_time": 0.5967
+  },
+  {
+   "model": "ExtraTreesEntr_BAG_L1",
+   "score_val": 0.8144,
+   "fit_time": 1.3296
+  },
+  {
+   "model": "RandomForestGini_BAG_L1",
+   "score_val": 0.8094,
+   "fit_time": 0.6981
+  },
+  {
+   "model": "LinearModelL1_BAG_L1",
+   "score_val": 0.7987,
+   "fit_time": 90.4353
+  },
+  {
+   "model": "LinearModelL2_BAG_L1",
+   "score_val": 0.7679,
+   "fit_time": 3.0744
+  }
+ ],
+ "cell": "ag_rdkit2d__combined__random__r0f3",
+ "rung": "ag_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "combined",
+ "split_type": "random",
+ "repeat": 0,
+ "fold": 3,
+ "n_train": 182,
+ "n_test": 44,
+ "inner_seed": 30033,
+ "outer_auroc": 0.890495867768595,
+ "wall_seconds": 454.6
+}

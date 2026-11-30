@@ -1,0 +1,11 @@
+pm-curate build
+built_at: 2026-09-08T17:40:25
+workbook: pm_curated.xlsx (0.65 MB)
+observations: 2095 rows
+matrix: 15 rows
+plate_setup: 960 rows
+publications: 1078 rows
+coverage_qc: 1078 rows
+
+The build time lives here, not in a workbook cell, so that the
+workbook is byte-identical between runs over unchanged inputs.

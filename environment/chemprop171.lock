@@ -1,0 +1,336 @@
+# chemprop171.lock — spec 031 TG-02 (FR-009, FR-031, CON-001)
+# Environment: <HOME>/miniconda3/envs/chemprop
+# Captured: 2026-10-12T06:38:44Z on Darwin arm64, Apple M1 Max, 10 cores
+# Python: Python 3.11.14
+# chemprop: 1.7.1, EDITABLE install from <HOME>/Coding/Strudel_ML_10232025/chemprop
+#   git HEAD 02c760216ec03488b69b41abe184589b9c996d74 (tag v1.7.1, 'Bump version: 1.7.0 -> 1.7.1')
+#   local uncommitted diff (md5 2a757bf93066b2f1c7954d325f3dc689): torch.load(..., weights_only=False) x4 in chemprop/utils.py;
+#   warnings.filterwarnings('ignore', category=Warning) in chemprop/train/run_training.py; python_requires relaxed in setup.py.
+#   The identical diff is present in pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop (vendored copy).
+#   A cold rebuild must apply this diff to chemprop@v1.7.1, or torch>=2.6 refuses to load checkpoints (weights_only default).
+# descriptastorus: 2.8.0  (rdkit_2d_normalized features)
+# hyperopt: 0.2.7  (already present; NOTHING was installed for TG-02)
+# torch: 2.9.0 (CPU used for every Phase P record, FR-030)
+# rdkit: pip wheel 2025.9.1 is what imports; conda-meta also lists rdkit 2025.03.6 (shadowed). Do not 'fix' mid-study.
+# KNOWN ISSUE: a bare 'import torch' aborts with OMP Error #15 (duplicate libomp: conda llvm-openmp + torch's).
+#   chemprop CLIs and 'import numpy' (or chemprop) before torch work. Do NOT set KMP_DUPLICATE_LIB_OK.
+#
+# ---- pip freeze ----
+alabaster==1.0.0
+appnope==0.1.4
+asttokens==3.0.1
+attrs==26.1.0
+babel==2.17.0
+beautifulsoup4==4.14.3
+bleach==6.3.0
+blinker==1.9.0
+Bottleneck @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_55txi4fy1u/croot/bottleneck_1731058642212/work
+certifi==2025.10.5
+charset-normalizer @ file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1760437218288/work
+-e git+https://github.com/chemprop/chemprop.git@02c760216ec03488b69b41abe184589b9c996d74#egg=chemprop
+choreographer==1.3.0
+click==8.3.0
+cloudpickle==3.1.1
+comm==0.2.3
+contourpy @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_2cvjf0v4ux/croot/contourpy_1732540055997/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/cycler_1733332471406/work
+debugpy==1.8.20
+decorator==5.2.1
+defusedxml==0.7.1
+descriptastorus==2.8.0
+dill==0.4.1
+docstring_parser==0.17.0
+docutils==0.21.2
+executing==2.2.1
+fastjsonschema==2.21.2
+filelock==3.20.0
+Flask==2.3.3
+Flask-Cors==4.0.0
+fonttools @ file:///opt/miniconda3/conda-bld/fonttools_1759754873557/work
+fsspec==2025.9.0
+future==1.0.0
+greenlet @ file:///opt/miniconda3/conda-bld/greenlet_1757405393825/work
+hyperopt==0.2.7
+idna==3.11
+imagesize==1.4.1
+ipykernel==7.2.0
+ipython==9.13.0
+ipython_pygments_lexers==1.1.1
+itsdangerous==2.2.0
+jedi==0.20.0
+Jinja2==3.1.6
+joblib==1.5.2
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter_client==8.8.0
+jupyter_core==5.9.1
+jupyterlab_pygments==0.3.0
+kaleido==1.3.0
+kiwisolver @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_cc2l_z_0ri/croot/kiwisolver_1737039586949/work
+logistro==2.0.1
+MarkupSafe==3.0.3
+matplotlib==3.10.6
+matplotlib-inline==0.2.1
+mistune==3.2.1
+mpmath==1.3.0
+multiprocess==0.70.19
+mypy_extensions==1.1.0
+narwhals==2.20.0
+nbclient==0.10.4
+nbconvert==7.17.1
+nbformat==5.10.4
+nest-asyncio==1.6.0
+networkx==3.5
+numexpr @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_766kpwgy17/croot/numexpr_1755766476118/work
+numpy @ file:///opt/miniconda3/conda-bld/numpy_and_numpy_base_1760547730142/work/dist/numpy-2.3.3-cp311-cp311-macosx_12_0_arm64.whl#sha256=59238fbfe324ffff12c7c40670f224e2420882e3e08c898c102347bfa5e41fa3
+orjson==3.11.9
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1745345660/work
+pandas @ file:///opt/miniconda3/conda-bld/pandas_1759822250835/work/dist/pandas-2.3.3-cp311-cp311-macosx_12_0_arm64.whl#sha256=60f60060279ce0f10fe01aaf316bbd24517c310a9024ae4b0b542a20d08b5c2a
+pandas_flavor==0.7.0
+pandocfilters==1.5.1
+parso==0.8.7
+patsy==1.0.2
+pexpect==4.9.0
+pillow @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_bfoqpm49mx/croot/pillow_1744613079607/work
+platformdirs==4.9.6
+plotly==6.7.0
+prompt_toolkit==3.0.52
+protobuf==6.33.0
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.3
+py4j==0.10.9.9
+Pygments==2.19.2
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1758436411/work
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+python-dotenv==1.0.0
+pytz @ file:///home/conda/feedstock_root/build_artifacts/pytz_1742920838005/work
+pyzmq==27.1.0
+rdkit==2025.9.1
+referencing==0.37.0
+reportlab @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_7f0c96nwse/croot/reportlab_1755608126049/work
+requests==2.32.5
+roman-numerals-py==3.1.0
+rpds-py==0.30.0
+SALib==1.5.2
+scikit-learn==1.7.2
+scipy==1.16.2
+seaborn==0.13.2
+simplejson==4.1.1
+six @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work
+snowballstemmer==3.0.1
+soupsieve==2.8.3
+Sphinx==8.2.3
+sphinx-rtd-theme==3.0.2
+sphinxcontrib-applehelp==2.0.0
+sphinxcontrib-devhelp==2.0.0
+sphinxcontrib-htmlhelp==2.1.0
+sphinxcontrib-jquery==4.1
+sphinxcontrib-jsmath==1.0.1
+sphinxcontrib-qthelp==2.0.0
+sphinxcontrib-serializinghtml==2.0.0
+SQLAlchemy @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_64hfvudz6k/croot/sqlalchemy_1756710322669/work
+stack-data==0.6.3
+statsmodels==0.14.6
+sympy==1.14.0
+tensorboardX==2.6.4
+threadpoolctl==3.6.0
+tinycss2==1.4.0
+torch==2.9.0
+tornado==6.5.5
+tqdm==4.67.1
+traitlets==5.15.0
+typed-argument-parser==1.11.0
+typing-inspect==0.9.0
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1756220668/work
+tzdata @ file:///home/conda/feedstock_root/build_artifacts/python-tzdata_1742745135198/work
+urllib3==2.5.0
+wcwidth==0.7.0
+webencodings==0.5.1
+Werkzeug==2.3.8
+xarray==2025.10.1
+#
+# ---- conda list --export ----
+# conda: # This file may be used to create an environment using:
+# conda: # $ conda create --name <env> --file <this file>
+# conda: # platform: osx-arm64
+# conda: alabaster=1.0.0=pypi_0
+# conda: appnope=0.1.4=pypi_0
+# conda: asttokens=3.0.1=pypi_0
+# conda: attrs=26.1.0=pypi_0
+# conda: babel=2.17.0=pypi_0
+# conda: beautifulsoup4=4.14.3=pypi_0
+# conda: blas=2.137=openblas
+# conda: blas-devel=3.9.0=37_h11c0a38_openblas
+# conda: bleach=6.3.0=pypi_0
+# conda: blinker=1.9.0=pypi_0
+# conda: bottleneck=1.4.2=py311hb9f6ed7_0
+# conda: bzip2=1.0.8=h80987f9_6
+# conda: ca-certificates=2025.10.5=hbd8a1cb_0
+# conda: certifi=2025.10.5=pypi_0
+# conda: charset-normalizer=3.4.4=pyhd8ed1ab_0
+# conda: chemprop=1.7.1=pypi_0
+# conda: choreographer=1.3.0=pypi_0
+# conda: click=8.3.0=pypi_0
+# conda: cloudpickle=3.1.1=pypi_0
+# conda: comm=0.2.3=pypi_0
+# conda: contourpy=1.3.1=py311h48ca7d4_0
+# conda: cycler=0.12.1=pyhd8ed1ab_1
+# conda: debugpy=1.8.20=pypi_0
+# conda: decorator=5.2.1=pypi_0
+# conda: defusedxml=0.7.1=pypi_0
+# conda: descriptastorus=2.8.0=pypi_0
+# conda: dill=0.4.1=pypi_0
+# conda: docstring-parser=0.17.0=pypi_0
+# conda: docutils=0.21.2=pypi_0
+# conda: executing=2.2.1=pypi_0
+# conda: expat=2.7.1=h313beb8_0
+# conda: fastjsonschema=2.21.2=pypi_0
+# conda: filelock=3.20.0=pypi_0
+# conda: flask=2.3.3=pypi_0
+# conda: flask-cors=4.0.0=pypi_0
+# conda: fonttools=4.60.1=py311h254cc4a_0
+# conda: freetype=2.14.1=hce30654_0
+# conda: fsspec=2025.9.0=pypi_0
+# conda: future=1.0.0=pypi_0
+# conda: greenlet=3.2.4=py311h0962b89_0
+# conda: hyperopt=0.2.7=pypi_0
+# conda: icu=73.2=hc8870d7_0
+# conda: idna=3.11=pypi_0
+# conda: imagesize=1.4.1=pypi_0
+# conda: ipykernel=7.2.0=pypi_0
+# conda: ipython=9.13.0=pypi_0
+# conda: ipython-pygments-lexers=1.1.1=pypi_0
+# conda: itsdangerous=2.2.0=pypi_0
+# conda: jedi=0.20.0=pypi_0
+# conda: jinja2=3.1.6=pypi_0
+# conda: joblib=1.5.2=pypi_0
+# conda: jpeg=9e=h1a8c8d9_3
+# conda: jsonschema=4.26.0=pypi_0
+# conda: jsonschema-specifications=2025.9.1=pypi_0
+# conda: jupyter-client=8.8.0=pypi_0
+# conda: jupyter-core=5.9.1=pypi_0
+# conda: jupyterlab-pygments=0.3.0=pypi_0
+# conda: kaleido=1.3.0=pypi_0
+# conda: kiwisolver=1.4.8=py311h313beb8_0
+# conda: lcms2=2.16=he26ebf3_1
+# conda: lerc=4.0.0=hd64df32_1
+# conda: libblas=3.9.0=37_h51639a9_openblas
+# conda: libboost=1.88.0=hb389264_0
+# conda: libboost-python=1.88.0=py311h69651f0_0
+# conda: libcblas=3.9.0=37_hb0561ab_openblas
+# conda: libcxx=20.1.8=hd7fd590_1
+# conda: libdeflate=1.22=hd74edd7_0
+# conda: libffi=3.4.4=hca03da5_1
+# conda: libfreetype=2.14.1=hce30654_0
+# conda: libfreetype6=2.14.1=h6da58f4_0
+# conda: libgfortran=15.2.0=hfcf01ff_1
+# conda: libgfortran5=15.2.0=h742603c_1
+# conda: liblapack=3.9.0=37_hd9741b5_openblas
+# conda: liblapacke=3.9.0=37_h1b118fd_openblas
+# conda: libopenblas=0.3.30=openmp_h60d53f8_2
+# conda: libopenjpeg=2.5.4=haa24f5a_0
+# conda: libpng=1.6.50=h280e0eb_1
+# conda: libtiff=4.7.0=h91aec0a_0
+# conda: libwebp-base=1.6.0=h07db88b_0
+# conda: libzlib=1.3.1=h5f15de7_0
+# conda: llvm-openmp=21.1.4=h4a912ad_0
+# conda: logistro=2.0.1=pypi_0
+# conda: markupsafe=3.0.3=pypi_0
+# conda: matplotlib-base=3.10.6=py311h066045a_0
+# conda: matplotlib-inline=0.2.1=pypi_0
+# conda: mistune=3.2.1=pypi_0
+# conda: mpmath=1.3.0=pypi_0
+# conda: multiprocess=0.70.19=pypi_0
+# conda: mypy-extensions=1.1.0=pypi_0
+# conda: narwhals=2.20.0=pypi_0
+# conda: nbclient=0.10.4=pypi_0
+# conda: nbconvert=7.17.1=pypi_0
+# conda: nbformat=5.10.4=pypi_0
+# conda: ncurses=6.5=hee39554_0
+# conda: nest-asyncio=1.6.0=pypi_0
+# conda: networkx=3.5=pypi_0
+# conda: numexpr=2.11.0=py311h8c72970_1
+# conda: numpy=2.3.3=py311hc95ac1c_1
+# conda: numpy-base=2.3.3=py311h8087a70_1
+# conda: openblas=0.3.30=openmp_hea878ba_2
+# conda: openjpeg=2.5.4=h959fc53_0
+# conda: openssl=3.5.4=h5503f6c_0
+# conda: orjson=3.11.9=pypi_0
+# conda: packaging=25.0=pyh29332c3_1
+# conda: pandas=2.3.3=py311hc6ded6b_0
+# conda: pandas-flavor=0.7.0=pypi_0
+# conda: pandocfilters=1.5.1=pypi_0
+# conda: parso=0.8.7=pypi_0
+# conda: patsy=1.0.2=pypi_0
+# conda: pexpect=4.9.0=pypi_0
+# conda: pillow=11.1.0=py311h41ba818_1
+# conda: pip=25.2=pyhc872135_1
+# conda: platformdirs=4.9.6=pypi_0
+# conda: plotly=6.7.0=pypi_0
+# conda: prompt-toolkit=3.0.52=pypi_0
+# conda: protobuf=6.33.0=pypi_0
+# conda: psutil=7.2.2=pypi_0
+# conda: ptyprocess=0.7.0=pypi_0
+# conda: pure-eval=0.2.3=pypi_0
+# conda: py4j=0.10.9.9=pypi_0
+# conda: pygments=2.19.2=pypi_0
+# conda: pyparsing=3.2.5=pyhcf101f3_0
+# conda: python=3.11.14=hf701271_0
+# conda: python-dateutil=2.9.0.post0=pyhe01879c_2
+# conda: python-dotenv=1.0.0=pypi_0
+# conda: python-tzdata=2025.2=pyhd8ed1ab_0
+# conda: pytz=2025.2=pyhd8ed1ab_0
+# conda: pyzmq=27.1.0=pypi_0
+# conda: rdkit=2025.9.1=pypi_0
+# conda: readline=8.3=h0b18652_0
+# conda: referencing=0.37.0=pypi_0
+# conda: reportlab=4.4.3=py311hca03da5_0
+# conda: requests=2.32.5=pypi_0
+# conda: roman-numerals-py=3.1.0=pypi_0
+# conda: rpds-py=0.30.0=pypi_0
+# conda: salib=1.5.2=pypi_0
+# conda: scikit-learn=1.7.2=pypi_0
+# conda: scipy=1.16.2=pypi_0
+# conda: seaborn=0.13.2=pypi_0
+# conda: setuptools=80.9.0=py311hca03da5_0
+# conda: simplejson=4.1.1=pypi_0
+# conda: six=1.17.0=pyhe01879c_1
+# conda: snowballstemmer=3.0.1=pypi_0
+# conda: soupsieve=2.8.3=pypi_0
+# conda: sphinx=8.2.3=pypi_0
+# conda: sphinx-rtd-theme=3.0.2=pypi_0
+# conda: sphinxcontrib-applehelp=2.0.0=pypi_0
+# conda: sphinxcontrib-devhelp=2.0.0=pypi_0
+# conda: sphinxcontrib-htmlhelp=2.1.0=pypi_0
+# conda: sphinxcontrib-jquery=4.1=pypi_0
+# conda: sphinxcontrib-jsmath=1.0.1=pypi_0
+# conda: sphinxcontrib-qthelp=2.0.0=pypi_0
+# conda: sphinxcontrib-serializinghtml=2.0.0=pypi_0
+# conda: sqlalchemy=2.0.43=py311h9945a3e_0
+# conda: sqlite=3.50.2=h79febb2_1
+# conda: stack-data=0.6.3=pypi_0
+# conda: statsmodels=0.14.6=pypi_0
+# conda: sympy=1.14.0=pypi_0
+# conda: tensorboardx=2.6.4=pypi_0
+# conda: threadpoolctl=3.6.0=pypi_0
+# conda: tinycss2=1.4.0=pypi_0
+# conda: tk=8.6.15=hcd8a7d5_0
+# conda: torch=2.9.0=pypi_0
+# conda: tornado=6.5.5=pypi_0
+# conda: tqdm=4.67.1=pypi_0
+# conda: traitlets=5.15.0=pypi_0
+# conda: typed-argument-parser=1.11.0=pypi_0
+# conda: typing-extensions=4.15.0=h396c80c_0
+# conda: typing-inspect=0.9.0=pypi_0
+# conda: typing_extensions=4.15.0=pyhcf101f3_0
+# conda: tzdata=2025b=h04d1e81_0
+# conda: urllib3=2.5.0=pypi_0
+# conda: wcwidth=0.7.0=pypi_0
+# conda: webencodings=0.5.1=pypi_0
+# conda: werkzeug=2.3.8=pypi_0
+# conda: wheel=0.45.1=py311hca03da5_0
+# conda: xarray=2025.10.1=pypi_0
+# conda: xz=5.6.4=h80987f9_1
+# conda: zlib=1.3.1=h5f15de7_0
+# conda: zstd=1.5.7=h6491c7d_2

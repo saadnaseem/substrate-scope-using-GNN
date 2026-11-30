@@ -1,0 +1,2 @@
+Task,Mean auc,Standard deviation auc,Fold 0 auc,Mean prc-auc,Standard deviation prc-auc,Fold 0 prc-auc
+activity,0.8367346938775511,0.0,0.8367346938775511,0.8584706183398247,0.0,0.8584706183398247

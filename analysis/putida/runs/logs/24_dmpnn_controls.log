@@ -1,0 +1,38 @@
+{
+ "combined": {
+  "config": {
+   "depth": 6,
+   "ffn_num_layers": 3,
+   "dropout": 0.1,
+   "hidden_size": 500
+  },
+  "arm": "rdkit",
+  "split_type": "random",
+  "folds": "fold_r0",
+  "observed_reduced_pipeline": 0.8568,
+  "n_shuffles": 50,
+  "null_mean": 0.5003,
+  "null_sd": 0.0538,
+  "null_q95": 0.5902,
+  "p": 0.0196078431372549,
+  "caveat": "hyperparameter search not repeated inside shuffles (ADR-024): p mildly anti-conservative"
+ },
+ "biolog_only": {
+  "config": {
+   "depth": 5,
+   "ffn_num_layers": 2,
+   "dropout": 0.1,
+   "hidden_size": 400
+  },
+  "arm": "rdkit",
+  "split_type": "random",
+  "folds": "fold_r0",
+  "observed_reduced_pipeline": 0.7553,
+  "n_shuffles": 50,
+  "null_mean": 0.5058,
+  "null_sd": 0.0632,
+  "null_q95": 0.5978,
+  "p": 0.0196078431372549,
+  "caveat": "hyperparameter search not repeated inside shuffles (ADR-024): p mildly anti-conservative"
+ }
+}

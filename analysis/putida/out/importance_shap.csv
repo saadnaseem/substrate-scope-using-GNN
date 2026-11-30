@@ -1,0 +1,296 @@
+feature_set,variant,cluster,cluster_label,n_members,members,shap_cluster_importance,shap_cluster_importance_sd,shap_rank
+morfeus3d,combined,17,m3d_xtb_lumo_ev (+4),5,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality,0.8305545838573952,0.12930346688331631,1
+morfeus3d,combined,12,m3d_buried_volume_frac,1,m3d_buried_volume_frac,0.7569240802309016,0.1401906773269462,2
+morfeus3d,combined,10,m3d_sasa_area (+3),4,m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume,0.5883156779212979,0.16585744988437956,3
+morfeus3d,combined,18,m3d_xtb_homo_ev (+2),3,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity,0.5600486141960753,0.12360408991788648,4
+morfeus3d,combined,16,m3d_xtb_dipole_debye,1,m3d_xtb_dipole_debye,0.5509935600473228,0.14050703696514397,5
+morfeus3d,combined,1,m3d_sasa_area_sd (+3),4,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd,0.5505142087306869,0.12403937758144991,6
+morfeus3d,combined,6,m3d_disp_p_max_sd,1,m3d_disp_p_max_sd,0.5197144450225075,0.18236663694395758,7
+morfeus3d,combined,8,m3d_xtb_homo_ev_sd (+3),4,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd | m3d_xtb_electrofugality_sd,0.47057864815113,0.1506470276288518,8
+morfeus3d,combined,11,m3d_disp_p_int (+1),2,m3d_disp_p_int | m3d_disp_p_max,0.3680453268030046,0.10096105737413721,9
+morfeus3d,combined,4,m3d_xtb_dipole_debye_sd,1,m3d_xtb_dipole_debye_sd,0.3360624497232527,0.14347812614849703,10
+morfeus3d,combined,7,m3d_xtb_lumo_ev_sd (+3),4,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd,0.2881812905208502,0.07505801144450717,11
+morfeus3d,combined,3,m3d_disp_p_int_sd,1,m3d_disp_p_int_sd,0.23601885738363923,0.06929462115045762,12
+morfeus3d,combined,13,m3d_disp_p_min,1,m3d_disp_p_min,0.21371469136168694,0.08285563154919613,13
+morfeus3d,combined,19,m3d_net_charge,1,m3d_net_charge,0.11494487277264294,0.04319980851519523,14
+morfeus3d,combined,15,m3d_is_zwitterion,1,m3d_is_zwitterion,0.11141261770774985,0.04487303462985154,15
+morfeus3d,combined,20,m3d_xtb_electrofugality,1,m3d_xtb_electrofugality,0.10080934076167501,0.031338568482035076,16
+morfeus3d,combined,9,m3d_xtb_electrophilicity_sd,1,m3d_xtb_electrophilicity_sd,0.09192321860208526,0.04772142270034383,17
+morfeus3d,combined,5,m3d_disp_p_min_sd,1,m3d_disp_p_min_sd,0.08984553976101527,0.0407339977939177,18
+morfeus3d,combined,2,m3d_buried_volume_frac_sd,1,m3d_buried_volume_frac_sd,0.05928549159514307,0.022326017778114316,19
+morfeus3d,combined,14,m3d_n_charged_atoms,1,m3d_n_charged_atoms,0.04570328579017931,0.026404293021752376,20
+morfeus3d,biolog_only,1,m3d_xtb_lumo_ev (+4),5,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality,0.9262418714986872,0.23628434465588496,1
+morfeus3d,biolog_only,5,m3d_sasa_area_sd (+3),4,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd,0.7366123468554611,0.18699010378529551,2
+morfeus3d,biolog_only,3,m3d_sasa_area (+3),4,m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume,0.5054089450040754,0.13586088459199083,3
+morfeus3d,biolog_only,9,m3d_xtb_dipole_debye_sd,1,m3d_xtb_dipole_debye_sd,0.4542041359995374,0.20165473234566492,4
+morfeus3d,biolog_only,15,m3d_xtb_dipole_debye,1,m3d_xtb_dipole_debye,0.4342892546937636,0.17919556730558556,5
+morfeus3d,biolog_only,17,m3d_xtb_homo_ev (+2),3,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity,0.4313781180261496,0.12052484075674827,6
+morfeus3d,biolog_only,2,m3d_disp_p_int (+1),2,m3d_disp_p_int | m3d_disp_p_max,0.4146978552805118,0.1321244021128449,7
+morfeus3d,biolog_only,13,m3d_xtb_lumo_ev_sd (+3),4,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd,0.4091609482189888,0.14671878461380033,8
+morfeus3d,biolog_only,10,m3d_disp_p_max_sd,1,m3d_disp_p_max_sd,0.40090450336197947,0.1785685982113944,9
+morfeus3d,biolog_only,12,m3d_xtb_homo_ev_sd (+2),3,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd,0.37011433577343683,0.19547067425016992,10
+morfeus3d,biolog_only,11,m3d_xtb_electrophilicity_sd (+1),2,m3d_xtb_electrophilicity_sd | m3d_xtb_electrofugality_sd,0.2840945365833263,0.09221372880139259,11
+morfeus3d,biolog_only,20,m3d_disp_p_min,1,m3d_disp_p_min,0.23291282993114357,0.07827714510422175,12
+morfeus3d,biolog_only,14,m3d_n_charged_atoms,1,m3d_n_charged_atoms,0.1996205563975232,0.15284770749561225,13
+morfeus3d,biolog_only,6,m3d_disp_p_int_sd,1,m3d_disp_p_int_sd,0.18211756348265418,0.0860042959566103,14
+morfeus3d,biolog_only,4,m3d_buried_volume_frac,1,m3d_buried_volume_frac,0.16231469262761006,0.0867229429874316,15
+morfeus3d,biolog_only,16,m3d_is_zwitterion,1,m3d_is_zwitterion,0.11925646636664844,0.05156398212721434,16
+morfeus3d,biolog_only,8,m3d_buried_volume_frac_sd,1,m3d_buried_volume_frac_sd,0.10068300047672013,0.051186632516697736,17
+morfeus3d,biolog_only,19,m3d_xtb_electrofugality,1,m3d_xtb_electrofugality,0.09123243517665315,0.03159110532786576,18
+morfeus3d,biolog_only,7,m3d_disp_p_min_sd,1,m3d_disp_p_min_sd,0.09036389589381909,0.05020981174667269,19
+morfeus3d,biolog_only,18,m3d_net_charge,1,m3d_net_charge,0.02278565098630209,0.021166318967188763,20
+combined,combined,82,rd_Chi0 (+23),24,rd_Chi0 | rd_Chi0n | rd_Chi0v | rd_Chi1 | rd_Chi1n | rd_Chi1v | rd_Chi2n | rd_Chi2v | rd_Chi3n | rd_Chi3v | rd_Chi4n | rd_Chi4v | rd_ExactMolWt | rd_HeavyAtomCount | rd_HeavyAtomMolWt | rd_Kappa1 | rd_LabuteASA | rd_MolMR | rd_MolWt | rd_NumValenceElectrons | m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume,0.6794945871255993,0.1523048172747787,1
+combined,combined,96,rd_MinEStateIndex (+1),2,rd_MinEStateIndex | rd_SMR_VSA1,0.5894154103122837,0.17070508168052378,2
+combined,combined,15,m3d_xtb_lumo_ev (+4),5,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality,0.4675050990195702,0.1045910781846311,3
+combined,combined,98,rd_VSA_EState7,1,rd_VSA_EState7,0.4264772185798914,0.16913794609600863,4
+combined,combined,97,rd_EState_VSA1 (+6),7,rd_EState_VSA1 | rd_MolLogP | rd_NOCount | rd_NumHAcceptors | rd_NumHeteroatoms | rd_SlogP_VSA2 | rd_TPSA,0.42425394743577444,0.23067764888404726,5
+combined,combined,74,rd_MaxAbsPartialCharge (+1),2,rd_MaxAbsPartialCharge | rd_MinPartialCharge,0.3913402061928627,0.15745284123061248,6
+combined,combined,10,m3d_xtb_homo_ev_sd (+3),4,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd | m3d_xtb_electrofugality_sd,0.344179031248951,0.1360547540838401,7
+combined,combined,3,m3d_sasa_area_sd (+3),4,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd,0.31098793449333145,0.11000982957095183,8
+combined,combined,8,m3d_disp_p_max_sd,1,m3d_disp_p_max_sd,0.30428034472621546,0.12044808162024172,9
+combined,combined,85,rd_MaxAbsEStateIndex (+1),2,rd_MaxAbsEStateIndex | rd_MaxEStateIndex,0.28022609192255177,0.11731189864916276,10
+combined,combined,94,rd_SlogP_VSA5 (+1),2,rd_SlogP_VSA5 | rd_VSA_EState8,0.26826931944451765,0.14171196304490383,11
+combined,combined,91,rd_PEOE_VSA10,1,rd_PEOE_VSA10,0.2536328649764006,0.15451972020104968,12
+combined,combined,87,rd_SlogP_VSA3,1,rd_SlogP_VSA3,0.2445526535331695,0.15327857615788884,13
+combined,combined,14,rd_SMR_VSA5,1,rd_SMR_VSA5,0.18770219750876332,0.08370500814831103,14
+combined,combined,63,rd_EState_VSA4,1,rd_EState_VSA4,0.17838939157650824,0.08815153124787307,15
+combined,combined,69,m3d_xtb_homo_ev (+2),3,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity,0.16870738091177365,0.05549807209049433,16
+combined,combined,113,rd_FpDensityMorgan1 (+1),2,rd_FpDensityMorgan1 | rd_FpDensityMorgan2,0.1672401918330156,0.06212258288305998,17
+combined,combined,9,m3d_xtb_lumo_ev_sd (+3),4,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd,0.165752837088302,0.06347782722922982,18
+combined,combined,6,m3d_xtb_dipole_debye_sd,1,m3d_xtb_dipole_debye_sd,0.1542672666844149,0.08143021559335896,19
+combined,combined,83,rd_BertzCT (+2),3,rd_BertzCT | m3d_disp_p_int | m3d_disp_p_max,0.14301168316964794,0.06764056826032458,20
+combined,combined,5,m3d_disp_p_int_sd,1,m3d_disp_p_int_sd,0.13347094912139196,0.0651315826233953,21
+combined,combined,88,m3d_disp_p_min,1,m3d_disp_p_min,0.13101610957337465,0.05812259072009549,22
+combined,combined,78,rd_MaxPartialCharge (+2),3,rd_MaxPartialCharge | rd_MinAbsPartialCharge | rd_PEOE_VSA14,0.1285196181842764,0.0664974876313147,23
+combined,combined,77,m3d_xtb_dipole_debye,1,m3d_xtb_dipole_debye,0.12289089883391907,0.059928670772408,24
+combined,combined,99,rd_EState_VSA9 (+3),4,rd_EState_VSA9 | rd_NHOHCount | rd_NumHDonors | rd_PEOE_VSA1,0.11567311674563689,0.047582338916294355,25
+combined,combined,112,rd_EState_VSA2 (+1),2,rd_EState_VSA2 | rd_MinAbsEStateIndex,0.10240105873390676,0.04352530023054299,26
+combined,combined,71,m3d_xtb_electrofugality,1,m3d_xtb_electrofugality,0.10091252319978425,0.05196469405428065,27
+combined,combined,13,rd_Kappa3,1,rd_Kappa3,0.09839168340881534,0.05055080039373611,28
+combined,combined,114,rd_FpDensityMorgan3,1,rd_FpDensityMorgan3,0.09683597787538202,0.04695617383481418,29
+combined,combined,100,rd_qed,1,rd_qed,0.08249317980869267,0.04920668906306793,30
+combined,combined,11,m3d_xtb_electrophilicity_sd,1,m3d_xtb_electrophilicity_sd,0.0719727479009104,0.04324160650710535,31
+combined,combined,65,rd_EState_VSA3,1,rd_EState_VSA3,0.06261341852241126,0.061047277991122105,32
+combined,combined,16,rd_FractionCSP3,1,rd_FractionCSP3,0.059372121463029476,0.03296118073210407,33
+combined,combined,36,rd_PEOE_VSA8,1,rd_PEOE_VSA8,0.059148411916997254,0.04395731662403189,34
+combined,combined,45,rd_EState_VSA5,1,rd_EState_VSA5,0.05682009364545164,0.03822636911471499,35
+combined,combined,52,rd_BalabanJ,1,rd_BalabanJ,0.055760278502431176,0.026077522855932293,36
+combined,combined,41,rd_SlogP_VSA1,1,rd_SlogP_VSA1,0.045177820057223345,0.034056020358721587,37
+combined,combined,17,rd_HallKierAlpha,1,rd_HallKierAlpha,0.04077891817135861,0.019967294248809855,38
+combined,combined,81,rd_PEOE_VSA2,1,rd_PEOE_VSA2,0.03982739078930336,0.032381638699511536,39
+combined,combined,7,m3d_disp_p_min_sd,1,m3d_disp_p_min_sd,0.03929989878600542,0.017145787727101847,40
+combined,combined,26,rd_EState_VSA6,1,rd_EState_VSA6,0.039009636753941666,0.024092409888940514,41
+combined,combined,18,rd_PEOE_VSA3,1,rd_PEOE_VSA3,0.037822121981771796,0.03502845187230951,42
+combined,combined,40,rd_SMR_VSA4 (+1),2,rd_SMR_VSA4 | rd_fr_NH2,0.0364486194077643,0.018256383273051947,43
+combined,combined,95,rd_PEOE_VSA7,1,rd_PEOE_VSA7,0.03330816961423101,0.025260006627062077,44
+combined,combined,75,rd_fr_Al_COO (+2),3,rd_fr_Al_COO | rd_fr_COO | rd_fr_COO2,0.03303363458813664,0.031010185067089985,45
+combined,combined,4,m3d_buried_volume_frac_sd,1,m3d_buried_volume_frac_sd,0.032136372402753174,0.015298312340187865,46
+combined,combined,84,m3d_buried_volume_frac,1,m3d_buried_volume_frac,0.032127495126429706,0.01755243529260256,47
+combined,combined,12,rd_Kappa2 (+1),2,rd_Kappa2 | rd_NumRotatableBonds,0.031591804284182845,0.013487634160661779,48
+combined,combined,90,rd_fr_Al_OH (+1),2,rd_fr_Al_OH | rd_fr_Al_OH_noTert,0.031276157374050706,0.03129135558474268,49
+combined,combined,42,m3d_is_zwitterion,1,m3d_is_zwitterion,0.031198558231292403,0.012801241620931804,50
+combined,combined,92,rd_PEOE_VSA9,1,rd_PEOE_VSA9,0.028382343154404667,0.01572964245744735,51
+combined,combined,86,rd_EState_VSA10,1,rd_EState_VSA10,0.026878636425937283,0.016979239480246253,52
+combined,combined,101,rd_PEOE_VSA11,1,rd_PEOE_VSA11,0.02665904163426533,0.018611839302571553,53
+combined,combined,79,rd_SMR_VSA10 (+1),2,rd_SMR_VSA10 | rd_fr_C_O,0.026472492898724803,0.018782714246532023,54
+combined,combined,35,rd_EState_VSA8,1,rd_EState_VSA8,0.0229993562822199,0.019032833371596516,55
+combined,combined,66,rd_PEOE_VSA6,1,rd_PEOE_VSA6,0.02029256641409896,0.011182449849135157,56
+combined,combined,93,rd_SMR_VSA6,1,rd_SMR_VSA6,0.01766204608536756,0.013147238295140027,57
+combined,combined,28,rd_PEOE_VSA12,1,rd_PEOE_VSA12,0.016610860983548893,0.014832368608915642,58
+combined,combined,21,rd_NumAromaticRings (+2),3,rd_NumAromaticRings | rd_SMR_VSA7 | rd_SlogP_VSA6,0.009967282464458911,0.009470550669988424,59
+combined,combined,70,m3d_net_charge,1,m3d_net_charge,0.00922261855050108,0.007631658205999612,60
+combined,combined,34,rd_SMR_VSA3 (+1),2,rd_SMR_VSA3 | rd_fr_NH1,0.009138592667585339,0.006512908635582944,61
+combined,combined,62,rd_EState_VSA7,1,rd_EState_VSA7,0.007473422828309844,0.006066889500600216,62
+combined,combined,76,m3d_n_charged_atoms,1,m3d_n_charged_atoms,0.0063058548567904,0.0040209263587072065,63
+combined,combined,51,rd_fr_ether,1,rd_fr_ether,0.004165252953483834,0.0075323668060083525,64
+combined,combined,23,rd_SMR_VSA9 (+4),5,rd_SMR_VSA9 | rd_SlogP_VSA11 | rd_fr_Ar_OH | rd_fr_phenol | rd_fr_phenol_noOrthoHbond,0.0035561083690408258,0.003021177112904645,65
+combined,combined,50,rd_NumAliphaticHeterocycles (+4),5,rd_NumAliphaticHeterocycles | rd_NumAliphaticRings | rd_NumSaturatedHeterocycles | rd_NumSaturatedRings | rd_RingCount,0.003521793855074126,0.004151425105667197,66
+combined,combined,49,rd_fr_ketone (+1),2,rd_fr_ketone | rd_fr_ketone_Topliss,0.0034631910370240032,0.003148657199937187,67
+combined,combined,80,rd_VSA_EState2,1,rd_VSA_EState2,0.0034613970837229706,0.004124483579488048,68
+combined,combined,30,rd_fr_C_O_noCOO,1,rd_fr_C_O_noCOO,0.0020137179025966536,0.00299172847970232,69
+combined,combined,29,rd_fr_amide,1,rd_fr_amide,0.00197649022699657,0.0034937320608007245,70
+combined,combined,56,rd_fr_NH0,1,rd_fr_NH0,0.001335453746077467,0.0038050677310215724,71
+combined,combined,24,rd_VSA_EState5,1,rd_VSA_EState5,0.0011817582533891282,0.0017898889209471366,72
+combined,combined,37,rd_fr_aldehyde,1,rd_fr_aldehyde,0.0009675681892979291,0.0019769730915970445,73
+combined,combined,31,rd_fr_priamide,1,rd_fr_priamide,0.0009524686889550716,0.0010336135839609131,74
+combined,combined,105,rd_SlogP_VSA4,1,rd_SlogP_VSA4,0.0007882096456046448,0.0014714206218648612,75
+combined,combined,44,rd_fr_methoxy,1,rd_fr_methoxy,0.0007050430440989466,0.0009979803576023296,76
+combined,combined,43,rd_VSA_EState9,1,rd_VSA_EState9,0.0006566342186633811,0.0009463345981810665,77
+combined,combined,32,rd_fr_ester,1,rd_fr_ester,0.0005409204097994957,0.0007984020243283618,78
+combined,combined,64,rd_fr_unbrch_alkane,1,rd_fr_unbrch_alkane,0.00045813976496740115,0.0012483693496840131,79
+combined,combined,19,rd_fr_Ar_COO,1,rd_fr_Ar_COO,0.0002918015312769717,0.0006098577539136672,80
+combined,combined,54,rd_NumAromaticHeterocycles (+1),2,rd_NumAromaticHeterocycles | rd_fr_Ar_N,0.000278003380549407,0.0005697330263858901,81
+combined,combined,58,rd_SlogP_VSA10,1,rd_SlogP_VSA10,0.00024466209866586685,0.0006778781096327865,82
+combined,combined,108,rd_PEOE_VSA13,1,rd_PEOE_VSA13,0.00019841210229768494,0.0004016912706061249,83
+combined,combined,59,rd_SlogP_VSA8,1,rd_SlogP_VSA8,8.130205555292577e-05,0.00028711375799968724,84
+combined,combined,22,rd_NumAromaticCarbocycles (+1),2,rd_NumAromaticCarbocycles | rd_fr_benzene,5.304651814310445e-05,0.0002652325907155223,85
+combined,combined,106,rd_fr_Ar_NH (+1),2,rd_fr_Ar_NH | rd_fr_Nhpyrrole,3.982914530712626e-05,0.00019914572653563126,86
+combined,combined,55,rd_fr_imidazole,1,rd_fr_imidazole,2.8284526673024104e-05,0.00014142263336512048,87
+combined,combined,116,rd_Ipc,1,rd_Ipc,0.0,0.0,88
+combined,combined,115,rd_EState_VSA11,1,rd_EState_VSA11,0.0,0.0,89
+combined,combined,133,rd_fr_tetrazole,1,rd_fr_tetrazole,0.0,0.0,90
+combined,combined,117,rd_fr_HOCCN,1,rd_fr_HOCCN,0.0,0.0,91
+combined,combined,111,rd_NumAliphaticCarbocycles (+1),2,rd_NumAliphaticCarbocycles | rd_NumSaturatedCarbocycles,0.0,0.0,92
+combined,combined,132,rd_fr_sulfone,1,rd_fr_sulfone,0.0,0.0,93
+combined,combined,131,rd_fr_oxime,1,rd_fr_oxime,0.0,0.0,94
+combined,combined,130,rd_fr_oxazole,1,rd_fr_oxazole,0.0,0.0,95
+combined,combined,129,rd_fr_nitroso,1,rd_fr_nitroso,0.0,0.0,96
+combined,combined,128,rd_fr_nitro_arom_nonortho,1,rd_fr_nitro_arom_nonortho,0.0,0.0,97
+combined,combined,127,rd_fr_nitro_arom,1,rd_fr_nitro_arom,0.0,0.0,98
+combined,combined,126,rd_fr_nitro,1,rd_fr_nitro,0.0,0.0,99
+combined,combined,125,rd_fr_lactam,1,rd_fr_lactam,0.0,0.0,100
+combined,combined,135,rd_fr_thiocyan,1,rd_fr_thiocyan,0.0,0.0,101
+combined,combined,124,rd_fr_isothiocyan,1,rd_fr_isothiocyan,0.0,0.0,102
+combined,combined,123,rd_fr_hdrzone,1,rd_fr_hdrzone,0.0,0.0,103
+combined,combined,122,rd_fr_furan,1,rd_fr_furan,0.0,0.0,104
+combined,combined,120,rd_fr_azide,1,rd_fr_azide,0.0,0.0,105
+combined,combined,119,rd_fr_amidine,1,rd_fr_amidine,0.0,0.0,106
+combined,combined,118,rd_fr_alkyl_carbamate,1,rd_fr_alkyl_carbamate,0.0,0.0,107
+combined,combined,134,rd_fr_thiazole,1,rd_fr_thiazole,0.0,0.0,108
+combined,combined,121,rd_fr_epoxide,1,rd_fr_epoxide,0.0,0.0,109
+combined,combined,1,rd_fr_imide,1,rd_fr_imide,0.0,0.0,110
+combined,combined,110,rd_fr_N_O,1,rd_fr_N_O,0.0,0.0,111
+combined,combined,109,rd_PEOE_VSA4,1,rd_PEOE_VSA4,0.0,0.0,112
+combined,combined,20,rd_fr_pyridine,1,rd_fr_pyridine,0.0,0.0,113
+combined,combined,25,rd_PEOE_VSA5,1,rd_PEOE_VSA5,0.0,0.0,114
+combined,combined,27,rd_fr_para_hydroxylation,1,rd_fr_para_hydroxylation,0.0,0.0,115
+combined,combined,33,rd_fr_lactone,1,rd_fr_lactone,0.0,0.0,116
+combined,combined,38,rd_fr_Imine,1,rd_fr_Imine,0.0,0.0,117
+combined,combined,39,rd_fr_guanido,1,rd_fr_guanido,0.0,0.0,118
+combined,combined,46,rd_NumRadicalElectrons,1,rd_NumRadicalElectrons,0.0,0.0,119
+combined,combined,47,rd_fr_phos_acid (+1),2,rd_fr_phos_acid | rd_fr_phos_ester,0.0,0.0,120
+combined,combined,48,rd_SlogP_VSA12,1,rd_SlogP_VSA12,0.0,0.0,121
+combined,combined,53,rd_fr_piperdine,1,rd_fr_piperdine,0.0,0.0,122
+combined,combined,57,rd_fr_ArN (+1),2,rd_fr_ArN | rd_fr_aniline,0.0,0.0,123
+combined,combined,60,rd_fr_bicyclic,1,rd_fr_bicyclic,0.0,0.0,124
+combined,combined,61,rd_fr_Ndealkylation1 (+1),2,rd_fr_Ndealkylation1 | rd_fr_quatN,0.0,0.0,125
+combined,combined,67,rd_fr_alkyl_halide,1,rd_fr_alkyl_halide,0.0,0.0,126
+combined,combined,68,rd_fr_halogen,1,rd_fr_halogen,0.0,0.0,127
+combined,combined,2,rd_fr_urea,1,rd_fr_urea,0.0,0.0,128
+combined,combined,72,rd_VSA_EState10,1,rd_VSA_EState10,0.0,0.0,129
+combined,combined,73,rd_fr_SH,1,rd_fr_SH,0.0,0.0,130
+combined,combined,89,rd_fr_Ndealkylation2,1,rd_fr_Ndealkylation2,0.0,0.0,131
+combined,combined,102,rd_fr_allylic_oxid,1,rd_fr_allylic_oxid,0.0,0.0,132
+combined,combined,103,rd_SMR_VSA2,1,rd_SMR_VSA2,0.0,0.0,133
+combined,combined,104,rd_fr_nitrile,1,rd_fr_nitrile,0.0,0.0,134
+combined,combined,107,rd_fr_aryl_methyl,1,rd_fr_aryl_methyl,0.0,0.0,135
+combined,combined,136,rd_fr_thiophene,1,rd_fr_thiophene,0.0,0.0,136
+combined,biolog_only,13,rd_Chi0n (+14),15,rd_Chi0n | rd_Chi0v | rd_Chi1n | rd_Chi1v | rd_Chi2n | rd_Chi2v | rd_Chi3n | rd_Chi3v | rd_Chi4n | rd_Chi4v | rd_MolMR | m3d_sasa_area | m3d_sasa_volume | m3d_disp_area | m3d_disp_volume,0.5486175542279002,0.19375247366856285,1
+combined,biolog_only,1,m3d_sasa_area_sd (+3),4,m3d_sasa_area_sd | m3d_sasa_volume_sd | m3d_disp_area_sd | m3d_disp_volume_sd,0.49748362657163014,0.1568162597406941,2
+combined,biolog_only,48,rd_MaxAbsPartialCharge (+1),2,rd_MaxAbsPartialCharge | rd_MinPartialCharge,0.4732925908187077,0.23207740842317096,3
+combined,biolog_only,33,m3d_xtb_lumo_ev (+4),5,m3d_xtb_lumo_ev | m3d_xtb_gap_ev | m3d_xtb_ea_ev | m3d_xtb_electrophilicity | m3d_xtb_nucleofugality,0.4206539857914049,0.11841357256539094,4
+combined,biolog_only,5,m3d_xtb_dipole_debye_sd,1,m3d_xtb_dipole_debye_sd,0.4105490919996322,0.1779303642977526,5
+combined,biolog_only,8,m3d_xtb_homo_ev_sd (+2),3,m3d_xtb_homo_ev_sd | m3d_xtb_ip_ev_sd | m3d_xtb_nucleophilicity_sd,0.3374889603338657,0.19544745370305563,6
+combined,biolog_only,53,rd_MaxPartialCharge (+2),3,rd_MaxPartialCharge | rd_MinAbsPartialCharge | rd_PEOE_VSA14,0.3354366697200649,0.20727472718301268,7
+combined,biolog_only,9,m3d_xtb_lumo_ev_sd (+3),4,m3d_xtb_lumo_ev_sd | m3d_xtb_gap_ev_sd | m3d_xtb_ea_ev_sd | m3d_xtb_nucleofugality_sd,0.2399666270861184,0.09967674350480737,8
+combined,biolog_only,6,m3d_disp_p_max_sd,1,m3d_disp_p_max_sd,0.23856342099344538,0.17700014787478738,9
+combined,biolog_only,18,rd_SMR_VSA5,1,rd_SMR_VSA5,0.2196368983382479,0.1109891354043267,10
+combined,biolog_only,14,rd_BertzCT (+2),3,rd_BertzCT | m3d_disp_p_int | m3d_disp_p_max,0.19835768907646897,0.08014732727880855,11
+combined,biolog_only,77,rd_MolLogP (+1),2,rd_MolLogP | rd_qed,0.19804694426969432,0.10579362277768165,12
+combined,biolog_only,16,rd_EState_VSA1 (+9),10,rd_EState_VSA1 | rd_NHOHCount | rd_NOCount | rd_NumHAcceptors | rd_NumHDonors | rd_NumHeteroatoms | rd_PEOE_VSA1 | rd_SMR_VSA1 | rd_SlogP_VSA2 | rd_TPSA,0.19168674912059153,0.08865600337319411,13
+combined,biolog_only,75,rd_SlogP_VSA5 (+1),2,rd_SlogP_VSA5 | rd_VSA_EState8,0.17734603339330007,0.10285287762391615,14
+combined,biolog_only,66,rd_Kappa3,1,rd_Kappa3,0.1749301904312514,0.06369524994675918,15
+combined,biolog_only,7,m3d_xtb_electrophilicity_sd (+1),2,m3d_xtb_electrophilicity_sd | m3d_xtb_electrofugality_sd,0.17228014848025583,0.08090990295946754,16
+combined,biolog_only,2,m3d_disp_p_int_sd,1,m3d_disp_p_int_sd,0.16757777890090034,0.06894411037991113,17
+combined,biolog_only,78,rd_MinEStateIndex,1,rd_MinEStateIndex,0.16294128629020035,0.10219067275885213,18
+combined,biolog_only,67,rd_MaxAbsEStateIndex (+1),2,rd_MaxAbsEStateIndex | rd_MaxEStateIndex,0.15867335311528297,0.08590874099908044,19
+combined,biolog_only,55,m3d_xtb_homo_ev (+2),3,m3d_xtb_homo_ev | m3d_xtb_ip_ev | m3d_xtb_nucleophilicity,0.155196239656125,0.06318940884993471,20
+combined,biolog_only,11,rd_Chi0 (+8),9,rd_Chi0 | rd_Chi1 | rd_ExactMolWt | rd_HeavyAtomCount | rd_HeavyAtomMolWt | rd_Kappa1 | rd_LabuteASA | rd_MolWt | rd_NumValenceElectrons,0.13586396758450475,0.04834868120107727,21
+combined,biolog_only,76,rd_PEOE_VSA7,1,rd_PEOE_VSA7,0.13527682166068597,0.07525034357203143,22
+combined,biolog_only,58,rd_FpDensityMorgan1 (+1),2,rd_FpDensityMorgan1 | rd_FpDensityMorgan2,0.13160287374298826,0.05125915555604184,23
+combined,biolog_only,70,m3d_disp_p_min,1,m3d_disp_p_min,0.12175296972622604,0.05516045920887075,24
+combined,biolog_only,71,rd_EState_VSA4,1,rd_EState_VSA4,0.11638803013629216,0.07511860303076486,25
+combined,biolog_only,62,m3d_xtb_dipole_debye,1,m3d_xtb_dipole_debye,0.10651701413141755,0.053198593958127066,26
+combined,biolog_only,69,rd_SlogP_VSA3,1,rd_SlogP_VSA3,0.1034705395969437,0.07025952105219622,27
+combined,biolog_only,45,rd_HallKierAlpha,1,rd_HallKierAlpha,0.09994006254000164,0.055777903253620906,28
+combined,biolog_only,74,rd_PEOE_VSA9 (+1),2,rd_PEOE_VSA9 | rd_SMR_VSA6,0.08571967959548137,0.053883377997139485,29
+combined,biolog_only,15,rd_PEOE_VSA10 (+2),3,rd_PEOE_VSA10 | rd_fr_Al_OH | rd_fr_Al_OH_noTert,0.07298438009613267,0.05817375237661982,30
+combined,biolog_only,4,m3d_buried_volume_frac_sd,1,m3d_buried_volume_frac_sd,0.06810140429555915,0.042932254098358984,31
+combined,biolog_only,90,rd_MinAbsEStateIndex,1,rd_MinAbsEStateIndex,0.06581870606974168,0.032386978665641546,32
+combined,biolog_only,80,rd_VSA_EState7,1,rd_VSA_EState7,0.06236909973089342,0.08391038172727726,33
+combined,biolog_only,3,m3d_disp_p_min_sd,1,m3d_disp_p_min_sd,0.05750353662376423,0.03149926439288639,34
+combined,biolog_only,49,rd_fr_Al_COO (+3),4,rd_fr_Al_COO | rd_fr_COO | rd_fr_COO2 | m3d_n_charged_atoms,0.05530004963150273,0.03552376154337778,35
+combined,biolog_only,12,m3d_buried_volume_frac,1,m3d_buried_volume_frac,0.05529987565069004,0.05286758755438898,36
+combined,biolog_only,59,rd_FpDensityMorgan3,1,rd_FpDensityMorgan3,0.05303147131587888,0.03085199861637151,37
+combined,biolog_only,39,rd_BalabanJ,1,rd_BalabanJ,0.05270534198507822,0.031992570827474615,38
+combined,biolog_only,57,m3d_xtb_electrofugality,1,m3d_xtb_electrofugality,0.051183214163425035,0.0212066936249608,39
+combined,biolog_only,89,rd_EState_VSA2,1,rd_EState_VSA2,0.04716372073326015,0.030952734357769088,40
+combined,biolog_only,44,rd_FractionCSP3,1,rd_FractionCSP3,0.04547417249916527,0.02961777128467371,41
+combined,biolog_only,60,rd_SMR_VSA4 (+2),3,rd_SMR_VSA4 | rd_SlogP_VSA1 | rd_fr_NH2,0.044859014538957284,0.0204041916534843,42
+combined,biolog_only,65,rd_Kappa2 (+1),2,rd_Kappa2 | rd_NumRotatableBonds,0.04101465750545088,0.021051630973306673,43
+combined,biolog_only,23,rd_EState_VSA5,1,rd_EState_VSA5,0.03866763337133303,0.04332068641477146,44
+combined,biolog_only,46,rd_SMR_VSA10 (+1),2,rd_SMR_VSA10 | rd_fr_C_O,0.03390449469714727,0.029014756154058595,45
+combined,biolog_only,92,rd_EState_VSA6,1,rd_EState_VSA6,0.03229800866542414,0.029360238333562196,46
+combined,biolog_only,17,rd_PEOE_VSA11,1,rd_PEOE_VSA11,0.0311504921687655,0.02294010768649571,47
+combined,biolog_only,68,rd_EState_VSA10,1,rd_EState_VSA10,0.0296552776207364,0.02477413217716062,48
+combined,biolog_only,42,rd_PEOE_VSA8,1,rd_PEOE_VSA8,0.029640368946396257,0.021599456134193642,49
+combined,biolog_only,54,rd_PEOE_VSA3,1,rd_PEOE_VSA3,0.028346369818928744,0.038265928352860606,50
+combined,biolog_only,79,rd_EState_VSA9,1,rd_EState_VSA9,0.025224020623600244,0.012799317948320352,51
+combined,biolog_only,34,rd_fr_C_O_noCOO,1,rd_fr_C_O_noCOO,0.02277917279506938,0.020966696005727915,52
+combined,biolog_only,41,rd_EState_VSA8,1,rd_EState_VSA8,0.021476032452578606,0.01661679603801926,53
+combined,biolog_only,61,m3d_is_zwitterion,1,m3d_is_zwitterion,0.018654182353024948,0.013341894659908517,54
+combined,biolog_only,50,rd_PEOE_VSA2,1,rd_PEOE_VSA2,0.016388901099706355,0.017997371562980993,55
+combined,biolog_only,81,rd_EState_VSA3,1,rd_EState_VSA3,0.016161351157254814,0.014792925911042323,56
+combined,biolog_only,56,m3d_net_charge,1,m3d_net_charge,0.011662306345811285,0.0196686106033475,57
+combined,biolog_only,93,rd_PEOE_VSA6,1,rd_PEOE_VSA6,0.0109876506134367,0.008193637139879022,58
+combined,biolog_only,32,rd_fr_ketone (+1),2,rd_fr_ketone | rd_fr_ketone_Topliss,0.009646720183800167,0.010830455368790452,59
+combined,biolog_only,38,rd_NumAliphaticHeterocycles (+5),6,rd_NumAliphaticHeterocycles | rd_NumAliphaticRings | rd_NumSaturatedHeterocycles | rd_NumSaturatedRings | rd_RingCount | rd_fr_ether,0.008646477284251955,0.00941053719441243,60
+combined,biolog_only,40,rd_SMR_VSA3 (+1),2,rd_SMR_VSA3 | rd_fr_NH1,0.0059448507148581586,0.005726993590070001,61
+combined,biolog_only,27,rd_PEOE_VSA12,1,rd_PEOE_VSA12,0.0048831030210501085,0.00558582175592135,62
+combined,biolog_only,85,rd_NumAromaticRings (+2),3,rd_NumAromaticRings | rd_SMR_VSA7 | rd_SlogP_VSA6,0.0027108389351739553,0.004048255348316461,63
+combined,biolog_only,72,rd_EState_VSA7,1,rd_EState_VSA7,0.002171325957309633,0.002817473207372695,64
+combined,biolog_only,51,rd_fr_ester,1,rd_fr_ester,0.0021506372497618327,0.003929635439233865,65
+combined,biolog_only,26,rd_fr_NH0,1,rd_fr_NH0,0.0014341280148618602,0.00251599921407928,66
+combined,biolog_only,28,rd_fr_amide,1,rd_fr_amide,0.001169277765353746,0.001612742306027645,67
+combined,biolog_only,47,rd_VSA_EState2,1,rd_VSA_EState2,0.0007316817455070606,0.002426575862211038,68
+combined,biolog_only,91,rd_fr_aldehyde,1,rd_fr_aldehyde,0.0005852024595223961,0.001518049924294195,69
+combined,biolog_only,94,rd_SlogP_VSA4,1,rd_SlogP_VSA4,0.00030005269516112987,0.0006197882244428195,70
+combined,biolog_only,21,rd_VSA_EState9,1,rd_VSA_EState9,0.0002754749702379394,0.000672272787326546,71
+combined,biolog_only,86,rd_NumAromaticCarbocycles (+6),7,rd_NumAromaticCarbocycles | rd_SMR_VSA9 | rd_SlogP_VSA11 | rd_fr_Ar_OH | rd_fr_benzene | rd_fr_phenol | rd_fr_phenol_noOrthoHbond,0.0002574927787816137,0.0007467577968702304,72
+combined,biolog_only,82,rd_fr_unbrch_alkane,1,rd_fr_unbrch_alkane,0.00023780403459001148,0.0006285063586932504,73
+combined,biolog_only,25,rd_NumAromaticHeterocycles (+1),2,rd_NumAromaticHeterocycles | rd_fr_Ar_N,0.00016222108835620543,0.0004877382862358236,74
+combined,biolog_only,31,rd_SlogP_VSA12,1,rd_SlogP_VSA12,0.00012696519462125635,0.0006348259731062817,75
+combined,biolog_only,87,rd_VSA_EState5,1,rd_VSA_EState5,6.777139678597452e-05,0.0003388569839298726,76
+combined,biolog_only,29,rd_fr_priamide,1,rd_fr_priamide,3.821164470659022e-05,0.0001910582235329511,77
+combined,biolog_only,22,rd_fr_methoxy,1,rd_fr_methoxy,4.1471394876550346e-06,2.0735697438275173e-05,78
+combined,biolog_only,105,rd_fr_azide,1,rd_fr_azide,0.0,0.0,79
+combined,biolog_only,101,rd_VSA_EState3,1,rd_VSA_EState3,0.0,0.0,80
+combined,biolog_only,102,rd_VSA_EState4,1,rd_VSA_EState4,0.0,0.0,81
+combined,biolog_only,103,rd_VSA_EState6,1,rd_VSA_EState6,0.0,0.0,82
+combined,biolog_only,118,rd_fr_thiocyan,1,rd_fr_thiocyan,0.0,0.0,83
+combined,biolog_only,117,rd_fr_tetrazole,1,rd_fr_tetrazole,0.0,0.0,84
+combined,biolog_only,116,rd_fr_sulfide,1,rd_fr_sulfide,0.0,0.0,85
+combined,biolog_only,115,rd_fr_pyridine,1,rd_fr_pyridine,0.0,0.0,86
+combined,biolog_only,104,rd_fr_Imine,1,rd_fr_Imine,0.0,0.0,87
+combined,biolog_only,110,rd_fr_lactam,1,rd_fr_lactam,0.0,0.0,88
+combined,biolog_only,114,rd_fr_prisulfonamd,1,rd_fr_prisulfonamd,0.0,0.0,89
+combined,biolog_only,113,rd_fr_nitro_arom_nonortho,1,rd_fr_nitro_arom_nonortho,0.0,0.0,90
+combined,biolog_only,106,rd_fr_azo,1,rd_fr_azo,0.0,0.0,91
+combined,biolog_only,107,rd_fr_benzodiazepine,1,rd_fr_benzodiazepine,0.0,0.0,92
+combined,biolog_only,112,rd_fr_nitro_arom,1,rd_fr_nitro_arom,0.0,0.0,93
+combined,biolog_only,108,rd_fr_epoxide,1,rd_fr_epoxide,0.0,0.0,94
+combined,biolog_only,99,rd_SlogP_VSA9,1,rd_SlogP_VSA9,0.0,0.0,95
+combined,biolog_only,109,rd_fr_isothiocyan,1,rd_fr_isothiocyan,0.0,0.0,96
+combined,biolog_only,111,rd_fr_nitro,1,rd_fr_nitro,0.0,0.0,97
+combined,biolog_only,100,rd_VSA_EState1,1,rd_VSA_EState1,0.0,0.0,98
+combined,biolog_only,43,rd_VSA_EState10 (+1),2,rd_VSA_EState10 | rd_fr_alkyl_halide,0.0,0.0,99
+combined,biolog_only,98,rd_SMR_VSA8,1,rd_SMR_VSA8,0.0,0.0,100
+combined,biolog_only,97,rd_SMR_VSA2,1,rd_SMR_VSA2,0.0,0.0,101
+combined,biolog_only,52,rd_fr_lactone,1,rd_fr_lactone,0.0,0.0,102
+combined,biolog_only,37,rd_PEOE_VSA13,1,rd_PEOE_VSA13,0.0,0.0,103
+combined,biolog_only,36,rd_fr_aryl_methyl,1,rd_fr_aryl_methyl,0.0,0.0,104
+combined,biolog_only,35,rd_fr_Ar_NH (+1),2,rd_fr_Ar_NH | rd_fr_Nhpyrrole,0.0,0.0,105
+combined,biolog_only,30,rd_fr_phos_acid (+1),2,rd_fr_phos_acid | rd_fr_phos_ester,0.0,0.0,106
+combined,biolog_only,63,rd_fr_Ndealkylation2,1,rd_fr_Ndealkylation2,0.0,0.0,107
+combined,biolog_only,64,rd_PEOE_VSA4 (+1),2,rd_PEOE_VSA4 | rd_fr_N_O,0.0,0.0,108
+combined,biolog_only,73,rd_fr_allylic_oxid,1,rd_fr_allylic_oxid,0.0,0.0,109
+combined,biolog_only,24,rd_SlogP_VSA10 (+5),6,rd_SlogP_VSA10 | rd_SlogP_VSA8 | rd_fr_ArN | rd_fr_aniline | rd_fr_bicyclic | rd_fr_imidazole,0.0,0.0,110
+combined,biolog_only,20,rd_fr_Ndealkylation1 (+1),2,rd_fr_Ndealkylation1 | rd_fr_quatN,0.0,0.0,111
+combined,biolog_only,19,rd_fr_para_hydroxylation,1,rd_fr_para_hydroxylation,0.0,0.0,112
+combined,biolog_only,83,rd_PEOE_VSA5,1,rd_PEOE_VSA5,0.0,0.0,113
+combined,biolog_only,84,rd_fr_halogen,1,rd_fr_halogen,0.0,0.0,114
+combined,biolog_only,88,rd_NumAliphaticCarbocycles (+1),2,rd_NumAliphaticCarbocycles | rd_NumSaturatedCarbocycles,0.0,0.0,115
+combined,biolog_only,10,rd_fr_Ar_COO,1,rd_fr_Ar_COO,0.0,0.0,116
+combined,biolog_only,95,rd_EState_VSA11,1,rd_EState_VSA11,0.0,0.0,117
+combined,biolog_only,96,rd_Ipc,1,rd_Ipc,0.0,0.0,118
+combined,biolog_only,119,rd_fr_thiophene,1,rd_fr_thiophene,0.0,0.0,119

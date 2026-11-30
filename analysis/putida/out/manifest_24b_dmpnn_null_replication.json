@@ -1,0 +1,38 @@
+{
+  "name": "24b_dmpnn_null_replication",
+  "written_utc": "2026-11-23T03:10:23+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": null,
+  "params": {
+    "seed": 31240,
+    "inner_seed": 31031,
+    "n_shuffles": 50,
+    "arm": "rdkit",
+    "tolerance_auroc": 0.02,
+    "tolerance_p": 0.019588,
+    "max_abs_diff": 0.0,
+    "within_tolerance": true
+  },
+  "inputs": {
+    "first_run": {
+      "path": "analysis/putida/out/permutation_null_dmpnn_summary.json",
+      "sha256": "f03ac1450ad7bb5972fd14971c846c4c5d92c12f9c5efe5c945e03add66c384d"
+    },
+    "hyperparameters": {
+      "path": "analysis/putida/out/dmpnn_hyperparams_per_fold.csv",
+      "sha256": "5cdeadfa35326d943d51c27f324a58d233071e804d654165996fd17ca98b423b"
+    }
+  },
+  "outputs": {
+    "replicate": {
+      "path": "analysis/putida/out/permutation_null_dmpnn_replicate_summary.json",
+      "sha256": "f03ac1450ad7bb5972fd14971c846c4c5d92c12f9c5efe5c945e03add66c384d"
+    },
+    "comparison": {
+      "path": "analysis/putida/out/dmpnn_null_replication.json",
+      "sha256": "42ec59ae1e31e667e668c97b17dfafa01f20412b13c0e994057c9d38e4af2ede"
+    }
+  },
+  "notes": "Second independent run of 24_dmpnn_controls.py under identical seeds. Its purpose is to state what reproducibility means for a step whose library sets no deterministic algorithms: agreement within per-field tolerances on the reported quantities, not matching hashes."
+}

@@ -1,0 +1,68 @@
+{
+  "combined": {
+    "distance": "ECFP4 counts (2048, achiral), MinMax (generalised Tanimoto) distance",
+    "computed_on": "full-space distance matrix (never embedding coordinates)",
+    "n": 226,
+    "n_growth": 112,
+    "n_no_growth": 114,
+    "prevalence": 0.4956,
+    "balance_statement": "group sizes 112 vs 114 (prevalence 0.50). The design is close to balanced, where PERMANOVA is largely robust to heterogeneous dispersion.",
+    "permanova": {
+      "pseudo_F": 10.2745,
+      "R2": 0.0439,
+      "p": 0.0001,
+      "n_perm": 9999
+    },
+    "permdisp": {
+      "F": 4.8452,
+      "p": 0.0308,
+      "n_perm": 9999,
+      "mean_dispersion_growth": 0.6042,
+      "mean_dispersion_no_growth": 0.5867
+    },
+    "permutation_seed": 20261011,
+    "knn_accuracy_full_space_k5": 0.7434,
+    "knn_null_mean": 0.4972,
+    "knn_null_95": 0.5664,
+    "knn_p": 0.000999000999000999,
+    "silhouette_full_space": 0.0443,
+    "silhouette_null_mean": 0.0,
+    "silhouette_null_95": 0.003,
+    "silhouette_p": 0.000999000999000999,
+    "n_shuffles": 1000,
+    "note": "label-permutation nulls; every statistic recomputed in full space inside each shuffle"
+  },
+  "biolog_only": {
+    "distance": "ECFP4 counts (2048, achiral), MinMax (generalised Tanimoto) distance",
+    "computed_on": "full-space distance matrix (never embedding coordinates)",
+    "n": 172,
+    "n_growth": 52,
+    "n_no_growth": 120,
+    "prevalence": 0.3023,
+    "balance_statement": "group sizes 52 vs 120 (prevalence 0.30). The design is UNBALANCED; PERMANOVA's p-value is sensitive to heterogeneous dispersion here, so PERMDISP must be read alongside it before any location effect is claimed.",
+    "permanova": {
+      "pseudo_F": 4.469,
+      "R2": 0.0256,
+      "p": 0.0001,
+      "n_perm": 9999
+    },
+    "permdisp": {
+      "F": 2.431,
+      "p": 0.1193,
+      "n_perm": 9999,
+      "mean_dispersion_growth": 0.5739,
+      "mean_dispersion_no_growth": 0.5888
+    },
+    "permutation_seed": 20261011,
+    "knn_accuracy_full_space_k5": 0.6686,
+    "knn_null_mean": 0.6305,
+    "knn_null_95": 0.686,
+    "knn_p": 0.15784215784215785,
+    "silhouette_full_space": 0.0237,
+    "silhouette_null_mean": 0.0,
+    "silhouette_null_95": 0.0075,
+    "silhouette_p": 0.000999000999000999,
+    "n_shuffles": 1000,
+    "note": "label-permutation nulls; every statistic recomputed in full space inside each shuffle"
+  }
+}

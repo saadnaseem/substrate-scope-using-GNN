@@ -1,0 +1,45 @@
+{
+  "name": "00_verify_dataset_facts",
+  "written_utc": "2026-10-12T06:11:22+00:00",
+  "git_commit": "39bdcc56deaeba438ad2fa63592ced6e31aaecf1",
+  "params": {
+    "boundary_sweep": [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "adopted_boundary": 180
+  },
+  "inputs": {
+    "canonical_labels": {
+      "path": "Data/Data with SMILES/activity_putida.csv",
+      "sha256": "2097d8ae9bf190907d5c5c2ed9eac63cf2f7e1f1b4086a7be3edee6231a3d09a"
+    },
+    "raw_workbook": {
+      "path": "GNN_manuscript /raw data_manuscript/biolog and fitness activity data in putida.xlsx",
+      "sha256": "fc4a52c0249ee4c00adea353b53629ad73d49b695e5e7063c4da66fef68c4472"
+    },
+    "pm_plate_maps": {
+      "path": "PM data/pm_plate_maps.csv",
+      "sha256": "08a4a177442238dccef94a068b249ae0c52e80218de3ae5a30c947e7a85caee4"
+    },
+    "compound_donor": {
+      "path": "pipeline/putida/tanimoto/compound.csv",
+      "sha256": "24ed15954a514f141394048ee8b475acf5b37ae2b4637c03ef686baceb0a3ae8"
+    }
+  },
+  "outputs": {
+    "dataset_facts": {
+      "path": "analysis/putida/out/dataset_facts.json",
+      "sha256": "db26a504ba8500b4d20569286db56bbb7021c28c202de2d2a3b29ede2c637b16"
+    }
+  },
+  "notes": "Verifies ADR-015 (canonical file and its disagreement with compound.csv), ADR-016 (evidence-source confound) and ADR-017 (duplicates and stereochemistry). The source-prior AUROC is reported as a range over boundary choices plus an independent plate-membership assignment, because the workbook carries no source column and a single-boundary number would be an artefact of a guess."
+}

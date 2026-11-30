@@ -1,0 +1,133 @@
+alabaster==1.0.0
+appnope==0.1.4
+asttokens==3.0.1
+attrs==26.1.0
+babel==2.17.0
+beautifulsoup4==4.14.3
+bleach==6.3.0
+blinker==1.9.0
+Bottleneck @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_55txi4fy1u/croot/bottleneck_1731058642212/work
+certifi==2025.10.5
+charset-normalizer @ file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1760437218288/work
+-e git+https://github.com/chemprop/chemprop.git@02c760216ec03488b69b41abe184589b9c996d74#egg=chemprop
+choreographer==1.3.0
+click==8.3.0
+cloudpickle==3.1.1
+comm==0.2.3
+contourpy @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_2cvjf0v4ux/croot/contourpy_1732540055997/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/cycler_1733332471406/work
+debugpy==1.8.20
+decorator==5.2.1
+defusedxml==0.7.1
+descriptastorus==2.8.0
+dill==0.4.1
+docstring_parser==0.17.0
+docutils==0.21.2
+executing==2.2.1
+fastjsonschema==2.21.2
+filelock==3.20.0
+Flask==2.3.3
+Flask-Cors==4.0.0
+fonttools @ file:///opt/miniconda3/conda-bld/fonttools_1759754873557/work
+fsspec==2025.9.0
+future==1.0.0
+greenlet @ file:///opt/miniconda3/conda-bld/greenlet_1757405393825/work
+hyperopt==0.2.7
+idna==3.11
+imagesize==1.4.1
+ipykernel==7.2.0
+ipython==9.13.0
+ipython_pygments_lexers==1.1.1
+itsdangerous==2.2.0
+jedi==0.20.0
+Jinja2==3.1.6
+joblib==1.5.2
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter_client==8.8.0
+jupyter_core==5.9.1
+jupyterlab_pygments==0.3.0
+kaleido==1.3.0
+kiwisolver @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_cc2l_z_0ri/croot/kiwisolver_1737039586949/work
+logistro==2.0.1
+MarkupSafe==3.0.3
+matplotlib==3.10.6
+matplotlib-inline==0.2.1
+mistune==3.2.1
+mpmath==1.3.0
+multiprocess==0.70.19
+mypy_extensions==1.1.0
+narwhals==2.20.0
+nbclient==0.10.4
+nbconvert==7.17.1
+nbformat==5.10.4
+nest-asyncio==1.6.0
+networkx==3.5
+numexpr @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_766kpwgy17/croot/numexpr_1755766476118/work
+numpy @ file:///opt/miniconda3/conda-bld/numpy_and_numpy_base_1760547730142/work/dist/numpy-2.3.3-cp311-cp311-macosx_12_0_arm64.whl#sha256=59238fbfe324ffff12c7c40670f224e2420882e3e08c898c102347bfa5e41fa3
+orjson==3.11.9
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1745345660/work
+pandas @ file:///opt/miniconda3/conda-bld/pandas_1759822250835/work/dist/pandas-2.3.3-cp311-cp311-macosx_12_0_arm64.whl#sha256=60f60060279ce0f10fe01aaf316bbd24517c310a9024ae4b0b542a20d08b5c2a
+pandas_flavor==0.7.0
+pandocfilters==1.5.1
+parso==0.8.7
+patsy==1.0.2
+pexpect==4.9.0
+pillow @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_bfoqpm49mx/croot/pillow_1744613079607/work
+platformdirs==4.9.6
+plotly==6.7.0
+prompt_toolkit==3.0.52
+protobuf==6.33.0
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.3
+py4j==0.10.9.9
+Pygments==2.19.2
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1758436411/work
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+python-dotenv==1.0.0
+pytz @ file:///home/conda/feedstock_root/build_artifacts/pytz_1742920838005/work
+pyzmq==27.1.0
+rdkit==2025.9.1
+referencing==0.37.0
+reportlab @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_7f0c96nwse/croot/reportlab_1755608126049/work
+requests==2.32.5
+roman-numerals-py==3.1.0
+rpds-py==0.30.0
+SALib==1.5.2
+scikit-learn==1.7.2
+scipy==1.16.2
+seaborn==0.13.2
+simplejson==4.1.1
+six @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work
+snowballstemmer==3.0.1
+soupsieve==2.8.3
+Sphinx==8.2.3
+sphinx-rtd-theme==3.0.2
+sphinxcontrib-applehelp==2.0.0
+sphinxcontrib-devhelp==2.0.0
+sphinxcontrib-htmlhelp==2.1.0
+sphinxcontrib-jquery==4.1
+sphinxcontrib-jsmath==1.0.1
+sphinxcontrib-qthelp==2.0.0
+sphinxcontrib-serializinghtml==2.0.0
+SQLAlchemy @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_64hfvudz6k/croot/sqlalchemy_1756710322669/work
+stack-data==0.6.3
+statsmodels==0.14.6
+sympy==1.14.0
+tensorboardX==2.6.4
+threadpoolctl==3.6.0
+tinycss2==1.4.0
+torch==2.9.0
+tornado==6.5.5
+tqdm==4.67.1
+traitlets==5.15.0
+typed-argument-parser==1.11.0
+typing-inspect==0.9.0
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1756220668/work
+tzdata @ file:///home/conda/feedstock_root/build_artifacts/python-tzdata_1742745135198/work
+urllib3==2.5.0
+wcwidth==0.7.0
+webencodings==0.5.1
+Werkzeug==2.3.8
+xarray==2025.10.1

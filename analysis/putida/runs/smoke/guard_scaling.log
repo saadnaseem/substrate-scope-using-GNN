@@ -1,0 +1,18 @@
+$ <HOME>/miniconda3/envs/chemprop/bin/chemprop_train --data_path <REPO>/analysis/putida/runs/smoke/data_40.csv --dataset_type classification --metric auc --no_cuda --num_workers 0 --split_type predetermined --folds_file <REPO>/analysis/putida/runs/smoke/folds_3explicit.pkl --val_fold_index 1 --test_fold_index 2 --features_generator rdkit_2d_normalized --epochs 1 --save_dir <REPO>/analysis/putida/runs/smoke/guard_scaling
+
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<HOME>/miniconda3/envs/chemprop/bin/chemprop_train", line 7, in <module>
+    sys.exit(chemprop_train())
+             ^^^^^^^^^^^^^^^^
+  File "<HOME>/Coding/Strudel_ML_10232025/chemprop/chemprop/train/cross_validate.py", line 243, in chemprop_train
+    cross_validate(args=TrainArgs().parse_args(), train_func=run_training)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/miniconda3/envs/chemprop/lib/python3.11/site-packages/tap/tap.py", line 481, in parse_args
+    self.process_args()
+  File "<HOME>/Coding/Strudel_ML_10232025/chemprop/chemprop/args.py", line 647, in process_args
+    super(TrainArgs, self).process_args()
+  File "<HOME>/Coding/Strudel_ML_10232025/chemprop/chemprop/args.py", line 221, in process_args
+    raise ValueError('When using rdkit_2d_normalized features, --no_features_scaling must be specified.')
+ValueError: When using rdkit_2d_normalized features, --no_features_scaling must be specified.

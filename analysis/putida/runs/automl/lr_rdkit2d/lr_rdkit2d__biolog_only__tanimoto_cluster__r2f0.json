@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.0001
+ },
+ "inner_auroc": 0.7298928830791576,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__biolog_only__tanimoto_cluster__r2f0",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "biolog_only",
+ "split_type": "tanimoto_cluster",
+ "repeat": 2,
+ "fold": 0,
+ "n_train": 128,
+ "n_test": 44,
+ "inner_seed": 30230,
+ "outer_auroc": 0.8220588235294117,
+ "wall_seconds": 1.5
+}

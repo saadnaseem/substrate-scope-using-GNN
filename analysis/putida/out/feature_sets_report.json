@@ -1,0 +1,30 @@
+{
+  "n_structures": 232,
+  "rdkit2d": {
+    "n_features": 200,
+    "descriptastorus_version": "2.8.0",
+    "n_rows_flagged_not_ok": 0,
+    "rows_with_nan": []
+  },
+  "ecfp4": {
+    "n_features": 2048,
+    "n_nonconstant": 688
+  },
+  "morfeus3d": {
+    "n_features": 39,
+    "n_structures_with_descriptors": 232,
+    "rows_missing_entirely": [],
+    "rows_with_any_nan": [],
+    "n_correlation_clusters": 20
+  },
+  "combined": {
+    "n_features": 239
+  },
+  "published_morfeus_rows_with_missing": [
+    "16 / O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O",
+    "24 / P(=O)(O)(O)OC[C@H]([C@H]([C@@H]([C@H](C=O)O)O)O)O",
+    "114 / CC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O",
+    "170 / OC1=CC=C(C(O)CN)C=C1.[H]Cl",
+    "232 / C[N+](C)(C[C@@H](O)CC(O)=O)C.[Cl-]"
+  ]
+}

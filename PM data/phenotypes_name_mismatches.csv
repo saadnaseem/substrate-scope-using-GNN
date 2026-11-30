@@ -1,0 +1,50 @@
+organism_id,dataset,position,plate_id,well,plate_map_compound,source_label
+ECOLI,ecoli_acitivity.xlsx#Sheet3,51,PM1,E03,D-Glucose-1-Phosphate,α-D-Glucose-1-Phosphate
+ECOLI,ecoli_acitivity.xlsx#Sheet3,61,PM1,F01,Glycyl-L-Aspartic Acid,Gly-Asp
+ECOLI,ecoli_acitivity.xlsx#Sheet3,73,PM1,G01,Glycyl-L-Glutamic Acid,Gly-Glu
+ECOLI,ecoli_acitivity.xlsx#Sheet3,78,PM1,G06,L-Alanyl-Glycine,Ala-Gly
+ECOLI,ecoli_acitivity.xlsx#Sheet3,85,PM1,H01,Glycyl-L-Proline,Gly-Pro
+ECOLI,ecoli_acitivity.xlsx#Sheet3,95,PM1,H11,Phenylethyl-amine,β-Phenylethylamine
+ECOLI,ecoli_acitivity.xlsx#Sheet3,96,PM1,H12,2-Aminoethanol,Ethanolamine
+ECOLI,ecoli_acitivity.xlsx#Sheet3,117,PM2A,B10,i-Erythritol,m-Erythritol
+ECOLI,ecoli_acitivity.xlsx#Sheet3,119,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,3-0-β-D-Galactopyranosyl-D-Arabinose
+ECOLI,ecoli_acitivity.xlsx#Sheet3,120,PM2A,C01,Gentiobiose,β-Gentiobiose
+ECOLI,ecoli_acitivity.xlsx#Sheet3,122,PM2A,C03,Lactitol,D-Lactitol
+ECOLI,ecoli_acitivity.xlsx#Sheet3,133,PM2A,D02,Salicin,D-Salicin
+ECOLI,ecoli_acitivity.xlsx#Sheet3,141,PM2A,D10,γ-Amino Butyric Acid,γ-Amino-N-Butyric Acid
+ECOLI,ecoli_acitivity.xlsx#Sheet3,147,PM2A,E04,Citramalic Acid,"D,L-Citramalic Acid"
+ECOLI,ecoli_acitivity.xlsx#Sheet3,152,PM2A,E09,Glycolic Acid,γ-Hydroxybutyric Acid
+ECOLI,ecoli_acitivity.xlsx#Sheet3,190,PM2A,H11,"2,3-Butanedione","2,3-Butanone"
+ECOLI,ecoli_acitivity.xlsx#Sheet3,192,PM3B,A02,Ammonium Formate,Ammonia
+ECOLI,ecoli_acitivity.xlsx#Sheet3,227,PM3B,D01,N-Acetyl-L-Glutamic Acid,"N-Acetyl-D,L-Glutamic Acid"
+SCEREVISIAE,activity_sacc.csv,24,PM1,C01,D-Glucose-6-Phosphate,D-Glucose-6- Phosphate sodium salt
+SCEREVISIAE,activity_sacc.csv,25,PM1,C02,D-Galactonic Acid-γ-Lactone,D-(+)-Glucuronic acid gamma-lactone
+SCEREVISIAE,activity_sacc.csv,32,PM1,C09,α-D-Glucose,𝛂-D-Glucose
+SCEREVISIAE,activity_sacc.csv,41,PM1,D06,α-Keto-Glutaric Acid,Glutaric Acid
+SCEREVISIAE,activity_sacc.csv,42,PM1,D07,α-Keto-Butyric Acid,Butyric Acid
+SCEREVISIAE,activity_sacc.csv,44,PM1,D09,α-D-Lactose,D-Lactose
+SCEREVISIAE,activity_sacc.csv,49,PM1,E02,m-Tartaric Acid,L-Tartaric Acid
+SCEREVISIAE,activity_sacc.csv,50,PM1,E03,D-Glucose-1-Phosphate,alpha-D-Glucose 1-phosphate disodium salt hydrate
+SCEREVISIAE,activity_sacc.csv,51,PM1,E04,D-Fructose-6-Phosphate,D-Fructose 6-phosphate disodium salt hydrate
+SCEREVISIAE,activity_sacc.csv,54,PM1,E07,α-Hydroxy Butyric Acid,𝛂-Hydroxy Butyric Acid
+SCEREVISIAE,activity_sacc.csv,62,PM1,F03,myo-Inositol,Inositol
+SCEREVISIAE,activity_sacc.csv,79,PM1,G08,N-Acetyl-β-D-Mannosamine,N-Acetyl-D- Mannosamine
+SCEREVISIAE,activity_sacc.csv,92,PM1,H09,L-Galactonic Acid-γ-Lactone,L-Galactonic Acid-𝛄-Lactone
+SCEREVISIAE,activity_sacc.csv,95,PM1,H12,2-Aminoethanol,ethanolamine
+SCEREVISIAE,activity_sacc.csv,119,PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,3-0-β-D-Galacto- pyranosyl-D- Arabinose
+SCEREVISIAE,activity_sacc.csv,129,PM2A,C10,α-Methyl-D-Mannoside,𝛂-Methyl-D- Mannoside
+SCEREVISIAE,activity_sacc.csv,141,PM2A,D10,γ-Amino Butyric Acid,𝛄-Amino Butyric Acid
+SCEREVISIAE,activity_sacc.csv,142,PM2A,D11,δ-Amino Valeric Acid,#NAME?
+SCEREVISIAE,activity_sacc.csv,151,PM2A,E08,β-Hydroxy Butyric Acid,𝛃-Hydroxy Butyric Acid
+SCEREVISIAE,activity_sacc.csv,152,PM2A,E09,Glycolic Acid,𝛄-Hydroxy Butyric Acid
+SCEREVISIAE,activity_sacc.csv,184,PM2A,H05,"D,L-Carnitine",L-Carnitine
+SCEREVISIAE,activity_sacc.csv,193,PM3B,A02,Ammonium Formate,Ammonia
+SCEREVISIAE,activity_sacc.csv,195,PM3B,A04,Sodium Nitrate,Nitrate
+SCEREVISIAE,activity_sacc.csv,234,PM3B,D07,N-Butylamine,Butylamine
+SCEREVISIAE,activity_sacc.csv,241,PM3B,E02,β-Phenylethyl-amine,𝛃-Phenylethyl- amine
+SCEREVISIAE,activity_sacc.csv,289,PM4A,A02,Sodium Phosphate,Phosphate
+SCEREVISIAE,activity_sacc.csv,290,PM4A,A03,Tetrasodium pyrophosphate,Pyrophosphate
+SCEREVISIAE,activity_sacc.csv,339,PM4A,E04,Phosphocholine chloride,Phosphoryl Choline
+SCEREVISIAE,activity_sacc.csv,349,PM4A,F02,Sodium Sulfate,Sulfate
+SCEREVISIAE,activity_sacc.csv,350,PM4A,F03,Sodium thiophosphate,Thiosulfate
+SCEREVISIAE,activity_sacc.csv,379,PM4A,H08,m-Amino benzene sulfonic acid,p-Amino Benzene SulfonicAcid

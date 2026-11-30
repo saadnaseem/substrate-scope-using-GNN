@@ -1,0 +1,26 @@
+track B papers: 550
+  25/550  cached_xml=20
+  50/550  cached_xml=45
+  75/550  cached_xml=70
+  100/550  cached_xml=95
+  125/550  cached_xml=119
+  150/550  cached_xml=143
+  175/550  cached_xml=167
+  200/550  cached_xml=192
+  225/550  cached_xml=217
+  250/550  cached_xml=241
+  275/550  cached_xml=260
+  300/550  cached_xml=282
+  350/550  cached_xml=326
+  375/550  cached_xml=348
+  400/550  cached_xml=371
+  450/550  cached_xml=407
+  475/550  cached_xml=428
+  500/550  cached_xml=442
+
+wrote <REPO>/pm_mining/out/paper_inventory.csv  (550 rows)
+wrote <REPO>/pm_mining/out/table_inventory.csv  (872 rows)
+  full text retrieved : 455
+  naming a PM1-8 plate: 204
+  with >=1 candidate  : 47
+  candidate tables    : 69

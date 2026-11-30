@@ -1,0 +1,11 @@
+organism,group,n,positives,prevalence
+P. putida KT2440,Carbon,191,80,0.4188
+P. putida KT2440,Nitrogen,7,6,0.8571
+P. putida KT2440,Phosphorus_Sulfur,1,0,0.0
+P. putida KT2440,off_PM_plates,73,62,0.8493
+E. coli Nissle 1917,Carbon,181,89,0.4917
+E. coli Nissle 1917,Nitrogen,53,31,0.5849
+E. coli Nissle 1917,off_PM_plates,52,24,0.4615
+S. cerevisiae S288c,Carbon,191,28,0.1466
+S. cerevisiae S288c,Nitrogen,96,44,0.4583
+S. cerevisiae S288c,Phosphorus_Sulfur,96,67,0.6979

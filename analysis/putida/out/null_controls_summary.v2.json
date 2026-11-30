@@ -1,0 +1,76 @@
+{
+  "combined": {
+    "split_type": "random",
+    "repeat_used": "fold_r0",
+    "model": "knn_nested_best",
+    "observed_auroc_r0": 0.8263,
+    "label_null": {
+      "n_shuffles": 1000,
+      "mean": 0.4976,
+      "sd": 0.0442,
+      "q95": 0.5678,
+      "q99": 0.5926,
+      "p": 0.000999000999000999
+    },
+    "within_class_null": {
+      "construction": "fit-point-correct: the within-class permutation is rebuilt at every point where rows are fitted (each inner split and each outer fold) and touches only the rows being fitted on, using only their labels; outer test rows and inner-validation rows keep their own features (ADR-030's specified fix). A modified, fit-point-only version of Ojala & Garriga (2010) test 2, which permutes all rows before CV; the train/test mismatch this creates can lower the null on its own, biasing the test towards 'observed exceeds null' (ADR-035)",
+      "n_shuffles": 200,
+      "mean": 0.7701,
+      "sd": 0.0195,
+      "q05": 0.7392,
+      "q95": 0.8034,
+      "p_observed_exceeds": 0.009950248756218905,
+      "p_floor": 0.004975,
+      "requirement_status": "Run for spec 029 FR-042: within-class feature permutation, fit-point-correct construction, 200 shuffles on the fold_r0 outer folds of the random split, seed 20261011.",
+      "reading": "observed AUROC 0.8263 exceeds the within-class null (mean 0.7701, p 0.0100): the kNN exploits joint fingerprint structure beyond per-feature class-conditional frequencies (modified, fit-point-only version of Ojala & Garriga 2010 test 2; the train/test mismatch it creates can lower the null, so this rejection carries that caveat)"
+    },
+    "random_fingerprint_control": {
+      "variant": "combined",
+      "control": "random_fingerprint",
+      "split_type": "random",
+      "auroc": 0.5119,
+      "auroc_ci_low": 0.4698,
+      "auroc_ci_high": 0.5556,
+      "ci_contains_chance": true,
+      "density": 0.0091
+    },
+    "seed": 20261011
+  },
+  "biolog_only": {
+    "split_type": "random",
+    "repeat_used": "fold_r0",
+    "model": "knn_nested_best",
+    "observed_auroc_r0": 0.6924,
+    "label_null": {
+      "n_shuffles": 1000,
+      "mean": 0.4992,
+      "sd": 0.0556,
+      "q95": 0.5887,
+      "q99": 0.6342,
+      "p": 0.000999000999000999
+    },
+    "within_class_null": {
+      "construction": "fit-point-correct: the within-class permutation is rebuilt at every point where rows are fitted (each inner split and each outer fold) and touches only the rows being fitted on, using only their labels; outer test rows and inner-validation rows keep their own features (ADR-030's specified fix). A modified, fit-point-only version of Ojala & Garriga (2010) test 2, which permutes all rows before CV; the train/test mismatch this creates can lower the null on its own, biasing the test towards 'observed exceeds null' (ADR-035)",
+      "n_shuffles": 200,
+      "mean": 0.6961,
+      "sd": 0.0217,
+      "q05": 0.6615,
+      "q95": 0.7308,
+      "p_observed_exceeds": 0.5870646766169154,
+      "p_floor": 0.004975,
+      "requirement_status": "Run for spec 029 FR-042: within-class feature permutation, fit-point-correct construction, 200 shuffles on the fold_r0 outer folds of the random split, seed 20261011.",
+      "reading": "observed AUROC 0.6924 lies inside the within-class null distribution (mean 0.6961, p 0.5871): on this data the pipeline's advantage is not distinguishable from what per-feature class-conditional frequencies alone would give"
+    },
+    "random_fingerprint_control": {
+      "variant": "biolog_only",
+      "control": "random_fingerprint",
+      "split_type": "random",
+      "auroc": 0.495,
+      "auroc_ci_low": 0.4488,
+      "auroc_ci_high": 0.5427,
+      "ci_contains_chance": true,
+      "density": 0.0096
+    },
+    "seed": 20261011
+  }
+}

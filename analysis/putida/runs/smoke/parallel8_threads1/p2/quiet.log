@@ -1,0 +1,8 @@
+Fold 0
+Model 0 best validation auc = 0.835979 on epoch 17
+Model 0 test auc = 0.921538
+Ensemble test auc = 0.921538
+1-fold cross validation
+	Seed 0 ==> test auc = 0.921538
+Overall test auc = 0.921538 +/- 0.000000
+Elapsed time = 0:00:26

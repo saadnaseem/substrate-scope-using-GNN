@@ -1,0 +1,34 @@
+species: ['Escherichia coli', 'Pseudomonas aeruginosa', 'Staphylococcus aureus', 'Acinetobacter baumannii', 'Salmonella enterica', 'Klebsiella pneumoniae', 'Mycobacterium tuberculosis', 'Bacillus subtilis', 'Vibrio cholerae', 'Bacillus cereus', 'Pseudomonas putida', 'Mycobacterium smegmatis', 'Azospirillum brasilense', 'Listeria monocytogenes', 'Ralstonia solanacearum', 'Mycobacterium bovis']
+  Escherichia coli                   60 BacDive strains
+      ...40/60 strains
+  Pseudomonas aeruginosa             60 BacDive strains
+      ...40/60 strains
+  Staphylococcus aureus              60 BacDive strains
+      ...40/60 strains
+  Acinetobacter baumannii            60 BacDive strains
+      ...40/60 strains
+  Salmonella enterica                60 BacDive strains
+      ...40/60 strains
+  Klebsiella pneumoniae              60 BacDive strains
+      ...40/60 strains
+  Mycobacterium tuberculosis         60 BacDive strains
+      ...40/60 strains
+  Bacillus subtilis                  60 BacDive strains
+      ...40/60 strains
+  Vibrio cholerae                    60 BacDive strains
+      ...40/60 strains
+  Bacillus cereus                    60 BacDive strains
+      ...40/60 strains
+  Pseudomonas putida                 60 BacDive strains
+      ...40/60 strains
+  Mycobacterium smegmatis            35 BacDive strains
+  Azospirillum brasilense            11 BacDive strains
+  Listeria monocytogenes             60 BacDive strains
+      ...40/60 strains
+  Ralstonia solanacearum             33 BacDive strains
+  Mycobacterium bovis                60 BacDive strains
+      ...40/60 strains
+
+wrote <REPO>/pm_mining/out/bacdive_utilization.csv  (160 growth calls; 138 map to a PM1-8 well)
+  (nothing to write for bacdive_agreement.csv )
+wrote <REPO>/pm_mining/out/bacdive_agreement.csv  (0 comparable cells)

@@ -1,0 +1,26 @@
+{
+  "name": "10_descriptors",
+  "written_utc": "2026-10-12T07:09:56+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "window_kcal": 10.0,
+    "max_xtb_confs": 50,
+    "seed": 20261011
+  },
+  "inputs": {
+    "labels": {
+      "path": "Data/Data with SMILES/activity_putida.csv",
+      "sha256": "2097d8ae9bf190907d5c5c2ed9eac63cf2f7e1f1b4086a7be3edee6231a3d09a"
+    }
+  },
+  "outputs": {
+    "descriptors": {
+      "path": "analysis/putida/out/descriptors_morfeus_v2.csv",
+      "sha256": "74b678239d3f554677fc80f144f863d6c3332eac28a27e844179427f052a5fb4"
+    },
+    "descriptor_manifest": {
+      "path": "analysis/putida/out/descriptors_manifest.json",
+      "sha256": "31eb075f162bd4c45fdf3f33e34f5c1411af54d845de881c0a61a971676fbcc7"
+    }
+  }
+}

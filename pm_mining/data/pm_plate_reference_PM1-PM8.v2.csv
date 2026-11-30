@@ -1,0 +1,769 @@
+﻿plate,plate_short,well,compound,compound_alias,is_negative_control,cas,kegg_compound,kegg_drug,kegg_url,kegg_source,kegg_note,moa_class,nutrient_category,control_well,in_ductape,in_pmkbase
+PM01,PM1,A01,Negative Control,,yes,Negative Control,,,,none,,"C-Source, negative control",carbon,,yes,yes
+PM01,PM1,A02,L-Arabinose,,no,87-72-9,C00259,,https://www.kegg.jp/entry/C00259,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,A03,N-Acetyl-D-Glucosamine,,no,7512-17-6,C00140,,https://www.kegg.jp/entry/C00140,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,A04,D-Saccharic acid,,no,576-42-1,C00818,,https://www.kegg.jp/entry/C00818,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,A05,Succinic acid,,no,6106-21-4,C00042,,https://www.kegg.jp/entry/C00042,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,A06,D-Galactose,,no,59-23-4,C00124,,https://www.kegg.jp/entry/C00124,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,A07,L-Aspartic acid,,no,3792-50-5,C00049,,https://www.kegg.jp/entry/C00049,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,A08,L-Proline,,no,147-85-3,C00148,,https://www.kegg.jp/entry/C00148,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,A09,D-Alanine,,no,338-69-2,C00133,,https://www.kegg.jp/entry/C00133,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,A10,D-Trehalose,,no,6138-23-4,C01083,,https://www.kegg.jp/entry/C01083,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,A11,D-Mannose,,no,3458-28-4,C00159,,https://www.kegg.jp/entry/C00159,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,A12,Dulcitol,,no,608-66-2,C01697,,https://www.kegg.jp/entry/C01697,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B01,D-Serine,,no,312-84-5,C00740,,https://www.kegg.jp/entry/C00740,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,B02,D-Sorbitol,,no,50-70-4,C00794,,https://www.kegg.jp/entry/C00794,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B03,Glycerol,,no,56-81-5,C00116,,https://www.kegg.jp/entry/C00116,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B04,L-Fucose,,no,2438-80-4,C01019,,https://www.kegg.jp/entry/C01019,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B05,D-Glucuronic acid,,no,14984-34-0,C00191,,https://www.kegg.jp/entry/C00191,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,B06,D-Gluconic acid,,no,527-07-1,C00257,,https://www.kegg.jp/entry/C00257,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,B07,DL-a-Glycerol Phosphate,,no,3325-00-6,C00093,,https://www.kegg.jp/entry/C00093,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B08,D-Xylose,,no,58-86-6,C00181,,https://www.kegg.jp/entry/C00181,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B09,L-Lactic acid,,no,50-21-5,C00186,,https://www.kegg.jp/entry/C00186,adjudicated,L-Lactic acid = (S)-lactate = C00186; DuctApe's C01432 is generic lactate,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,B10,Formic acid,,no,141-53-7,C00058,,https://www.kegg.jp/entry/C00058,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,B11,D-Mannitol,,no,69-65-8,C00392,,https://www.kegg.jp/entry/C00392,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,B12,L-Glutamic acid,,no,142-47-2,C00025,,https://www.kegg.jp/entry/C00025,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,C01,D-Glucose-6-Phosphate,,no,3671-99-6,C00092,,https://www.kegg.jp/entry/C00092,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C02,D-Galactonic acid-g-Lactone,,no,2782-07-2,C03383,,https://www.kegg.jp/entry/C03383,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,C03,DL-Malic acid,,no,6915-15-7,,,,adjudicated,"racemate; L-form C00149, D-form C00497; DL-Malic acid is a racemate; PMkbase gives a KEGG DRUG id (D04843), DuctApe gives (R)-malate only. Neither represents the racemate -- left empty, see kegg_note","C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,C04,D-Ribose,,no,50-69-1,C00121,,https://www.kegg.jp/entry/C00121,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C05,Tween 20,,no,9005-64-5,C11624,,https://www.kegg.jp/entry/C11624,both,,"C-Source, fatty acid",carbon,A01,yes,yes
+PM01,PM1,C06,L-Rhamnose,,no,3615-41-6,C00507,,https://www.kegg.jp/entry/C00507,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C07,D-Fructose,,no,57-48-7,C00095,,https://www.kegg.jp/entry/C00095,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C08,Acetic acid,,no,127-09-3,C00033,,https://www.kegg.jp/entry/C00033,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,C09,a-D-Glucose,,no,50-99-7,C00031,,https://www.kegg.jp/entry/C00031,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C10,Maltose,,no,6363-53-7,C00208,,https://www.kegg.jp/entry/C00208,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C11,D-Melibiose,,no,585-99-9,C05402,,https://www.kegg.jp/entry/C05402,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,C12,Thymidine,,no,50-89-5,C00214,,https://www.kegg.jp/entry/C00214,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,D01,L-Asparagine,,no,70-47-3,C00152,,https://www.kegg.jp/entry/C00152,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,D02,D-Aspartic acid,,no,1783-96-6,C00402,,https://www.kegg.jp/entry/C00402,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,D03,D-Glucosaminic acid,,no,3646-68-2,C03752,,https://www.kegg.jp/entry/C03752,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,D04,"1,2-Propanediol",,no,57-55-6,C00583,,https://www.kegg.jp/entry/C00583,both,,"C-Source, alcohol",carbon,A01,yes,yes
+PM01,PM1,D05,Tween 40,,no,9005-66-7,,D05566,,drug_id_only,KEGG DRUG id moved to kegg_drug,"C-Source, fatty acid",carbon,A01,yes,yes
+PM01,PM1,D06,a-Ketoglutaric acid,,no,22202-68-2,C00026,,https://www.kegg.jp/entry/C00026,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,D07,a-Ketobutyric acid,,no,2013-26-5,C00109,,https://www.kegg.jp/entry/C00109,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,D08,a-Methyl-D-Galactoside,,no,3396-99-4,C03619,,https://www.kegg.jp/entry/C03619,ductape,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,D09,a-D-Lactose,,no,5989-81-1,C00243,,https://www.kegg.jp/entry/C00243,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,D10,Lactulose,,no,4618-18-2,C07064,,https://www.kegg.jp/entry/C07064,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,D11,Sucrose,,no,57-50-1,C00089,,https://www.kegg.jp/entry/C00089,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,D12,Uridine,,no,58-96-8,C00299,,https://www.kegg.jp/entry/C00299,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E01,L-Glutamine,,no,56-85-9,C00064,,https://www.kegg.jp/entry/C00064,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,E02,m-Tartaric acid,,no,147-73-9,C00552,,https://www.kegg.jp/entry/C00552,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,E03,D-Glucose-1-Phosphate,,no,56401-20-8,C00103,,https://www.kegg.jp/entry/C00103,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E04,D-Fructose-6-Phosphate,,no,26177-86-6,C00085,,https://www.kegg.jp/entry/C00085,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E05,Tween 80,,no,9005-65-6,C11625,,https://www.kegg.jp/entry/C11625,both,,"C-Source, fatty acid",carbon,A01,yes,yes
+PM01,PM1,E06,a-Hydroxyglutaric acid-g-Lactone,,no,21461-84-7,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,E07,a-Hydroxybutyric acid,,no,19054-57-0,C05984,,https://www.kegg.jp/entry/C05984,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,E08,b-Methyl-D-Glucoside,,no,709-50-2,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E09,Adonitol,,no,488-81-3,C00474,,https://www.kegg.jp/entry/C00474,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E10,Maltotriose,,no,1109-28-0,C01835,,https://www.kegg.jp/entry/C01835,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E11,2`-Deoxyadenosine,,no,16373-93-6,C00559,,https://www.kegg.jp/entry/C00559,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,E12,Adenosine,,no,58-61-7,C00212,,https://www.kegg.jp/entry/C00212,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,F01,Gly-Asp,,no,4685-12-5,C02871,,https://www.kegg.jp/entry/C02871,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,F02,Citric acid,,no,6132-04-3,C00158,,https://www.kegg.jp/entry/C00158,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F03,m-Inositol,,no,87-89-8,C00137,,https://www.kegg.jp/entry/C00137,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,F04,D-Threonine,,no,632-20-2,C00820,,https://www.kegg.jp/entry/C00820,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,F05,Fumaric acid,,no,17013-01-3,C00122,,https://www.kegg.jp/entry/C00122,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F06,Bromosuccinic acid,,no,923-06-8,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F07,Propionic acid,,no,137-40-6,C00163,,https://www.kegg.jp/entry/C00163,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F08,Mucic acid,,no,526-99-8,C01807,,https://www.kegg.jp/entry/C01807,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F09,Glycolic acid,,no,79-14-1,C00160,,https://www.kegg.jp/entry/C00160,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F10,Glyoxylic acid,,no,563-96-2,C00048,,https://www.kegg.jp/entry/C00048,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,F11,D-Cellobiose,,no,528-50-7,C00185,,https://www.kegg.jp/entry/C00185,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,F12,Inosine,,no,58-63-9,C00294,,https://www.kegg.jp/entry/C00294,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,G01,Gly-Glu,,no,7412-78-4,,,,none,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,G02,Tricarballylic acid,,no,99-14-9,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,G03,L-Serine,,no,56-45-1,C00065,,https://www.kegg.jp/entry/C00065,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,G04,L-Threonine,,no,72-19-5,C00188,,https://www.kegg.jp/entry/C00188,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,G05,L-Alanine,,no,56-41-7,C00041,,https://www.kegg.jp/entry/C00041,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,G06,Ala-Gly,,no,687-69-4,notavailable,,https://www.kegg.jp/entry/notavailable,pmkbase,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,G07,Acetoacetic acid,,no,3483-11-2,C00164,,https://www.kegg.jp/entry/C00164,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,G08,N-Acetyl-D-Mannosamine,,no,7772-94-3,C00645,,https://www.kegg.jp/entry/C00645,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,G09,Mono-Methylsuccinate,,no,3878-55-5,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,G10,Methylpyruvate,,no,600-22-6,,,,none,,"C-Source, ester",carbon,A01,yes,yes
+PM01,PM1,G11,D-Malic acid,,no,636-61-3,C00497,,https://www.kegg.jp/entry/C00497,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,G12,L-Malic acid,,no,138-09-0,C00149,,https://www.kegg.jp/entry/C00149,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,H01,Gly-Pro,,no,704-15-4,,,,none,,"C-Source, amino acid",carbon,A01,yes,yes
+PM01,PM1,H02,p-Hydroxyphenyl Acetic acid,,no,156-38-7,C00642,,https://www.kegg.jp/entry/C00642,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,H03,m-Hydroxyphenyl Acetic acid,,no,621-37-4,C05593,,https://www.kegg.jp/entry/C05593,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,H04,Tyramine,,no,60-19-5,C00483,,https://www.kegg.jp/entry/C00483,both,,"C-Source, amine",carbon,A01,yes,yes
+PM01,PM1,H05,D-Psicose,,no,551-68-8,C06468,,https://www.kegg.jp/entry/C06468,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,H06,L-Lyxose,,no,1949-78-6,C01508,,https://www.kegg.jp/entry/C01508,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM01,PM1,H07,Glucuronamide,,no,3789-97-7,,D01791,,drug_id_only,KEGG DRUG id moved to kegg_drug,"C-Source, amide",carbon,A01,yes,yes
+PM01,PM1,H08,Pyruvic acid,,no,113-24-6,C00022,,https://www.kegg.jp/entry/C00022,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,H09,L-Galactonic acid-g-Lactone,,no,1668-08-2,C01115,,https://www.kegg.jp/entry/C01115,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,H10,D-Galacturonic acid,,no,91510-62-2,C00333,,https://www.kegg.jp/entry/C00333,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM01,PM1,H11,Phenylethylamine,,no,156-28-5,C05332,,https://www.kegg.jp/entry/C05332,both,,"C-Source, amine",carbon,A01,yes,yes
+PM01,PM1,H12,2-Aminoethanol,,no,2002-24-6,C00189,,https://www.kegg.jp/entry/C00189,both,,"C-Source, alcohol",carbon,A01,yes,yes
+PM02,PM2,A01,Negative Control,,yes,Negative Control,,,,none,,"C-Source, negative control",carbon,,yes,yes
+PM02,PM2,A02,Chondroitin Sulfate C,,no,12678-07-8,C00635,,https://www.kegg.jp/entry/C00635,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A03,a-Cyclodextrin,,no,10016-20-3,C00973,,https://www.kegg.jp/entry/C00973,pmkbase,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A04,b-Cyclodextrin,,no,7585-39-9,,,,none,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A05,g-Cyclodextrin,,no,17465-86-0,,,,none,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A06,Dextrin,,no,9004-53-9,C00721,,https://www.kegg.jp/entry/C00721,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A07,Gelatin,,no,9000-70-8,C01498,,https://www.kegg.jp/entry/C01498,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A08,Glycogen,,no,9005-79-2,C00182,,https://www.kegg.jp/entry/C00182,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A09,Inulin,,no,9005-80-5,C00368,,https://www.kegg.jp/entry/C00368,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A10,Laminarin,,no,9008-22-4,C00771,,https://www.kegg.jp/entry/C00771,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A11,Mannan,,no,9036-88-8,C00464,,https://www.kegg.jp/entry/C00464,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,A12,Pectin,,no,9000-69-5,C00714,,https://www.kegg.jp/entry/C00714,both,,"C-Source, polymer",carbon,A01,yes,yes
+PM02,PM2,B01,N-Acetyl-D-Galactosamine,,no,1811-31-0,C01074,,https://www.kegg.jp/entry/C01074,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B02,N-Acetyl-Neuraminic acid,,no,131-48-6,C00270,,https://www.kegg.jp/entry/C00270,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,B03,b-D-Allose,,no,2595-97-3,C01487,,https://www.kegg.jp/entry/C01487,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B04,Amygdalin,,no,29883-15-6,C08325,,https://www.kegg.jp/entry/C08325,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B05,D-Arabinose,,no,10323-20-3,C00216,,https://www.kegg.jp/entry/C00216,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B06,D-Arabitol,,no,488-82-4,C01904,,https://www.kegg.jp/entry/C01904,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B07,L-Arabitol,,no,7643-75-6,C00532,,https://www.kegg.jp/entry/C00532,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B08,Arbutin,,no,497-76-7,C06186,,https://www.kegg.jp/entry/C06186,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B09,2-Deoxy-D-Ribose,,no,533-67-5,C01801,,https://www.kegg.jp/entry/C01801,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B10,i-Erythritol,,no,149-32-6,C00503,,https://www.kegg.jp/entry/C00503,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B11,D-Fucose,,no,3615-37-0,C01018,,https://www.kegg.jp/entry/C01018,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,B12,3-O-b-D-Galactopyranosyl-D-Arabinose,,no,6057-48-3,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C01,Gentiobiose,,no,554-91-6,C08240,,https://www.kegg.jp/entry/C08240,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C02,L-Glucose,,no,921-60-8,,D09924,,drug_id_only,KEGG DRUG id moved to kegg_drug,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C03,D-Lactitol,,no,81025-04-9,C13542,,https://www.kegg.jp/entry/C13542,pmkbase,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C04,D-Melezitose,,no,10030-67-8,C08243,,https://www.kegg.jp/entry/C08243,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C05,Maltitol,,no,585-88-6,G00275,,https://www.kegg.jp/entry/G00275,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C06,a-Methyl-D-Glucoside,,no,97-30-3,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C07,b-Methyl-D-Galactoside,,no,1824-94-8,C03619,,https://www.kegg.jp/entry/C03619,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C08,3-Methylglucose,,no,13224-94-7,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C09,b-Methyl-D-Glucuronic acid,,no,134253-42-2,C08350,,https://www.kegg.jp/entry/C08350,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,C10,a-Methyl-D-Mannoside,,no,617-04-9,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C11,b-Methyl-D-Xyloside,,no,612-05-5,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,C12,Palatinose,,no,13718-94-0,C01742,,https://www.kegg.jp/entry/C01742,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D01,D-Raffinose,,no,17629-30-0,C00492,,https://www.kegg.jp/entry/C00492,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D02,Salicin,,no,138-52-3,C01451,,https://www.kegg.jp/entry/C01451,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D03,Sedoheptulosan,,no,469-90-9,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D04,L-Sorbose,,no,87-79-6,C00247,,https://www.kegg.jp/entry/C00247,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D05,Stachyose,,no,54261-98-2,C01613,,https://www.kegg.jp/entry/C01613,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D06,D-Tagatose,,no,87-81-0,C00795,,https://www.kegg.jp/entry/C00795,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D07,Turanose,,no,547-25-1,G03588,,https://www.kegg.jp/entry/G03588,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D08,Xylitol,,no,87-99-0,C00379,,https://www.kegg.jp/entry/C00379,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D09,N-Acetyl-D-Glucosaminitol,,no,4271-28-7,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,D10,g-Amino Butyric acid,g-Amino-N-Butyric acid,no,56-12-2,C00334,,https://www.kegg.jp/entry/C00334,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,D11,d-Amino Valeric acid,,no,627-95-2,C00431,,https://www.kegg.jp/entry/C00431,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,D12,Butyric acid,,no,156-54-7,C00246,,https://www.kegg.jp/entry/C00246,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E01,Capric acid,,no,1002-62-6,C01571,,https://www.kegg.jp/entry/C01571,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E02,Hexanoic acid,Caproic acid,no,10051-44-2,C01585,,https://www.kegg.jp/entry/C01585,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E03,Citraconic acid,,no,2306-22-1,C02226,,https://www.kegg.jp/entry/C02226,adjudicated,Citraconic acid = 2-methylmaleate = C02226; PMkbase's C00815 (citramalate) is a different compound,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E04,Citramalic acid,,no,2306-22-1,C00815,,https://www.kegg.jp/entry/C00815,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E05,D-Glucosamine,,no,66-84-2,C00329,,https://www.kegg.jp/entry/C00329,both,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,E06,2-Hydroxybenzoic acid,,no,54-21-7,C00805,,https://www.kegg.jp/entry/C00805,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E07,4-Hydroxybenzoic acid,,no,114-63-6,C00156,,https://www.kegg.jp/entry/C00156,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E08,b-Hydroxybutyric acid,,no,150-83-4,C01089,,https://www.kegg.jp/entry/C01089,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E09,g-Hydroxybutyric acid,,no,502-85-2,C00989,,https://www.kegg.jp/entry/C00989,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E10,a-Keto-Valeric acid,,no,1821-02-9,C00567,,https://www.kegg.jp/entry/C00567,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E11,Itaconic acid,,no,97-65-4,C00490,,https://www.kegg.jp/entry/C00490,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,E12,5-Keto-D-Gluconic acid,,no,91446-96-7,C01062,,https://www.kegg.jp/entry/C01062,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F01,D-Lactic acid Methyl Ester,,no,17392-83-5,,,,none,,"C-Source, ester",carbon,A01,yes,yes
+PM02,PM2,F02,Malonic acid,,no,26522-85-0,C00383,,https://www.kegg.jp/entry/C00383,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F03,Melibionic acid,,no,70803-54-2,,,,none,,"C-Source, carbohydrate",carbon,A01,yes,yes
+PM02,PM2,F04,Oxalic acid,,no,144-62-7,C00209,,https://www.kegg.jp/entry/C00209,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F05,Oxalomalic acid,,no,89304-26-7,C01990,,https://www.kegg.jp/entry/C01990,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F06,Quinic acid,,no,77-95-2,C00296,,https://www.kegg.jp/entry/C00296,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F07,"D-Ribono-1,4-Lactone",,no,5336-08-3,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F08,Sebacic acid,,no,111-20-6,C08277,,https://www.kegg.jp/entry/C08277,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F09,Sorbic acid,,no,24634-61-5,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F10,Succinamic acid,,no,638-32-4,,,,none,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F11,D-Tartaric acid,,no,57341-16-9,C02107,,https://www.kegg.jp/entry/C02107,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,F12,L-Tartaric acid,,no,6106-24-7,C00898,,https://www.kegg.jp/entry/C00898,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,G01,Acetamide,,no,60-35-5,C06244,,https://www.kegg.jp/entry/C06244,both,,"C-Source, amide",carbon,A01,yes,yes
+PM02,PM2,G02,L-Alaninamide,,no,33208-99-0,,,,none,,"C-Source, amide",carbon,A01,yes,yes
+PM02,PM2,G03,N-Acetyl-L-Glutamic acid,,no,1188-37-0,C00624,,https://www.kegg.jp/entry/C00624,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G04,L-Arginine,,no,1119-34-2,C00062,,https://www.kegg.jp/entry/C00062,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G05,Glycine,,no,6000-43-7,C00037,,https://www.kegg.jp/entry/C00037,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G06,L-Histidine,,no,5934-29-2,C00135,,https://www.kegg.jp/entry/C00135,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G07,L-Homoserine,,no,672-15-1,C00263,,https://www.kegg.jp/entry/C00263,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G08,Hydroxy-L-Proline,,no,51-35-4,C01015,,https://www.kegg.jp/entry/C01015,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G09,L-Isoleucine,,no,73-32-5,C00407,,https://www.kegg.jp/entry/C00407,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G10,L-Leucine,,no,61-90-5,C00123,,https://www.kegg.jp/entry/C00123,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G11,L-Lysine,,no,657-27-2,C00047,,https://www.kegg.jp/entry/C00047,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,G12,L-Methionine,,no,63-68-3,C00073,,https://www.kegg.jp/entry/C00073,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,H01,L-Ornithine,,no,3184-13-2,C00077,,https://www.kegg.jp/entry/C00077,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,H02,L-Phenylalanine,,no,63-91-2,C00079,,https://www.kegg.jp/entry/C00079,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,H03,L-Pyroglutamic acid,,no,98-79-3,C02238,,https://www.kegg.jp/entry/C02238,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,H04,L-Valine,,no,72-18-4,C00183,,https://www.kegg.jp/entry/C00183,both,,"C-Source, amino acid",carbon,A01,yes,yes
+PM02,PM2,H05,DL-Carnitine,"D,L-Carnitine",no,461-05-2,C00487,,https://www.kegg.jp/entry/C00487,both,,"C-Source, carboxylic acid",carbon,A01,yes,yes
+PM02,PM2,H06,sec-Butylamine,,no,13952-84-6,,,,none,,"C-Source, amine",carbon,A01,yes,yes
+PM02,PM2,H07,DL-Octopamine,"D,L-Octopamine",no,770-05-8,C04227,,https://www.kegg.jp/entry/C04227,both,,"C-Source, amine",carbon,A01,yes,yes
+PM02,PM2,H08,Putrescine,,no,333-93-7,C00134,,https://www.kegg.jp/entry/C00134,both,,"C-Source, amine",carbon,A01,yes,yes
+PM02,PM2,H09,Dihydroxyacetone,,no,96-26-4,C00184,,https://www.kegg.jp/entry/C00184,both,,"C-Source, alcohol",carbon,A01,yes,yes
+PM02,PM2,H10,"2,3-Butanediol",,no,513-85-9,C03044,,https://www.kegg.jp/entry/C03044,both,,"C-Source, alcohol",carbon,A01,yes,yes
+PM02,PM2,H11,"2,3-Butanedione",,no,431-03-8,C00741,,https://www.kegg.jp/entry/C00741,both,,"C-Source, alcohol",carbon,A01,yes,yes
+PM02,PM2,H12,3-Hydroxy-2-butanone,3-Hydroxy-2-buta,no,513-86-0,C00466,,https://www.kegg.jp/entry/C00466,both,,"C-Source, alcohol",carbon,A01,yes,yes
+PM03,PM3,A01,Negative Control,,yes,Negative Control,,,,none,,"N-Source, Negative control",nitrogen,,yes,yes
+PM03,PM3,A02,Ammonia,,no,540-69-2,C00014,,https://www.kegg.jp/entry/C00014,both,,"N-Source, inorganic",nitrogen,A01,yes,yes
+PM03,PM3,A03,Nitrite,,no,7632-00-0,C00088,,https://www.kegg.jp/entry/C00088,ductape,,"N-Source, inorganic",nitrogen,A01,yes,yes
+PM03,PM3,A04,Nitrate,,no,7631-99-4,C00244,,https://www.kegg.jp/entry/C00244,ductape,,"N-Source, inorganic",nitrogen,A01,yes,yes
+PM03,PM3,A05,Urea,,no,57-13-6,C00086,,https://www.kegg.jp/entry/C00086,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,A06,Biuret,,no,108-19-0,C06555,,https://www.kegg.jp/entry/C06555,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,A07,L-Alanine,,no,56-41-7,C00041,,https://www.kegg.jp/entry/C00041,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,A08,L-Arginine,,no,1119-34-2,C00062,,https://www.kegg.jp/entry/C00062,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,A09,L-Asparagine,,no,70-47-3,C00152,,https://www.kegg.jp/entry/C00152,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,A10,L-Aspartic acid,,no,3792-50-5,C00049,,https://www.kegg.jp/entry/C00049,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,A11,L-Cysteine,,no,7048-04-6,C00097,,https://www.kegg.jp/entry/C00097,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,A12,L-Glutamic acid,,no,142-47-2,C00025,,https://www.kegg.jp/entry/C00025,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B01,L-Glutamine,,no,56-85-9,C00064,,https://www.kegg.jp/entry/C00064,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B02,Glycine,,no,6000-43-7,C00037,,https://www.kegg.jp/entry/C00037,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B03,L-Histidine,,no,5934-29-2,C00135,,https://www.kegg.jp/entry/C00135,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B04,L-Isoleucine,,no,73-32-5,C00407,,https://www.kegg.jp/entry/C00407,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B05,L-Leucine,,no,61-90-5,C00123,,https://www.kegg.jp/entry/C00123,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B06,L-Lysine,,no,657-27-2,C00047,,https://www.kegg.jp/entry/C00047,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B07,L-Methionine,,no,63-68-3,C00073,,https://www.kegg.jp/entry/C00073,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B08,L-Phenylalanine,,no,63-91-2,C00079,,https://www.kegg.jp/entry/C00079,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B09,L-Proline,,no,147-85-3,C00148,,https://www.kegg.jp/entry/C00148,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B10,L-Serine,,no,56-45-1,C00065,,https://www.kegg.jp/entry/C00065,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B11,L-Threonine,,no,72-19-5,C00188,,https://www.kegg.jp/entry/C00188,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,B12,L-Tryptophan,,no,73-22-3,C00078,,https://www.kegg.jp/entry/C00078,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C01,L-Tyrosine,,no,69847-45-6,C00082,,https://www.kegg.jp/entry/C00082,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C02,L-Valine,,no,72-18-4,C00183,,https://www.kegg.jp/entry/C00183,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C03,D-Alanine,,no,338-69-2,C00133,,https://www.kegg.jp/entry/C00133,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C04,D-Asparagine,,no,5794-24-1,C01905,,https://www.kegg.jp/entry/C01905,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C05,D-Aspartic acid,,no,1783-96-6,C00402,,https://www.kegg.jp/entry/C00402,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C06,D-Glutamic acid,,no,6893-26-1,C00217,,https://www.kegg.jp/entry/C00217,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C07,D-Lysine,,no,923-27-3,C00739,,https://www.kegg.jp/entry/C00739,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C08,D-Serine,,no,312-84-5,C00740,,https://www.kegg.jp/entry/C00740,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C09,D-Valine,,no,640-68-6,C06417,,https://www.kegg.jp/entry/C06417,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C10,L-Citrulline,,no,372-75-8,C00327,,https://www.kegg.jp/entry/C00327,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C11,L-Homoserine,,no,672-15-1,C00263,,https://www.kegg.jp/entry/C00263,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,C12,L-Ornithine,,no,3184-13-2,C00077,,https://www.kegg.jp/entry/C00077,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,D01,N-Acetyl-L-Glutamic acid,,no,1188-37-0,C00624,,https://www.kegg.jp/entry/C00624,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,D02,N-Phthaloyl-L-Glutamic acid,,no,340-90-9,,,,none,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,D03,L-Pyroglutamic acid,,no,98-79-3,C02238,,https://www.kegg.jp/entry/C02238,both,,"N-Source, amino acid",nitrogen,A01,yes,yes
+PM03,PM3,D04,Hydroxylamine,,no,5470-11-1,C00192,,https://www.kegg.jp/entry/C00192,adjudicated,Parent compound hydroxylamine; PMkbase gives the hydrochloride salt,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D05,Methylamine,,no,593-51-1,C00218,,https://www.kegg.jp/entry/C00218,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D06,N-Amylamine,,no,110-58-7,,,,none,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D07,N-Butylamine,,no,109-73-9,,,,none,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D08,Ethylamine,,no,75-04-7,C00797,,https://www.kegg.jp/entry/C00797,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D09,Ethanolamine,,no,2002-24-6,C00189,,https://www.kegg.jp/entry/C00189,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D10,Ethylenediamine,,no,333-18-6,C12511,,https://www.kegg.jp/entry/C12511,ductape,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D11,Putrescine,,no,333-93-7,C00134,,https://www.kegg.jp/entry/C00134,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,D12,Agmatine,,no,2482-00-0,C00179,,https://www.kegg.jp/entry/C00179,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E01,Histamine,,no,56-92-8,C00388,,https://www.kegg.jp/entry/C00388,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E02,b-Phenylethylamine,,no,156-28-5,C05332,,https://www.kegg.jp/entry/C05332,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E03,Tyramine,,no,60-19-5,C00483,,https://www.kegg.jp/entry/C00483,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E04,Acetamide,,no,60-35-5,C06244,,https://www.kegg.jp/entry/C06244,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E05,Formamide,,no,75-12-7,C00488,,https://www.kegg.jp/entry/C00488,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E06,Glucuronamide,,no,3789-97-7,,D01791,,drug_id_only,KEGG DRUG id moved to kegg_drug,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E07,DL-Lactamide,,no,65144-02-7,,,,none,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E08,D-Glucosamine,,no,66-84-2,C00329,,https://www.kegg.jp/entry/C00329,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E09,D-Galactosamine,,no,1772-03-8,C02262,,https://www.kegg.jp/entry/C02262,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E10,D-Mannosamine,,no,5505-63-5,C03570,,https://www.kegg.jp/entry/C03570,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E11,N-Acetyl-D-Glucosamine,,no,7512-17-6,C00140,,https://www.kegg.jp/entry/C00140,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,E12,N-Acetyl-D-Galactosamine,,no,14215-68-0,C01132,,https://www.kegg.jp/entry/C01132,adjudicated,N-Acetyl-D-galactosamine exactly; DuctApe's C01074 is the generic form,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F01,N-Acetyl-D-Mannosamine,,no,7772-94-3,C00645,,https://www.kegg.jp/entry/C00645,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F02,Adenine,,no,6055-72-7,C00147,,https://www.kegg.jp/entry/C00147,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F03,Adenosine,,no,64503-27-1,C00212,,https://www.kegg.jp/entry/C00212,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F04,Cytidine,,no,6018-48-0,C00475,,https://www.kegg.jp/entry/C00475,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F05,Cytosine,,no,71-30-7,C00380,,https://www.kegg.jp/entry/C00380,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F06,Guanine,,no,635-39-2,C00242,,https://www.kegg.jp/entry/C00242,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F07,Guanosine,,no,118-00-3,C00387,,https://www.kegg.jp/entry/C00387,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F08,Thymine,,no,65-71-4,C00178,,https://www.kegg.jp/entry/C00178,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F09,Thymidine,,no,50-89-5,C00214,,https://www.kegg.jp/entry/C00214,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F10,Uracil,,no,66-22-8,C00106,,https://www.kegg.jp/entry/C00106,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F11,Uridine,,no,58-96-8,C00299,,https://www.kegg.jp/entry/C00299,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,F12,Inosine,,no,58-63-9,C00294,,https://www.kegg.jp/entry/C00294,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G01,Xanthine,,no,1196-43-6,C00385,,https://www.kegg.jp/entry/C00385,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G02,Xanthosine,,no,5968-90-1,C01762,,https://www.kegg.jp/entry/C01762,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G03,Uric acid,,no,1198-77-2,C00366,,https://www.kegg.jp/entry/C00366,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G04,Alloxan,,no,2244-11-3,C07599,,https://www.kegg.jp/entry/C07599,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G05,Allantoin,,no,97-59-6,C01551,,https://www.kegg.jp/entry/C01551,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G06,Parabanic acid,,no,120-89-8,,,,none,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G07,DL-a-Amino-N-Butyric acid,,no,2835-81-6,C02261,,https://www.kegg.jp/entry/C02261,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G08,g-Amino-N-Butyric acid,,no,56-12-2,C00334,,https://www.kegg.jp/entry/C00334,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G09,e-Amino-N-Caproic acid,,no,60-32-2,C02378,,https://www.kegg.jp/entry/C02378,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G10,DL-a-Amino-Caprylic acid,,no,644-90-6,,,,none,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G11,d-Amino-N-Valeric acid,,no,627-95-2,C00431,,https://www.kegg.jp/entry/C00431,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,G12,a-Amino-N-Valeric acid,,no,6600-40-4,C01826,,https://www.kegg.jp/entry/C01826,both,,"N-Source, other",nitrogen,A01,yes,yes
+PM03,PM3,H01,Ala-Asp,,no,20727-65-5,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H02,Ala-Gln,,no,39537-23-0,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H03,Ala-Glu,,no,13187-90-1,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H04,Ala-Gly,,no,687-69-4,notavailable,,https://www.kegg.jp/entry/notavailable,pmkbase,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H05,Ala-His,,no,3253-17-6,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H06,Ala-Leu,,no,3303-34-2,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H07,Ala-Thr,,no,24032-50-6,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H08,Gly-Asn,,no,1999-33-3,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H09,Gly-Gln,,no,13115-71-4,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H10,Gly-Glu,,no,7412-78-4,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H11,Gly-Met,,no,554-94-9,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM03,PM3,H12,Met-Ala,,no,3061-96-9,,,,none,,"N-Source, peptide",nitrogen,A01,yes,yes
+PM04,PM4,A01,Negative Control,,yes,Negative Control,,,,none,,"P-Source, Negative control",phosphate & sulphur,,yes,yes
+PM04,PM4,A02,Phosphate,,no,10049-21-5,C00009,,https://www.kegg.jp/entry/C00009,both,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A03,Pyrophosphate,,no,13472-36-1,C00013,,https://www.kegg.jp/entry/C00013,ductape,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A04,Trimetaphosphate,,no,7785-84-4,C02466,,https://www.kegg.jp/entry/C02466,both,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A05,Tripolyphosphate,,no,7758-29-4,C00536,,https://www.kegg.jp/entry/C00536,both,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A06,Triethyl Phosphate,,no,78-40-0,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A07,Hypophosphite,,no,10039-56-2,,,,none,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A08,Adenosine 2`-Monophosphate,,no,Adenosine 2`-monophosphate,C00946,,https://www.kegg.jp/entry/C00946,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A09,Adenosine 3`-Monophosphate,,no,84-21-9,C01367,,https://www.kegg.jp/entry/C01367,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A10,Adenosine 5`-Monophosphate,,no,18422-05-4,C00020,,https://www.kegg.jp/entry/C00020,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A11,"Adenosine 2`,3`-Cyclic Monophosphate",,no,37063-35-7,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,A12,"Adenosine 3`,5`-Cyclic Monophosphate",,no,37839-81-9,C00575,,https://www.kegg.jp/entry/C00575,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B01,Thiophosphate,,no,10489-48-2,,,,none,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B02,Dithiophosphate,,no,13473-25-1,,,,none,,"P-Source, inorganic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B03,DL-a-Glycerol Phosphate,,no,3325-00-6,C00093,,https://www.kegg.jp/entry/C00093,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B04,b-Glycerol Phosphate,,no,154804-51-0,C02979,,https://www.kegg.jp/entry/C02979,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B05,Carbamyl Phosphate,,no,72461-86-0,C00169,,https://www.kegg.jp/entry/C00169,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B06,D-2-Phospho-Glyceric acid,,no,70195-25-4,C00631,,https://www.kegg.jp/entry/C00631,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B07,D-3-Phospho-Glyceric acid,,no,80731-10-8,C00197,,https://www.kegg.jp/entry/C00197,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B08,Guanosine 2`-Monophosphate,,no,6027-83-4,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B09,Guanosine 3`-Monophosphate,,no,117-68-0,C06193,,https://www.kegg.jp/entry/C06193,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B10,Guanosine 5`-Monophosphate,,no,5550-12-9,C00144,,https://www.kegg.jp/entry/C00144,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B11,"Guanosine 2`,3`-Cyclic Monophosphate",,no,15718-49-7,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,B12,"Guanosine 3`,5`-Cyclic Monophosphate",,no,40732-48-7,C00942,,https://www.kegg.jp/entry/C00942,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C01,Phosphoenol Pyruvate,,no,5541-93-5,C00074,,https://www.kegg.jp/entry/C00074,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C02,Phospho-Glycolic acid,,no,Phospho-glycolic acid,C00988,,https://www.kegg.jp/entry/C00988,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C03,D-Glucose-1-Phosphate,,no,56401-20-8,C00103,,https://www.kegg.jp/entry/C00103,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C04,D-Glucose-6-Phosphate,,no,3671-99-6,C00092,,https://www.kegg.jp/entry/C00092,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C05,2-Deoxy-D-Glucose 6-Phosphate,,no,33068-19-8,C06369,,https://www.kegg.jp/entry/C06369,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C06,D-Glucosamine-6-Phosphate,,no,70442-23-8,C00352,,https://www.kegg.jp/entry/C00352,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C07,6-Phospho-Gluconic acid,,no,53411-70-4,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C08,Cytidine 2`-Monophosphate,,no,85-94-9,C03104,,https://www.kegg.jp/entry/C03104,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C09,Cytidine 3`-Monophosphate,,no,84-52-6,C05822,,https://www.kegg.jp/entry/C05822,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C10,Cytidine 5`-Monophosphate,,no,6757-06-8,C00055,,https://www.kegg.jp/entry/C00055,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C11,"Cytidine 2`,3`-Cyclic Monophosphate",,no,15718-51-1,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,C12,"Cytidine 3`,5`-Cyclic Monophosphate",,no,3616-08-8,C00941,,https://www.kegg.jp/entry/C00941,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D01,D-Mannose-1-Phosphate,,no,99749-54-9,C00636,,https://www.kegg.jp/entry/C00636,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D02,D-Mannose-6-Phosphate,,no,33068-18-7,C00275,,https://www.kegg.jp/entry/C00275,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D03,Cysteamine-S-Phosphate,,no,3724-89-8,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D04,Phospho-L-Arginine,,no,108321-86-4,C05945,,https://www.kegg.jp/entry/C05945,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D05,O-Phospho-D-Serine,,no,73913-63-0,C02532,,https://www.kegg.jp/entry/C02532,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D06,O-Phospho-L-Serine,,no,407-41-0,C01005,,https://www.kegg.jp/entry/C01005,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D07,O-Phospho-L-Threonine,,no,1114-81-4,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D08,Uridine 2`-Monophosphate,,no,56070-25-8,C03031,,https://www.kegg.jp/entry/C03031,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D09,Uridine 3`-Monophosphate,,no,35170-03-7,C01368,,https://www.kegg.jp/entry/C01368,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D10,Uridine 5`-Monophosphate,,no,3387-36-8,C00105,,https://www.kegg.jp/entry/C00105,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D11,"Uridine 2`,3`-Cyclic Monophosphate",,no,15718-50-0,C02355,,https://www.kegg.jp/entry/C02355,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,D12,"Uridine 3`,5`-Cyclic Monophosphate",,no,56632-58-7,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E01,O-Phospho-D-Tyrosine,,no,108321-25-1,C06501,,https://www.kegg.jp/entry/C06501,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E02,O-Phospho-L-Tyrosine,,no,21820-51-9,C06501,,https://www.kegg.jp/entry/C06501,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E03,Phosphocreatine,,no,19333-65-4,C02305,,https://www.kegg.jp/entry/C02305,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E04,Phosphoryl Choline,,no,4826-71-5,C00588,,https://www.kegg.jp/entry/C00588,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E05,O-Phosphoryl-Ethanolamine,,no,1071-23-4,C00346,,https://www.kegg.jp/entry/C00346,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E06,Phosphono Acetic acid,,no,4408-78-0,C05682,,https://www.kegg.jp/entry/C05682,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E07,2-Aminoethyl Phosphonic acid,,no,2041-14-7,C03557,,https://www.kegg.jp/entry/C03557,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E08,Methylene Diphosphonic acid,,no,39478-93-8,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E09,Thymidine 3`-Monophosphate,,no,108320-91-8,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E10,Thymidine 5`-Monophosphate,,no,33430-62-5,C00364,,https://www.kegg.jp/entry/C00364,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E11,Inositol Hexaphosphate,,no,14306-25-3,C01204,,https://www.kegg.jp/entry/C01204,both,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,E12,"Thymidine 3`,5`-Cyclic Monophosphate",,no,76567-90-3,,,,none,,"P-Source, organic",phosphate & sulphur,A01,yes,yes
+PM04,PM4,F01,Negative Control,,yes,Negative Control,,,,none,,"S-Source, Negative control",phosphate & sulphur,,yes,yes
+PM04,PM4,F02,Sulfate,,no,7727-73-3,C00059,,https://www.kegg.jp/entry/C00059,both,,"S-Source, inorganic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F03,Thiosulfate,,no,10102-17-7,C00320,,https://www.kegg.jp/entry/C00320,both,,"S-Source, inorganic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F04,Tetrathionate,,no,13721-29-4,C02084,,https://www.kegg.jp/entry/C02084,both,,"S-Source, inorganic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F05,Thiophosphate,,no,10489-48-2,,,,none,,"S-Source, inorganic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F06,Dithiophosphate,,no,13473-25-1,,,,none,,"S-Source, inorganic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F07,L-Cysteine,,no,7048-04-6,C00097,,https://www.kegg.jp/entry/C00097,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F08,D-Cysteine,,no,207121-46-8,C00793,,https://www.kegg.jp/entry/C00793,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F09,Cys-Gly,,no,19246-18-5,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F10,L-Cysteic acid,,no,23537-25-9,C00506,,https://www.kegg.jp/entry/C00506,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F11,Cysteamine,,no,156-57-0,C01678,,https://www.kegg.jp/entry/C01678,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,F12,L-Cysteine Sulfinic acid,,no,1115-65-7,C00606,,https://www.kegg.jp/entry/C00606,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G01,N-Acetyl-L-Cysteine,,no,616-91-1,C06809,,https://www.kegg.jp/entry/C06809,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G02,S-Methyl-L-Cysteine,,no,1187-84-4,C03540,,https://www.kegg.jp/entry/C03540,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G03,Cystathionine,,no,535-34-2,C00542,,https://www.kegg.jp/entry/C00542,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G04,Lanthionine,,no,922-55-4,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G05,Glutathione,,no,70-18-8,C00051,,https://www.kegg.jp/entry/C00051,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G06,DL-Ethionine,,no,67-21-0,C11227,,https://www.kegg.jp/entry/C11227,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G07,L-Methionine,,no,63-68-3,C00073,,https://www.kegg.jp/entry/C00073,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G08,D-Methionine,,no,348-67-4,C00855,,https://www.kegg.jp/entry/C00855,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G09,Gly-Met,,no,554-94-9,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G10,N-Acetyl-DL-Methionine,"N-Acetyl-D,L-Methionine",no,71463-44-0,C02712,,https://www.kegg.jp/entry/C02712,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G11,L-Methionine Sulfoxide,,no,3226-65-1,C02989,,https://www.kegg.jp/entry/C02989,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,G12,L-Methionine Sulfone,,no,7314-32-1,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H01,L-Djenkolic acid,,no,28052-93-9,C08275,,https://www.kegg.jp/entry/C08275,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H02,Thiourea,,no,62-56-6,C14415,,https://www.kegg.jp/entry/C14415,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H03,1-Thio-b-D-Glucose,,no,10593-29-0,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H04,DL-Lipoamide,,no,940-69-2,C00248,,https://www.kegg.jp/entry/C00248,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H05,Taurocholic acid,,no,145-42-6,C05122,,https://www.kegg.jp/entry/C05122,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H06,Taurine,,no,107-35-7,C00245,,https://www.kegg.jp/entry/C00245,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H07,Hypotaurine,,no,300-84-5,C00519,,https://www.kegg.jp/entry/C00519,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H08,p-Aminobenzene Sulfonic acid,,no,121-57-3,C00568,,https://www.kegg.jp/entry/C00568,ductape,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H09,Butane Sulfonic acid,,no,2386-54-1,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H10,2-Hydroxyethane Sulfonic acid,,no,1562-00-1,C05123,,https://www.kegg.jp/entry/C05123,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H11,Methane Sulfonic acid,,no,75-75-2,C11145,,https://www.kegg.jp/entry/C11145,both,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM04,PM4,H12,Tetramethylene Sulfone,,no,126-33-0,,,,none,,"S-Source, organic",phosphate & sulphur,F01,yes,yes
+PM05,PM5,A01,Negative Control,,yes,Negative Control,,,,none,,"Nutritional supplement, Negative control",nutrient stimulation,,yes,yes
+PM05,PM5,A02,Positive Control,,no,Luria Broth,,,,none,,"Nutritional supplement, Positive control",nutrient stimulation,A01,yes,yes
+PM05,PM5,A03,L-Alanine,,no,56-41-7,C00041,,https://www.kegg.jp/entry/C00041,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A04,L-Arginine,,no,1119-34-2,C00062,,https://www.kegg.jp/entry/C00062,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A05,L-Asparagine,,no,70-47-3,C00152,,https://www.kegg.jp/entry/C00152,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A06,L-Aspartic acid,,no,3792-50-5,C00049,,https://www.kegg.jp/entry/C00049,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A07,L-Cysteine,,no,7048-04-6,C00097,,https://www.kegg.jp/entry/C00097,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A08,L-Glutamic acid,,no,6106-04-3,C00025,,https://www.kegg.jp/entry/C00025,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A09,"Adenosine 3`,5`-Cyclic Monophosphate",,no,37839-81-9,C00575,,https://www.kegg.jp/entry/C00575,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A10,Adenine,,no,6055-72-7,C00147,,https://www.kegg.jp/entry/C00147,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A11,Adenosine,,no,58-61-7,C00212,,https://www.kegg.jp/entry/C00212,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,A12,2`-Deoxyadenosine,,no,16373-93-6,C00559,,https://www.kegg.jp/entry/C00559,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B01,L-Glutamine,,no,56-85-9,C00064,,https://www.kegg.jp/entry/C00064,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B02,Glycine,,no,56-40-6,C00037,,https://www.kegg.jp/entry/C00037,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B03,L-Histidine,,no,5934-29-2,C00135,,https://www.kegg.jp/entry/C00135,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B04,L-Isoleucine,,no,73-32-5,C00407,,https://www.kegg.jp/entry/C00407,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B05,L-Leucine,,no,61-90-5,C00123,,https://www.kegg.jp/entry/C00123,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B06,L-Lysine,,no,657-27-2,C00047,,https://www.kegg.jp/entry/C00047,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B07,L-Methionine,,no,63-68-3,C00073,,https://www.kegg.jp/entry/C00073,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B08,L-Phenylalanine,,no,63-91-2,C00079,,https://www.kegg.jp/entry/C00079,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B09,"Guanosine 3`,5`-Cyclic Monophosphate",,no,40732-48-7,C00942,,https://www.kegg.jp/entry/C00942,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B10,Guanine,,no,10333-92-3,C00242,,https://www.kegg.jp/entry/C00242,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B11,Guanosine,,no,118-00-3,C00387,,https://www.kegg.jp/entry/C00387,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,B12,2`-Deoxyguanosine,,no,961-07-9,C00330,,https://www.kegg.jp/entry/C00330,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C01,L-Proline,,no,147-85-3,C00148,,https://www.kegg.jp/entry/C00148,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C02,L-Serine,,no,56-45-1,C00065,,https://www.kegg.jp/entry/C00065,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C03,L-Threonine,,no,72-19-5,C00188,,https://www.kegg.jp/entry/C00188,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C04,L-Tryptophan,,no,73-22-3,C00078,,https://www.kegg.jp/entry/C00078,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C05,L-Tyrosine,,no,60-18-4,C00082,,https://www.kegg.jp/entry/C00082,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C06,L-Valine,,no,72-18-4,C00183,,https://www.kegg.jp/entry/C00183,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C07,L-Isoleucine + L-Valine,,no,73-32-5,C00407,,https://www.kegg.jp/entry/C00407,pmkbase,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C08,Hydroxy-L-Proline,,no,51-35-4,C01015,,https://www.kegg.jp/entry/C01015,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C09,(5) 4-Amino-Imidazole-4(5)-Carboxamide,,no,72-40-2,C04051,,https://www.kegg.jp/entry/C04051,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C10,Hypoxanthine,,no,68-94-0,C00262,,https://www.kegg.jp/entry/C00262,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C11,Inosine,,no,58-63-9,C00294,,https://www.kegg.jp/entry/C00294,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,C12,2`-Deoxyinosine,,no,890-38-0,C05512,,https://www.kegg.jp/entry/C05512,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D01,L-Ornithine,,no,3184-13-2,C00077,,https://www.kegg.jp/entry/C00077,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D02,L-Citrulline,,no,372-75-8,C00327,,https://www.kegg.jp/entry/C00327,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D03,Chorismic acid,,no,617-12-9,C00251,,https://www.kegg.jp/entry/C00251,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D04,(-)Shikimic acid,,no,138-59-0,C00493,,https://www.kegg.jp/entry/C00493,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D05,L-Homoserine Lactone,,no,2185-02-6,,,,none,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D06,D-Alanine,,no,338-69-2,C00133,,https://www.kegg.jp/entry/C00133,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D07,D-Aspartic acid,,no,1783-96-6,C00402,,https://www.kegg.jp/entry/C00402,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D08,D-Glutamic acid,,no,6893-26-1,C00217,,https://www.kegg.jp/entry/C00217,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D09,"DL-Diamino-a,e-Pimelic acid",,no,2577-62-0,C00680,,https://www.kegg.jp/entry/C00680,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D10,Cytosine,,no,71-30-7,C00380,,https://www.kegg.jp/entry/C00380,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D11,Cytidine,,no,6018-48-0,C00475,,https://www.kegg.jp/entry/C00475,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,D12,2`-Deoxycytidine,,no,951-77-9,C00881,,https://www.kegg.jp/entry/C00881,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E01,Putrescine,,no,333-93-7,C00134,,https://www.kegg.jp/entry/C00134,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E02,Spermidine,,no,334-50-9,C00315,,https://www.kegg.jp/entry/C00315,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E03,Spermine,,no,306-67-2,C00750,,https://www.kegg.jp/entry/C00750,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E04,Pyridoxine,,no,58-56-0,C00314,,https://www.kegg.jp/entry/C00314,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E05,Pyridoxal,,no,65-22-5,C00250,,https://www.kegg.jp/entry/C00250,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E06,Pyridoxamine,,no,524-36-7,C00534,,https://www.kegg.jp/entry/C00534,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E07,b-Alanine,,no,107-95-9,C00099,,https://www.kegg.jp/entry/C00099,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E08,D-Pantothenic acid,,no,137-08-6,C00864,,https://www.kegg.jp/entry/C00864,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E09,Orotic acid,,no,154-85-8,C00295,,https://www.kegg.jp/entry/C00295,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E10,Uracil,,no,66-22-8,C00106,,https://www.kegg.jp/entry/C00106,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E11,Uridine,,no,58-96-8,C00299,,https://www.kegg.jp/entry/C00299,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,E12,2`-Deoxyuridine,,no,951-78-0,C00526,,https://www.kegg.jp/entry/C00526,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F01,Quinolinic acid,,no,89-00-9,C03722,,https://www.kegg.jp/entry/C03722,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F02,Nicotinic acid,,no,59-67-6,C00253,,https://www.kegg.jp/entry/C00253,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F03,Nicotinamide,,no,98-92-0,C00153,,https://www.kegg.jp/entry/C00153,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F04,b-Nicotinamide Adenine Dinucleotide,,no,53-84-9,C00003,,https://www.kegg.jp/entry/C00003,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F05,d-Amino-levulinic acid,,no,5451-09-2,C00431,,https://www.kegg.jp/entry/C00431,ductape,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F06,Hematin,,no,15489-90-4,,,,none,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F07,Deferoxamine,,no,138-14-7,C06940,,https://www.kegg.jp/entry/C06940,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F08,a-D-Glucose,,no,50-99-7,C00031,,https://www.kegg.jp/entry/C00031,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F09,N-Acetyl-D-Glucosamine,,no,7512-17-6,C00140,,https://www.kegg.jp/entry/C00140,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F10,Thymine,,no,65-71-4,C00178,,https://www.kegg.jp/entry/C00178,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F11,Glutathione,,no,70-18-8,C00051,,https://www.kegg.jp/entry/C00051,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,F12,Thymidine,,no,50-89-5,C00214,,https://www.kegg.jp/entry/C00214,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G01,Oxaloacetic acid,,no,328-42-7,C00036,,https://www.kegg.jp/entry/C00036,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G02,D-Biotin,,no,58-85-5,C00120,,https://www.kegg.jp/entry/C00120,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G03,Cyanocobalamin,,no,68-19-9,C02823,,https://www.kegg.jp/entry/C02823,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G04,p-Amino-Benzoic acid,,no,555-06-6,C00568,,https://www.kegg.jp/entry/C00568,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G05,Folic acid,,no,59-30-3,C00504,,https://www.kegg.jp/entry/C00504,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G06,Inosine + Thiamine,,no,58-63-9,C00294,,https://www.kegg.jp/entry/C00294,pmkbase,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G07,Thiamine,,no,67-03-8,C00378,,https://www.kegg.jp/entry/C00378,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G08,Thiamine Pyrophosphate,,no,154-87-0,C00068,,https://www.kegg.jp/entry/C00068,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G09,Riboflavin,,no,83-88-5,C00255,,https://www.kegg.jp/entry/C00255,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G10,Pyrrolo-Quinoline Quinone,Pyrrolo-Quinoline Qui,no,72909-34-3,C00113,,https://www.kegg.jp/entry/C00113,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G11,Menadione,,no,130-37-0,C05377,,https://www.kegg.jp/entry/C05377,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,G12,m-Inositol,,no,87-89-8,C00137,,https://www.kegg.jp/entry/C00137,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H01,Butyric acid,,no,156-54-7,C00246,,https://www.kegg.jp/entry/C00246,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H02,a-Hydroxybutyric acid,,no,19054-57-0,C05984,,https://www.kegg.jp/entry/C05984,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H03,a-Ketobutyric acid,,no,2013-26-5,C00109,,https://www.kegg.jp/entry/C00109,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H04,Caprylic acid,,no,1984-06-1,C06423,,https://www.kegg.jp/entry/C06423,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H05,DL-Thioctic acid,,no,1077-28-7,C00725,,https://www.kegg.jp/entry/C00725,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H06,DL-Mevalonic acid Lactone,,no,674-26-0,C02104,,https://www.kegg.jp/entry/C02104,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H07,DL-Carnitine,,no,461-05-2,C00487,,https://www.kegg.jp/entry/C00487,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H08,Choline,,no,77-91-8,C00114,,https://www.kegg.jp/entry/C00114,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H09,Tween 20,,no,9005-64-5,C11624,,https://www.kegg.jp/entry/C11624,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H10,Tween 40,,no,9005-66-7,,D05566,,drug_id_only,KEGG DRUG id moved to kegg_drug,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H11,Tween 60,,no,9005-67-8,,D05567,,drug_id_only,KEGG DRUG id moved to kegg_drug,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM05,PM5,H12,Tween 80,,no,9005-65-6,C11625,,https://www.kegg.jp/entry/C11625,both,,Nutritional supplement,nutrient stimulation,A01,yes,yes
+PM06,PM6,A01,Negative Control,,yes,Negative Control,,,,none,,"N-Source, Negative control",nitrogen peptides,,yes,yes
+PM06,PM6,A02,L-Glutamine,,no,56-85-9,C00064,,https://www.kegg.jp/entry/C00064,both,,"N-Source, amino acid",nitrogen peptides,A01,yes,yes
+PM06,PM6,A03,Ala-Ala,,no,1948-31-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A04,Ala-Arg,,no,16709-12-9,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A05,Ala-Asn,,no,31796-57-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A06,Ala-Glu,,no,13187-90-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A07,Ala-Gly,,no,687-69-4,notavailable,,https://www.kegg.jp/entry/notavailable,pmkbase,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A08,Ala-His,,no,3253-17-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A09,Ala-Leu,,no,3303-34-2,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A10,Ala-Lys,,no,68973-27-3,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A11,Ala-Phe,,no,3061-90-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,A12,Ala-Pro,,no,13485-59-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B01,Ala-Ser,,no,3303-41-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B02,Ala-Thr,,no,24032-50-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B03,Ala-Trp,,no,16305-75-2,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B04,Ala-Tyr,,no,3061-88-9,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B05,Arg-Ala,,no,40968-45-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B06,Arg-Arg,,no,15483-27-9,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B07,Arg-Asp,,no,15706-88-4,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B08,Arg-Gln,,no,2483-17-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B09,Arg-Glu,,no,15706-89-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B10,Arg-Ile,,no,62632-70-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B11,Arg-Leu,,no,1188-24-5,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,B12,Arg-Lys,,no,40968-46-5,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C01,Arg-Met,,no,Arg-Met,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C02,Arg-Phe,,no,2047-13-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C03,Arg-Ser,,no,70921-62-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C04,Arg-Trp,,no,25615-38-7,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C05,Arg-Tyr,,no,74863-12-0,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C06,Arg-Val,,no,2896-20-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C07,Asn-Glu,,no,20917-58-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C08,Asn-Val,,no,145314-87-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C09,Asp-Asp,,no,58471-53-7,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C10,Asp-Glu,,no,6157-06-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C11,Asp-Leu,,no,3062-14-4,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,C12,Asp-Lys,,no,5891-51-0,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D01,Asp-Phe,,no,13433-09-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D02,Asp-Trp,,no,71835-79-5,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D03,Asp-Val,,no,13433-04-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D04,Cys-Gly,,no,19246-18-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D05,Gln-Gln,,no,54419-93-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D06,Gln-Gly,,no,2650-65-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D07,Glu-Asp,,no,3918-84-1,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D08,Glu-Glu,,no,3929-61-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D09,Glu-Gly,,no,13716-89-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D10,Glu-Ser,,no,5875-38-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D11,Glu-Trp,,no,38101-59-6,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,D12,Glu-Tyr,,no,3422-39-7,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E01,Glu-Val,,no,5879-06-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E02,Gly-Ala,,no,3695-73-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E03,Gly-Arg,,no,18635-55-7,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E04,Gly-Cys,,no,57281-78-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E05,Gly-Gly,,no,556-50-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E06,Gly-His,,no,2489-13-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E07,Gly-Leu,,no,869-19-2,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E08,Gly-Lys,,no,31461-63-9,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E09,Gly-Met,,no,554-94-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E10,Gly-Phe,,no,3321-03-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E11,Gly-Pro,,no,704-15-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,E12,Gly-Ser,,no,7361-43-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F01,Gly-Thr,,no,7093-70-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F02,Gly-Trp,,no,2390-74-1,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F03,Gly-Tyr,,no,658-79-7,C05039,,https://www.kegg.jp/entry/C05039,ductape,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F04,Gly-Val,,no,1963-21-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F05,His-Asp,,no,41658-60-0,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F06,His-Gly,,no,2578-58-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F07,His-Leu,,no,7763-65-7,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F08,His-Lys,,no,151151-29-0,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F09,His-Met,,no,2488-11-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F10,His-Pro,,no,His-Pro,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F11,His-Ser,,no,21438-60-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,F12,His-Trp,,no,23403-90-9,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G01,His-Tyr,,no,35979-00-1,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G02,His-Val,,no,76019-15-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G03,Ile-Ala,,no,24787-73-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G04,Ile-Arg,,no,55715-01-0,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G05,Ile-Gln,,no,59652-60-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G06,Ile-Gly,,no,868-28-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G07,Ile-His,,no,97284-12-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G08,Ile-Ile,,no,42537-99-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G09,Ile-Met,,no,42384-14-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G10,Ile-Phe,,no,22951-98-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G11,Ile-Pro,,no,37462-92-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,G12,Ile-Ser,,no,6403-14-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H01,Ile-Trp,,no,13589-06-5,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H02,Ile-Tyr,,no,38579-21-4,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H03,Ile-Val,,no,41017-96-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H04,Leu-Ala,,no,7298-84-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H05,Leu-Arg,,no,26607-15-8,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H06,Leu-Asp,,no,32949-40-9,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H07,Leu-Glu,,no,16364-31-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H08,Leu-Gly,,no,686-50-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H09,Leu-Ile,,no,36077-41-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H10,Leu-Leu,,no,3303-31-9,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H11,Leu-Met,,no,36077-39-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM06,PM6,H12,Leu-Phe,,no,3063-05-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A01,Negative Control,,yes,Negative Control,,,,none,,"N-Source, Negative control",nitrogen peptides,,yes,yes
+PM07,PM7,A02,L-Glutamine,,no,56-85-9,C00064,,https://www.kegg.jp/entry/C00064,both,,"N-Source, amino acid",nitrogen peptides,A01,yes,yes
+PM07,PM7,A03,Leu-Ser,,no,6209-12-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A04,Leu-Trp,,no,5156-22-9,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A05,Leu-Val,,no,13588-95-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A06,Lys-Ala,,no,17043-71-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A07,Lys-Arg,,no,29586-66-1,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A08,Lys-Glu,,no,45234-02-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A09,Lys-Ile,,no,20556-13-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A10,Lys-Leu,,no,7369-79-1,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A11,Lys-Lys,,no,13184-13-9,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,A12,Lys-Phe,,no,4078-58-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B01,Lys-Pro,,no,52766-27-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B02,Lys-Ser,,no,275366-32-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B03,Lys-Thr,,no,97791-84-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B04,Lys-Trp,,no,50674-18-5,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B05,Lys-Tyr,,no,35978-98-4,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B06,Lys-Val,,no,20556-11-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B07,Met-Arg,,no,60461-10-1,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B08,Met-Asp,,no,14595-65-4,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B09,Met-Gln,,no,36261-62-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B10,Met-Glu,,no,14517-44-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B11,Met-Gly,,no,14486-03-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,B12,Met-His,,no,14486-12-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C01,Met-Ile,,no,40883-17-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C02,Met-Leu,,no,14486-16-9,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C03,Met-Lys,,no,45214-88-8,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C04,Met-Met,,no,7349-78-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C05,Met-Phe,,no,14492-14-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C06,Met-Pro,,no,142702-34-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C07,Met-Trp,,no,60535-02-6,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C08,Met-Val,,no,14486-13-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C09,Phe-Ala,,no,3918-87-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C10,Phe-Gly,,no,721-90-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C11,Phe-Ile,,no,22951-94-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,C12,Phe-Phe,,no,2577-40-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D01,Phe-Pro,,no,7669-65-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D02,Phe-Ser,,no,16053-39-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D03,Phe-Trp,,no,24587-41-5,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D04,Pro-Ala,,no,6422-36-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D05,Pro-Asp,,no,85227-98-1,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D06,Pro-Gln,,no,18668-08-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D07,Pro-Gly,,no,2578-57-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D08,Pro-Hyp,,no,18684-24-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D09,Pro-Leu,,no,52899-07-7,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D10,Pro-Phe,,no,13589-02-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D11,Pro-Pro,,no,76932-06-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,D12,Pro-Tyr,,no,19786-36-8,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E01,Ser-Ala,,no,6403-17-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E02,Ser-Gly,,no,687-63-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E03,Ser-His,,no,67726-09-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E04,Ser-Leu,,no,6665-16-3,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E05,Ser-Met,,no,3227-09-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E06,Ser-Phe,,no,16875-28-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E07,Ser-Pro,,no,23827-93-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E08,Ser-Ser,,no,6620-95-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E09,Ser-Tyr,,no,21435-27-8,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E10,Ser-Val,,no,51782-06-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E11,Thr-Ala,,no,56217-50-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,E12,Thr-Arg,,no,13448-26-5,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F01,Thr-Glu,,no,54532-73-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F02,Thr-Gly,,no,686-44-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F03,Thr-Leu,,no,50299-12-2,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F04,Thr-Met,,no,90729-28-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F05,Thr-Pro,,no,281670-51-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F06,Trp-Ala,,no,24046-71-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F07,Trp-Arg,,no,88831-09-8,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F08,Trp-Asp,,no,71835-78-4,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F09,Trp-Glu,,no,36099-95-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F10,Trp-Gly,,no,7360-09-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F11,Trp-Leu,,no,13123-35-8,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,F12,Trp-Lys,,no,51790-14-8,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G01,Trp-Phe,,no,6686-02-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G02,Trp-Ser,,no,133101-40-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G03,Trp-Trp,,no,20696-60-0,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G04,Trp-Tyr,,no,19653-76-0,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G05,Tyr-Ala,,no,730-08-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G06,Tyr-Gln,,no,28252-40-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G07,Tyr-Glu,,no,2545-89-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G08,Tyr-Gly,,no,673-08-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G09,Tyr-His,,no,3788-44-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G10,Tyr-Leu,,no,17355-10-1,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G11,Tyr-Lys,,no,54925-88-1,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,G12,Tyr-Phe,,no,17355-11-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H01,Tyr-Trp,,no,60815-41-0,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H02,Tyr-Tyr,,no,1050-28-8,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H03,Val-Arg,,no,37682-75-0,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H04,Val-Asn,,no,66170-00-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H05,Val-Asp,,no,20556-16-5,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H06,Val-Gly,,no,686-43-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H07,Val-His,,no,13589-07-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H08,Val-Ile,,no,20556-14-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H09,Val-Leu,,no,95977-55-2,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H10,Val-Tyr,,no,3061-91-4,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H11,Val-Val,,no,3918-94-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM07,PM7,H12,g-Glu-Gly,,no,1948-29-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A01,Negative Control,,yes,Negative Control,,,,none,,"N-Source, Negative control",nitrogen peptides,,yes,yes
+PM08,PM8,A02,L-Glutamine,,no,56-85-9,C00064,,https://www.kegg.jp/entry/C00064,both,,"N-Source, amino acid",nitrogen peptides,A01,yes,yes
+PM08,PM8,A03,Ala-Asp,,no,20727-65-5,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A04,Ala-Gln,,no,39537-23-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A05,Ala-Ile,,no,29727-65-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A06,Ala-Met,,no,14486-05-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A07,Ala-Val,,no,3303-45-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A08,Asp-Ala,,no,13433-02-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A09,Asp-Gln,,no,13433-13-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A10,Asp-Gly,,no,3790-51-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A11,Glu-Ala,,no,21064-18-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,A12,Gly-Asn,,no,1999-33-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B01,Gly-Asp,,no,4685-12-5,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B02,Gly-Ile,,no,19461-38-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B03,His-Ala,,no,16874-75-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B04,His-Glu,,no,53634-28-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B05,His-His,,no,306-14-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B06,Ile-Asn,,no,59652-59-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B07,Ile-Leu,,no,26462-22-6,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B08,Leu-Asn,,no,14608-81-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B09,Leu-His,,no,38062-72-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B10,Leu-Pro,,no,87178-63-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B11,Leu-Tyr,,no,968-21-8,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,B12,Lys-Asp,,no,20556-18-7,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C01,Lys-Gly,,no,40719-58-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C02,Lys-Met,,no,97729-52-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C03,Met-Thr,,no,40883-16-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C04,Met-Tyr,,no,13589-04-3,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C05,Phe-Asp,,no,22828-05-3,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C06,Phe-Glu,,no,3617-45-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C07,Gln-Glu,,no,88830-90-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C08,Phe-Met,,no,15080-84-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C09,Phe-Tyr,,no,17355-18-9,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C10,Phe-Val,,no,3918-90-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C11,Pro-Arg,,no,2418-74-8,C05034,,https://www.kegg.jp/entry/C05034,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,C12,Pro-Asn,,no,107856-82-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D01,Pro-Glu,,no,67644-00-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D02,Pro-lle,,no,51926-51-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D03,Pro-Lys,,no,71227-70-8,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D04,Pro-Ser,,no,71835-80-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D05,Pro-Trp,,no,35310-39-5,C02732,,https://www.kegg.jp/entry/C02732,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D06,Pro-Val,,no,52899-09-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D07,Ser-Asn,,no,81466-41-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D08,Ser-Asp,,no,2543-31-9,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D09,Ser-Gln,,no,94421-66-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D10,Ser-Glu,,no,6403-16-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D11,Thr-Asp,,no,108320-97-4,C02871,,https://www.kegg.jp/entry/C02871,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,D12,Thr-Gln,,no,96337-79-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E01,Thr-Phe,,no,16875-27-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E02,Thr-Ser,,no,61043-86-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E03,Trp-Val,,no,24613-12-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E04,Tyr-Ile,,no,40829-32-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E05,Tyr-Val,,no,17355-09-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E06,Val-Ala,,no,27493-61-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E07,Val-Gln,,no,42854-54-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E08,Val-Glu,,no,3062-07-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E09,Val-Lys,,no,22677-62-9,C05036,,https://www.kegg.jp/entry/C05036,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E10,Val-Met,,no,14486-09-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E11,Val-Phe,,no,3918-92-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,E12,Val-Pro,,no,105931-64-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F01,Val-Ser,,no,13588-94-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F02,b-Ala-Ala,,no,34322-87-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F03,b-Ala-Gly,,no,2672-88-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F04,b-Ala-His,,no,305-84-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F05,Met-b-Ala,,no,17136-27-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F06,b-Ala-Phe,,no,17136-28-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F07,D-Ala-D-Ala,,no,923-16-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F08,D-Ala-Gly,,no,3997-90-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F09,D-Ala-Leu,,no,67113-60-4,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F10,D-Leu-D-Leu,,no,38689-30-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F11,D-Leu-Gly,,no,997-05-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,F12,D-Leu-Tyr,,no,3303-29-5,C05039,,https://www.kegg.jp/entry/C05039,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G01,g-Glu-Gly,,no,1948-29-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G02,g-D-Glu-Gly,,no,6729-55-1,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G03,Gly-D-Ala,,no,691-81-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G04,Gly-D-Asp,,no,17343-03-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G05,Gly-D-Ser,,no,82660-87-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G06,Gly-D-Thr,,no,7361-42-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G07,Gly-D-Val,,no,10521-49-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G08,Leu-b-Ala,,no,30806-09-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G09,Leu-D-Leu,,no,17665-02-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G10,Phe-b-Ala,,no,54745-27-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G11,Ala-Ala-Ala,,no,5874-90-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,G12,D-Ala-Gly-Gly,,no,77286-90-9,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H01,Gly-Gly-Ala,,no,19729-30-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H02,Gly-Gly-D-Leu,,no,71184-74-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H03,Gly-Gly-Gly,,no,556-33-2,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H04,Gly-Gly-Ile,,no,69242-40-6,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H05,Gly-Gly-Leu,,no,14857-82-0,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H06,Gly-Gly-Phe,,no,6234-26-0,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H07,Val-Tyr-Val,,no,17355-22-5,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H08,Gly-Phe-Phe,,no,13116-21-7,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H09,Leu-Gly-Gly,,no,1187-50-4,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H10,Leu-Leu-Leu,,no,10329-75-6,C05035,,https://www.kegg.jp/entry/C05035,both,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H11,Phe-Gly-Gly,,no,23576-42-3,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes
+PM08,PM8,H12,Tyr-Gly-Gly,,no,21778-69-8,,,,none,,"N-Source, peptide",nitrogen peptides,A01,yes,yes

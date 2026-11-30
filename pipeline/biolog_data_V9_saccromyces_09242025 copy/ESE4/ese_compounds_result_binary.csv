@@ -1,0 +1,24 @@
+SMILES,ACTIVITY,activity_growth,compound_name
+C(CCCCCCCCCCCCCC)O,0.869567752,1,1-pentadecanol
+C(C1=CN=CC=C1)(=O)O,0.753704613,1,nicotinic acid
+N1C(=O)NC(=O)C=C1,0.763106054,1,uracil
+O.C(CC(O)(C(=O)O)CC(=O)O)(=O)O,0.454661381,1,citric acid
+C(CCCCCCCCCCCCCCC)O,0.864250475,1,1-hexadecanol
+O.O=C[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)C,0.183071126,0,L-rhamnose monohydrate
+C(C(O)C(O)C(=O)O)(=O)O,0.342182867,1,DL-tartaric acid
+NCCCCNCCCN,0.911051083,1,spermidine
+C(CCCCCCCCCCCCCCCCC)O,0.848005795,1,1-octadecanol
+NC(C(=O)O)CC,0.810697883,1,DL-2-aminobutyric acid
+NCCCC(=O)O,0.878955597,1,gamma-aminobutyric acid
+O=CC1=CC(OC)=C(O)C=C1,0.536034518,1,vanillin
+C(C1=CC(OC)=C(O)C=C1)(=O)O,0.607943487,1,vanillic acid
+O.N[C@@H](CCCCN)C(=O)O,0.868204439,1,L-lysine monohydrate
+C(\C=C/C(=O)O)(=O)O,0.614543301,1,maleic acid
+O.O.C(C(=O)O)(=O)O,0.590045822,1,oxalic acid
+C(C(=O)C)(=O)[O-].[Na+],0.665660834,1,sodium pyruvate
+C(CCC)(=O)[O-].[Na+],0.862191325,1,sodium butyrate
+C(C(O)CC(=O)[O-])(=O)[O-],0.468752742,1,disodium DL-malate
+C(C1=CC=CC=C1)(=O)[O-].[Na+],0.728300476,1,sodium benozoate
+C(CCC(=O)[O-])(=O)[O-].[Na+].[Na+],0.713199699,1,sodium succinate
+C(CCCCCCCCCCCCC)O,0.8732382,1,1-tetradecanol
+C(C=1C(O)=CC=CC1)(=O)O,0.612377632,1,salicylic acid

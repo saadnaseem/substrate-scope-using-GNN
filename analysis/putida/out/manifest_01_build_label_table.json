@@ -1,0 +1,50 @@
+{
+  "name": "01_build_label_table",
+  "written_utc": "2026-10-12T07:46:46+00:00",
+  "git_commit": "69b1df018c6c2e60c502930e96b6bb3e4c142b07",
+  "params": {
+    "fitness_block_start": 178,
+    "join": "row-wise sequence alignment"
+  },
+  "inputs": {
+    "canonical_labels": {
+      "path": "Data/Data with SMILES/activity_putida.csv",
+      "sha256": "2097d8ae9bf190907d5c5c2ed9eac63cf2f7e1f1b4086a7be3edee6231a3d09a"
+    },
+    "raw_workbook": {
+      "path": "GNN_manuscript /raw data_manuscript/biolog and fitness activity data in putida.xlsx",
+      "sha256": "fc4a52c0249ee4c00adea353b53629ad73d49b695e5e7063c4da66fef68c4472"
+    },
+    "pm_plate_maps": {
+      "path": "PM data/pm_plate_maps.csv",
+      "sha256": "08a4a177442238dccef94a068b249ae0c52e80218de3ae5a30c947e7a85caee4"
+    },
+    "compound_donor": {
+      "path": "pipeline/putida/tanimoto/compound.csv",
+      "sha256": "24ed15954a514f141394048ee8b475acf5b37ae2b4637c03ef686baceb0a3ae8"
+    }
+  },
+  "outputs": {
+    "labels": {
+      "path": "analysis/putida/out/labels_putida.csv",
+      "sha256": "9f76af206b5e7d138729a08045f601597d96238e867815c492bfe03b9afa3564"
+    },
+    "dataset_combined": {
+      "path": "analysis/putida/out/dataset_combined.csv",
+      "sha256": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052"
+    },
+    "dataset_biolog_only": {
+      "path": "analysis/putida/out/dataset_biolog_only.csv",
+      "sha256": "58c6e456ac4e58ca559417b7d31f7c8cdb00cb41ad0e3c1de0e350c454acda7d"
+    },
+    "attrition": {
+      "path": "analysis/putida/out/attrition_putida.csv",
+      "sha256": "f4b8295be8defccb575b6d43916f55c97913bce46a1377fd23e61b963d84ac6f"
+    },
+    "audit_label_conflicts": {
+      "path": "analysis/putida/out/audit_label_conflicts.csv",
+      "sha256": "af55ec12285afd5ddbd141c4b5ec6619166d7f734a6b629acd15cf2a95f3b3b7"
+    }
+  },
+  "notes": "boundary confirmed: workbook row 177 is '3-Hydroxy-2-Butanone' = PM2A H12, the final test well of the final Biolog plate; rows >= 178 are the Fitness Browser block. Evidence source recovered row-wise (ADR-023)."
+}

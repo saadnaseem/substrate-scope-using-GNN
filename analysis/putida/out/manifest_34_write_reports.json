@@ -1,0 +1,145 @@
+{
+  "name": "34_write_reports",
+  "written_utc": "2026-11-29T22:49:52+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "b549624a9946076610df3c695d21d7ba08edb975c12667c1b3f522e2b7bf1c9f",
+  "params": {
+    "primary_split": "random",
+    "verdict": "weakened",
+    "best_descriptor_rung": "ag_nested_best",
+    "cross_spec_quoted": {
+      "scerevisiae_plate_prior_auroc": 0.767,
+      "scerevisiae_plate_prior_ci": [
+        0.703,
+        0.823
+      ],
+      "scerevisiae_published_auroc": 0.753,
+      "ecoli_name_prior_auroc": 0.537,
+      "putida_prior_firstoccurrence": 0.7,
+      "putida_prior_rowwise": 0.86,
+      "source": "spec 027 (ADR-012) and ADR-023"
+    }
+  },
+  "inputs": {
+    "metrics": {
+      "path": "analysis/putida/out/metrics_all_models.v2.csv",
+      "sha256": "dae1f7ba530ba78df8e5e5296a966bfcf77dc6023bb2d70bba973747232cf8cf"
+    },
+    "pairwise": {
+      "path": "analysis/putida/out/pairwise_tests.v2.csv",
+      "sha256": "41066ffc9449abbdf899459641ff7d697751eaf32fd2c10a28337ebb65d88f10"
+    },
+    "verdict": {
+      "path": "analysis/putida/out/primary_verdict.v2.json",
+      "sha256": "4567ed26d724facb3bf3826f1f119b59c4a4fecff5e5c2b9249226f58cff51fb"
+    },
+    "subgroup_deltas": {
+      "path": "analysis/putida/out/subgroup_deltas.v2.csv",
+      "sha256": "4eeda5a99bfbe628517fbd1bec762b717f60256ea48ccbf3aac2acd815f9f54d"
+    },
+    "stereo_ceiling": {
+      "path": "analysis/putida/out/stereo_blind_ceiling.json",
+      "sha256": "7698a7bb0b4be98d32cf1192746e13001bee7905dc6bca2e6abe6ded29ecab65"
+    },
+    "attrition": {
+      "path": "analysis/putida/out/attrition_putida.csv",
+      "sha256": "f4b8295be8defccb575b6d43916f55c97913bce46a1377fd23e61b963d84ac6f"
+    },
+    "null_knn": {
+      "path": "analysis/putida/out/null_controls_summary.v2.json",
+      "sha256": "a8cb8991fd3c5a0e3a459c29d017f86fa1e5f4aba7cba01031f8f6662a69e160"
+    },
+    "null_descriptors": {
+      "path": "analysis/putida/out/permutation_null_descriptors_summary.json",
+      "sha256": "e8bd2b9bec6a8d789fd53a1b8e75d1107e010beb53761f61d87794fed4ac3de7"
+    },
+    "separation": {
+      "path": "analysis/putida/out/separation_test.json",
+      "sha256": "eb3b99f13f59d2b90833f72c67c94f731e2ed4e823e5d2a02c291cf7a30c826d"
+    },
+    "seed_variance": {
+      "path": "analysis/putida/out/dmpnn_seed_variance.csv",
+      "sha256": "49b3d7358b572962fd227d6534c4d3e0f1425786adbe6bade68c7d3e99429a97"
+    },
+    "automl_gap": {
+      "path": "analysis/putida/out/automl_optimism_gap.v2.csv",
+      "sha256": "786c4296d1797d547f9c6311ca546322a6b71953735659e3e17cb558e27c0a1c"
+    },
+    "calibration_dmpnn": {
+      "path": "analysis/putida/out/calibration_dmpnn_summary.csv",
+      "sha256": "eb2d0bf93ddf9c1519a84cd37f50d71289ba4f05a934b28c66c3c8859afef205"
+    },
+    "dmpnn_hyperparams": {
+      "path": "analysis/putida/out/dmpnn_hyperparams_per_fold.csv",
+      "sha256": "5cdeadfa35326d943d51c27f324a58d233071e804d654165996fd17ca98b423b"
+    },
+    "activity_cliffs": {
+      "path": "analysis/putida/out/activity_cliff_performance.v2.csv",
+      "sha256": "65a5c6413b8546fd0d6366db3a8b476eb1d2ae432256ef0014375cd1abafe11b"
+    },
+    "importance_agreement": {
+      "path": "analysis/putida/out/importance_agreement.csv",
+      "sha256": "356aac53d643fd7aae592812ab5a05c686cc4a84678623d33768e61ffb226bc9"
+    },
+    "citations": {
+      "path": "analysis/putida/out/citation_check.csv",
+      "sha256": "c57989b98ab56d28375ef5ea9ba9d95e68067986952ae6fcd616df075e65192b"
+    },
+    "dataset_combined": {
+      "path": "analysis/putida/out/dataset_combined.csv",
+      "sha256": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052"
+    },
+    "labels": {
+      "path": "analysis/putida/out/labels_putida.csv",
+      "sha256": "9f76af206b5e7d138729a08045f601597d96238e867815c492bfe03b9afa3564"
+    },
+    "annotations": {
+      "path": "analysis/putida/out/annotations_putida.csv",
+      "sha256": "658813212ad15d1b1ce06b28aa7d2debf340406079f090ea308b23dc2ffee296"
+    },
+    "embedding_quality": {
+      "path": "analysis/putida/out/embedding_quality.csv",
+      "sha256": "78b6d2faa51c71202b23779b0a89e86a45554a159215495685dd22b1a6566f6a"
+    },
+    "published_forensics": {
+      "path": "analysis/putida/out/published_run_forensics.json",
+      "sha256": "6ddf59eaa84960121d1d9879e62a1a87b8176b4fb95e34b668a47df41142da34"
+    },
+    "descriptors_ph7": {
+      "path": "analysis/putida/out/descriptors_morfeus_v2.csv",
+      "sha256": "74b678239d3f554677fc80f144f863d6c3332eac28a27e844179427f052a5fb4"
+    },
+    "descriptors_neutral": {
+      "path": "analysis/putida/out/descriptors_neutral_ablation.csv",
+      "sha256": "3133dfb67815a385c47ee1f5e9d06cfbcb51ccfebf953b250b8abc141893af89"
+    },
+    "null_dmpnn": {
+      "path": "analysis/putida/out/permutation_null_dmpnn_summary.json",
+      "sha256": "f03ac1450ad7bb5972fd14971c846c4c5d92c12f9c5efe5c945e03add66c384d"
+    },
+    "pm_panel_scope": {
+      "path": "analysis/putida/out/pm_panel_scope.json",
+      "sha256": "63a8d938235704a8b0894716eff74450c8054b61d0db6f72040a5e3cba9f7dea"
+    }
+  },
+  "outputs": {
+    "verdict": {
+      "path": "analysis/putida/VERDICT.md",
+      "sha256": "8dd6667a23e484d7e9727baec9cb40e6c48f5871445fb05e8b4a3e6ef2a49c12"
+    },
+    "results": {
+      "path": "analysis/putida/RESULTS.md",
+      "sha256": "cc9402f2b6855980488a49b84940a09d94a3d9850eac458090c024f453a8daac"
+    },
+    "limitations": {
+      "path": "analysis/putida/LIMITATIONS.md",
+      "sha256": "fefdf1a48da940136d41bc0e31b7bded1af651edac0f624600d685607e8ce9f6"
+    },
+    "manuscript_changes": {
+      "path": "analysis/putida/MANUSCRIPT_CHANGES.md",
+      "sha256": "4b89d20901db7461c5aebbe0adf3dfccc72ded8fd23f1ec6d7e60fde73ae5cc1"
+    }
+  },
+  "notes": "Phase P numbers are read from the inputs above. Values quoted from earlier specs (CROSS_SPEC) and the manuscript's own claims are not reproducible from this spec's artefacts and are named as such in the text."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "22_dmpnn_calibration",
+  "written_utc": "2026-10-12T13:22:23+00:00",
+  "git_commit": "13a088b781a70062085957aff99622e4cd5acc61",
+  "params": {
+    "n_cells": 200
+  },
+  "inputs": {
+    "splits_manifest": {
+      "path": "analysis/putida/out/splits_manifest.json",
+      "sha256": "f06cc516741a940eb6503a7c9f0afcb6f3baf8e75284af69f87c2a8eeff1d776"
+    }
+  },
+  "outputs": {
+    "oof_dmpnn": {
+      "path": "analysis/putida/out/oof_dmpnn.csv",
+      "sha256": "8220042eadc90122fa6b43dbf1e45db5d104a0715787f4140bb857a704a4b622"
+    },
+    "metrics_dmpnn": {
+      "path": "analysis/putida/out/metrics_dmpnn.csv",
+      "sha256": "593a32ea367dd994b11a95454e0edff856a484f9b1dd3e6ba895e419f10ff3b1"
+    },
+    "hyperparams": {
+      "path": "analysis/putida/out/dmpnn_hyperparams_per_fold.csv",
+      "sha256": "5cdeadfa35326d943d51c27f324a58d233071e804d654165996fd17ca98b423b"
+    },
+    "calibration": {
+      "path": "analysis/putida/out/calibration_dmpnn.csv",
+      "sha256": "3902fa057495757aa8fe3825be2b82a6788d2504951018ced04037d15361c5ca"
+    },
+    "calibration_summary": {
+      "path": "analysis/putida/out/calibration_dmpnn_summary.csv",
+      "sha256": "eb2d0bf93ddf9c1519a84cd37f50d71289ba4f05a934b28c66c3c8859afef205"
+    }
+  }
+}

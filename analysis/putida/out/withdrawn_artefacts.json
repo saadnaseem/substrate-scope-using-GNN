@@ -1,0 +1,43 @@
+{
+  "note": "Artefacts withdrawn or replaced in this phase, with the hash of the bytes that left the tree so the decision can be audited without republishing the data.",
+  "artefacts": [
+    {
+      "path": "analysis/putida/out/within_class_null.csv",
+      "sha256_at_withdrawal": "aaaf9fa286081365cea178f1933bcf1fc89eb8594efe366ee8d18351ad449722",
+      "withdrawn": "2026-11-22",
+      "adr": "ADR-030",
+      "reason": "the within-class feature-permutation null (spec 029 FR-042) permutes each feature column within class using the FULL label vector, so a held-out compound's features are shuffled among its own class and carry that class's identity into the test fold; its ~1.0 null is a leak, not a result",
+      "requirement_status": "recorded in sdd/specs/029-putida-tanimoto-chemspace/validation.md, FR-042 row (updated under ADR-035)",
+      "fix": "permute within class using training-fold labels only, leaving held-out rows untouched, then re-run 08_null_controls.py",
+      "recover": "git show HEAD:analysis/putida/out/within_class_null.csv",
+      "note": "Deleted under ADR-030 when the control was withdrawn, and stays deleted: under ADR-034 (the USER's rejection of ADR-032) a regenerated artefact never reuses a committed name, so the fold-correct control is written as within_class_null.v2.csv beside this record. This entry records only the bytes of the withdrawn, leaky version.",
+      "fix_status": "run 2026-11-22 by 08_null_controls.py (fit-point-correct construction, ADR-035); its output is analysis/putida/out/within_class_null.v2.csv"
+    },
+    {
+      "path": "analysis/putida/out/oof_all_models.csv",
+      "sha256_at_withdrawal": "cf8fd421e9dd79a1cc626f3ffd1a944df8d35717825ec1a7915c52043607ad14",
+      "withdrawn": "2026-11-22",
+      "adr": "ADR-033",
+      "kind": "superseded by a regenerated, gzip-encoded artefact; not withdrawn",
+      "replacement_sha256": "a9a9d3115a64688de11bd5dd4c7c438c5aa77adc4cf5def8986fe3644075e06d",
+      "reason": "the same table extended and re-encoded by its producer (30_unify_metrics.py). Measured against the committed copy: 200,990 rows against 183,080, because Phase P added seven arms (ag_rdkit2d, ag_morfeus3d, ag_morfeus3d_neutral, ag_combined, dmpnn_graph, dmpnn_rdkit, and the nested AutoML arm ag_nested_best, ADR-036). No model was removed, and all 23 models present in both files have identical out-of-fold scores row for row, so the change is strictly additive. The name changed because the ENCODING changed, which is what ADR-021's new-name clause asks for. An earlier version of this file was gzipped by hand, outside any producer manifest, which left every downstream artefact resting on an input no manifest accounted for",
+      "requirement_status": "no requirement is affected; manifest 30 records the .gz as its output and every downstream manifest's input hash matches it",
+      "recover": "git show HEAD:analysis/putida/out/oof_all_models.csv",
+      "adr_status": "accepted by the USER 2026-11-22, option 'track the .csv.gz files' (ADR-033)",
+      "verify": "tests/test_artefact_determinism.py::test_oof_all_models_only_grew_relative_to_the_committed_copy",
+      "rows_before": 183080,
+      "rows_after": 200990,
+      "models_added": [
+        "ag_rdkit2d",
+        "ag_morfeus3d",
+        "ag_morfeus3d_neutral",
+        "ag_combined",
+        "dmpnn_graph",
+        "dmpnn_rdkit",
+        "ag_nested_best"
+      ],
+      "models_removed": [],
+      "replaced_by": "analysis/putida/out/oof_all_models.csv.gz"
+    }
+  ]
+}

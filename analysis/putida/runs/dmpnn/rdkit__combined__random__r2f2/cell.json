@@ -1,0 +1,37 @@
+{
+  "cell": "rdkit__combined__random__r2f2",
+  "arm": "rdkit",
+  "variant": "combined",
+  "split_type": "random",
+  "repeat": 2,
+  "fold": 2,
+  "n_outer_train": 182,
+  "n_inner_train": 145,
+  "n_inner_val": 37,
+  "n_test": 44,
+  "selected_config": {
+    "depth": 3,
+    "ffn_num_layers": 2,
+    "dropout": 0.35,
+    "hidden_size": 400
+  },
+  "selected_inner_val_auroc": 0.8184523809523809,
+  "config_at_boundary": {
+    "depth": false,
+    "ffn_num_layers": false,
+    "dropout": false,
+    "hidden_size": false
+  },
+  "n_trials": 20,
+  "n_startup": 10,
+  "ensemble_size": 5,
+  "epochs": 30,
+  "seed": 0,
+  "pytorch_seed_final": 2520,
+  "pytorch_seed_trials": "2020+trial",
+  "inner_seed": 31233,
+  "class_balance": false,
+  "cuda": false,
+  "outer_test_auroc": 0.8057851239669421,
+  "wall_seconds": 806.4
+}

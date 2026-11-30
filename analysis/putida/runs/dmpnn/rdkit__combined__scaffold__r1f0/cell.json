@@ -1,0 +1,37 @@
+{
+  "cell": "rdkit__combined__scaffold__r1f0",
+  "arm": "rdkit",
+  "variant": "combined",
+  "split_type": "scaffold",
+  "repeat": 1,
+  "fold": 0,
+  "n_outer_train": 75,
+  "n_inner_train": 63,
+  "n_inner_val": 12,
+  "n_test": 151,
+  "selected_config": {
+    "depth": 3,
+    "ffn_num_layers": 3,
+    "dropout": 0.1,
+    "hidden_size": 500
+  },
+  "selected_inner_val_auroc": 0.9714285714285716,
+  "config_at_boundary": {
+    "depth": false,
+    "ffn_num_layers": true,
+    "dropout": false,
+    "hidden_size": false
+  },
+  "n_trials": 20,
+  "n_startup": 10,
+  "ensemble_size": 5,
+  "epochs": 30,
+  "seed": 0,
+  "pytorch_seed_final": 1500,
+  "pytorch_seed_trials": "1000+trial",
+  "inner_seed": 31131,
+  "class_balance": false,
+  "cuda": false,
+  "outer_test_auroc": 0.628667373630258,
+  "wall_seconds": 448.9
+}

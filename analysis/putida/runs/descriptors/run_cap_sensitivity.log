@@ -1,0 +1,34 @@
+[00:07:39] form=ph7: 8 compounds to compute (0 already checkpointed), workers=8
+[00:08:23] 1/8 ok        43.5s nconf=57 q=2 NCCCCCCN
+[00:08:24] 2/8 ok        43.9s nconf=51 q=-1 CCCCCCC(=O)O
+[00:08:33] 3/8 ok        52.8s nconf=48 q=0 NCCCCCC(=O)O
+[00:08:50] 4/8 ok        69.6s nconf=63 q=0 OC[C@@H](O)[C@H](O)[C@@H](O)CO
+[00:08:54] 5/8 ok        73.7s nconf=60 q=0 OC[C@@H](O)C(O)[C@H](O)CO
+[00:08:54] 6/8 ok        74.0s nconf=60 q=0 OC[C@H](O)C(O)[C@@H](O)CO
+[00:08:55] 7/8 ok        75.2s nconf=64 q=0 OC[C@@H](O)[C@@H](O)[C@@H](O)CO
+[00:09:11] 8/8 ok        90.9s nconf=113 q=-1 CCCCCCCC(=O)O
+[00:09:11] form=ph7: finished in 92s wall
+                      median    max
+descriptor                         
+buried_volume_frac     0.003  0.027
+disp_area              0.002  0.023
+disp_p_int             0.002  0.039
+disp_p_max             0.014  0.090
+disp_p_min             0.022  0.084
+disp_volume            0.001  0.005
+sasa_area              0.002  0.038
+sasa_volume            0.001  0.018
+xtb_dipole_debye       0.004  0.142
+xtb_dipole_x           0.004  0.089
+xtb_dipole_y           0.014  0.227
+xtb_dipole_z           0.013  0.293
+xtb_ea_ev              0.001  0.012
+xtb_electrofugality    0.002  0.017
+xtb_electrophilicity   0.000  0.002
+xtb_gap_ev             0.001  0.004
+xtb_homo_ev            0.002  0.034
+xtb_ip_ev              0.002  0.021
+xtb_lumo_ev            0.000  0.014
+xtb_nucleofugality     0.001  0.014
+xtb_nucleophilicity    0.002  0.021
+failures: []

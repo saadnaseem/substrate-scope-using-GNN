@@ -1,0 +1,222 @@
+{
+  "name": "20_published_run_forensics",
+  "written_utc": "2026-10-12T06:38:02+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "v9_dir": "~/Coding/biolog_data_V9_08192025 copy",
+    "repredict": true
+  },
+  "inputs": {
+    "v10_hyperparameters": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/hyperparameters.json",
+      "sha256": "5bb6a98ad7d4b853ae9fff48e0fb8e01a1842fed7b427c9022e57f9b1a83ab45"
+    },
+    "v10_preds": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/test_20_results_rdkit.csv",
+      "sha256": "3c37621a041b8f40671b1698e352cc94d9c14e54c9ba9c185e4a6cbc7f6c7bf4"
+    },
+    "v10_activity_shuffled": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/chemprop/activity_shuffled.csv",
+      "sha256": "a0f2e7a34551ed0c9e8e98db98373fd8c041cd489444e4716dcdcc9805a014d5"
+    },
+    "v10_activity": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/activity.csv",
+      "sha256": "2097d8ae9bf190907d5c5c2ed9eac63cf2f7e1f1b4086a7be3edee6231a3d09a"
+    },
+    "v10_performance_results": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/performance_results.txt",
+      "sha256": "e9c73fbccdb38f5b85cb3c1f929c5014e031a406e5aa9f9708eba3b73077ad9f"
+    },
+    "v10_readme_08192024": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/readme_08192024.md",
+      "sha256": "7638beb99398da05c2d40c5752634520ae36be58ee3ab605b6b082d6b138e29f"
+    },
+    "v10_data_analysis_nb": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/data_analysis_V2.ipynb",
+      "sha256": "6ffb27b5c9e1107e8aae11077e4c8a643dd5ccccb1906aab1938fe25b44a5935"
+    },
+    "v10_eval_nb": {
+      "path": "pipeline/putida/biolog_data_V10_trained_on_all_data/eval_V1.ipynb",
+      "sha256": "d254301c4996d84b853422f167642c3545a1babd6ec426ccf7281fd94a0598d8"
+    },
+    "canonical_labels": {
+      "path": "Data/Data with SMILES/activity_putida.csv",
+      "sha256": "2097d8ae9bf190907d5c5c2ed9eac63cf2f7e1f1b4086a7be3edee6231a3d09a"
+    },
+    "manuscript_md": {
+      "path": "GNN_manuscript /June2026/GNN manuscript.md",
+      "sha256": "8ec76155fbecaa2ff8cca9eefd62900b4e21a081049b7374c93aef02fdb1b80b"
+    }
+  },
+  "outputs": {
+    "v10_runs": {
+      "path": "analysis/putida/out/published_run_forensics_v10_runs.csv",
+      "sha256": "83221e55ea9ec68ece9ce57cb07f8f8e24dcac0bf9cd784f6c54f73145f6fbde"
+    },
+    "v9_runs": {
+      "path": "analysis/putida/out/published_run_forensics_v9_runs.csv",
+      "sha256": "ce3a8e29a14bc1697958e347d1e1fe40e5aed239a0cc83975b1aad8b93787d57"
+    },
+    "evidence_v9_activity_20.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_activity_20.csv",
+      "sha256": "955809aed436011af463b7c1959f9b85f5efc1d4c73a8f6bbd9f1993209f19e9"
+    },
+    "evidence_v9_activity_80.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_activity_80.csv",
+      "sha256": "1c66b641ba5a7a27a31c591f670f4e243daadd468f4b20c0d3440535542d8575"
+    },
+    "evidence_v9_test_20.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_test_20.csv",
+      "sha256": "f00ac42183068348cb6deafa632db35d3edf1c0c9634910d4ec774a0ea2893f2"
+    },
+    "evidence_v9_test_20_results_rdkit.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_test_20_results_rdkit.csv",
+      "sha256": "6f7e70f8dca9baee89f1a1ad8a4ffd87890be0cbd82d2e42a0dcad69c32fb836"
+    },
+    "evidence_v9_hyperparameters.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_hyperparameters.json",
+      "sha256": "17bf962ad0e85a9e3d16b7490f24f2d666286526bff59532662dc07ef62e7f20"
+    },
+    "evidence_v9_performance_results.txt": {
+      "path": "analysis/putida/out/published_run_evidence/v9_performance_results.txt",
+      "sha256": "e9c73fbccdb38f5b85cb3c1f929c5014e031a406e5aa9f9708eba3b73077ad9f"
+    },
+    "evidence_v9_checkpoints_rdkit_0_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_0_args.json",
+      "sha256": "c14621be8a376afbecd8ca9e173fab1c9b80bd95ea84544b192d1b9c36ea36aa"
+    },
+    "evidence_v9_checkpoints_rdkit_0_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_0_verbose.log",
+      "sha256": "a5862738f2f656b57ff83a772969e0e82cb0c5f80d57b2596f56b20715194a76"
+    },
+    "evidence_v9_checkpoints_rdkit_0_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_0_test_scores.csv",
+      "sha256": "76ab3255ba19aa2c4bd0890a56252640752bb7a3b301af29a391271b133651a6"
+    },
+    "evidence_v9_checkpoints_rdkit_1_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_1_args.json",
+      "sha256": "8c95ceb7e030e70d2d0edc8abd435202db5291d8d90526b4a40fd3f31869f2a2"
+    },
+    "evidence_v9_checkpoints_rdkit_1_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_1_verbose.log",
+      "sha256": "d43388df14595e6d1ba3058d6c680e6390a80e351a7d3bb1f887a7a3752219d6"
+    },
+    "evidence_v9_checkpoints_rdkit_1_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_1_test_scores.csv",
+      "sha256": "e1bc106bbaffa29fe9ef818a9c5b117c8c0229a625f57eef5244f7a5724b2c47"
+    },
+    "evidence_v9_checkpoints_rdkit_2_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_2_args.json",
+      "sha256": "9d62139605060a2567822bd99697c8ca9e278d4c1ac5df682cf3e08d6c7216c4"
+    },
+    "evidence_v9_checkpoints_rdkit_2_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_2_verbose.log",
+      "sha256": "a3768c7bc935a533685db1dff1e4c65fc9f3a6e0bbd2e1d76540493deffb53cb"
+    },
+    "evidence_v9_checkpoints_rdkit_2_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_2_test_scores.csv",
+      "sha256": "a0597bacd511fe7887630a49b87e64e55ef61d268999da0e3c4bb6afda6731f9"
+    },
+    "evidence_v9_checkpoints_rdkit_3_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_3_args.json",
+      "sha256": "888368f1be4f0b523c21a222547ce4e6c0d7728879dbd29af2ed03b26969a9ac"
+    },
+    "evidence_v9_checkpoints_rdkit_3_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_3_verbose.log",
+      "sha256": "d8650b349a9034ee086e98efb30d863e48fa7a69ef71b7815011ec021c986411"
+    },
+    "evidence_v9_checkpoints_rdkit_3_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_3_test_scores.csv",
+      "sha256": "019415cf6b432c531c2d0b2e811064276a196d49553e2364851cc07142d51107"
+    },
+    "evidence_v9_checkpoints_rdkit_4_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_4_args.json",
+      "sha256": "0c7b82c54ca84f6af6b439fb53ce966035618a57276c5aac62b73d797a8d39a2"
+    },
+    "evidence_v9_checkpoints_rdkit_4_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_4_verbose.log",
+      "sha256": "c3798ede1d6a737be4fa9cfff6b1d48383e770f1f863af84f5a8a771696317b3"
+    },
+    "evidence_v9_checkpoints_rdkit_4_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_4_test_scores.csv",
+      "sha256": "556d6f6774cda05dbe025acc3001c5d42554fd792a1b2fb8b3a4756673597a71"
+    },
+    "evidence_v9_checkpoints_rdkit_5_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_5_args.json",
+      "sha256": "310e2bfc12b834fc42ea0d8c09d3b8417da21c21d39c5f32a08a296b587f7fec"
+    },
+    "evidence_v9_checkpoints_rdkit_5_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_5_verbose.log",
+      "sha256": "a99a320cc006cd5e2dcd5d1b50e2821719e6323c7e1aee541cdace74d47fc6ee"
+    },
+    "evidence_v9_checkpoints_rdkit_5_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_5_test_scores.csv",
+      "sha256": "997a44b9f04d7e3917d501dfe2dbbb1acce856c48e5d7c6e9e1d4b4e0543f5f7"
+    },
+    "evidence_v9_checkpoints_rdkit_6_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_6_args.json",
+      "sha256": "24220b59477fab64109b3bcbf8ad666e164dccd92184e637a0473e7a09518ec0"
+    },
+    "evidence_v9_checkpoints_rdkit_6_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_6_verbose.log",
+      "sha256": "d290e3cc3dda2b18693541af3f9ae8281166130211d5e0d9afe7844385a823f4"
+    },
+    "evidence_v9_checkpoints_rdkit_6_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_6_test_scores.csv",
+      "sha256": "6736c87d6647007e9073aeab1cc15fa339ea4ab486850bda95f0c41b948adfbf"
+    },
+    "evidence_v9_checkpoints_rdkit_7_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_7_args.json",
+      "sha256": "65dae121810a455b00c7e9f78b3e60551c737e9550e0a2a6789b0e6821695647"
+    },
+    "evidence_v9_checkpoints_rdkit_7_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_7_verbose.log",
+      "sha256": "621b058f796539c8f170ea71ffc98acf27ad7e1d612487595c6c061921c948ee"
+    },
+    "evidence_v9_checkpoints_rdkit_7_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_7_test_scores.csv",
+      "sha256": "4b9e5cb67fef7f787578af2ecdbedda5644b530bd5975dbfd2831d4ace61aa6a"
+    },
+    "evidence_v9_checkpoints_rdkit_8_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_8_args.json",
+      "sha256": "8c121de3a7eaaabd130216641f77526719333794499becdf9686eeb05a0db38f"
+    },
+    "evidence_v9_checkpoints_rdkit_8_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_8_verbose.log",
+      "sha256": "7af07d0f5dbb5e06c36a2ef40c77b51d4ac3890c1c9385146778d0def51feba9"
+    },
+    "evidence_v9_checkpoints_rdkit_8_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_8_test_scores.csv",
+      "sha256": "55d523388ac1622688d00a04336ce7d0b5b25c847679b91255f102232f218437"
+    },
+    "evidence_v9_checkpoints_rdkit_9_args.json": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_9_args.json",
+      "sha256": "78a436bcc33f92e405d904a6c4f31858e17d72a62fea86914da6fc1e0cbdd3c5"
+    },
+    "evidence_v9_checkpoints_rdkit_9_verbose.log": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_9_verbose.log",
+      "sha256": "ad49b3753d58072bd14cf6d36c558cfe18b8fc4d4e8bd65ab8c66bff244b0de7"
+    },
+    "evidence_v9_checkpoints_rdkit_9_test_scores.csv": {
+      "path": "analysis/putida/out/published_run_evidence/v9_checkpoints_rdkit_9_test_scores.csv",
+      "sha256": "d2e4be3627f62183b58e1d23b3d2e03d95f0b17476f4b7a174e4f66ecfee6367"
+    },
+    "v9_repredict": {
+      "path": "analysis/putida/runs/forensics/v9_repredict_test_20.csv",
+      "sha256": "6f7e70f8dca9baee89f1a1ad8a4ffd87890be0cbd82d2e42a0dcad69c32fb836"
+    },
+    "v10_repredict": {
+      "path": "analysis/putida/runs/forensics/v10_repredict_activity_shuffled.csv",
+      "sha256": "3c37621a041b8f40671b1698e352cc94d9c14e54c9ba9c185e4a6cbc7f6c7bf4"
+    },
+    "json": {
+      "path": "analysis/putida/out/published_run_forensics.json",
+      "sha256": "6ddf59eaa84960121d1d9879e62a1a87b8176b4fb95e34b668a47df41142da34"
+    },
+    "md": {
+      "path": "analysis/putida/out/published_run_forensics.md",
+      "sha256": "f73b0daa6ac20617d150f39b0b89d261ad829cec3a986047c8864ba751895b78"
+    }
+  },
+  "notes": "v9 originals live outside the repository; their text artefacts are copied into out/published_run_evidence/ with original paths and hashes in published_run_forensics.json"
+}

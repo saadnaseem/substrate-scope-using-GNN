@@ -1,0 +1,75 @@
+{
+  "finding": "review v5, 4.4",
+  "premise": {
+    "d_l_glucose_tanimoto_default_achiral": 1.0,
+    "d_l_glucose_tanimoto_includeChirality_true": 0.5,
+    "fingerprint": "Morgan radius 2, 2048 bits, binary",
+    "review_reported_chiral_value": 0.385,
+    "note": "Premise CONFIRMED: at the manuscript's settings the two enantiomers are indistinguishable. Our chiral value differs from the review's 0.385, most likely a different anomer or RDKit generator version; immaterial to the point."
+  },
+  "consequence": {
+    "variant": "biolog_only",
+    "split_type": "random",
+    "mean_delta_chiral_minus_achiral": -0.0023,
+    "max_gain": {
+      "fingerprint": "knn_ecfp6",
+      "delta": 0.0103
+    },
+    "max_loss": {
+      "fingerprint": "knn_torsion",
+      "delta": -0.0295
+    },
+    "best_baseline_unchanged": true,
+    "note": "Inference NOT supported. Encoding chirality does not move the baseline: the mean effect is slightly negative and the best fingerprint is unchanged. The handicap is real but it is not what produced the reported gap. Consistent with activity-cliff pair-ranking accuracy of 0.50 -- no model here separates stereoisomers, chirality-aware fingerprints included."
+  },
+  "per_fingerprint": [
+    {
+      "fingerprint": "knn_atom_pair",
+      "achiral": 0.6617,
+      "chiral": 0.6656,
+      "delta": 0.0039
+    },
+    {
+      "fingerprint": "knn_avalon",
+      "achiral": 0.6943,
+      "chiral": 0.6943,
+      "delta": 0.0
+    },
+    {
+      "fingerprint": "knn_ecfp4",
+      "achiral": 0.6822,
+      "chiral": 0.6802,
+      "delta": -0.002
+    },
+    {
+      "fingerprint": "knn_ecfp6",
+      "achiral": 0.6875,
+      "chiral": 0.6978,
+      "delta": 0.0103
+    },
+    {
+      "fingerprint": "knn_fcfp4",
+      "achiral": 0.663,
+      "chiral": 0.6618,
+      "delta": -0.0012
+    },
+    {
+      "fingerprint": "knn_maccs",
+      "achiral": 0.6763,
+      "chiral": 0.6763,
+      "delta": 0.0
+    },
+    {
+      "fingerprint": "knn_rdkit_path",
+      "achiral": 0.7035,
+      "chiral": 0.7035,
+      "delta": 0.0
+    },
+    {
+      "fingerprint": "knn_torsion",
+      "achiral": 0.6715,
+      "chiral": 0.642,
+      "delta": -0.0295
+    }
+  ]
+}

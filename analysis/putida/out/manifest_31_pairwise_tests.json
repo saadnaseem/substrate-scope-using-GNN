@@ -1,0 +1,31 @@
+{
+  "name": "31_pairwise_tests",
+  "written_utc": "2026-10-12T07:28:57+00:00",
+  "git_commit": "69b1df018c6c2e60c502930e96b6bb3e4c142b07",
+  "params": {
+    "n_boot": 2000,
+    "seed": 20261011,
+    "primary": [
+      "dmpnn_rdkit",
+      "knn_nested_best",
+      "combined",
+      "random"
+    ]
+  },
+  "inputs": {
+    "oof_all": {
+      "path": "analysis/putida/out/oof_all_models.csv",
+      "sha256": "cf8fd421e9dd79a1cc626f3ffd1a944df8d35717825ec1a7915c52043607ad14"
+    }
+  },
+  "outputs": {
+    "pairwise": {
+      "path": "analysis/putida/out/pairwise_tests.csv",
+      "sha256": "836b94284272774582066b658a221f8eed3768184a5cbaa42ce56efa0bc0821c"
+    },
+    "verdict": {
+      "path": "analysis/putida/out/primary_verdict.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  }
+}

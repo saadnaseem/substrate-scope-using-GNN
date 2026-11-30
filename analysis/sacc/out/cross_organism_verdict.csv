@@ -1,0 +1,4 @@
+organism,category_source,n_named,names_ambiguous_across_plates,matched_to_a_plate,prevalence,n_groups,prevalence_spread,off_scope_rows,off_scope_frac,carbon_n,carbon_positives,carbon_prevalence,group_prior_auroc,group_prior_auprc,published_auroc,published_auprc,auroc_gap,confounded
+P. putida KT2440,name lookup,272,61,199,0.5441,4,0.8571,81,0.2978,191,80,0.4188,0.6836,0.686,0.86,0.87,0.1764,False
+E. coli Nissle 1917,name lookup,286,73,234,0.5035,3,0.1234,105,0.3671,181,89,0.4917,0.5371,0.5268,0.75,0.78,0.2129,False
+S. cerevisiae S288c,"positional (plate, well)",383,83,383,0.3629,3,0.5513,192,0.5013,191,28,0.1466,0.7658,0.5925,0.75,0.6,-0.0158,True

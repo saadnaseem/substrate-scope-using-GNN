@@ -1,0 +1,73 @@
+combined: label null done
+combined: within-class null done
+combined {
+ "split_type": "random",
+ "repeat_used": "fold_r0",
+ "model": "knn_nested_best",
+ "observed_auroc_r0": 0.8263,
+ "label_null": {
+  "n_shuffles": 1000,
+  "mean": 0.4976,
+  "sd": 0.0442,
+  "q95": 0.5678,
+  "q99": 0.5926,
+  "p": 0.000999000999000999
+ },
+ "within_class_null": {
+  "n_shuffles": 200,
+  "mean": 0.9999,
+  "sd": 0.0008,
+  "q05": 1.0,
+  "q95": 1.0,
+  "p_observed_exceeds": 1.0,
+  "reading": "observed AUROC is NOT distinguishable from the within-class null: per-feature class-conditional distributions suffice to reproduce it"
+ },
+ "random_fingerprint_control": {
+  "variant": "combined",
+  "control": "random_fingerprint",
+  "split_type": "random",
+  "auroc": 0.5119,
+  "auroc_ci_low": 0.4698,
+  "auroc_ci_high": 0.5556,
+  "ci_contains_chance": true,
+  "density": 0.0091
+ },
+ "seed": 20261011
+}
+biolog_only: label null done
+biolog_only: within-class null done
+biolog_only {
+ "split_type": "random",
+ "repeat_used": "fold_r0",
+ "model": "knn_nested_best",
+ "observed_auroc_r0": 0.6924,
+ "label_null": {
+  "n_shuffles": 1000,
+  "mean": 0.4992,
+  "sd": 0.0556,
+  "q95": 0.5887,
+  "q99": 0.6342,
+  "p": 0.000999000999000999
+ },
+ "within_class_null": {
+  "n_shuffles": 200,
+  "mean": 0.9996,
+  "sd": 0.0019,
+  "q05": 1.0,
+  "q95": 1.0,
+  "p_observed_exceeds": 1.0,
+  "reading": "observed AUROC is NOT distinguishable from the within-class null: per-feature class-conditional distributions suffice to reproduce it"
+ },
+ "random_fingerprint_control": {
+  "variant": "biolog_only",
+  "control": "random_fingerprint",
+  "split_type": "random",
+  "auroc": 0.495,
+  "auroc_ci_low": 0.4488,
+  "auroc_ci_high": 0.5427,
+  "ci_contains_chance": true,
+  "density": 0.0096
+ },
+ "seed": 20261011
+}
+CK-34 PASS: random-fingerprint control CI contains 0.5 in every variant

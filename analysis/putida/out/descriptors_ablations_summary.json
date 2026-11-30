@@ -1,0 +1,80 @@
+{
+  "spec": "030 TG-03",
+  "written_utc": "2026-10-12T07:09:54+00:00",
+  "n_structures": 233,
+  "n_rows_both_ablations": 233,
+  "ph7_complete_but_dropped_from_ablations": [],
+  "neutral_failures": [],
+  "neutral_not_run": [],
+  "neutral_rows_reused_from_ph7": 96,
+  "neutral_rows_recomputed": 137,
+  "neutral_rows_nonzero_charge": [
+    {
+      "smiles_canonical": "C[N+](C)(C)CC(O)CC(=O)O",
+      "species_smiles": "C[N+](C)(C)CC(O)CC(=O)O",
+      "net_charge": 1
+    },
+    {
+      "smiles_canonical": "C[N+](C)(C)C[C@@H](O)CC(=O)O.[Cl-]",
+      "species_smiles": "C[N+](C)(C)C[C@@H](O)CC(=O)O",
+      "net_charge": 1
+    }
+  ],
+  "neutral_wall_seconds": 422.0,
+  "neutral_sum_compound_seconds": 2724.543707370758,
+  "protocol": {
+    "ph": 7.0,
+    "ph_range_alternatives": [
+      6.9,
+      7.1
+    ],
+    "dimorphite_dominant_call": {
+      "ph_min": 7.0,
+      "ph_max": 7.0,
+      "precision": 0.001
+    },
+    "dimorphite_alternatives_call": {
+      "ph_min": 6.9,
+      "ph_max": 7.1,
+      "precision": 1.0
+    },
+    "fragment_rule": "rdMolStandardize.LargestFragmentChooser(preferOrganic=True)",
+    "neutral_rule": "rdMolStandardize.Uncharger(canonicalOrder=True) on the largest fragment",
+    "embedding": "RDKit ETKDGv3",
+    "embed_random_seed": 20261011,
+    "n_conformers": 200,
+    "n_conformers_if_rotb_ge_5": 300,
+    "rotatable_bond_definition": "rdMolDescriptors.CalcNumRotatableBonds (default/strict)",
+    "embed_prune_rms_thresh_A": 0.5,
+    "embed_fallback": "useRandomCoords=True if <1 conformer embedded",
+    "mmff": "MMFF94, maxIters=2000, distance-dependent dielectric eps=4 (non-default); UFF fallback if MMFF params missing",
+    "xtb_window_kcal_mmff": 10.0,
+    "xtb_max_conformers": 50,
+    "xtb_selection_rmsd_A": 0.5,
+    "xtb_method": "GFN2-xTB",
+    "xtb_opt_level": "normal",
+    "xtb_solvation": "ALPB water",
+    "xtb_charge": "formal charge of the species",
+    "xtb_uhf": 0,
+    "xtb_threads_per_call": 1,
+    "xtb_opt_timeout_s": 3600,
+    "post_opt_topology_check": "rdDetermineBonds.DetermineConnectivity adjacency must equal input adjacency",
+    "post_opt_dedup": "heavy-atom best RMSD < 0.25 A and |dE| < 0.1 kcal/mol",
+    "boltzmann_T_K": 298.15,
+    "boltzmann_energy": "xTB GFN2/ALPB(water) total energy at the xTB-optimised geometry",
+    "ip_ea": "morfeus XTB.get_ip/get_ea(corrected=True), xtb --vipea with ALPB water",
+    "global_descriptors": "morfeus XTB.get_global_descriptor(corrected=True)",
+    "dipole_origin": "centre of mass (geometry re-centred before xTB)",
+    "sasa": "morfeus SASA defaults (radii crc, probe 1.4 A, density 0.01)",
+    "dispersion": "morfeus Dispersion defaults (radii rahm, density 0.1, D3 coefficients)",
+    "buried_volume": "morfeus BuriedVolume, radius 3.5 A, bondi*1.17, no H; centre = heavy atom of minimum graph eccentricity, ties -> highest atomic number -> lowest RDKit canonical rank",
+    "excluded_descriptors": {
+      "sterimol": "needs a ligand attachment axis (FR-008)",
+      "cone_angle": "needs a ligand attachment axis (FR-008)",
+      "pyramidalization": "no atom choice defined across all structures (many lack any sp3 N/P or trigonal centre of common chemical meaning)",
+      "fukui": "not in FR-008's set",
+      "dipole_components": "xtb_dipole_x/y/z are orientation-dependent (arbitrary embedding frame); only the magnitude is emitted"
+    }
+  },
+  "minconf_rule": "conformer with the lowest xTB GFN2/ALPB(water) total energy in the pH-7 ensemble; no _sd columns (single conformer)"
+}

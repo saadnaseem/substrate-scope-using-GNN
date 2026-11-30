@@ -1,0 +1,37 @@
+{
+  "cell": "graph__combined__random__r0f2",
+  "arm": "graph",
+  "variant": "combined",
+  "split_type": "random",
+  "repeat": 0,
+  "fold": 2,
+  "n_outer_train": 180,
+  "n_inner_train": 144,
+  "n_inner_val": 36,
+  "n_test": 46,
+  "selected_config": {
+    "depth": 2,
+    "ffn_num_layers": 3,
+    "dropout": 0.0,
+    "hidden_size": 600
+  },
+  "selected_inner_val_auroc": 0.941358024691358,
+  "config_at_boundary": {
+    "depth": true,
+    "ffn_num_layers": true,
+    "dropout": true,
+    "hidden_size": true
+  },
+  "n_trials": 20,
+  "n_startup": 10,
+  "ensemble_size": 5,
+  "epochs": 30,
+  "seed": 0,
+  "pytorch_seed_final": 520,
+  "pytorch_seed_trials": "20+trial",
+  "inner_seed": 31033,
+  "class_balance": false,
+  "cuda": false,
+  "outer_test_auroc": 0.945179584120983,
+  "wall_seconds": 401.7
+}

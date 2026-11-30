@@ -1,0 +1,111 @@
+{
+ "best_model": "WeightedEnsemble_L2",
+ "score_val_best": 0.8787504630201259,
+ "n_models_trained": 18,
+ "n_configs": 20,
+ "leaderboard": [
+  {
+   "model": "WeightedEnsemble_L2",
+   "score_val": 0.8788,
+   "fit_time": 88.3592
+  },
+  {
+   "model": "CatBoostD4_BAG_L1",
+   "score_val": 0.8747,
+   "fit_time": 63.2953
+  },
+  {
+   "model": "CatBoostD8_BAG_L1",
+   "score_val": 0.872,
+   "fit_time": 428.1694
+  },
+  {
+   "model": "LightGBMLarge_BAG_L1",
+   "score_val": 0.871,
+   "fit_time": 25.0417
+  },
+  {
+   "model": "LightGBMXT_BAG_L1",
+   "score_val": 0.8702,
+   "fit_time": 9.937
+  },
+  {
+   "model": "CatBoost_BAG_L1",
+   "score_val": 0.8701,
+   "fit_time": 138.9481
+  },
+  {
+   "model": "XGBoostD10_BAG_L1",
+   "score_val": 0.8549,
+   "fit_time": 15.4352
+  },
+  {
+   "model": "XGBoost_BAG_L1",
+   "score_val": 0.8538,
+   "fit_time": 16.3964
+  },
+  {
+   "model": "LightGBM_BAG_L1",
+   "score_val": 0.8531,
+   "fit_time": 6.2736
+  },
+  {
+   "model": "XGBoostD3_BAG_L1",
+   "score_val": 0.8491,
+   "fit_time": 11.0075
+  },
+  {
+   "model": "RandomForestEntr_BAG_L1",
+   "score_val": 0.8442,
+   "fit_time": 0.6728
+  },
+  {
+   "model": "ExtraTreesGini_BAG_L1",
+   "score_val": 0.8417,
+   "fit_time": 0.5062
+  },
+  {
+   "model": "ExtraTreesEntr_BAG_L1",
+   "score_val": 0.8406,
+   "fit_time": 0.5198
+  },
+  {
+   "model": "RandomForestGini_BAG_L1",
+   "score_val": 0.8383,
+   "fit_time": 1.2028
+  },
+  {
+   "model": "KNeighborsUnif_BAG_L1",
+   "score_val": 0.8339,
+   "fit_time": 0.1238
+  },
+  {
+   "model": "KNeighborsDist_BAG_L1",
+   "score_val": 0.8298,
+   "fit_time": 0.0045
+  },
+  {
+   "model": "LinearModelL1_BAG_L1",
+   "score_val": 0.8059,
+   "fit_time": 198.7157
+  },
+  {
+   "model": "LinearModelL2_BAG_L1",
+   "score_val": 0.7849,
+   "fit_time": 6.0697
+  }
+ ],
+ "cell": "ag_rdkit2d__combined__random__r1f2",
+ "rung": "ag_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "combined",
+ "split_type": "random",
+ "repeat": 1,
+ "fold": 2,
+ "n_train": 180,
+ "n_test": 46,
+ "inner_seed": 30132,
+ "outer_auroc": 0.8610586011342155,
+ "wall_seconds": 934.4
+}

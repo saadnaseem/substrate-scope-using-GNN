@@ -1,0 +1,45 @@
+{
+  "name": "12_feature_sets",
+  "written_utc": "2026-10-12T07:16:55+00:00",
+  "git_commit": "69b1df018c6c2e60c502930e96b6bb3e4c142b07",
+  "params": {
+    "cluster_rho": 0.8
+  },
+  "inputs": {
+    "fingerprints": {
+      "path": "analysis/putida/out/fingerprints.npz",
+      "sha256": "d2863b5817c1e33a92186e1824b20ed0ced014e895c068052fae439c58a636cb"
+    }
+  },
+  "outputs": {
+    "rdkit2d": {
+      "path": "analysis/putida/out/features_rdkit2d.csv",
+      "sha256": "daa23ae837b536d79a73d792402f448049cf60082b2b5cbe30111291110d5f43"
+    },
+    "ecfp4": {
+      "path": "analysis/putida/out/features_ecfp4.csv",
+      "sha256": "dc623a89f9abd69d6d4f65917cabf91cbefeab4a61d334fab17c514de261c329"
+    },
+    "morfeus3d": {
+      "path": "analysis/putida/out/features_morfeus3d.csv",
+      "sha256": "84d820eda2f50b99c49393a603af5a8c115b5b48f0e65cfd98de216ee485b987"
+    },
+    "combined": {
+      "path": "analysis/putida/out/features_combined.csv",
+      "sha256": "93d4ea86a64b63e5aee91ad9be4a3940e3b8f716b2d653f4b4c436e11304645b"
+    },
+    "morfeus_correlation": {
+      "path": "analysis/putida/out/morfeus_correlation.csv",
+      "sha256": "fe017decfc3cb86e0c81e46e599b180845877a41a0bc63ef1f64aec611643db7"
+    },
+    "morfeus_clusters": {
+      "path": "analysis/putida/out/morfeus_clusters.csv",
+      "sha256": "e1aabdfaf4782304b73529f6564a1d7d942b6b2811da34a09860287e9c5c83ae"
+    },
+    "report": {
+      "path": "analysis/putida/out/feature_sets_report.json",
+      "sha256": "ac3e790738316bae6acc8010265999b71ec92ee6ec1e74ee2ab5b37a3270bf74"
+    }
+  },
+  "notes": "no data-dependent preprocessing here (FR-014)"
+}

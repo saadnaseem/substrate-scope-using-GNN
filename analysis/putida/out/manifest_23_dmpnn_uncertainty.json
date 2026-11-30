@@ -1,0 +1,34 @@
+{
+  "name": "23_dmpnn_uncertainty",
+  "written_utc": "2026-10-12T13:22:44+00:00",
+  "git_commit": "13a088b781a70062085957aff99622e4cd5acc61",
+  "params": {},
+  "inputs": {
+    "oof_dmpnn": {
+      "path": "analysis/putida/out/oof_dmpnn.csv",
+      "sha256": "8220042eadc90122fa6b43dbf1e45db5d104a0715787f4140bb857a704a4b622"
+    },
+    "ad": {
+      "path": "analysis/putida/out/ad_report.csv",
+      "sha256": "acdbfc23302111ff1e5b51f0cc9e34c737be5fa84738c392aa85108e46ede88e"
+    }
+  },
+  "outputs": {
+    "uncertainty": {
+      "path": "analysis/putida/out/uncertainty_dmpnn.csv",
+      "sha256": "67714a7387f820e5cb8f9ce20b0e5643cb327395ff8711735456136f6f7dae20"
+    },
+    "seed_variance": {
+      "path": "analysis/putida/out/dmpnn_seed_variance.csv",
+      "sha256": "49b3d7358b572962fd227d6534c4d3e0f1425786adbe6bade68c7d3e99429a97"
+    },
+    "uncertainty_summary": {
+      "path": "analysis/putida/out/uncertainty_dmpnn_summary.csv",
+      "sha256": "66e1370c85def59463579e0beae994e13d36f2a2677965d1f964d72e1c8a1d5c"
+    },
+    "subgroup": {
+      "path": "analysis/putida/out/dmpnn_subgroup_performance.csv",
+      "sha256": "077c63399828eb571a30c87631c9e89a9dba777af97f94386e5f115df5c75960"
+    }
+  }
+}

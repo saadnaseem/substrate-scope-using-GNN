@@ -1,0 +1,9 @@
+model,variant,split_type,seed_sd_auroc_folds_fixed,single_model_auroc_mean,ensemble_auroc_per_repeat,repeat_sd_auroc,repeat_sd_mcc,n_repeats
+dmpnn_graph,biolog_only,random,0.016,0.6693,0.6861;0.6482;0.7119;0.6870;0.6508,0.027,0.0891,5
+dmpnn_graph,combined,random,0.0092,0.8214,0.8177;0.8362;0.8209;0.8284;0.8240,0.0072,0.0318,5
+dmpnn_rdkit,biolog_only,random,0.019,0.702,0.7449;0.6846;0.7213;0.7117;0.7077,0.0219,0.0827,5
+dmpnn_rdkit,biolog_only,scaffold,0.0301,0.6839,0.7173;0.7083;0.6853;0.6796;0.7285,0.0209,0.0514,5
+dmpnn_rdkit,biolog_only,tanimoto_cluster,0.024,0.693,0.7072;0.7446;0.7133;0.6710;0.7080,0.0261,0.0142,5
+dmpnn_rdkit,combined,random,0.0127,0.8326,0.8449;0.8433;0.8244;0.8386;0.8410,0.0082,0.024,5
+dmpnn_rdkit,combined,scaffold,0.0197,0.7558,0.7468;0.7443;0.7667;0.7766;0.7547,0.0137,0.0894,5
+dmpnn_rdkit,combined,tanimoto_cluster,0.0091,0.8327,0.8387;0.8264;0.8237;0.8572;0.8442,0.0137,0.0334,5

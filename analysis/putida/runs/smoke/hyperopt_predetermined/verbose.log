@@ -1,0 +1,22 @@
+Creating search space using parameters ['depth', 'dropout', 'ffn_num_layers', 'linked_hidden_size'].
+Creating search space using parameters ['linked_hidden_size', 'dropout', 'depth', 'ffn_num_layers'].
+No manual trials loaded as part of hyperparameter search
+Initiating trial with seed 0
+Loaded 0 previous trials
+Parameters assigned with random search, 1 random trials remaining
+Trial results with seed 0
+{'depth': 5, 'dropout': 0.1, 'ffn_num_layers': 1, 'linked_hidden_size': 1700}
+num params: 6,259,601
+1.0 +/- 0.0 auc
+Initiating trial with seed 1
+Loaded 1 previous trials
+Parameters assigned with TPE directed search
+Trial results with seed 1
+{'depth': 6, 'dropout': 0.05, 'ffn_num_layers': 1, 'linked_hidden_size': 1800}
+num params: 6,987,801
+1.0 +/- 0.0 auc
+Best trial, with seed 0
+{'depth': 5, 'dropout': 0.1, 'ffn_num_layers': 1, 'linked_hidden_size': 1700}
+num params: 6,259,601
+1.0 +/- 0.0 auc
+Elapsed time = 0:00:07

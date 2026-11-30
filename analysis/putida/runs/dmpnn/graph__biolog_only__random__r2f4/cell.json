@@ -1,0 +1,37 @@
+{
+  "cell": "graph__biolog_only__random__r2f4",
+  "arm": "graph",
+  "variant": "biolog_only",
+  "split_type": "random",
+  "repeat": 2,
+  "fold": 4,
+  "n_outer_train": 137,
+  "n_inner_train": 108,
+  "n_inner_val": 29,
+  "n_test": 35,
+  "selected_config": {
+    "depth": 5,
+    "ffn_num_layers": 3,
+    "dropout": 0.05,
+    "hidden_size": 600
+  },
+  "selected_inner_val_auroc": 0.7207792207792209,
+  "config_at_boundary": {
+    "depth": false,
+    "ffn_num_layers": true,
+    "dropout": false,
+    "hidden_size": true
+  },
+  "n_trials": 20,
+  "n_startup": 10,
+  "ensemble_size": 5,
+  "epochs": 30,
+  "seed": 0,
+  "pytorch_seed_final": 2540,
+  "pytorch_seed_trials": "2040+trial",
+  "inner_seed": 31235,
+  "class_balance": false,
+  "cuda": false,
+  "outer_test_auroc": 0.7727272727272727,
+  "wall_seconds": 565.7
+}

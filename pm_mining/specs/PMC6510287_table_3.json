@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC6510287",
+  "doi": "10.3389/fmicb.2019.00957",
+  "locator": "table_3",
+  "orientation": "rows_are_compounds",
+  "header_row": 0,
+  "data_start_row": 1,
+  "compound_axis_index": 0,
+  "metric": "binary",
+  "plate_hint": ["PM1", "PM2"],
+  "plate_source": "stated",
+  "skip_labels": ["pm01, pm02", "pm plate id"],
+  "series": [
+    {"column": 1, "organism": "Listeria monocytogenes", "strain": "LL195", "condition_note": "Lineage I"},
+    {"column": 2, "organism": "Listeria monocytogenes", "strain": "N2306", "condition_note": "Lineage I"},
+    {"column": 3, "organism": "Listeria monocytogenes", "strain": "N16-0044", "condition_note": "Lineage I"},
+    {"column": 4, "organism": "Listeria monocytogenes", "strain": "N14-0435", "condition_note": "Lineage I"},
+    {"column": 5, "organism": "Listeria monocytogenes", "strain": "EGDe", "condition_note": "Lineage II"},
+    {"column": 6, "organism": "Listeria monocytogenes", "strain": "Lm3136", "condition_note": "Lineage II"},
+    {"column": 7, "organism": "Listeria monocytogenes", "strain": "Lm3163", "condition_note": "Lineage II"},
+    {"column": 8, "organism": "Listeria monocytogenes", "strain": "N11-1515", "condition_note": "Lineage II"}
+  ],
+  "call_rule": {"kind": "value_map", "basis": "author_stated",
+    "map": {"+": "positive", "-": "negative"},
+    "note": "table footnote: -, negative reaction; +, positive reaction (opm-generated)"},
+  "notes": "Table shows only C-sources positive in at least one but not all strains, so compounds absent from the table are not_tested here, not negative."
+}

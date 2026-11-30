@@ -1,0 +1,45 @@
+{
+  "script": "01_build_label_table.py",
+  "utc": "2026-09-09T00:35:42+00:00",
+  "python": "3.12.13",
+  "pandas": "3.0.5",
+  "inputs": {
+    "Data/Sacromyces/41467_2019_11581_MOESM4_ESM (1).xlsx": "46f1535bce522f84",
+    "Data/Data with SMILES/activity_sacc.csv": "405307a7f97f89ac"
+  },
+  "outputs": {
+    "labels_sacc.csv": "93fce8a9b1b56c45",
+    "attrition_sacc.csv": "54ee845ec32a639c"
+  },
+  "name_agreement_rate": 0.9974,
+  "prevalence_by_plate": [
+    {
+      "plate": "PM1",
+      "category": "Carbon",
+      "size": 95,
+      "sum": 15,
+      "mean": 0.1579
+    },
+    {
+      "plate": "PM2A",
+      "category": "Carbon",
+      "size": 96,
+      "sum": 13,
+      "mean": 0.1354
+    },
+    {
+      "plate": "PM3B",
+      "category": "Nitrogen",
+      "size": 96,
+      "sum": 44,
+      "mean": 0.4583
+    },
+    {
+      "plate": "PM4A",
+      "category": "Phosphorus_Sulfur",
+      "size": 96,
+      "sum": 67,
+      "mean": 0.6979
+    }
+  ]
+}

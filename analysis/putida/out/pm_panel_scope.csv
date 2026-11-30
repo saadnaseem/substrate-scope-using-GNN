@@ -1,0 +1,191 @@
+plate_id,well,compound,compound_full,assay_category,name_key,inchikey,covered,covered_by_name,covered_by_inchikey
+PM1,A02,L-Arabinose,L-Arabinose,Carbon,larabinose,,True,True,False
+PM1,A03,N-Acetyl-D-Glucosamine,N-Acetyl-D-Glucosamine,Carbon,nacetyldglucosamine,,True,True,False
+PM1,A04,D-Saccharic Acid,D-Saccharic Acid,Carbon,dsaccharicacid,,True,True,False
+PM1,A05,Succinic Acid,Succinic Acid,Carbon,succinicacid,,True,True,False
+PM1,A06,D-Galactose,D-Galactose,Carbon,dgalactose,,True,True,False
+PM1,A07,L-Aspartic Acid,L-Aspartic Acid,Carbon,lasparticacid,,True,True,False
+PM1,A08,L-Proline,L-Proline,Carbon,lproline,,True,True,False
+PM1,A09,D-Alanine,D-Alanine,Carbon,dalanine,,True,True,False
+PM1,A10,D-Trehalose,D-Trehalose,Carbon,dtrehalose,,True,True,False
+PM1,A11,D-Mannose,D-Mannose,Carbon,dmannose,,True,True,False
+PM1,A12,Dulcitol,Dulcitol,Carbon,dulcitol,,True,True,False
+PM1,B01,D-Serine,D-Serine,Carbon,dserine,,True,True,False
+PM1,B02,D-Sorbitol,D-Sorbitol,Carbon,dsorbitol,,True,True,False
+PM1,B03,Glycerol,Glycerol,Carbon,glycerol,,True,True,False
+PM1,B04,L-Fucose,L-Fucose,Carbon,lfucose,,True,True,False
+PM1,B05,D-Glucuronic Acid,D-Glucuronic Acid,Carbon,dglucuronicacid,,True,True,False
+PM1,B06,D-Gluconic Acid,D-Gluconic Acid,Carbon,dgluconicacid,,True,True,False
+PM1,B07,"D,L-α-Glycerol-Phosphate","D,L-α-Glycerol-Phosphate",Carbon,dlalphaglycerolphosphate,,True,True,False
+PM1,B08,D-Xylose,D-Xylose,Carbon,dxylose,,True,True,False
+PM1,B09,L-Lactic Acid,L-Lactic Acid,Carbon,llacticacid,,True,True,False
+PM1,B10,Formic Acid,Formic Acid,Carbon,formicacid,,True,True,False
+PM1,B11,D-Mannitol,D-Mannitol,Carbon,dmannitol,,True,True,False
+PM1,B12,L-Glutamic Acid,L-Glutamic Acid,Carbon,lglutamicacid,,True,True,False
+PM1,C01,D-Glucose-6-Phosphate,D-Glucose-6-Phosphate,Carbon,dglucose6phosphate,,True,True,False
+PM1,C02,D-Galactonic Acid-γ-Lactone,D-Galactonic Acid-γ-Lactone,Carbon,dgalactonicacidgammalactone,,True,True,False
+PM1,C03,"D,L-Malic Acid","D,L-Malic Acid",Carbon,dlmalicacid,,True,True,False
+PM1,C04,D-Ribose,D-Ribose,Carbon,dribose,,True,True,False
+PM1,C05,Tween 20,Tween 20,Carbon,tween20,,False,False,False
+PM1,C06,L-Rhamnose,L-Rhamnose,Carbon,lrhamnose,,True,True,False
+PM1,C07,D-Fructose,D-Fructose,Carbon,dfructose,,True,True,False
+PM1,C08,Acetic Acid,Acetic Acid,Carbon,aceticacid,,True,True,False
+PM1,C09,α-D-Glucose,α-D-Glucose,Carbon,alphadglucose,,True,True,False
+PM1,C10,Maltose,Maltose,Carbon,maltose,,True,True,False
+PM1,C11,D-Melibiose,D-Melibiose,Carbon,dmelibiose,,True,True,False
+PM1,C12,Thymidine,Thymidine,Carbon,thymidine,,True,True,False
+PM1,D01,L-Asparagine,L-Asparagine,Carbon,lasparagine,,True,True,False
+PM1,D02,D-Aspartic Acid,D-Aspartic Acid,Carbon,dasparticacid,,True,True,False
+PM1,D03,D-Glucosaminic Acid,D-Glucosaminic Acid,Carbon,dglucosaminicacid,,True,True,False
+PM1,D04,"1,2-Propanediol","1,2-Propanediol",Carbon,12propanediol,,True,True,False
+PM1,D05,Tween 40,Tween 40,Carbon,tween40,,False,False,False
+PM1,D06,α-Keto-Glutaric Acid,α-Keto-Glutaric Acid,Carbon,alphaketoglutaricacid,,True,True,False
+PM1,D07,α-Keto-Butyric Acid,α-Keto-Butyric Acid,Carbon,alphaketobutyricacid,,True,True,False
+PM1,D08,α-Methyl-D-Galactoside,α-Methyl-D-Galactoside,Carbon,alphamethyldgalactoside,,True,True,False
+PM1,D09,α-D-Lactose,α-D-Lactose,Carbon,alphadlactose,,True,True,False
+PM1,D10,Lactulose,Lactulose,Carbon,lactulose,,True,True,False
+PM1,D11,Sucrose,Sucrose,Carbon,sucrose,,True,True,False
+PM1,D12,Uridine,Uridine,Carbon,uridine,,True,True,False
+PM1,E01,L-Glutamine,L-Glutamine,Carbon,lglutamine,,True,True,False
+PM1,E02,m-Tartaric Acid,m-Tartaric Acid,Carbon,mtartaricacid,,True,True,False
+PM1,E03,D-Glucose-1-Phosphate,D-Glucose-1-Phosphate,Carbon,dglucose1phosphate,,True,True,False
+PM1,E04,D-Fructose-6-Phosphate,D-Fructose-6-Phosphate,Carbon,dfructose6phosphate,,True,True,False
+PM1,E05,Tween 80,Tween 80,Carbon,tween80,,False,False,False
+PM1,E06,α-Hydroxy Glutaric Acid-γ-Lactone,α-Hydroxy Glutaric Acid-γ-Lactone,Carbon,alphahydroxyglutaricacidgammalactone,,True,True,False
+PM1,E07,α-Hydroxy Butyric Acid,α-Hydroxy Butyric Acid,Carbon,alphahydroxybutyricacid,,False,False,False
+PM1,E08,β-Methyl-D-Glucoside,β-Methyl-D-Glucoside,Carbon,betamethyldglucoside,,True,True,False
+PM1,E09,Adonitol,Adonitol,Carbon,adonitol,,True,True,False
+PM1,E10,Maltotriose,Maltotriose,Carbon,maltotriose,,True,True,False
+PM1,E11,2-Deoxy Adenosine,2-Deoxy Adenosine,Carbon,2deoxyadenosine,,True,True,False
+PM1,E12,Adenosine,Adenosine,Carbon,adenosine,,True,True,False
+PM1,F01,Glycyl-L-Aspartic Acid,Glycyl-L-Aspartic Acid,Carbon,glycyllasparticacid,,True,True,False
+PM1,F02,Citric Acid,Citric Acid,Carbon,citricacid,,True,True,False
+PM1,F03,myo-Inositol,myo-Inositol,Carbon,myoinositol,,True,True,False
+PM1,F04,D-Threonine,D-Threonine,Carbon,dthreonine,,True,True,False
+PM1,F05,Fumaric Acid,Fumaric Acid,Carbon,fumaricacid,,True,True,False
+PM1,F06,Bromo Succinic Acid,Bromo Succinic Acid,Carbon,bromosuccinicacid,,True,True,False
+PM1,F07,Propionic Acid,Propionic Acid,Carbon,propionicacid,,True,True,False
+PM1,F08,Mucic Acid,Mucic Acid,Carbon,mucicacid,,True,True,False
+PM1,F09,Glycolic Acid,Glycolic Acid,Carbon,glycolicacid,,True,True,False
+PM1,F10,Glyoxylic Acid,Glyoxylic Acid,Carbon,glyoxylicacid,,True,True,False
+PM1,F11,D-Cellobiose,D-Cellobiose,Carbon,dcellobiose,,True,True,False
+PM1,F12,Inosine,Inosine,Carbon,inosine,,True,True,False
+PM1,G01,Glycyl-L-Glutamic Acid,Glycyl-L-Glutamic Acid,Carbon,glycyllglutamicacid,,True,True,False
+PM1,G02,Tricarballylic Acid,Tricarballylic Acid,Carbon,tricarballylicacid,,True,True,False
+PM1,G03,L-Serine,L-Serine,Carbon,lserine,,True,True,False
+PM1,G04,L-Threonine,L-Threonine,Carbon,lthreonine,,True,True,False
+PM1,G05,L-Alanine,L-Alanine,Carbon,lalanine,,True,True,False
+PM1,G06,L-Alanyl-Glycine,L-Alanyl-Glycine,Carbon,lalanylglycine,,True,True,False
+PM1,G07,Acetoacetic Acid,Acetoacetic Acid,Carbon,acetoaceticacid,,True,True,False
+PM1,G08,N-Acetyl-β-D-Mannosamine,N-Acetyl-β-D-Mannosamine,Carbon,nacetylbetadmannosamine,,True,True,False
+PM1,G09,Mono Methyl Succinate,Mono Methyl Succinate,Carbon,monomethylsuccinate,,True,True,False
+PM1,G10,Methyl Pyruvate,Methyl Pyruvate,Carbon,methylpyruvate,,True,True,False
+PM1,G11,D-Malic Acid,D-Malic Acid,Carbon,dmalicacid,,True,True,False
+PM1,G12,L-Malic Acid,L-Malic Acid,Carbon,lmalicacid,,True,True,False
+PM1,H01,Glycyl-L-Proline,Glycyl-L-Proline,Carbon,glycyllproline,,True,True,False
+PM1,H02,p-Hydroxy Phenyl Acetic Acid,p-Hydroxy Phenyl Acetic Acid,Carbon,phydroxyphenylaceticacid,,True,True,False
+PM1,H03,m-Hydroxy Phenyl Acetic Acid,m-Hydroxy Phenyl Acetic Acid,Carbon,mhydroxyphenylaceticacid,,True,True,False
+PM1,H04,Tyramine,Tyramine,Carbon,tyramine,,True,True,False
+PM1,H05,D-Psicose,D-Psicose,Carbon,dpsicose,,True,True,False
+PM1,H06,L-Lyxose,L-Lyxose,Carbon,llyxose,,True,True,False
+PM1,H07,Glucuronamide,Glucuronamide,Carbon,glucuronamide,,False,False,False
+PM1,H08,Pyruvic Acid,Pyruvic Acid,Carbon,pyruvicacid,,True,True,False
+PM1,H09,L-Galactonic Acid-γ-Lactone,L-Galactonic Acid-γ-Lactone,Carbon,lgalactonicacidgammalactone,,True,True,False
+PM1,H10,D-Galacturonic Acid,D-Galacturonic Acid,Carbon,dgalacturonicacid,,True,True,False
+PM1,H11,Phenylethyl-amine,Phenylethyl-amine,Carbon,phenylethylamine,,True,True,False
+PM1,H12,2-Aminoethanol,2-Aminoethanol,Carbon,2aminoethanol,,False,False,False
+PM2A,A02,Chondroitin Sulfate C,Chondroitin Sulfate C,Carbon,chondroitinsulfatec,,True,True,False
+PM2A,A03,α-Cyclodextrin,α-Cyclodextrin,Carbon,alphacyclodextrin,,False,False,False
+PM2A,A04,β-Cyclodextrin,β-Cyclodextrin,Carbon,betacyclodextrin,,False,False,False
+PM2A,A05,γ-Cyclodextrin,γ-Cyclodextrin,Carbon,gammacyclodextrin,,False,False,False
+PM2A,A06,Dextrin,Dextrin,Carbon,dextrin,,False,False,False
+PM2A,A07,Gelatin,Gelatin,Carbon,gelatin,,False,False,False
+PM2A,A08,Glycogen,Glycogen,Carbon,glycogen,,False,False,False
+PM2A,A09,Inulin,Inulin,Carbon,inulin,,True,True,False
+PM2A,A10,Laminarin,Laminarin,Carbon,laminarin,,False,False,False
+PM2A,A11,Mannan,Mannan,Carbon,mannan,,False,False,False
+PM2A,A12,Pectin,Pectin,Carbon,pectin,,False,False,False
+PM2A,B01,N-Acetyl-D-Galactosamine,N-Acetyl-D-Galactosamine,Carbon,nacetyldgalactosamine,,True,True,False
+PM2A,B02,N-Acetyl-Neuraminic Acid,N-Acetyl-Neuraminic Acid,Carbon,nacetylneuraminicacid,,True,True,False
+PM2A,B03,β-D-Allose,β-D-Allose,Carbon,betadallose,,True,True,False
+PM2A,B04,Amygdalin,Amygdalin,Carbon,amygdalin,,True,True,False
+PM2A,B05,D-Arabinose,D-Arabinose,Carbon,darabinose,,True,True,False
+PM2A,B06,D-Arabitol,D-Arabitol,Carbon,darabitol,,True,True,False
+PM2A,B07,L-Arabitol,L-Arabitol,Carbon,larabitol,,True,True,False
+PM2A,B08,Arbutin,Arbutin,Carbon,arbutin,,True,True,False
+PM2A,B09,2-Deoxy-D-Ribose,2-Deoxy-D-Ribose,Carbon,2deoxydribose,,True,True,False
+PM2A,B10,i-Erythritol,i-Erythritol,Carbon,ierythritol,,True,True,False
+PM2A,B11,D-Fucose,D-Fucose,Carbon,dfucose,,True,True,False
+PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,3-O-β-D-Galactopyranosyl-D-Arabinose,Carbon,3obetadgalactopyranosyldarabinose,,True,True,False
+PM2A,C01,Gentiobiose,Gentiobiose,Carbon,gentiobiose,,True,True,False
+PM2A,C02,L-Glucose,L-Glucose,Carbon,lglucose,,True,True,False
+PM2A,C03,Lactitol,Lactitol,Carbon,lactitol,,True,True,False
+PM2A,C04,D-Melezitose,D-Melezitose,Carbon,dmelezitose,,True,True,False
+PM2A,C05,Maltitol,Maltitol,Carbon,maltitol,,True,True,False
+PM2A,C06,α-Methyl-D-Glucoside,α-Methyl-D-Glucoside,Carbon,alphamethyldglucoside,,True,True,False
+PM2A,C07,β-Methyl-D-Galactoside,β-Methyl-D-Galactoside,Carbon,betamethyldgalactoside,,True,True,False
+PM2A,C08,3-Methyl Glucose,3-Methyl Glucose,Carbon,3methylglucose,,True,True,False
+PM2A,C09,β-Methyl-D-Glucuronic Acid,β-Methyl-D-Glucuronic Acid,Carbon,betamethyldglucuronicacid,,True,True,False
+PM2A,C10,α-Methyl-D-Mannoside,α-Methyl-D-Mannoside,Carbon,alphamethyldmannoside,,True,True,False
+PM2A,C11,β-Methyl-D-Xyloside,β-Methyl-D-Xyloside,Carbon,betamethyldxyloside,,True,True,False
+PM2A,C12,Palatinose,Palatinose,Carbon,palatinose,,True,True,False
+PM2A,D01,D-Raffinose,D-Raffinose,Carbon,draffinose,,True,True,False
+PM2A,D02,Salicin,Salicin,Carbon,salicin,,True,True,False
+PM2A,D03,Sedoheptulosan,Sedoheptulosan,Carbon,sedoheptulosan,,True,True,False
+PM2A,D04,L-Sorbose,L-Sorbose,Carbon,lsorbose,,True,True,False
+PM2A,D05,Stachyose,Stachyose,Carbon,stachyose,,True,True,False
+PM2A,D06,D-Tagatose,D-Tagatose,Carbon,dtagatose,,True,True,False
+PM2A,D07,Turanose,Turanose,Carbon,turanose,,True,True,False
+PM2A,D08,Xylitol,Xylitol,Carbon,xylitol,,True,True,False
+PM2A,D09,N-Acetyl-D-Glucosaminitol,N-Acetyl-D-Glucosaminitol,Carbon,nacetyldglucosaminitol,,True,True,False
+PM2A,D10,γ-Amino Butyric Acid,γ-Amino Butyric Acid,Carbon,gammaaminobutyricacid,,False,False,False
+PM2A,D11,δ-Amino Valeric Acid,δ-Amino Valeric Acid,Carbon,deltaaminovalericacid,,True,True,False
+PM2A,D12,Butyric Acid,Butyric Acid,Carbon,butyricacid,,True,True,False
+PM2A,E01,Capric Acid,Capric Acid,Carbon,capricacid,,True,True,False
+PM2A,E02,Caproic Acid,Caproic Acid,Carbon,caproicacid,,True,True,False
+PM2A,E03,Citraconic Acid,Citraconic Acid,Carbon,citraconicacid,,True,True,False
+PM2A,E04,Citramalic Acid,Citramalic Acid,Carbon,citramalicacid,,True,True,False
+PM2A,E05,D-Glucosamine,D-Glucosamine,Carbon,dglucosamine,,True,True,False
+PM2A,E06,2-Hydroxy Benzoic Acid,2-Hydroxy Benzoic Acid,Carbon,2hydroxybenzoicacid,,True,True,False
+PM2A,E07,4-Hydroxy Benzoic Acid,4-Hydroxy Benzoic Acid,Carbon,4hydroxybenzoicacid,,True,True,False
+PM2A,E08,β-Hydroxy Butyric Acid,β-Hydroxy Butyric Acid,Carbon,betahydroxybutyricacid,,False,False,False
+PM2A,E09,Glycolic Acid,Glycolic Acid,Carbon,glycolicacid,,True,True,False
+PM2A,E10,α-Keto-Valeric Acid,α-Keto-Valeric Acid,Carbon,alphaketovalericacid,,True,True,False
+PM2A,E11,Itaconic Acid,Itaconic Acid,Carbon,itaconicacid,,True,True,False
+PM2A,E12,5-Keto-D-Gluconic Acid,5-Keto-D-Gluconic Acid,Carbon,5ketodgluconicacid,,True,True,False
+PM2A,F01,D-Lactic Acid Methyl Ester,D-Lactic Acid Methyl Ester,Carbon,dlacticacidmethylester,,True,True,False
+PM2A,F02,Malonic Acid,Malonic Acid,Carbon,malonicacid,,True,True,False
+PM2A,F03,Melibionic Acid,Melibionic Acid,Carbon,melibionicacid,,True,True,False
+PM2A,F04,Oxalic Acid,Oxalic Acid,Carbon,oxalicacid,,True,True,False
+PM2A,F05,Oxalomalic Acid,Oxalomalic Acid,Carbon,oxalomalicacid,,True,True,False
+PM2A,F06,Quinic Acid,Quinic Acid,Carbon,quinicacid,,True,True,False
+PM2A,F07,"D-Ribono-1,4-Lactone","D-Ribono-1,4-Lactone",Carbon,dribono14lactone,,True,True,False
+PM2A,F08,Sebacic Acid,Sebacic Acid,Carbon,sebacicacid,,True,True,False
+PM2A,F09,Sorbic Acid,Sorbic Acid,Carbon,sorbicacid,,True,True,False
+PM2A,F10,Succinamic Acid,Succinamic Acid,Carbon,succinamicacid,,True,True,False
+PM2A,F11,D-Tartaric Acid,D-Tartaric Acid,Carbon,dtartaricacid,,True,True,False
+PM2A,F12,L-Tartaric Acid,L-Tartaric Acid,Carbon,ltartaricacid,,True,True,False
+PM2A,G01,Acetamide,Acetamide,Carbon,acetamide,,True,True,False
+PM2A,G02,L-Alaninamide,L-Alaninamide,Carbon,lalaninamide,,True,True,False
+PM2A,G03,N-Acetyl-L-Glutamic Acid,N-Acetyl-L-Glutamic Acid,Carbon,nacetyllglutamicacid,,True,True,False
+PM2A,G04,L-Arginine,L-Arginine,Carbon,larginine,,True,True,False
+PM2A,G05,Glycine,Glycine,Carbon,glycine,,True,True,False
+PM2A,G06,L-Histidine,L-Histidine,Carbon,lhistidine,,True,True,False
+PM2A,G07,L-Homoserine,L-Homoserine,Carbon,lhomoserine,,True,True,False
+PM2A,G08,Hydroxy-L-Proline,Hydroxy-L-Proline,Carbon,hydroxylproline,,True,True,False
+PM2A,G09,L-Isoleucine,L-Isoleucine,Carbon,lisoleucine,,True,True,False
+PM2A,G10,L-Leucine,L-Leucine,Carbon,lleucine,,True,True,False
+PM2A,G11,L-Lysine,L-Lysine,Carbon,llysine,,True,True,False
+PM2A,G12,L-Methionine,L-Methionine,Carbon,lmethionine,,True,True,False
+PM2A,H01,L-Ornithine,L-Ornithine,Carbon,lornithine,,True,True,False
+PM2A,H02,L-Phenylalanine,L-Phenylalanine,Carbon,lphenylalanine,,True,True,False
+PM2A,H03,L-Pyroglutamic Acid,L-Pyroglutamic Acid,Carbon,lpyroglutamicacid,,True,True,False
+PM2A,H04,L-Valine,L-Valine,Carbon,lvaline,,True,True,False
+PM2A,H05,"D,L-Carnitine","D,L-Carnitine",Carbon,dlcarnitine,,True,True,False
+PM2A,H06,Sec-Butylamine,Sec-Butylamine,Carbon,secbutylamine,,True,True,False
+PM2A,H07,"D,L-Octopamine","D,L-Octopamine",Carbon,dloctopamine,,True,True,False
+PM2A,H08,Putrescine,Putrescine,Carbon,putrescine,,True,True,False
+PM2A,H09,Dihydroxy Acetone,Dihydroxy Acetone,Carbon,dihydroxyacetone,,True,True,False
+PM2A,H10,"2,3-Butanediol","2,3-Butanediol",Carbon,23butanediol,,True,True,False
+PM2A,H11,"2,3-Butanedione","2,3-Butanedione",Carbon,23butanedione,,True,True,False
+PM2A,H12,3-Hydroxy-2-Butanone,3-Hydroxy-2-Butanone,Carbon,3hydroxy2butanone,,True,True,False

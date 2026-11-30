@@ -1,0 +1,89 @@
+{
+  "A0": {
+    "description": "every non-null SMILES parses in RDKit",
+    "passed": true,
+    "blocking": true,
+    "non_null": 363,
+    "unparseable": 0
+  },
+  "A0b": {
+    "description": "canonicalisation does not merge distinct raw SMILES",
+    "passed": false,
+    "blocking": false,
+    "raw_unique": 301,
+    "canonical_unique": 296
+  },
+  "A1": {
+    "description": "no structure carries both activity=0 and activity=1",
+    "passed": false,
+    "blocking": true,
+    "conflicting_structures": 25,
+    "rows_affected": 62,
+    "pct_of_rows": "17.1%",
+    "explained_by_category_merge": 21
+  },
+  "A2": {
+    "description": "distinct Biolog compounds do not share one SMILES",
+    "passed": false,
+    "blocking": true,
+    "structures_with_multiple_names": 22,
+    "likely_resolver_errors": 15,
+    "error_rate": "5.1%",
+    "tolerance": "2%"
+  },
+  "A3": {
+    "description": "one compound name resolves to one structure",
+    "passed": true,
+    "blocking": false,
+    "names_with_multiple_structures": 0
+  },
+  "A4": {
+    "description": "table contains carbon-source rows only (mission.md \u00a79)",
+    "passed": false,
+    "blocking": true,
+    "off_scope_rows": 192,
+    "breakdown": {
+      "Carbon": 191,
+      "Nitrogen": 96,
+      "Phosphorus_Sulfur": 96
+    }
+  },
+  "A5": {
+    "description": "every row carries source, assay, plate, well and label rule",
+    "passed": true,
+    "blocking": true,
+    "complete": "100.0%"
+  },
+  "A6": {
+    "description": "prevalence does not differ materially across merged plates",
+    "passed": false,
+    "blocking": false,
+    "prevalence_spread": 0.563,
+    "by_plate": [
+      {
+        "plate": "PM1",
+        "category": "Carbon",
+        "size": 95,
+        "mean": 0.158
+      },
+      {
+        "plate": "PM2A",
+        "category": "Carbon",
+        "size": 96,
+        "mean": 0.135
+      },
+      {
+        "plate": "PM3B",
+        "category": "Nitrogen",
+        "size": 96,
+        "mean": 0.458
+      },
+      {
+        "plate": "PM4A",
+        "category": "Phosphorus_Sulfur",
+        "size": 96,
+        "mean": 0.698
+      }
+    ]
+  }
+}

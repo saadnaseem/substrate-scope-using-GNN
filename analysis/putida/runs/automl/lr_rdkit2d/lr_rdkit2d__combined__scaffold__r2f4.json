@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "C": 0.01623776739188721
+ },
+ "inner_auroc": 0.8569648526077097,
+ "n_configs": 20,
+ "cell": "lr_rdkit2d__combined__scaffold__r2f4",
+ "rung": "lr_rdkit2d",
+ "feature_set": "rdkit2d",
+ "feature_dim": 200,
+ "variant": "combined",
+ "split_type": "scaffold",
+ "repeat": 2,
+ "fold": 4,
+ "n_train": 207,
+ "n_test": 19,
+ "inner_seed": 30234,
+ "outer_auroc": 0.8295454545454546,
+ "wall_seconds": 4.2
+}

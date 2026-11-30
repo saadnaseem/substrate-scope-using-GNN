@@ -1,0 +1,157 @@
+{
+  "spec": "030 TG-02",
+  "written_utc": "2026-10-12T07:09:54+00:00",
+  "versions": {
+    "python": "3.12.15",
+    "rdkit": "2026.09.1",
+    "morfeus-ml": "0.8.0",
+    "dimorphite_dl": "2.1.0",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "xtb_binary": "<HOME>/miniconda3/envs/substrate-gnn/bin/xtb",
+    "xtb": "* xtb version 6.7.1 (edcfbbe) compiled by 'runner@sat12-gn217-0cbadaec-b866-44ae-a866-732403219ae3-6E01A8DFFD18.local' on 2026-06-10",
+    "autogluon.tabular": "1.6.4.dev0"
+  },
+  "lockfile": "environment/model-py312.lock",
+  "protocol": {
+    "ph": 7.0,
+    "ph_range_alternatives": [
+      6.9,
+      7.1
+    ],
+    "dimorphite_dominant_call": {
+      "ph_min": 7.0,
+      "ph_max": 7.0,
+      "precision": 0.001
+    },
+    "dimorphite_alternatives_call": {
+      "ph_min": 6.9,
+      "ph_max": 7.1,
+      "precision": 1.0
+    },
+    "fragment_rule": "rdMolStandardize.LargestFragmentChooser(preferOrganic=True)",
+    "neutral_rule": "rdMolStandardize.Uncharger(canonicalOrder=True) on the largest fragment",
+    "embedding": "RDKit ETKDGv3",
+    "embed_random_seed": 20261011,
+    "n_conformers": 200,
+    "n_conformers_if_rotb_ge_5": 300,
+    "rotatable_bond_definition": "rdMolDescriptors.CalcNumRotatableBonds (default/strict)",
+    "embed_prune_rms_thresh_A": 0.5,
+    "embed_fallback": "useRandomCoords=True if <1 conformer embedded",
+    "mmff": "MMFF94, maxIters=2000, distance-dependent dielectric eps=4 (non-default); UFF fallback if MMFF params missing",
+    "xtb_window_kcal_mmff": 10.0,
+    "xtb_max_conformers": 50,
+    "xtb_selection_rmsd_A": 0.5,
+    "xtb_method": "GFN2-xTB",
+    "xtb_opt_level": "normal",
+    "xtb_solvation": "ALPB water",
+    "xtb_charge": "formal charge of the species",
+    "xtb_uhf": 0,
+    "xtb_threads_per_call": 1,
+    "xtb_opt_timeout_s": 3600,
+    "post_opt_topology_check": "rdDetermineBonds.DetermineConnectivity adjacency must equal input adjacency",
+    "post_opt_dedup": "heavy-atom best RMSD < 0.25 A and |dE| < 0.1 kcal/mol",
+    "boltzmann_T_K": 298.15,
+    "boltzmann_energy": "xTB GFN2/ALPB(water) total energy at the xTB-optimised geometry",
+    "ip_ea": "morfeus XTB.get_ip/get_ea(corrected=True), xtb --vipea with ALPB water",
+    "global_descriptors": "morfeus XTB.get_global_descriptor(corrected=True)",
+    "dipole_origin": "centre of mass (geometry re-centred before xTB)",
+    "sasa": "morfeus SASA defaults (radii crc, probe 1.4 A, density 0.01)",
+    "dispersion": "morfeus Dispersion defaults (radii rahm, density 0.1, D3 coefficients)",
+    "buried_volume": "morfeus BuriedVolume, radius 3.5 A, bondi*1.17, no H; centre = heavy atom of minimum graph eccentricity, ties -> highest atomic number -> lowest RDKit canonical rank",
+    "excluded_descriptors": {
+      "sterimol": "needs a ligand attachment axis (FR-008)",
+      "cone_angle": "needs a ligand attachment axis (FR-008)",
+      "pyramidalization": "no atom choice defined across all structures (many lack any sp3 N/P or trigonal centre of common chemical meaning)",
+      "fukui": "not in FR-008's set",
+      "dipole_components": "xtb_dipole_x/y/z are orientation-dependent (arbitrary embedding frame); only the magnitude is emitted"
+    }
+  },
+  "descriptor_columns": [
+    "sasa_area",
+    "sasa_volume",
+    "disp_area",
+    "disp_volume",
+    "disp_p_int",
+    "disp_p_max",
+    "disp_p_min",
+    "buried_volume_frac",
+    "xtb_homo_ev",
+    "xtb_lumo_ev",
+    "xtb_gap_ev",
+    "xtb_ip_ev",
+    "xtb_ea_ev",
+    "xtb_electrophilicity",
+    "xtb_nucleophilicity",
+    "xtb_electrofugality",
+    "xtb_nucleofugality",
+    "xtb_dipole_debye"
+  ],
+  "sd_columns": [
+    "sasa_area_sd",
+    "sasa_volume_sd",
+    "disp_area_sd",
+    "disp_volume_sd",
+    "disp_p_int_sd",
+    "disp_p_max_sd",
+    "disp_p_min_sd",
+    "buried_volume_frac_sd",
+    "xtb_homo_ev_sd",
+    "xtb_lumo_ev_sd",
+    "xtb_gap_ev_sd",
+    "xtb_ip_ev_sd",
+    "xtb_ea_ev_sd",
+    "xtb_electrophilicity_sd",
+    "xtb_nucleophilicity_sd",
+    "xtb_electrofugality_sd",
+    "xtb_nucleofugality_sd",
+    "xtb_dipole_debye_sd"
+  ],
+  "deviations": [
+    {
+      "fr": "FR-004",
+      "what": "xTB optimisation applied to a window of the MMFF ensemble (lowest-energy, mutually >0.5 A distinct conformers within 10.0 kcal/mol of the MMFF minimum, at most 50), not to every MMFF conformer",
+      "why": "NFR-006 compute budget (<=8 h for charged + neutral runs on 8 CPU workers); settings chosen from a timed 5-compound smoke run"
+    },
+    {
+      "fr": "FR-004",
+      "what": "MMFF94 run with a distance-dependent dielectric (eps=4) instead of the RDKit default constant dielectric eps=1",
+      "why": "gas-phase eps=1 over-stabilises intramolecular salt bridges of anions/zwitterions, which would bias the MMFF window toward collapsed conformers before the ALPB step"
+    },
+    {
+      "fr": "edge case (0 rotatable bonds)",
+      "what": "rigid compounds still go through the same embedding/window; SD is 0 by construction only where a single xTB conformer remains (flag sd_zero_by_construction)",
+      "why": "ring puckers and OH rotamers give >1 distinct conformer even at 0 rotatable bonds"
+    }
+  ],
+  "notes": [
+    "Dipole of a charged species is origin-dependent; it is reported about the centre of mass.",
+    "IP/EA (and the four global descriptors derived from them) are vertical, ALPB(water), with xtb's empirical IPEA correction (morfeus corrected=True).",
+    "n_protonation_alternatives counts distinct Dimorphite microstates at pH 6.9-7.1, precision 1.0, minus the dominant one.",
+    "Keys: smiles_canonical (_common.canonical_smiles, isomeric) and inchikey (RDKit, of smiles_canonical)."
+  ],
+  "n_structures": 233,
+  "n_complete": 233,
+  "completeness": 1.0,
+  "nfr_001_pass": true,
+  "failures": [],
+  "not_run": [],
+  "timing": {
+    "wall_seconds_this_invocation": 1084.15625333786,
+    "sum_compound_seconds": 8615.687843799591,
+    "median_compound_seconds": 6.415421009063721,
+    "max_compound_seconds": 755.9656009674072,
+    "neutral_ablation_wall_seconds": 422.0,
+    "neutral_ablation_sum_compound_seconds": 2724.543707370758
+  },
+  "provenance": {
+    "fr_011_published_auroc_0_77_source": "pipeline/putida/tanimoto/compound.csv (status=ok) values, read by the AutoGluon script as pipeline/putida/automl/output.csv (byte-identical today); the xtb_failed ..._morfeus_descriptors.csv and compound_features_morfeus.csv cannot have produced it (missing required columns). Undeterminable: byte identity at run time (output.csv rewritten after the run; no input hash recorded). Evidence: analysis/putida/out/descriptor_forensics.md",
+    "fr_012_methods_correction": "Manuscript claims Sterimol, buried volume, cone angle, solid angle, Fukui coefficients and partial charges; none is in any published descriptor file. The published set is 21 features (mass, radius, charge + xTB IP/EA/HOMO/LUMO/4 global descriptors/dipole xyz + SASA area/volume + dispersion area/volume/P_int/P_max/P_min). Methods text must be corrected; the regenerated set is descriptor_columns above (adds buried volume, drops mass/radius/charge as features, adds ensemble SDs)."
+  },
+  "lockfile_sha256": "813ac44b5f2a9950509e484b82c600f786ebda23fd9aa71fc3e017f14ab549b0",
+  "forensics_sha256": "9b75bd410e200ea9069ec71447dd6c89135390551e965f7ec02e6df8ed2cd3d9",
+  "cap_sensitivity": {
+    "file": "analysis/putida/out/descriptors_cap_sensitivity.csv",
+    "sha256": "dbdf63b83d2aa8ad93a6956841e9acc2fca5edb26914a4c33fb30b31763901be"
+  }
+}

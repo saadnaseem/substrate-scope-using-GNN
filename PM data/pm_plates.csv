@@ -1,0 +1,11 @@
+plate_id,plate_number,plate_name,catalog_number,assay_class,n_wells,n_test_wells,substrate_id_min,substrate_id_max
+PM1,1,Carbon Utilization Assays,12111,Carbon,96,95,1,95
+PM2A,2,Carbon Utilization Assays,12112,Carbon,96,95,96,191
+PM3B,3,Nitrogen Utilization Assays,12121,Nitrogen,96,95,192,287
+PM4A,4,Phosphorus and Sulfur Utilization Assays,12131,Phosphorus/Sulfur,96,94,288,383
+PM5,5,Biosynthetic Pathway/Nutrient Stimulation,12141,Nutrient stimulation,96,94,384,479
+PM6,6,Nitrogen Utilization Assays,12181,Nitrogen (peptide),96,94,480,575
+PM7,7,Nitrogen Utilization Assays,12182,Nitrogen (peptide),96,94,576,671
+PM8,8,Nitrogen Utilization Assays,12183,Nitrogen (peptide),96,94,672,767
+PM9,9,Osmotic/Ionic Response Assays,12161,Osmolyte/Ion,96,95,768,863
+PM10,10,pH Response Assays,12162,pH,96,94,864,959

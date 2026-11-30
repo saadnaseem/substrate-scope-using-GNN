@@ -1,0 +1,118 @@
+{
+  "name": "24_dmpnn_controls",
+  "written_utc": "2026-11-23T02:37:43+00:00",
+  "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+  "git_dirty": true,
+  "producer_sha256": "7597b2dd160cfea17e80af1c7095e0e900aa3e9209f4aa3af1832149495ff57e",
+  "params": {
+    "seed": 31240,
+    "inner_seed": 31031,
+    "n_shuffles": 50,
+    "arm": "rdkit",
+    "split_type": "random",
+    "folds": "fold_r0",
+    "n_folds": 5,
+    "workers": 5,
+    "per_fold_config": {
+      "combined": {
+        "0": {
+          "depth": 6,
+          "ffn_num_layers": 3,
+          "dropout": 0.1,
+          "hidden_size": 500
+        },
+        "1": {
+          "depth": 5,
+          "ffn_num_layers": 2,
+          "dropout": 0.35,
+          "hidden_size": 400
+        },
+        "2": {
+          "depth": 3,
+          "ffn_num_layers": 3,
+          "dropout": 0.05,
+          "hidden_size": 500
+        },
+        "3": {
+          "depth": 6,
+          "ffn_num_layers": 3,
+          "dropout": 0.4,
+          "hidden_size": 400
+        },
+        "4": {
+          "depth": 5,
+          "ffn_num_layers": 2,
+          "dropout": 0.1,
+          "hidden_size": 400
+        }
+      },
+      "biolog_only": {
+        "0": {
+          "depth": 3,
+          "ffn_num_layers": 3,
+          "dropout": 0.05,
+          "hidden_size": 300
+        },
+        "1": {
+          "depth": 6,
+          "ffn_num_layers": 2,
+          "dropout": 0.15,
+          "hidden_size": 400
+        },
+        "2": {
+          "depth": 6,
+          "ffn_num_layers": 1,
+          "dropout": 0.1,
+          "hidden_size": 400
+        },
+        "3": {
+          "depth": 4,
+          "ffn_num_layers": 2,
+          "dropout": 0.35,
+          "hidden_size": 300
+        },
+        "4": {
+          "depth": 6,
+          "ffn_num_layers": 3,
+          "dropout": 0.0,
+          "hidden_size": 300
+        }
+      }
+    },
+    "config_selection": "each outer fold's own inner selection (loop 2, ADR-031); loop 1 used one modal configuration pooled across folds",
+    "manifest_only": false,
+    "artefact_mtime_utc": "2026-11-23T02:27:35+00:00"
+  },
+  "inputs": {
+    "hyperparameters": {
+      "path": "analysis/putida/out/dmpnn_hyperparams_per_fold.csv",
+      "sha256": "5cdeadfa35326d943d51c27f324a58d233071e804d654165996fd17ca98b423b"
+    },
+    "splits_combined": {
+      "path": "analysis/putida/out/splits_combined_random.csv",
+      "sha256": "f5e4ce0445ba7b860334231ac351bd37a4494f459a2ed03f031e750c466be325"
+    },
+    "splits_biolog_only": {
+      "path": "analysis/putida/out/splits_biolog_only_random.csv",
+      "sha256": "75322745bb4ccb9c05bf8ae5b500e10749547a534dfa130c46748da717ccb135"
+    }
+  },
+  "outputs": {
+    "null_runs": {
+      "path": "analysis/putida/out/permutation_null_dmpnn.csv",
+      "sha256": "55dee4f654c92ea934d8d32e402ac3662966d8e7bb0a28852d207b4771220acc"
+    },
+    "null_summary": {
+      "path": "analysis/putida/out/permutation_null_dmpnn_summary.json",
+      "sha256": "f03ac1450ad7bb5972fd14971c846c4c5d92c12f9c5efe5c945e03add66c384d"
+    }
+  },
+  "notes": "Label-shuffle null with each outer fold's own inner-selected configuration, one model per fold (loop 2, ADR-031); the hyperparameter search is not repeated inside shuffles (ADR-024), so p is mildly anti-conservative. Per-shuffle seed = SEED + shuffle; per-fold training seed = SEED + 10*max(shuffle, 0) + fold. The prose of this manifest was rewritten after the run (--rewrite-notes) to correct stale wording; every input and output hash was verified unchanged first, and run_record holds the original run's commit and producer hash.",
+  "notes_rewritten_without_rerun": true,
+  "run_record": {
+    "written_utc": "2026-11-23T02:27:35+00:00",
+    "git_commit": "bd9df854cc4c38084347e11843f5ce17824536dc",
+    "git_dirty": true,
+    "producer_sha256": "6c213949d76fcee8d74a98850f36057432e08c69452cb2a215a085c93a1ea889"
+  }
+}

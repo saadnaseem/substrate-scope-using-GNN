@@ -1,0 +1,121 @@
+# ── Large model artefacts and vendored source (33 GB; regenerable or upstream) ──
+# Vendored chemprop source trees — upstream code, not this project's work
+pipeline/*/chemprop/
+pipeline/*/*/chemprop/
+# Morfeus / catnip vendored packages and their build artefacts
+pipeline/putida/molecular descriptors/morfeus/
+pipeline/putida/molecular descriptors/catnip-main/
+pipeline/putida/molecular descriptors/catnip-main.zip
+# Trained model binaries
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.h5
+*.onnx
+# Archives
+*.tar.gz
+*.tgz
+*.zip
+# Compiled extensions
+*.so
+*.dylib
+*.dll
+*.pyd
+
+# ── Caches (3.1 GB; refetchable, manifest is committed instead) ──
+pm_mining/cache/
+biolog_pubs/cache/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Environments ──
+.venv/
+venv/
+env/
+*.egg-info/
+.conda/
+
+# ── Reviewer loop output ──
+.claude/reviews/
+
+# ── OS / editor cruft ──
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+*~
+~$*
+.idea/
+.vscode/
+
+# ── Google Drive placeholders ──
+*.gdoc
+*.gsheet
+*.gslides
+
+# ── Keep these, despite the rules above ──
+!pipeline/*/chemprop/hyperparameters.json
+!**/requirements.txt
+!**/environment.yml
+
+# ── Nested git repos (they have their own history and remotes; left untouched) ──
+# pipeline/putida/SMILES is github.com/saadnaseem/IUPAC_to_SMILES with uncommitted
+# local changes. Excluded so this repo does not absorb or disturb it.
+pipeline/putida/SMILES/
+
+# ── Vendored upstream source (cloned, not authored here; see sdd/product/tech-stack.md) ──
+vendor/
+
+# ── Manuscript submission packaging (separate workstream, ~5 GB; not part of Phase P) ──
+# Ignored as a directory, not only by extension: a `git add -A` would otherwise stage
+# thousands of files from it alongside analysis/putida/ work (ADR-021 scope).
+submission/
+
+# ── Held out of the repository pending rubric loop 2 (spec 031 / ADR-029) ──
+# The chemprop_interpret rationales score 3/5 on validity: no null-rationale comparator
+# exists, so a rationale cannot be told apart from what the method returns for any model.
+# rubric.md §3 requires a sub-4 deliverable to be re-run under a changed method rather than
+# re-presented, and §3.5 allows "irreducible" only after three loops. Until loop 2 runs,
+# these artefacts stay on disk but out of the change. Regenerate with
+# `25_dmpnn_interpret.py` (needs the trained checkpoints; see REPRODUCE.md).
+analysis/putida/out/interpret_dmpnn.csv
+analysis/putida/out/interpret_dmpnn_summary.json
+analysis/putida/out/manifest_25_dmpnn_interpret.json
+analysis/putida/runs/dmpnn/*/interpret_stdout.txt
+analysis/putida/runs/dmpnn/*/interpret_stdout.sha256
+# The run logs print the same summary statistics the artefacts hold, so committing them
+# would re-present the held-out deliverable through the back door.
+analysis/putida/runs/logs/25_dmpnn_interpret.log
+analysis/putida/runs/logs/25_dmpnn_interpret.*.crashed.log
+
+# ── FR-042 within-class null: the leaky audit output is never tracked (ADR-030, ADR-035) ──
+# The fold-correct control is a tracked artefact (out/within_class_null.v2.csv, ADR-034). The
+# label-leaking version's audit files are ignored in case an old checkout's
+# `--leaky-within-class-null` (deleted under ADR-035) left one behind.
+analysis/putida/out/within_class_null_LEAKY_AUDIT_*.csv
+
+
+# ── Not part of Phase P: kept out so `git add -A` cannot sweep them into a Phase P change ──
+# None of these is an artefact of analysis/putida/, and the literature directory holds
+# third-party PDFs and spreadsheets that are not ours to redistribute. Ignoring them is a
+# guard, not a decision about their future: `git add -f <path>` still commits any of them
+# deliberately, in a change of their own.
+11222026/
+literature/
+pm_kit/
+# A local reading aid for the figures (5 MB, images embedded), written by hand rather than by
+# a committed script, so it carries no manifest and is not a tracked artefact. Remove this line
+# to track it.
+analysis/putida/FIGURE_GUIDE.html
+# A manuscript-bound draft assembled by hand from the generated reports and figures, not by a
+# committed script with a manifest. Same reasoning as FIGURE_GUIDE.html above: remove this line
+# to track it, but then it needs a producer script and a place in the barred-value guard.
+analysis/putida/MANUSCRIPT_DRAFT.html

@@ -1,0 +1,34 @@
+{
+  "name": "08_null_controls",
+  "written_utc": "2026-10-12T06:51:58+00:00",
+  "git_commit": "392df1688a0818e87f4b66c2977496ee9f7846be",
+  "params": {
+    "n_label": 1000,
+    "n_within": 200,
+    "seed": 20261011
+  },
+  "inputs": {
+    "similarity": {
+      "path": "analysis/putida/out/similarity_minmax.npz",
+      "sha256": "05d43f388e48711913c52c092798cee7ba475f8ee6b91fb1638f9625c9e4c636"
+    }
+  },
+  "outputs": {
+    "permutation_null": {
+      "path": "analysis/putida/out/permutation_null.csv",
+      "sha256": "9d61defacdc8efb4bd9e378a8fb382371b797c1eb8844271cfd4b6f928fb4983"
+    },
+    "within_class_null": {
+      "path": "analysis/putida/out/within_class_null.csv",
+      "sha256": "aaaf9fa286081365cea178f1933bcf1fc89eb8594efe366ee8d18351ad449722"
+    },
+    "scrambled_control": {
+      "path": "analysis/putida/out/scrambled_control.csv",
+      "sha256": "af7b797080209832a7f3a5c393bc6eac14940cd90ddb05fc6da5b64ab22122d5"
+    },
+    "summary": {
+      "path": "analysis/putida/out/null_controls_summary.json",
+      "sha256": "b066e0c3e35be19ecb935fd067ab5eb8ca54703943f171954809b43f2be020ec"
+    }
+  }
+}
