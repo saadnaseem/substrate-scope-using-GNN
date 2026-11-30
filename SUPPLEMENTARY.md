@@ -207,6 +207,30 @@ themselves are not, and are cited by DOI in `manuscript/literature/ALL_CITATIONS
 | `Data/Data with SMILES/` | The same tables after name-to-SMILES resolution |
 | `PM data/` | Biolog PM plate layouts and the ingest script |
 
+### `tools/name_to_smiles/` — name resolution
+
+A standalone resolver that turns compound names into SMILES through OPSIN → PubChem → NCI
+CACTUS, and carries them through to MORFEUS/xTB descriptors. Vendored from
+<https://github.com/saadnaseem/IUPAC_to_SMILES>.
+
+| File | Rows | Cols | Contents |
+|---|---|---|---|
+| `raw_putida.csv` | 272 | 2 | Compound name and activity label, as entered |
+| `raw_putida_smiles.csv` | 244 | 4 | Distinct names; `smiles`, `source`, `error`. 217 resolved, 27 empty |
+| `raw_putida_smiles_with_activity.csv` | 243 | 5 | The above with `activity` merged back |
+| `raw_putida_smiles_with_activity_with_SMILES.csv` | 244 | 5 | After the 27 unresolved names were filled in; `source` stays empty for those |
+| `…_morfeus_descriptors.csv` | 244 | — | Plus MORFEUS geometric descriptors |
+| `…_morfeus_descriptors_with_xtb.csv` | 244 | 27 | Plus xTB electronic terms. `status`: 241 `ok`, 2 `skip_multifragment`, 1 `conformer_failed` |
+| `other_identifiers/` | — | — | A typed PubChem resolver with RDKit validation and a pytest suite |
+
+**This is not the provenance of the committed descriptor table.** The study's own resolution
+path is `template_biolog/scripts/02_resolve.py` and `03_compounds.py`, which query PubChem by
+name, CAS, KEGG and ChEBI and adjudicate between the routes. Canonicalizing both sets with
+RDKit, 193 of the 236 parseable structures here also appear in `compound_features_morfeus.csv`;
+the remaining ~40 differ, and the difference has not been characterised compound by compound.
+Treat these files as an inspectable, rerunnable version of the name-to-structure step, not as
+the audit trail for the manuscript's numbers. `tools/name_to_smiles/README.md` has the detail.
+
 ## 14. Documents
 
 | File | Contents |

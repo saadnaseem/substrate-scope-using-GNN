@@ -98,6 +98,7 @@ sdd/                 specifications: requirements, plans and acceptance criteria
 environment/         conda lockfiles
 manuscript/          manuscript drafts, figures and working documents
 scripts/             repository-level utilities
+tools/name_to_smiles/  compound name -> SMILES -> 3D descriptors (OPSIN, PubChem, CACTUS)
 SUPPLEMENTARY.md     what every CSV, table and figure contains
 ```
 
