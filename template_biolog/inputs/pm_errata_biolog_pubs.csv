@@ -1,0 +1,2 @@
+﻿plate_id,well,rev_e_label,corrected_to,reason
+PM2A,E09,Glycolic Acid,γ-Hydroxybutyric Acid,"Rev. E prints 'Glycolic Acid', duplicating PM1 F09. Two independent sources disagree: the DuctApe/PMkbase-derived PM1-PM8 reference says g-Hydroxybutyric acid, and PM data/README.md records the same value in ecoli_acitivity.xlsx. A duplicated substrate within one plate family is a revision copy-paste error, so the two agreeing independent sources win."

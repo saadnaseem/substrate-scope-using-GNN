@@ -1,0 +1,66 @@
+﻿name,action,value,structure_class,reason
+Tween 20,exclude,,polymer,Polysorbate 20 is a polydisperse mixture of ethoxylated sorbitan esters; no single structure
+Tween 40,exclude,,polymer,Polysorbate 40 is a polydisperse mixture; no single structure
+Tween 60,exclude,,polymer,Polysorbate 60 is a polydisperse mixture; no single structure
+Tween 80,exclude,,polymer,Polysorbate 80 is a polydisperse mixture; no single structure
+Dextrin,exclude,,polymer,Glucose polymer of variable chain length
+Gelatin,exclude,,polymer,Protein hydrolysate; heterogeneous
+Glycogen,exclude,,polymer,Branched glucose polymer
+Inulin,exclude,,polymer,Fructose polymer of variable chain length
+Laminarin,exclude,,polymer,Beta-glucan polymer
+Mannan,exclude,,polymer,Mannose polymer
+Pectin,exclude,,polymer,Heterogeneous galacturonan polymer
+Chondroitin Sulfate C,exclude,,polymer,Sulfated glycosaminoglycan polymer
+L-Isoleucine + L-Valine,exclude,,mixture,Two compounds in one well; one descriptor vector cannot represent it
+Inosine + Thiamine,exclude,,mixture,Two compounds in one well; one descriptor vector cannot represent it
+Hematin,exclude,,metal_complex,"Iron porphyrin; the descriptor protocol (Dimorphite-DL, MMFF94, closed-shell xTB) is not valid for it"
+Cyano-Cobalamine,exclude,,metal_complex,Cobalt corrin; the descriptor protocol is not valid for it
+Sodium thiophosphate,exclude,,disputed_label,"PM4A F03: Rev. E prints 'Sodium thiophosphate', which duplicates PM4A F05 Thiophosphate; two independently curated maps (opm: Sodium Thiosulfate, ChEBI 32150; DuctApe-derived reference: Thiosulfate, KEGG C00320) list thiosulfate for this well. Probably a Rev. E misprint like PM2A E09, but not adjudicated here; inorganic either way, so no descriptors"
+2-Deoxy-D-Ribose,route,kegg,,"Name lookup returns the open-chain aldehyde; KEGG and CAS agree on the cyclic hemiacetal, the dominant form in water"
+D-(+)-Glucose,route,kegg,,Name lookup returns aldehydo-D-glucose; KEGG and CAS agree on the pyranose form
+D-Glucose-6-Phosphate,route,kegg,,Name lookup returns the open-chain form; KEGG gives the pyranose form
+D-Fructose-6-Phosphate,route,kegg,,Name lookup returns the open-chain form; KEGG gives the furanose form
+Maltotriose,route,kegg,,Name lookup returns the reducing end as an open-chain aldehyde; KEGG gives the all-pyranose form
+L-Lyxose,route,kegg,,Name lookup returns the open-chain aldehyde; KEGG gives the pyranose form
+D-Arabinose,route,kegg,,Name lookup returns the open-chain aldehyde; KEGG gives the pyranose form
+D-Fucose,route,kegg,,Name lookup returns the open-chain aldehyde; KEGG gives the pyranose form
+Gentiobiose,route,kegg,,Name lookup returns the reducing end as an open-chain aldehyde; KEGG gives the all-pyranose form
+Palatinose,route,kegg,,Name lookup returns the fructose unit as an open-chain ketone; KEGG gives the cyclic form
+2-Deoxy-D-Glucose-6-Phosphate,route,kegg,,Name lookup returns the open-chain form; KEGG gives the pyranose form
+3-Methyl Glucose,route,cas:13224-94-7,,"Name lookup returns a C-methyl branched sugar, a different compound; the CAS number resolves to 3-O-methyl-D-glucopyranose, which is what the well contains"
+Oxalomalic Acid,route,kegg,,Name lookup returns a positional isomer; KEGG and CAS agree on 3-oxalomalic acid
+D-Galactonic Acid-γ-Lactone,route,kegg,,"Name lookup returns a record with two undefined stereocentres; KEGG and CAS agree on fully defined D-galactono-1,4-lactone"
+"D,L-α-Glycerol Phosphate",route,cas,,"Labelled racemic; the KEGG id is the single sn-3 enantiomer, the CAS record is stereo-unspecified as labelled"
+γ-Hydroxybutyric Acid,query,4-hydroxybutanoic acid,,PM2A E09 after the Rev. E erratum (biolog_pubs)
+β-Phenylethyl-amine,query,phenethylamine,,Biolog spelling not found by name
+"D,L-α-Amino-Caprylic Acid",query,2-aminooctanoic acid,,Biolog spelling not found by name
+"Adenosine-2',3'-cyclic monophosphate",query,"2',3'-cyclic AMP",,Biolog spelling not found by name
+"Guanosine-2',3'-cyclic monophosphate",query,"2',3'-cyclic GMP",,Biolog spelling not found by name
+"Cytidine-2',3'-cyclic monophosphate",query,"2',3'-cyclic CMP",,Biolog spelling not found by name
+"Cytidine-3',5'-cyclic monophosphate",query,"3',5'-cyclic CMP",,Biolog spelling not found by name
+Uridine-2'-monophosphate,query,2'-UMP,,Biolog spelling not found by name
+Uridine-3'-monophosphate,query,3'-UMP,,Biolog spelling not found by name
+"Uridine-2',3'-cyclic monophosphate",query,"2',3'-cyclic UMP",,Biolog spelling not found by name
+Thymidine-3'-monophosphate,query,thymidine 3'-monophosphate,,Biolog spelling not found by name
+5-Amino-4-imidazole-carboxamide,query,5-aminoimidazole-4-carboxamide,,Biolog spelling not found by name
+(-)Shikimic Acid,query,shikimic acid,,Biolog spelling not found by name
+Glutathione (reduced form),query,glutathione,,Biolog spelling not found by name
+"D,L-α-Hydroxy-Butyric Acid",query,2-hydroxybutyric acid,,Biolog spelling not found by name
+"D,L-α-Lipoic Acid (oxidized form)",query,lipoic acid,,Biolog spelling not found by name
+Trimeta Phosphate,query,trimetaphosphate,,Biolog spelling not found by name
+Tripoly Phosphate,query,tripolyphosphate,,Biolog spelling not found by name
+β-Glycerol Phosphate,query,beta-glycerophosphate,,Biolog spelling not found by name
+Ammonium Formate,exclude,,inorganic,"PM3B A02: the nitrogen source is the ammonium ion (opm lists the well as Ammonia); formate is only the counter-ion, so descriptors of the largest organic fragment would describe the wrong species"
+m-Amino benzene sulfonic acid,note,,,"PM4A H08: Rev. E prints m- (metanilic acid, used here as printed); opm and the DuctApe-derived reference both list p-Amino Benzene Sulfonic Acid (sulfanilic acid). Confirm with Biolog before relying on this well"
+Guanosine-2'-monophosphate,note,,,The CAS number in the DuctApe-derived reference (6027-83-4) is the 3'-isomer; the name route (2'-GMP) is used
+δ-Amino-Levulinic Acid,note,,,The KEGG id and CAS in the DuctApe-derived reference point to 5-aminovaleric acid; the name route (5-aminolevulinic acid) is used
+3-O-β-D-Galactopyranosyl-D-Arabinose,note,,,Reducing-end arabinose is recorded in the open-chain form (no cyclic record reached by any route)
+Turanose,note,,,Fructose unit is recorded in the open-chain keto form (no cyclic record reached by any route)
+Adonitol,smiles,OC[C@H](O)[C@H](O)[C@H](O)CO,,"Ribitol, (2R,3s,4S). Every database record (PubChem CID 6912) leaves the pseudo-asymmetric C3 undefined, which made adonitol and xylitol one structure; C3 written out (audit 2026-11-29)"
+Xylitol,smiles,OC[C@H](O)[C@@H](O)[C@H](O)CO,,"Xylitol, (2R,3r,4S). Same database gap as adonitol: C3 undefined merged it with ribitol; C3 written out (audit 2026-11-29)"
+myo-Inositol,smiles,O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O,,"Every route reaches PubChem CID 892, which has no stereo and so stands for all nine inositols; written as myo (InChIKey CDAISMWEOUEBRE-GPIVLXJGSA-N) (audit 2026-11-29)"
+Inositol Hexaphosphate,smiles,O=P(O)(O)O[C@H]1[C@H](OP(=O)(O)O)[C@@H](OP(=O)(O)O)[C@H](OP(=O)(O)O)[C@@H](OP(=O)(O)O)[C@H]1OP(=O)(O)O,,"Phytic acid is myo-inositol hexakisphosphate (ChEBI 17401); the PubChem record (CID 890) has no stereo. Written as myo (InChIKey IMQLKJBTEOYOSI-GPIVLXJGSA-N; dephosphorylated it is exactly the myo-inositol above) (audit 2026-11-29)"
+Quinic Acid,smiles,O=C(O)[C@]1(O)C[C@@H](O)[C@@H](O)[C@H](O)C1,,"(-)-Quinic acid, (1S,3R,4S,5R) (InChIKey AAWZDTNXLSGCEK-WYWMIBKRSA-N); the PubChem record (CID 6508) leaves C1 and C4 undefined (audit 2026-11-29)"
+"D,L-α-Lipoic Acid (oxidized form)",smiles,O=C(O)CCCCC1CCSS1,,"Labelled D,L (racemic); the name hit is the single R enantiomer. C6 left undefined as labelled (audit 2026-11-29)"
+α-Amino-N-Valeric Acid,route,kegg,,"L-norvaline: opm names the well L-Norvaline, and KEGG C01826 and CAS 6600-40-4 (both L-norvaline) agree; only the name lookup is stereo-free. User decision 2026-11-29 (PLAN D-10); differs from the P. putida manuscript set, which uses the stereo-free form"
+Lanthionine,smiles,NC(CSCC(N)C(=O)O)C(=O)O,,"Label has no prefix and CAS 922-55-4 is sold as a DL + meso mixture; PubChem maps that CAS to L,L. Both centres left open. User decision 2026-11-29 (PLAN D-10)"

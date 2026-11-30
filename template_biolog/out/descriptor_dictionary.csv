@@ -1,0 +1,240 @@
+﻿feature,block,meaning,unit,source
+m3d_net_charge,morfeus_v2,Formal charge of the pH 7.0 species the descriptors were computed on,e,Dimorphite-DL
+m3d_n_charged_atoms,morfeus_v2,Number of atoms carrying a formal charge in that species,count,RDKit
+m3d_is_zwitterion,morfeus_v2,1 if the species has separated positive and negative charges,0/1,RDKit
+m3d_sasa_area,morfeus_v2,Solvent-accessible surface area (Boltzmann-weighted mean over the conformer ensemble),A^2,morfeus SASA (probe 1.4 A)
+m3d_sasa_area_sd,morfeus_v2,Boltzmann-weighted SD of sasa_area across conformers (0 if one conformer),A^2,morfeus SASA (probe 1.4 A)
+m3d_sasa_volume,morfeus_v2,Volume enclosed by the solvent-accessible surface (Boltzmann-weighted mean over the conformer ensemble),A^3,morfeus SASA
+m3d_sasa_volume_sd,morfeus_v2,Boltzmann-weighted SD of sasa_volume across conformers (0 if one conformer),A^3,morfeus SASA
+m3d_disp_area,morfeus_v2,Area of the dispersion (electron-density-like) surface (Boltzmann-weighted mean over the conformer ensemble),A^2,morfeus Dispersion
+m3d_disp_area_sd,morfeus_v2,Boltzmann-weighted SD of disp_area across conformers (0 if one conformer),A^2,morfeus Dispersion
+m3d_disp_volume,morfeus_v2,Volume inside the dispersion surface (Boltzmann-weighted mean over the conformer ensemble),A^3,morfeus Dispersion
+m3d_disp_volume_sd,morfeus_v2,Boltzmann-weighted SD of disp_volume across conformers (0 if one conformer),A^3,morfeus Dispersion
+m3d_disp_p_int,morfeus_v2,"Dispersion descriptor P_int, surface average (Boltzmann-weighted mean over the conformer ensemble)",kcal^0.5 mol^-0.5,morfeus Dispersion (D3)
+m3d_disp_p_int_sd,morfeus_v2,Boltzmann-weighted SD of disp_p_int across conformers (0 if one conformer),kcal^0.5 mol^-0.5,morfeus Dispersion (D3)
+m3d_disp_p_max,morfeus_v2,Largest surface value of the dispersion potential (Boltzmann-weighted mean over the conformer ensemble),kcal^0.5 mol^-0.5,morfeus Dispersion
+m3d_disp_p_max_sd,morfeus_v2,Boltzmann-weighted SD of disp_p_max across conformers (0 if one conformer),kcal^0.5 mol^-0.5,morfeus Dispersion
+m3d_disp_p_min,morfeus_v2,Smallest surface value of the dispersion potential (Boltzmann-weighted mean over the conformer ensemble),kcal^0.5 mol^-0.5,morfeus Dispersion
+m3d_disp_p_min_sd,morfeus_v2,Boltzmann-weighted SD of disp_p_min across conformers (0 if one conformer),kcal^0.5 mol^-0.5,morfeus Dispersion
+m3d_buried_volume_frac,morfeus_v2,Fraction of a 3.5 A sphere around the most central heavy atom that is occupied (Boltzmann-weighted mean over the conformer ensemble),fraction,morfeus BuriedVolume
+m3d_buried_volume_frac_sd,morfeus_v2,Boltzmann-weighted SD of buried_volume_frac across conformers (0 if one conformer),fraction,morfeus BuriedVolume
+m3d_xtb_homo_ev,morfeus_v2,HOMO energy (Boltzmann-weighted mean over the conformer ensemble),eV,"GFN2-xTB, ALPB water"
+m3d_xtb_homo_ev_sd,morfeus_v2,Boltzmann-weighted SD of xtb_homo_ev across conformers (0 if one conformer),eV,"GFN2-xTB, ALPB water"
+m3d_xtb_lumo_ev,morfeus_v2,LUMO energy (Boltzmann-weighted mean over the conformer ensemble),eV,"GFN2-xTB, ALPB water"
+m3d_xtb_lumo_ev_sd,morfeus_v2,Boltzmann-weighted SD of xtb_lumo_ev across conformers (0 if one conformer),eV,"GFN2-xTB, ALPB water"
+m3d_xtb_gap_ev,morfeus_v2,HOMO-LUMO gap (Boltzmann-weighted mean over the conformer ensemble),eV,"GFN2-xTB, ALPB water"
+m3d_xtb_gap_ev_sd,morfeus_v2,Boltzmann-weighted SD of xtb_gap_ev across conformers (0 if one conformer),eV,"GFN2-xTB, ALPB water"
+m3d_xtb_ip_ev,morfeus_v2,Vertical ionisation potential (corrected) (Boltzmann-weighted mean over the conformer ensemble),eV,xtb --vipea via morfeus XTB
+m3d_xtb_ip_ev_sd,morfeus_v2,Boltzmann-weighted SD of xtb_ip_ev across conformers (0 if one conformer),eV,xtb --vipea via morfeus XTB
+m3d_xtb_ea_ev,morfeus_v2,Vertical electron affinity (corrected) (Boltzmann-weighted mean over the conformer ensemble),eV,xtb --vipea via morfeus XTB
+m3d_xtb_ea_ev_sd,morfeus_v2,Boltzmann-weighted SD of xtb_ea_ev across conformers (0 if one conformer),eV,xtb --vipea via morfeus XTB
+m3d_xtb_electrophilicity,morfeus_v2,Global electrophilicity index (Boltzmann-weighted mean over the conformer ensemble),eV,morfeus XTB global descriptor
+m3d_xtb_electrophilicity_sd,morfeus_v2,Boltzmann-weighted SD of xtb_electrophilicity across conformers (0 if one conformer),eV,morfeus XTB global descriptor
+m3d_xtb_nucleophilicity,morfeus_v2,Global nucleophilicity index (Boltzmann-weighted mean over the conformer ensemble),eV,morfeus XTB global descriptor
+m3d_xtb_nucleophilicity_sd,morfeus_v2,Boltzmann-weighted SD of xtb_nucleophilicity across conformers (0 if one conformer),eV,morfeus XTB global descriptor
+m3d_xtb_electrofugality,morfeus_v2,Global electrofugality (Boltzmann-weighted mean over the conformer ensemble),eV,morfeus XTB global descriptor
+m3d_xtb_electrofugality_sd,morfeus_v2,Boltzmann-weighted SD of xtb_electrofugality across conformers (0 if one conformer),eV,morfeus XTB global descriptor
+m3d_xtb_nucleofugality,morfeus_v2,Global nucleofugality (Boltzmann-weighted mean over the conformer ensemble),eV,morfeus XTB global descriptor
+m3d_xtb_nucleofugality_sd,morfeus_v2,Boltzmann-weighted SD of xtb_nucleofugality across conformers (0 if one conformer),eV,morfeus XTB global descriptor
+m3d_xtb_dipole_debye,morfeus_v2,Dipole moment magnitude (Boltzmann-weighted mean over the conformer ensemble),Debye,"GFN2-xTB, ALPB water"
+m3d_xtb_dipole_debye_sd,morfeus_v2,Boltzmann-weighted SD of xtb_dipole_debye across conformers (0 if one conformer),Debye,"GFN2-xTB, ALPB water"
+rd_BalabanJ,rdkit2d,"RDKit 2D descriptor BalabanJ, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_BertzCT,rdkit2d,"RDKit 2D descriptor BertzCT, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi0,rdkit2d,"RDKit 2D descriptor Chi0, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi0n,rdkit2d,"RDKit 2D descriptor Chi0n, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi0v,rdkit2d,"RDKit 2D descriptor Chi0v, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi1,rdkit2d,"RDKit 2D descriptor Chi1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi1n,rdkit2d,"RDKit 2D descriptor Chi1n, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi1v,rdkit2d,"RDKit 2D descriptor Chi1v, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi2n,rdkit2d,"RDKit 2D descriptor Chi2n, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi2v,rdkit2d,"RDKit 2D descriptor Chi2v, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi3n,rdkit2d,"RDKit 2D descriptor Chi3n, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi3v,rdkit2d,"RDKit 2D descriptor Chi3v, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi4n,rdkit2d,"RDKit 2D descriptor Chi4n, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Chi4v,rdkit2d,"RDKit 2D descriptor Chi4v, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA1,rdkit2d,"RDKit 2D descriptor EState_VSA1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA10,rdkit2d,"RDKit 2D descriptor EState_VSA10, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA11,rdkit2d,"RDKit 2D descriptor EState_VSA11, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA2,rdkit2d,"RDKit 2D descriptor EState_VSA2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA3,rdkit2d,"RDKit 2D descriptor EState_VSA3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA4,rdkit2d,"RDKit 2D descriptor EState_VSA4, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA5,rdkit2d,"RDKit 2D descriptor EState_VSA5, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA6,rdkit2d,"RDKit 2D descriptor EState_VSA6, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA7,rdkit2d,"RDKit 2D descriptor EState_VSA7, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA8,rdkit2d,"RDKit 2D descriptor EState_VSA8, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_EState_VSA9,rdkit2d,"RDKit 2D descriptor EState_VSA9, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_ExactMolWt,rdkit2d,"RDKit 2D descriptor ExactMolWt, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_FpDensityMorgan1,rdkit2d,"RDKit 2D descriptor FpDensityMorgan1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_FpDensityMorgan2,rdkit2d,"RDKit 2D descriptor FpDensityMorgan2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_FpDensityMorgan3,rdkit2d,"RDKit 2D descriptor FpDensityMorgan3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_FractionCSP3,rdkit2d,"RDKit 2D descriptor FractionCSP3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_HallKierAlpha,rdkit2d,"RDKit 2D descriptor HallKierAlpha, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_HeavyAtomCount,rdkit2d,"RDKit 2D descriptor HeavyAtomCount, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_HeavyAtomMolWt,rdkit2d,"RDKit 2D descriptor HeavyAtomMolWt, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Ipc,rdkit2d,"RDKit 2D descriptor Ipc, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Kappa1,rdkit2d,"RDKit 2D descriptor Kappa1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Kappa2,rdkit2d,"RDKit 2D descriptor Kappa2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_Kappa3,rdkit2d,"RDKit 2D descriptor Kappa3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_LabuteASA,rdkit2d,"RDKit 2D descriptor LabuteASA, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MaxAbsEStateIndex,rdkit2d,"RDKit 2D descriptor MaxAbsEStateIndex, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MaxAbsPartialCharge,rdkit2d,"RDKit 2D descriptor MaxAbsPartialCharge, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MaxEStateIndex,rdkit2d,"RDKit 2D descriptor MaxEStateIndex, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MaxPartialCharge,rdkit2d,"RDKit 2D descriptor MaxPartialCharge, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MinAbsEStateIndex,rdkit2d,"RDKit 2D descriptor MinAbsEStateIndex, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MinAbsPartialCharge,rdkit2d,"RDKit 2D descriptor MinAbsPartialCharge, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MinEStateIndex,rdkit2d,"RDKit 2D descriptor MinEStateIndex, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MinPartialCharge,rdkit2d,"RDKit 2D descriptor MinPartialCharge, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MolLogP,rdkit2d,"RDKit 2D descriptor MolLogP, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MolMR,rdkit2d,"RDKit 2D descriptor MolMR, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_MolWt,rdkit2d,"RDKit 2D descriptor MolWt, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NHOHCount,rdkit2d,"RDKit 2D descriptor NHOHCount, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NOCount,rdkit2d,"RDKit 2D descriptor NOCount, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumAliphaticCarbocycles,rdkit2d,"RDKit 2D descriptor NumAliphaticCarbocycles, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumAliphaticHeterocycles,rdkit2d,"RDKit 2D descriptor NumAliphaticHeterocycles, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumAliphaticRings,rdkit2d,"RDKit 2D descriptor NumAliphaticRings, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumAromaticCarbocycles,rdkit2d,"RDKit 2D descriptor NumAromaticCarbocycles, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumAromaticHeterocycles,rdkit2d,"RDKit 2D descriptor NumAromaticHeterocycles, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumAromaticRings,rdkit2d,"RDKit 2D descriptor NumAromaticRings, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumHAcceptors,rdkit2d,"RDKit 2D descriptor NumHAcceptors, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumHDonors,rdkit2d,"RDKit 2D descriptor NumHDonors, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumHeteroatoms,rdkit2d,"RDKit 2D descriptor NumHeteroatoms, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumRadicalElectrons,rdkit2d,"RDKit 2D descriptor NumRadicalElectrons, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumRotatableBonds,rdkit2d,"RDKit 2D descriptor NumRotatableBonds, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumSaturatedCarbocycles,rdkit2d,"RDKit 2D descriptor NumSaturatedCarbocycles, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumSaturatedHeterocycles,rdkit2d,"RDKit 2D descriptor NumSaturatedHeterocycles, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumSaturatedRings,rdkit2d,"RDKit 2D descriptor NumSaturatedRings, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_NumValenceElectrons,rdkit2d,"RDKit 2D descriptor NumValenceElectrons, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA1,rdkit2d,"RDKit 2D descriptor PEOE_VSA1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA10,rdkit2d,"RDKit 2D descriptor PEOE_VSA10, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA11,rdkit2d,"RDKit 2D descriptor PEOE_VSA11, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA12,rdkit2d,"RDKit 2D descriptor PEOE_VSA12, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA13,rdkit2d,"RDKit 2D descriptor PEOE_VSA13, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA14,rdkit2d,"RDKit 2D descriptor PEOE_VSA14, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA2,rdkit2d,"RDKit 2D descriptor PEOE_VSA2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA3,rdkit2d,"RDKit 2D descriptor PEOE_VSA3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA4,rdkit2d,"RDKit 2D descriptor PEOE_VSA4, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA5,rdkit2d,"RDKit 2D descriptor PEOE_VSA5, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA6,rdkit2d,"RDKit 2D descriptor PEOE_VSA6, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA7,rdkit2d,"RDKit 2D descriptor PEOE_VSA7, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA8,rdkit2d,"RDKit 2D descriptor PEOE_VSA8, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_PEOE_VSA9,rdkit2d,"RDKit 2D descriptor PEOE_VSA9, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_RingCount,rdkit2d,"RDKit 2D descriptor RingCount, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA1,rdkit2d,"RDKit 2D descriptor SMR_VSA1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA10,rdkit2d,"RDKit 2D descriptor SMR_VSA10, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA2,rdkit2d,"RDKit 2D descriptor SMR_VSA2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA3,rdkit2d,"RDKit 2D descriptor SMR_VSA3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA4,rdkit2d,"RDKit 2D descriptor SMR_VSA4, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA5,rdkit2d,"RDKit 2D descriptor SMR_VSA5, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA6,rdkit2d,"RDKit 2D descriptor SMR_VSA6, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA7,rdkit2d,"RDKit 2D descriptor SMR_VSA7, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA8,rdkit2d,"RDKit 2D descriptor SMR_VSA8, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SMR_VSA9,rdkit2d,"RDKit 2D descriptor SMR_VSA9, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA1,rdkit2d,"RDKit 2D descriptor SlogP_VSA1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA10,rdkit2d,"RDKit 2D descriptor SlogP_VSA10, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA11,rdkit2d,"RDKit 2D descriptor SlogP_VSA11, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA12,rdkit2d,"RDKit 2D descriptor SlogP_VSA12, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA2,rdkit2d,"RDKit 2D descriptor SlogP_VSA2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA3,rdkit2d,"RDKit 2D descriptor SlogP_VSA3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA4,rdkit2d,"RDKit 2D descriptor SlogP_VSA4, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA5,rdkit2d,"RDKit 2D descriptor SlogP_VSA5, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA6,rdkit2d,"RDKit 2D descriptor SlogP_VSA6, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA7,rdkit2d,"RDKit 2D descriptor SlogP_VSA7, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA8,rdkit2d,"RDKit 2D descriptor SlogP_VSA8, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_SlogP_VSA9,rdkit2d,"RDKit 2D descriptor SlogP_VSA9, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_TPSA,rdkit2d,"RDKit 2D descriptor TPSA, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState1,rdkit2d,"RDKit 2D descriptor VSA_EState1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState10,rdkit2d,"RDKit 2D descriptor VSA_EState10, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState2,rdkit2d,"RDKit 2D descriptor VSA_EState2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState3,rdkit2d,"RDKit 2D descriptor VSA_EState3, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState4,rdkit2d,"RDKit 2D descriptor VSA_EState4, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState5,rdkit2d,"RDKit 2D descriptor VSA_EState5, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState6,rdkit2d,"RDKit 2D descriptor VSA_EState6, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState7,rdkit2d,"RDKit 2D descriptor VSA_EState7, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState8,rdkit2d,"RDKit 2D descriptor VSA_EState8, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_VSA_EState9,rdkit2d,"RDKit 2D descriptor VSA_EState9, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Al_COO,rdkit2d,"RDKit 2D descriptor fr_Al_COO, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Al_OH,rdkit2d,"RDKit 2D descriptor fr_Al_OH, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Al_OH_noTert,rdkit2d,"RDKit 2D descriptor fr_Al_OH_noTert, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_ArN,rdkit2d,"RDKit 2D descriptor fr_ArN, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Ar_COO,rdkit2d,"RDKit 2D descriptor fr_Ar_COO, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Ar_N,rdkit2d,"RDKit 2D descriptor fr_Ar_N, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Ar_NH,rdkit2d,"RDKit 2D descriptor fr_Ar_NH, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Ar_OH,rdkit2d,"RDKit 2D descriptor fr_Ar_OH, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_COO,rdkit2d,"RDKit 2D descriptor fr_COO, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_COO2,rdkit2d,"RDKit 2D descriptor fr_COO2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_C_O,rdkit2d,"RDKit 2D descriptor fr_C_O, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_C_O_noCOO,rdkit2d,"RDKit 2D descriptor fr_C_O_noCOO, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_C_S,rdkit2d,"RDKit 2D descriptor fr_C_S, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_HOCCN,rdkit2d,"RDKit 2D descriptor fr_HOCCN, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Imine,rdkit2d,"RDKit 2D descriptor fr_Imine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_NH0,rdkit2d,"RDKit 2D descriptor fr_NH0, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_NH1,rdkit2d,"RDKit 2D descriptor fr_NH1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_NH2,rdkit2d,"RDKit 2D descriptor fr_NH2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_N_O,rdkit2d,"RDKit 2D descriptor fr_N_O, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Ndealkylation1,rdkit2d,"RDKit 2D descriptor fr_Ndealkylation1, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Ndealkylation2,rdkit2d,"RDKit 2D descriptor fr_Ndealkylation2, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_Nhpyrrole,rdkit2d,"RDKit 2D descriptor fr_Nhpyrrole, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_SH,rdkit2d,"RDKit 2D descriptor fr_SH, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_aldehyde,rdkit2d,"RDKit 2D descriptor fr_aldehyde, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_alkyl_carbamate,rdkit2d,"RDKit 2D descriptor fr_alkyl_carbamate, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_alkyl_halide,rdkit2d,"RDKit 2D descriptor fr_alkyl_halide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_allylic_oxid,rdkit2d,"RDKit 2D descriptor fr_allylic_oxid, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_amide,rdkit2d,"RDKit 2D descriptor fr_amide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_amidine,rdkit2d,"RDKit 2D descriptor fr_amidine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_aniline,rdkit2d,"RDKit 2D descriptor fr_aniline, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_aryl_methyl,rdkit2d,"RDKit 2D descriptor fr_aryl_methyl, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_azide,rdkit2d,"RDKit 2D descriptor fr_azide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_azo,rdkit2d,"RDKit 2D descriptor fr_azo, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_barbitur,rdkit2d,"RDKit 2D descriptor fr_barbitur, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_benzene,rdkit2d,"RDKit 2D descriptor fr_benzene, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_benzodiazepine,rdkit2d,"RDKit 2D descriptor fr_benzodiazepine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_bicyclic,rdkit2d,"RDKit 2D descriptor fr_bicyclic, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_diazo,rdkit2d,"RDKit 2D descriptor fr_diazo, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_dihydropyridine,rdkit2d,"RDKit 2D descriptor fr_dihydropyridine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_epoxide,rdkit2d,"RDKit 2D descriptor fr_epoxide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_ester,rdkit2d,"RDKit 2D descriptor fr_ester, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_ether,rdkit2d,"RDKit 2D descriptor fr_ether, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_furan,rdkit2d,"RDKit 2D descriptor fr_furan, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_guanido,rdkit2d,"RDKit 2D descriptor fr_guanido, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_halogen,rdkit2d,"RDKit 2D descriptor fr_halogen, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_hdrzine,rdkit2d,"RDKit 2D descriptor fr_hdrzine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_hdrzone,rdkit2d,"RDKit 2D descriptor fr_hdrzone, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_imidazole,rdkit2d,"RDKit 2D descriptor fr_imidazole, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_imide,rdkit2d,"RDKit 2D descriptor fr_imide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_isocyan,rdkit2d,"RDKit 2D descriptor fr_isocyan, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_isothiocyan,rdkit2d,"RDKit 2D descriptor fr_isothiocyan, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_ketone,rdkit2d,"RDKit 2D descriptor fr_ketone, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_ketone_Topliss,rdkit2d,"RDKit 2D descriptor fr_ketone_Topliss, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_lactam,rdkit2d,"RDKit 2D descriptor fr_lactam, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_lactone,rdkit2d,"RDKit 2D descriptor fr_lactone, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_methoxy,rdkit2d,"RDKit 2D descriptor fr_methoxy, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_morpholine,rdkit2d,"RDKit 2D descriptor fr_morpholine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_nitrile,rdkit2d,"RDKit 2D descriptor fr_nitrile, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_nitro,rdkit2d,"RDKit 2D descriptor fr_nitro, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_nitro_arom,rdkit2d,"RDKit 2D descriptor fr_nitro_arom, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_nitro_arom_nonortho,rdkit2d,"RDKit 2D descriptor fr_nitro_arom_nonortho, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_nitroso,rdkit2d,"RDKit 2D descriptor fr_nitroso, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_oxazole,rdkit2d,"RDKit 2D descriptor fr_oxazole, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_oxime,rdkit2d,"RDKit 2D descriptor fr_oxime, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_para_hydroxylation,rdkit2d,"RDKit 2D descriptor fr_para_hydroxylation, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_phenol,rdkit2d,"RDKit 2D descriptor fr_phenol, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_phenol_noOrthoHbond,rdkit2d,"RDKit 2D descriptor fr_phenol_noOrthoHbond, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_phos_acid,rdkit2d,"RDKit 2D descriptor fr_phos_acid, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_phos_ester,rdkit2d,"RDKit 2D descriptor fr_phos_ester, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_piperdine,rdkit2d,"RDKit 2D descriptor fr_piperdine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_piperzine,rdkit2d,"RDKit 2D descriptor fr_piperzine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_priamide,rdkit2d,"RDKit 2D descriptor fr_priamide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_prisulfonamd,rdkit2d,"RDKit 2D descriptor fr_prisulfonamd, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_pyridine,rdkit2d,"RDKit 2D descriptor fr_pyridine, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_quatN,rdkit2d,"RDKit 2D descriptor fr_quatN, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_sulfide,rdkit2d,"RDKit 2D descriptor fr_sulfide, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_sulfonamd,rdkit2d,"RDKit 2D descriptor fr_sulfonamd, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_sulfone,rdkit2d,"RDKit 2D descriptor fr_sulfone, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_term_acetylene,rdkit2d,"RDKit 2D descriptor fr_term_acetylene, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_tetrazole,rdkit2d,"RDKit 2D descriptor fr_tetrazole, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_thiazole,rdkit2d,"RDKit 2D descriptor fr_thiazole, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_thiocyan,rdkit2d,"RDKit 2D descriptor fr_thiocyan, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_thiophene,rdkit2d,"RDKit 2D descriptor fr_thiophene, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_unbrch_alkane,rdkit2d,"RDKit 2D descriptor fr_unbrch_alkane, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_fr_urea,rdkit2d,"RDKit 2D descriptor fr_urea, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0
+rd_qed,rdkit2d,"RDKit 2D descriptor qed, CDF-normalised to 0-1 by descriptastorus",0-1,descriptastorus RDKit2DNormalized 2.8.0

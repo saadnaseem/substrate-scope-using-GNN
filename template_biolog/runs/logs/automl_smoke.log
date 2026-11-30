@@ -1,0 +1,18 @@
+SCEREVISIAE / Carbon: 158 compounds modelled (22 grow / 136 no-grow), 124 structure groups, 31 wells left out
+  lr   morfeus   ROC-AUC 0.700
+  rf   morfeus   ROC-AUC 0.786
+  lr   rdkit2d   ROC-AUC 0.747
+  rf   rdkit2d   ROC-AUC 0.846
+  lr   combined  ROC-AUC 0.746
+  rf   combined  ROC-AUC 0.836
+  ag   morfeus   ROC-AUC 0.733
+   model features  roc_auc_mean  roc_auc_sd  pr_auc_mean  mcc_mean
+majority        -         0.500       0.000        0.139     0.000
+      lr combined         0.746       0.138        0.356     0.293
+      rf combined         0.836       0.085        0.484     0.391
+      lr  morfeus         0.700       0.111        0.288     0.107
+      rf  morfeus         0.786       0.137        0.398     0.331
+      ag  morfeus         0.733       0.135        0.332     0.000
+      lr  rdkit2d         0.747       0.205        0.426     0.335
+      rf  rdkit2d         0.846       0.088        0.526     0.397
+~/miniconda3/envs/substrate-gnn/bin/python scripts/11_model.py --organism   2  302.05s user 4.16s system 82% cpu 6:08.97 total

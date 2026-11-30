@@ -1,0 +1,756 @@
+﻿plate_id,well,compound,assay_category,compound_id,inchikey,structure_class,descriptor_eligible,confidence
+PM1,A02,L-Arabinose,Carbon,PMC0001,SRBFZHDQGSBBOR-HWQSCIPKSA-N,organic,yes,A
+PM1,A03,N-Acetyl-D-Glucosamine,Carbon,PMC0002,OVRNDRQMDRJTHS-RTRLPJTCSA-N,organic,yes,A
+PM1,A04,D-Saccharic Acid,Carbon,PMC0003,DSLZVSRJTYRBFB-LLEIAEIESA-N,organic,yes,A
+PM1,A05,Succinic Acid,Carbon,PMC0004,KDYFGRWQOYBRFD-UHFFFAOYSA-N,organic,yes,A
+PM1,A06,D-Galactose,Carbon,PMC0005,WQZGKKKJIJFFOK-SVZMEOIVSA-N,organic,yes,A
+PM1,A07,L-Aspartic Acid,Carbon,PMC0006,CKLJMWTZIZZHCS-REOHCLBHSA-N,organic,yes,A
+PM1,A08,L-Proline,Carbon,PMC0007,ONIBWKKTOPOVIA-BYPYZUCNSA-N,organic,yes,A
+PM1,A09,D-Alanine,Carbon,PMC0008,QNAYBMKLOCPYGJ-UWTATZPHSA-N,organic,yes,A
+PM1,A10,D-Trehalose,Carbon,PMC0009,HDTRYLNUVZCQOY-LIZSDCNHSA-N,organic,yes,A
+PM1,A11,D-Mannose,Carbon,PMC0010,WQZGKKKJIJFFOK-QTVWNMPRSA-N,organic,yes,A
+PM1,A12,Dulcitol,Carbon,PMC0011,FBPFZTCFMRRESA-GUCUJZIJSA-N,organic,yes,A
+PM1,B01,D-Serine,Carbon,PMC0012,MTCFGRXMJLQNBG-UWTATZPHSA-N,organic,yes,A
+PM1,B02,D-Sorbitol,Carbon,PMC0013,FBPFZTCFMRRESA-JGWLITMVSA-N,organic,yes,A
+PM1,B03,Glycerol,Carbon,PMC0014,PEDCQBHIVMGVHV-UHFFFAOYSA-N,organic,yes,A
+PM1,B04,L-Fucose,Carbon,PMC0015,SHZGCJCMOBCMKK-DHVFOXMCSA-N,organic,yes,A
+PM1,B05,D-Glucuronic Acid,Carbon,PMC0016,AEMOLEFTQBMNLQ-AQKNRBDQSA-N,organic,yes,A
+PM1,B06,D-Gluconic Acid,Carbon,PMC0017,RGHNJXZEOKUKBD-SQOUGZDYSA-N,organic,yes,A
+PM1,B07,"D,L-α-Glycerol-Phosphate",Carbon,PMC0018,AWUCVROLDVIAJX-UHFFFAOYSA-N,organic,yes,A
+PM1,B08,D-Xylose,Carbon,PMC0019,SRBFZHDQGSBBOR-IOVATXLUSA-N,organic,yes,A
+PM1,B09,L-Lactic Acid,Carbon,PMC0020,JVTAAEKCZFNVCJ-REOHCLBHSA-N,organic,yes,A
+PM1,B10,Formic Acid,Carbon,PMC0021,BDAGIHXWWSANSR-UHFFFAOYSA-N,organic,yes,A
+PM1,B11,D-Mannitol,Carbon,PMC0022,FBPFZTCFMRRESA-KVTDHHQDSA-N,organic,yes,A
+PM1,B12,L-Glutamic Acid,Carbon,PMC0023,WHUUTDBJXJRKMK-VKHMYHEASA-N,organic,yes,A
+PM1,C01,D-Glucose-6-Phosphate,Carbon,PMC0024,NBSCHQHZLSJFNQ-GASJEMHNSA-N,organic,yes,A
+PM1,C02,D-Galactonic Acid-γ-Lactone,Carbon,PMC0025,SXZYCXMUPBBULW-AIHAYLRMSA-N,organic,yes,A
+PM1,C03,"D,L-Malic Acid",Carbon,PMC0026,BJEPYKJPYRNKOW-UHFFFAOYSA-N,organic,yes,A
+PM1,C04,D-Ribose,Carbon,PMC0027,SRBFZHDQGSBBOR-SOOFDHNKSA-N,organic,yes,A
+PM1,C05,Tween 20,Carbon,PMC0028,,polymer,no,
+PM1,C06,L-Rhamnose,Carbon,PMC0029,SHZGCJCMOBCMKK-JFNONXLTSA-N,organic,yes,A
+PM1,C07,D-Fructose,Carbon,PMC0030,LKDRXBCSQODPBY-VRPWFDPXSA-N,organic,yes,A
+PM1,C08,Acetic Acid,Carbon,PMC0031,QTBSBXVTEAMEQO-UHFFFAOYSA-N,organic,yes,A
+PM1,C09,α-D-Glucose,Carbon,PMC0032,WQZGKKKJIJFFOK-DVKNGEFBSA-N,organic,yes,B
+PM1,C10,Maltose,Carbon,PMC0033,GUBGYTABKSRVRQ-PICCSMPSSA-N,organic,yes,A
+PM1,C11,D-Melibiose,Carbon,PMC0034,DLRVVLDZNNYCBX-ABXHMFFYSA-N,organic,yes,A
+PM1,C12,Thymidine,Carbon,PMC0035,IQFYYKKMVGJFEH-XLPZGREQSA-N,organic,yes,A
+PM1,D01,L-Asparagine,Carbon,PMC0036,DCXYFEDJOCDNAF-REOHCLBHSA-N,organic,yes,A
+PM1,D02,D-Aspartic Acid,Carbon,PMC0037,CKLJMWTZIZZHCS-UWTATZPHSA-N,organic,yes,A
+PM1,D03,D-Glucosaminic Acid,Carbon,PMC0038,UFYKDFXCZBTLOO-TXICZTDVSA-N,organic,yes,A
+PM1,D04,"1,2-Propanediol",Carbon,PMC0039,DNIAPMSPPWPWGF-UHFFFAOYSA-N,organic,yes,A
+PM1,D05,Tween 40,Carbon,PMC0040,,polymer,no,
+PM1,D06,α-Keto-Glutaric Acid,Carbon,PMC0041,KPGXRSRHYNQIFN-UHFFFAOYSA-N,organic,yes,A
+PM1,D07,α-Keto-Butyric Acid,Carbon,PMC0042,TYEYBOSBBBHJIV-UHFFFAOYSA-N,organic,yes,A
+PM1,D08,α-Methyl-D-Galactoside,Carbon,PMC0043,HOVAGTYPODGVJG-PZRMXXKTSA-N,organic,yes,A
+PM1,D09,α-D-Lactose,Carbon,PMC0044,GUBGYTABKSRVRQ-XLOQQCSPSA-N,organic,yes,A
+PM1,D10,Lactulose,Carbon,PMC0045,JCQLYHFGKNRPGE-DNMRROERSA-N,organic,yes,A
+PM1,D11,Sucrose,Carbon,PMC0046,CZMRCDWAGMRECN-UGDNZRGBSA-N,organic,yes,A
+PM1,D12,Uridine,Carbon,PMC0047,DRTQHJPVMGBUCF-XVFCMESISA-N,organic,yes,A
+PM1,E01,L-Glutamine,Carbon,PMC0048,ZDXPYRJPNDTMRX-VKHMYHEASA-N,organic,yes,A
+PM1,E02,m-Tartaric Acid,Carbon,PMC0049,FEWJPZIEWOKRBE-XIXRPRMCSA-N,organic,yes,A
+PM1,E03,D-Glucose-1-Phosphate,Carbon,PMC0050,HXXFSFRBOHSIMQ-VFUOTHLCSA-N,organic,yes,A
+PM1,E04,D-Fructose-6-Phosphate,Carbon,PMC0051,BGWGXPAPYGQALX-VRPWFDPXSA-N,organic,yes,A
+PM1,E05,Tween 80,Carbon,PMC0052,,polymer,no,
+PM1,E06,α-Hydroxy Glutaric Acid-γ-Lactone,Carbon,PMC0053,QVADRSWDTZDDGR-VKHMYHEASA-N,organic,yes,A
+PM1,E07,α-Hydroxy Butyric Acid,Carbon,PMC0054,AFENDNXGAFYKQO-UHFFFAOYSA-N,organic,yes,A
+PM1,E08,β-Methyl-D-Glucoside,Carbon,PMC0055,HOVAGTYPODGVJG-XUUWZHRGSA-N,organic,yes,A
+PM1,E09,Adonitol,Carbon,PMC0056,HEBKCHPVOIAQTA-ZXFHETKHSA-N,organic,yes,B
+PM1,E10,Maltotriose,Carbon,PMC0057,FYGDTMLNYKFZSV-DZOUCCHMSA-N,organic,yes,D
+PM1,E11,2-Deoxy Adenosine,Carbon,PMC0058,OLXZPDWKRNYJJZ-RRKCRQDMSA-N,organic,yes,A
+PM1,E12,Adenosine,Carbon,PMC0059,OIRDTQYFTABQOQ-KQYNXXCUSA-N,organic,yes,A
+PM1,F01,Glycyl-L-Aspartic Acid,Carbon,PMC0060,SCCPDJAQCXWPTF-VKHMYHEASA-N,organic,yes,A
+PM1,F02,Citric Acid,Carbon,PMC0061,KRKNYBCHXYNGOX-UHFFFAOYSA-N,organic,yes,A
+PM1,F03,myo-Inositol,Carbon,PMC0062,CDAISMWEOUEBRE-GPIVLXJGSA-N,organic,yes,B
+PM1,F04,D-Threonine,Carbon,PMC0063,AYFVYJQAPQTCCC-STHAYSLISA-N,organic,yes,A
+PM1,F05,Fumaric Acid,Carbon,PMC0064,VZCYOOQTPOCHFL-OWOJBTEDSA-N,organic,yes,A
+PM1,F06,Bromo Succinic Acid,Carbon,PMC0065,QQWGVQWAEANRTK-UHFFFAOYSA-N,organic,yes,A
+PM1,F07,Propionic Acid,Carbon,PMC0066,XBDQKXXYIPTUBI-UHFFFAOYSA-N,organic,yes,A
+PM1,F08,Mucic Acid,Carbon,PMC0067,DSLZVSRJTYRBFB-DUHBMQHGSA-N,organic,yes,A
+PM1,F09,Glycolic Acid,Carbon,PMC0068,AEMRFAOFKBGASW-UHFFFAOYSA-N,organic,yes,A
+PM1,F10,Glyoxylic Acid,Carbon,PMC0069,HHLFWLYXYJOTON-UHFFFAOYSA-N,organic,yes,A
+PM1,F11,D-Cellobiose,Carbon,PMC0070,GUBGYTABKSRVRQ-CUHNMECISA-N,organic,yes,A
+PM1,F12,Inosine,Carbon,PMC0071,UGQMRVRMYYASKQ-KQYNXXCUSA-N,organic,yes,A
+PM1,G01,Glycyl-L-Glutamic Acid,Carbon,PMC0072,IEFJWDNGDZAYNZ-BYPYZUCNSA-N,organic,yes,A
+PM1,G02,Tricarballylic Acid,Carbon,PMC0073,KQTIIICEAUMSDG-UHFFFAOYSA-N,organic,yes,A
+PM1,G03,L-Serine,Carbon,PMC0074,MTCFGRXMJLQNBG-REOHCLBHSA-N,organic,yes,A
+PM1,G04,L-Threonine,Carbon,PMC0075,AYFVYJQAPQTCCC-GBXIJSLDSA-N,organic,yes,A
+PM1,G05,L-Alanine,Carbon,PMC0076,QNAYBMKLOCPYGJ-REOHCLBHSA-N,organic,yes,A
+PM1,G06,L-Alanyl-Glycine,Carbon,PMC0077,CXISPYVYMQWFLE-VKHMYHEASA-N,organic,yes,A
+PM1,G07,Acetoacetic Acid,Carbon,PMC0078,WDJHALXBUFZDSR-UHFFFAOYSA-N,organic,yes,A
+PM1,G08,N-Acetyl-β-D-Mannosamine,Carbon,PMC0079,OVRNDRQMDRJTHS-OZRXBMAMSA-N,organic,yes,A
+PM1,G09,Mono Methyl Succinate,Carbon,PMC0080,JDRMYOQETPMYQX-UHFFFAOYSA-N,organic,yes,A
+PM1,G10,Methyl Pyruvate,Carbon,PMC0081,CWKLZLBVOJRSOM-UHFFFAOYSA-N,organic,yes,A
+PM1,G11,D-Malic Acid,Carbon,PMC0082,BJEPYKJPYRNKOW-UWTATZPHSA-N,organic,yes,A
+PM1,G12,L-Malic Acid,Carbon,PMC0083,BJEPYKJPYRNKOW-REOHCLBHSA-N,organic,yes,A
+PM1,H01,Glycyl-L-Proline,Carbon,PMC0084,KZNQNBZMBZJQJO-YFKPBYRVSA-N,organic,yes,A
+PM1,H02,p-Hydroxy Phenyl Acetic Acid,Carbon,PMC0085,XQXPVVBIMDBYFF-UHFFFAOYSA-N,organic,yes,A
+PM1,H03,m-Hydroxy Phenyl Acetic Acid,Carbon,PMC0086,FVMDYYGIDFPZAX-UHFFFAOYSA-N,organic,yes,A
+PM1,H04,Tyramine,Carbon,PMC0087,DZGWFCGJZKJUFP-UHFFFAOYSA-N,organic,yes,A
+PM1,H05,D-Psicose,Carbon,PMC0088,LKDRXBCSQODPBY-JDJSBBGDSA-N,organic,yes,A
+PM1,H06,L-Lyxose,Carbon,PMC0089,SRBFZHDQGSBBOR-AEQNFAKKSA-N,organic,yes,D
+PM1,H07,Glucuronamide,Carbon,PMC0090,VOIFKEWOFUNPBN-AQKNRBDQSA-N,organic,yes,A
+PM1,H08,Pyruvic Acid,Carbon,PMC0091,LCTONWCANYUPML-UHFFFAOYSA-N,organic,yes,A
+PM1,H09,L-Galactonic Acid-γ-Lactone,Carbon,PMC0092,SXZYCXMUPBBULW-NEEWWZBLSA-N,organic,yes,A
+PM1,H10,D-Galacturonic Acid,Carbon,PMC0093,AEMOLEFTQBMNLQ-YMDCURPLSA-N,organic,yes,A
+PM1,H11,Phenylethyl-amine,Carbon,PMC0094,BHHGXPLMPWCGHP-UHFFFAOYSA-N,organic,yes,A
+PM1,H12,2-Aminoethanol,Carbon,PMC0095,HZAXFHJVJLSVMW-UHFFFAOYSA-N,organic,yes,A
+PM2A,A02,Chondroitin Sulfate C,Carbon,PMC0096,,polymer,no,
+PM2A,A03,α-Cyclodextrin,Carbon,PMC0097,HFHDHCJBZVLPGP-RWMJIURBSA-N,organic,yes,A
+PM2A,A04,β-Cyclodextrin,Carbon,PMC0098,WHGYBXFWUBPSRW-FOUAGVGXSA-N,organic,yes,A
+PM2A,A05,γ-Cyclodextrin,Carbon,PMC0099,GDSRMADSINPKSL-HSEONFRVSA-N,organic,yes,A
+PM2A,A06,Dextrin,Carbon,PMC0100,,polymer,no,
+PM2A,A07,Gelatin,Carbon,PMC0101,,polymer,no,
+PM2A,A08,Glycogen,Carbon,PMC0102,,polymer,no,
+PM2A,A09,Inulin,Carbon,PMC0103,,polymer,no,
+PM2A,A10,Laminarin,Carbon,PMC0104,,polymer,no,
+PM2A,A11,Mannan,Carbon,PMC0105,,polymer,no,
+PM2A,A12,Pectin,Carbon,PMC0106,,polymer,no,
+PM2A,B01,N-Acetyl-D-Galactosamine,Carbon,PMC0107,OVRNDRQMDRJTHS-KEWYIRBNSA-N,organic,yes,A
+PM2A,B02,N-Acetyl-Neuraminic Acid,Carbon,PMC0108,SQVRNKJHWKZAKO-LUWBGTNYSA-N,organic,yes,A
+PM2A,B03,β-D-Allose,Carbon,PMC0109,WQZGKKKJIJFFOK-QZABAPFNSA-N,organic,yes,B
+PM2A,B04,Amygdalin,Carbon,PMC0110,XUCIJNAGGSZNQT-JHSLDZJXSA-N,organic,yes,A
+PM2A,B05,D-Arabinose,Carbon,PMC0111,SRBFZHDQGSBBOR-ZRMNMSDTSA-N,organic,yes,D
+PM2A,B06,D-Arabitol,Carbon,PMC0112,HEBKCHPVOIAQTA-QWWZWVQMSA-N,organic,yes,A
+PM2A,B07,L-Arabitol,Carbon,PMC0113,HEBKCHPVOIAQTA-IMJSIDKUSA-N,organic,yes,A
+PM2A,B08,Arbutin,Carbon,PMC0114,BJRNKVDFDLYUGJ-RMPHRYRLSA-N,organic,yes,A
+PM2A,B09,2-Deoxy-D-Ribose,Carbon,PMC0115,PDWIQYODPROSQH-PYHARJCCSA-N,organic,yes,A
+PM2A,B10,i-Erythritol,Carbon,PMC0116,UNXHWFMMPAWVPI-ZXZARUISSA-N,organic,yes,A
+PM2A,B11,D-Fucose,Carbon,PMC0117,SHZGCJCMOBCMKK-SVZMEOIVSA-N,organic,yes,D
+PM2A,B12,3-O-β-D-Galactopyranosyl-D-Arabinose,Carbon,PMC0118,ZTTRCZJSZGZSTB-XGWBRSPTSA-N,organic,yes,A
+PM2A,C01,Gentiobiose,Carbon,PMC0119,DLRVVLDZNNYCBX-CQUJWQHSSA-N,organic,yes,A
+PM2A,C02,L-Glucose,Carbon,PMC0120,WQZGKKKJIJFFOK-ZZWDRFIYSA-N,organic,yes,A
+PM2A,C03,Lactitol,Carbon,PMC0121,VQHSOMBJVWLPSR-JVCRWLNRSA-N,organic,yes,A
+PM2A,C04,D-Melezitose,Carbon,PMC0122,QWIZNVHXZXRPDR-WSCXOGSTSA-N,organic,yes,A
+PM2A,C05,Maltitol,Carbon,PMC0123,VQHSOMBJVWLPSR-WUJBLJFYSA-N,organic,yes,A
+PM2A,C06,α-Methyl-D-Glucoside,Carbon,PMC0124,HOVAGTYPODGVJG-ZFYZTMLRSA-N,organic,yes,A
+PM2A,C07,β-Methyl-D-Galactoside,Carbon,PMC0125,HOVAGTYPODGVJG-VOQCIKJUSA-N,organic,yes,A
+PM2A,C08,3-Methyl Glucose,Carbon,PMC0126,SCBBSJMAPKXHAH-QTSLKERKSA-N,organic,yes,D
+PM2A,C09,β-Methyl-D-Glucuronic Acid,Carbon,PMC0127,BOFXVYGDIRCHEQ-GHQVIJFQSA-N,organic,yes,A
+PM2A,C10,α-Methyl-D-Mannoside,Carbon,PMC0128,HOVAGTYPODGVJG-VEIUFWFVSA-N,organic,yes,A
+PM2A,C11,β-Methyl-D-Xyloside,Carbon,PMC0129,ZBDGHWFPLXXWRD-JGWLITMVSA-N,organic,yes,A
+PM2A,C12,Palatinose,Carbon,PMC0130,PVXPPJIGRGXGCY-TZLCEDOOSA-N,organic,yes,A
+PM2A,D01,D-Raffinose,Carbon,PMC0131,MUPFEKGTMRGPLJ-ZQSKZDJDSA-N,organic,yes,A
+PM2A,D02,Salicin,Carbon,PMC0132,NGFMICBWJRZIBI-UJPOAAIJSA-N,organic,yes,A
+PM2A,D03,Sedoheptulosan,Carbon,PMC0133,GKUQBELMWYQKKJ-BNWJMWRWSA-N,organic,yes,A
+PM2A,D04,L-Sorbose,Carbon,PMC0134,LKDRXBCSQODPBY-AMVSKUEXSA-N,organic,yes,A
+PM2A,D05,Stachyose,Carbon,PMC0135,UQZIYBXSHAGNOE-XNSRJBNMSA-N,organic,yes,A
+PM2A,D06,D-Tagatose,Carbon,PMC0136,LKDRXBCSQODPBY-OEXCPVAWSA-N,organic,yes,A
+PM2A,D07,Turanose,Carbon,PMC0137,RULSWEULPANCDV-PIXUTMIVSA-N,organic,yes,A
+PM2A,D08,Xylitol,Carbon,PMC0138,HEBKCHPVOIAQTA-SCDXWVJYSA-N,organic,yes,B
+PM2A,D09,N-Acetyl-D-Glucosaminitol,Carbon,PMC0139,DWAICOVNOFPYLS-LXGUWJNJSA-N,organic,yes,A
+PM2A,D10,γ-Amino Butyric Acid,Carbon,PMC0140,BTCSSZJGUNDROE-UHFFFAOYSA-N,organic,yes,A
+PM2A,D11,δ-Amino Valeric Acid,Carbon,PMC0141,JJMDCOVWQOJGCB-UHFFFAOYSA-N,organic,yes,A
+PM2A,D12,Butyric Acid,Carbon,PMC0142,FERIUCNNQQJTOY-UHFFFAOYSA-N,organic,yes,A
+PM2A,E01,Capric Acid,Carbon,PMC0143,GHVNFZFCNZKVNT-UHFFFAOYSA-N,organic,yes,A
+PM2A,E02,Caproic Acid,Carbon,PMC0144,FUZZWVXGSFPDMH-UHFFFAOYSA-N,organic,yes,A
+PM2A,E03,Citraconic Acid,Carbon,PMC0145,HNEGQIOMVPPMNR-IHWYPQMZSA-N,organic,yes,A
+PM2A,E04,Citramalic Acid,Carbon,PMC0146,XFTRTWQBIOMVPK-UHFFFAOYSA-N,organic,yes,A
+PM2A,E05,D-Glucosamine,Carbon,PMC0147,MSWZFWKMSRAUBD-IVMDWMLBSA-N,organic,yes,A
+PM2A,E06,2-Hydroxy Benzoic Acid,Carbon,PMC0148,YGSDEFSMJLZEOE-UHFFFAOYSA-N,organic,yes,A
+PM2A,E07,4-Hydroxy Benzoic Acid,Carbon,PMC0149,FJKROLUGYXJWQN-UHFFFAOYSA-N,organic,yes,A
+PM2A,E08,β-Hydroxy Butyric Acid,Carbon,PMC0150,WHBMMWSBFZVSSR-UHFFFAOYSA-N,organic,yes,A
+PM2A,E09,γ-Hydroxybutyric Acid,Carbon,PMC0151,SJZRECIVHVDYJC-UHFFFAOYSA-N,organic,yes,A
+PM2A,E10,α-Keto-Valeric Acid,Carbon,PMC0152,KDVFRMMRZOCFLS-UHFFFAOYSA-N,organic,yes,A
+PM2A,E11,Itaconic Acid,Carbon,PMC0153,LVHBHZANLOWSRM-UHFFFAOYSA-N,organic,yes,A
+PM2A,E12,5-Keto-D-Gluconic Acid,Carbon,PMC0154,IZSRJDGCGRAUAR-MROZADKFSA-N,organic,yes,A
+PM2A,F01,D-Lactic Acid Methyl Ester,Carbon,PMC0155,LPEKGGXMPWTOCB-GSVOUGTGSA-N,organic,yes,A
+PM2A,F02,Malonic Acid,Carbon,PMC0156,OFOBLEOULBTSOW-UHFFFAOYSA-N,organic,yes,A
+PM2A,F03,Melibionic Acid,Carbon,PMC0157,MUUBPEHTAPZMCA-RQPDCMAESA-N,organic,yes,A
+PM2A,F04,Oxalic Acid,Carbon,PMC0158,MUBZPKHOEPUJKR-UHFFFAOYSA-N,organic,yes,A
+PM2A,F05,Oxalomalic Acid,Carbon,PMC0159,YILAUJBAPQXZGM-UHFFFAOYSA-N,organic,yes,A
+PM2A,F06,Quinic Acid,Carbon,PMC0160,AAWZDTNXLSGCEK-WYWMIBKRSA-N,organic,yes,B
+PM2A,F07,"D-Ribono-1,4-Lactone",Carbon,PMC0161,CUOKHACJLGPRHD-BXXZVTAOSA-N,organic,yes,A
+PM2A,F08,Sebacic Acid,Carbon,PMC0162,CXMXRPHRNRROMY-UHFFFAOYSA-N,organic,yes,A
+PM2A,F09,Sorbic Acid,Carbon,PMC0163,WSWCOQWTEOXDQX-MQQKCMAXSA-N,organic,yes,A
+PM2A,F10,Succinamic Acid,Carbon,PMC0164,JDVPQXZIJDEHAN-UHFFFAOYSA-N,organic,yes,A
+PM2A,F11,D-Tartaric Acid,Carbon,PMC0165,FEWJPZIEWOKRBE-LWMBPPNESA-N,organic,yes,A
+PM2A,F12,L-Tartaric Acid,Carbon,PMC0166,FEWJPZIEWOKRBE-JCYAYHJZSA-N,organic,yes,A
+PM2A,G01,Acetamide,Carbon,PMC0167,DLFVBJFMPXGRIB-UHFFFAOYSA-N,organic,yes,A
+PM2A,G02,L-Alaninamide,Carbon,PMC0168,HQMLIDZJXVVKCW-REOHCLBHSA-N,organic,yes,A
+PM2A,G03,N-Acetyl-L-Glutamic Acid,Carbon,PMC0169,RFMMMVDNIPUKGG-YFKPBYRVSA-N,organic,yes,A
+PM2A,G04,L-Arginine,Carbon,PMC0170,ODKSFYDXXFIFQN-BYPYZUCNSA-N,organic,yes,A
+PM2A,G05,Glycine,Carbon,PMC0171,DHMQDGOQFOQNFH-UHFFFAOYSA-N,organic,yes,A
+PM2A,G06,L-Histidine,Carbon,PMC0172,HNDVDQJCIGZPNO-YFKPBYRVSA-N,organic,yes,A
+PM2A,G07,L-Homoserine,Carbon,PMC0173,UKAUYVFTDYCKQA-VKHMYHEASA-N,organic,yes,A
+PM2A,G08,Hydroxy-L-Proline,Carbon,PMC0174,PMMYEEVYMWASQN-DMTCNVIQSA-N,organic,yes,A
+PM2A,G09,L-Isoleucine,Carbon,PMC0175,AGPKZVBTJJNPAG-WHFBIAKZSA-N,organic,yes,A
+PM2A,G10,L-Leucine,Carbon,PMC0176,ROHFNLRQFUQHCH-YFKPBYRVSA-N,organic,yes,A
+PM2A,G11,L-Lysine,Carbon,PMC0177,KDXKERNSBIXSRK-YFKPBYRVSA-N,organic,yes,A
+PM2A,G12,L-Methionine,Carbon,PMC0178,FFEARJCKVFRZRR-BYPYZUCNSA-N,organic,yes,A
+PM2A,H01,L-Ornithine,Carbon,PMC0179,AHLPHDHHMVZTML-BYPYZUCNSA-N,organic,yes,A
+PM2A,H02,L-Phenylalanine,Carbon,PMC0180,COLNVLDHVKWLRT-QMMMGPOBSA-N,organic,yes,A
+PM2A,H03,L-Pyroglutamic Acid,Carbon,PMC0181,ODHCTXKNWHHXJC-VKHMYHEASA-N,organic,yes,A
+PM2A,H04,L-Valine,Carbon,PMC0182,KZSNJWFQEVHDMF-BYPYZUCNSA-N,organic,yes,A
+PM2A,H05,"D,L-Carnitine",Carbon,PMC0183,PHIQHXFUZVPYII-UHFFFAOYSA-N,organic,yes,A
+PM2A,H06,Sec-Butylamine,Carbon,PMC0184,BHRZNVHARXXAHW-UHFFFAOYSA-N,organic,yes,A
+PM2A,H07,"D,L-Octopamine",Carbon,PMC0185,QHGUCRYDKWKLMG-UHFFFAOYSA-N,organic,yes,A
+PM2A,H08,Putrescine,Carbon,PMC0186,KIDHWZJUCRJVML-UHFFFAOYSA-N,organic,yes,A
+PM2A,H09,Dihydroxy Acetone,Carbon,PMC0187,RXKJFZQQPQGTFL-UHFFFAOYSA-N,organic,yes,A
+PM2A,H10,"2,3-Butanediol",Carbon,PMC0188,OWBTYPJTUOEWEK-UHFFFAOYSA-N,organic,yes,A
+PM2A,H11,"2,3-Butanedione",Carbon,PMC0189,QSJXEFYPDANLFS-UHFFFAOYSA-N,organic,yes,A
+PM2A,H12,3-Hydroxy-2-Butanone,Carbon,PMC0190,ROWKJAVDOGWPAT-UHFFFAOYSA-N,organic,yes,A
+PM3B,A02,Ammonium Formate,Nitrogen,PMC0191,,inorganic,no,
+PM3B,A03,Sodium Nitrite,Nitrogen,PMC0192,IOVCWXUNBOPUCH-UHFFFAOYSA-N,inorganic,no,A
+PM3B,A04,Sodium Nitrate,Nitrogen,PMC0193,GRYLNZFGIOXLOG-UHFFFAOYSA-N,inorganic,no,A
+PM3B,A05,Urea,Nitrogen,PMC0194,XSQUKJJJFZCRTK-UHFFFAOYSA-N,organic,yes,A
+PM3B,A06,Biuret,Nitrogen,PMC0195,OHJMTUPIZMNBFR-UHFFFAOYSA-N,organic,yes,A
+PM3B,A07,L-Alanine,Nitrogen,PMC0076,QNAYBMKLOCPYGJ-REOHCLBHSA-N,organic,yes,A
+PM3B,A08,L-Arginine,Nitrogen,PMC0170,ODKSFYDXXFIFQN-BYPYZUCNSA-N,organic,yes,A
+PM3B,A09,L-Asparagine,Nitrogen,PMC0036,DCXYFEDJOCDNAF-REOHCLBHSA-N,organic,yes,A
+PM3B,A10,L-Aspartic Acid,Nitrogen,PMC0006,CKLJMWTZIZZHCS-REOHCLBHSA-N,organic,yes,A
+PM3B,A11,L-Cysteine,Nitrogen,PMC0196,XUJNEKJLAYXESH-REOHCLBHSA-N,organic,yes,A
+PM3B,A12,L-Glutamic Acid,Nitrogen,PMC0023,WHUUTDBJXJRKMK-VKHMYHEASA-N,organic,yes,A
+PM3B,B01,L-Glutamine,Nitrogen,PMC0048,ZDXPYRJPNDTMRX-VKHMYHEASA-N,organic,yes,A
+PM3B,B02,Glycine,Nitrogen,PMC0171,DHMQDGOQFOQNFH-UHFFFAOYSA-N,organic,yes,A
+PM3B,B03,L-Histidine,Nitrogen,PMC0172,HNDVDQJCIGZPNO-YFKPBYRVSA-N,organic,yes,A
+PM3B,B04,L-Isoleucine,Nitrogen,PMC0175,AGPKZVBTJJNPAG-WHFBIAKZSA-N,organic,yes,A
+PM3B,B05,L-Leucine,Nitrogen,PMC0176,ROHFNLRQFUQHCH-YFKPBYRVSA-N,organic,yes,A
+PM3B,B06,L-Lysine,Nitrogen,PMC0177,KDXKERNSBIXSRK-YFKPBYRVSA-N,organic,yes,A
+PM3B,B07,L-Methionine,Nitrogen,PMC0178,FFEARJCKVFRZRR-BYPYZUCNSA-N,organic,yes,A
+PM3B,B08,L-Phenylalanine,Nitrogen,PMC0180,COLNVLDHVKWLRT-QMMMGPOBSA-N,organic,yes,A
+PM3B,B09,L-Proline,Nitrogen,PMC0007,ONIBWKKTOPOVIA-BYPYZUCNSA-N,organic,yes,A
+PM3B,B10,L-Serine,Nitrogen,PMC0074,MTCFGRXMJLQNBG-REOHCLBHSA-N,organic,yes,A
+PM3B,B11,L-Threonine,Nitrogen,PMC0075,AYFVYJQAPQTCCC-GBXIJSLDSA-N,organic,yes,A
+PM3B,B12,L-Tryptophan,Nitrogen,PMC0197,QIVBCDIJIAJPQS-VIFPVBQESA-N,organic,yes,A
+PM3B,C01,L-Tyrosine,Nitrogen,PMC0198,OUYCCCASQSFEME-QMMMGPOBSA-N,organic,yes,A
+PM3B,C02,L-Valine,Nitrogen,PMC0182,KZSNJWFQEVHDMF-BYPYZUCNSA-N,organic,yes,A
+PM3B,C03,D-Alanine,Nitrogen,PMC0008,QNAYBMKLOCPYGJ-UWTATZPHSA-N,organic,yes,A
+PM3B,C04,D-Asparagine,Nitrogen,PMC0199,DCXYFEDJOCDNAF-UWTATZPHSA-N,organic,yes,A
+PM3B,C05,D-Aspartic Acid,Nitrogen,PMC0037,CKLJMWTZIZZHCS-UWTATZPHSA-N,organic,yes,A
+PM3B,C06,D-Glutamic Acid,Nitrogen,PMC0200,WHUUTDBJXJRKMK-GSVOUGTGSA-N,organic,yes,A
+PM3B,C07,D-Lysine,Nitrogen,PMC0201,KDXKERNSBIXSRK-RXMQYKEDSA-N,organic,yes,A
+PM3B,C08,D-Serine,Nitrogen,PMC0012,MTCFGRXMJLQNBG-UWTATZPHSA-N,organic,yes,A
+PM3B,C09,D-Valine,Nitrogen,PMC0202,KZSNJWFQEVHDMF-SCSAIBSYSA-N,organic,yes,A
+PM3B,C10,L-Citrulline,Nitrogen,PMC0203,RHGKLRLOHDJJDR-BYPYZUCNSA-N,organic,yes,A
+PM3B,C11,L-Homoserine,Nitrogen,PMC0173,UKAUYVFTDYCKQA-VKHMYHEASA-N,organic,yes,A
+PM3B,C12,L-Ornithine,Nitrogen,PMC0179,AHLPHDHHMVZTML-BYPYZUCNSA-N,organic,yes,A
+PM3B,D01,N-Acetyl-L-Glutamic Acid,Nitrogen,PMC0169,RFMMMVDNIPUKGG-YFKPBYRVSA-N,organic,yes,A
+PM3B,D02,N-Phthaloyl-L-Glutamic Acid,Nitrogen,PMC0204,FEFFSKLJNYRHQN-VIFPVBQESA-N,organic,yes,A
+PM3B,D03,L-Pyroglutamic Acid,Nitrogen,PMC0181,ODHCTXKNWHHXJC-VKHMYHEASA-N,organic,yes,A
+PM3B,D04,Hydroxylamine,Nitrogen,PMC0205,AVXURJPOCDRRFD-UHFFFAOYSA-N,inorganic,no,A
+PM3B,D05,Methylamine,Nitrogen,PMC0206,BAVYZALUXZFZLV-UHFFFAOYSA-N,organic,yes,A
+PM3B,D06,N-Amylamine,Nitrogen,PMC0207,DPBLXKKOBLCELK-UHFFFAOYSA-N,organic,yes,A
+PM3B,D07,N-Butylamine,Nitrogen,PMC0208,HQABUPZFAYXKJW-UHFFFAOYSA-N,organic,yes,A
+PM3B,D08,Ethylamine,Nitrogen,PMC0209,QUSNBJAOOMFDIB-UHFFFAOYSA-N,organic,yes,A
+PM3B,D09,Ethanolamine,Nitrogen,PMC0095,HZAXFHJVJLSVMW-UHFFFAOYSA-N,organic,yes,A
+PM3B,D10,Ethylenediamine,Nitrogen,PMC0210,PIICEJLVQHRZGT-UHFFFAOYSA-N,organic,yes,A
+PM3B,D11,Putrescine,Nitrogen,PMC0186,KIDHWZJUCRJVML-UHFFFAOYSA-N,organic,yes,A
+PM3B,D12,Agmatine,Nitrogen,PMC0211,QYPPJABKJHAVHS-UHFFFAOYSA-N,organic,yes,A
+PM3B,E01,Histamine,Nitrogen,PMC0212,NTYJJOPFIAHURM-UHFFFAOYSA-N,organic,yes,A
+PM3B,E02,β-Phenylethyl-amine,Nitrogen,PMC0094,BHHGXPLMPWCGHP-UHFFFAOYSA-N,organic,yes,A
+PM3B,E03,Tyramine,Nitrogen,PMC0087,DZGWFCGJZKJUFP-UHFFFAOYSA-N,organic,yes,A
+PM3B,E04,Acetamide,Nitrogen,PMC0167,DLFVBJFMPXGRIB-UHFFFAOYSA-N,organic,yes,A
+PM3B,E05,Formamide,Nitrogen,PMC0213,ZHNUHDYFZUAESO-UHFFFAOYSA-N,organic,yes,A
+PM3B,E06,Glucuronamide,Nitrogen,PMC0090,VOIFKEWOFUNPBN-AQKNRBDQSA-N,organic,yes,A
+PM3B,E07,"D,L-Lactamide",Nitrogen,PMC0214,SXQFCVDSOLSHOQ-UHFFFAOYSA-N,organic,yes,A
+PM3B,E08,D-Glucosamine,Nitrogen,PMC0147,MSWZFWKMSRAUBD-IVMDWMLBSA-N,organic,yes,A
+PM3B,E09,D-Galactosamine,Nitrogen,PMC0215,MSWZFWKMSRAUBD-GASJEMHNSA-N,organic,yes,A
+PM3B,E10,D-Mannosamine,Nitrogen,PMC0216,MSWZFWKMSRAUBD-CBPJZXOFSA-N,organic,yes,A
+PM3B,E11,N-Acetyl-D-Glucosamine,Nitrogen,PMC0002,OVRNDRQMDRJTHS-RTRLPJTCSA-N,organic,yes,A
+PM3B,E12,N-Acetyl-D-Galactosamine,Nitrogen,PMC0107,OVRNDRQMDRJTHS-KEWYIRBNSA-N,organic,yes,A
+PM3B,F01,N-Acetyl-D-Mannosamine,Nitrogen,PMC0217,OVRNDRQMDRJTHS-ZTVVOAFPSA-N,organic,yes,A
+PM3B,F02,Adenine,Nitrogen,PMC0218,GFFGJBXGBJISGV-UHFFFAOYSA-N,organic,yes,A
+PM3B,F03,Adenosine,Nitrogen,PMC0059,OIRDTQYFTABQOQ-KQYNXXCUSA-N,organic,yes,A
+PM3B,F04,Cytidine,Nitrogen,PMC0219,UHDGCWIWMRVCDJ-XVFCMESISA-N,organic,yes,A
+PM3B,F05,Cytosine,Nitrogen,PMC0220,OPTASPLRGRRNAP-UHFFFAOYSA-N,organic,yes,A
+PM3B,F06,Guanine,Nitrogen,PMC0221,UYTPUPDQBNUYGX-UHFFFAOYSA-N,organic,yes,A
+PM3B,F07,Guanosine,Nitrogen,PMC0222,NYHBQMYGNKIUIF-UUOKFMHZSA-N,organic,yes,A
+PM3B,F08,Thymine,Nitrogen,PMC0223,RWQNBRDOKXIBIV-UHFFFAOYSA-N,organic,yes,A
+PM3B,F09,Thymidine,Nitrogen,PMC0035,IQFYYKKMVGJFEH-XLPZGREQSA-N,organic,yes,A
+PM3B,F10,Uracil,Nitrogen,PMC0224,ISAKRJDGNUQOIC-UHFFFAOYSA-N,organic,yes,A
+PM3B,F11,Uridine,Nitrogen,PMC0047,DRTQHJPVMGBUCF-XVFCMESISA-N,organic,yes,A
+PM3B,F12,Inosine,Nitrogen,PMC0071,UGQMRVRMYYASKQ-KQYNXXCUSA-N,organic,yes,A
+PM3B,G01,Xanthine,Nitrogen,PMC0225,LRFVTYWOQMYALW-UHFFFAOYSA-N,organic,yes,A
+PM3B,G02,Xanthosine,Nitrogen,PMC0226,UBORTCNDUKBEOP-UUOKFMHZSA-N,organic,yes,A
+PM3B,G03,Uric Acid,Nitrogen,PMC0227,LEHOTFFKMJEONL-UHFFFAOYSA-N,organic,yes,A
+PM3B,G04,Alloxan,Nitrogen,PMC0228,HIMXGTXNXJYFGB-UHFFFAOYSA-N,organic,yes,A
+PM3B,G05,Allantoin,Nitrogen,PMC0229,POJWUDADGALRAB-UHFFFAOYSA-N,organic,yes,A
+PM3B,G06,Parabanic Acid,Nitrogen,PMC0230,ZFLIKDUSUDBGCD-UHFFFAOYSA-N,organic,yes,A
+PM3B,G07,"D,L-α-Amino-N-Butyric Acid",Nitrogen,PMC0231,QWCKQJZIFLGMSD-UHFFFAOYSA-N,organic,yes,A
+PM3B,G08,γ-Amino-N-Butyric Acid,Nitrogen,PMC0140,BTCSSZJGUNDROE-UHFFFAOYSA-N,organic,yes,A
+PM3B,G09,ε-Amino-N-Caproic Acid,Nitrogen,PMC0232,SLXKOJJOQWFEFD-UHFFFAOYSA-N,organic,yes,A
+PM3B,G10,"D,L-α-Amino-Caprylic Acid",Nitrogen,PMC0233,AKVBCGQVQXPRLD-UHFFFAOYSA-N,organic,yes,A
+PM3B,G11,δ-Amino-N-Valeric Acid,Nitrogen,PMC0141,JJMDCOVWQOJGCB-UHFFFAOYSA-N,organic,yes,A
+PM3B,G12,α-Amino-N-Valeric Acid,Nitrogen,PMC0234,SNDPXSYFESPGGJ-BYPYZUCNSA-N,organic,yes,A
+PM3B,H01,Ala-Asp,Nitrogen,PMC0235,XAEWTDMGFGHWFK-IMJSIDKUSA-N,organic,yes,A
+PM3B,H02,Ala-Gln,Nitrogen,PMC0236,HJCMDXDYPOUFDY-WHFBIAKZSA-N,organic,yes,A
+PM3B,H03,Ala-Glu,Nitrogen,PMC0237,VYZAGTDAHUIRQA-WHFBIAKZSA-N,organic,yes,A
+PM3B,H04,Ala-Gly,Nitrogen,PMC0077,CXISPYVYMQWFLE-VKHMYHEASA-N,organic,yes,A
+PM3B,H05,Ala-His,Nitrogen,PMC0238,XZWXFWBHYRFLEF-FSPLSTOPSA-N,organic,yes,A
+PM3B,H06,Ala-Leu,Nitrogen,PMC0239,RDIKFPRVLJLMER-BQBZGAKWSA-N,organic,yes,A
+PM3B,H07,Ala-Thr,Nitrogen,PMC0240,BUQICHWNXBIBOG-LMVFSUKVSA-N,organic,yes,A
+PM3B,H08,Gly-Asn,Nitrogen,PMC0241,FUESBOMYALLFNI-VKHMYHEASA-N,organic,yes,A
+PM3B,H09,Gly-Gln,Nitrogen,PMC0242,PNMUAGGSDZXTHX-BYPYZUCNSA-N,organic,yes,A
+PM3B,H10,Gly-Glu,Nitrogen,PMC0072,IEFJWDNGDZAYNZ-BYPYZUCNSA-N,organic,yes,A
+PM3B,H11,Gly-Met,Nitrogen,PMC0243,PFMUCCYYAAFKTH-YFKPBYRVSA-N,organic,yes,A
+PM3B,H12,Met-Ala,Nitrogen,PMC0244,JHKXZYLNVJRAAJ-WDSKDSINSA-N,organic,yes,A
+PM4A,A02,Sodium Phosphate,Phosphorus,PMC0245,NBIIXXVUZAFLBC-UHFFFAOYSA-N,inorganic,no,A
+PM4A,A03,Tetrasodium pyrophosphate,Phosphorus,PMC0246,XPPKVPWEQAFLFU-UHFFFAOYSA-N,inorganic,no,A
+PM4A,A04,Trimeta Phosphate,Phosphorus,PMC0247,AZSFNUJOCKMOGB-UHFFFAOYSA-N,inorganic,no,A
+PM4A,A05,Tripoly Phosphate,Phosphorus,PMC0248,UNXRWKVEANCORM-UHFFFAOYSA-N,inorganic,no,A
+PM4A,A06,Triethyl Phosphate,Phosphorus,PMC0249,DQWPFSLDHJDLRL-UHFFFAOYSA-N,organic,yes,A
+PM4A,A07,Hypophosphite,Phosphorus,PMC0250,GQZXNSPRSGFJLY-UHFFFAOYSA-N,inorganic,no,A
+PM4A,A08,Adenosine-2'-monophosphate,Phosphorus,PMC0251,QDFHPFSBQFLLSW-KQYNXXCUSA-N,organic,yes,A
+PM4A,A09,Adenosine-3'-monophosphate,Phosphorus,PMC0252,LNQVTSROQXJCDD-KQYNXXCUSA-N,organic,yes,A
+PM4A,A10,Adenosine-5'-monophosphate,Phosphorus,PMC0253,UDMBCSSLTHHNCD-KQYNXXCUSA-N,organic,yes,A
+PM4A,A11,"Adenosine-2',3'-cyclic monophosphate",Phosphorus,PMC0254,KMYWVDDIPVNLME-KQYNXXCUSA-N,organic,yes,A
+PM4A,A12,"Adenosine-3',5'-cyclic monophosphate",Phosphorus,PMC0255,IVOMOUWHDPKRLL-KQYNXXCUSA-N,organic,yes,A
+PM4A,B01,Thiophosphate,Phosphorus,PMC0256,RYYWUUFWQRZTIU-UHFFFAOYSA-N,inorganic,no,A
+PM4A,B02,Dithiophosphate,Phosphorus,PMC0257,NAGJZTKCGNOGPW-UHFFFAOYSA-N,inorganic,no,A
+PM4A,B03,"D,L-α-Glycerol Phosphate",Phosphorus,PMC0018,AWUCVROLDVIAJX-UHFFFAOYSA-N,organic,yes,A
+PM4A,B04,β-Glycerol Phosphate,Phosphorus,PMC0258,DHCLVCXQIBBOPH-UHFFFAOYSA-N,organic,yes,A
+PM4A,B05,Carbamyl Phosphate,Phosphorus,PMC0259,FFQKYPRQEYGKAF-UHFFFAOYSA-N,organic,yes,A
+PM4A,B06,D-2-Phospho-Glyceric Acid,Phosphorus,PMC0260,GXIURPTVHJPJLF-UWTATZPHSA-N,organic,yes,A
+PM4A,B07,D-3-Phospho-Glyceric Acid,Phosphorus,PMC0261,OSJPPGNTCRNQQC-UWTATZPHSA-N,organic,yes,A
+PM4A,B08,Guanosine-2'-monophosphate,Phosphorus,PMC0262,WTIFIAZWCCBCGE-UUOKFMHZSA-N,organic,yes,A
+PM4A,B09,Guanosine-3'-monophosphate,Phosphorus,PMC0263,ZDPUTNZENXVHJC-UUOKFMHZSA-N,organic,yes,A
+PM4A,B10,Guanosine-5'-monophosphate,Phosphorus,PMC0264,RQFCJASXJCIDSX-UUOKFMHZSA-N,organic,yes,A
+PM4A,B11,"Guanosine-2',3'-cyclic monophosphate",Phosphorus,PMC0265,UASRYODFRYWBRC-UUOKFMHZSA-N,organic,yes,A
+PM4A,B12,"Guanosine-3',5'-cyclic monophosphate",Phosphorus,PMC0266,ZOOGRGPOEVQQDX-UUOKFMHZSA-N,organic,yes,A
+PM4A,C01,Phosphoenol Pyruvate,Phosphorus,PMC0267,DTBNBXWJWCWCIK-UHFFFAOYSA-N,organic,yes,A
+PM4A,C02,Phospho-Glycolic Acid,Phosphorus,PMC0268,ASCFNMCAHFUBCO-UHFFFAOYSA-N,organic,yes,A
+PM4A,C03,D-Glucose-1-Phosphate,Phosphorus,PMC0050,HXXFSFRBOHSIMQ-VFUOTHLCSA-N,organic,yes,A
+PM4A,C04,D-Glucose-6-Phosphate,Phosphorus,PMC0024,NBSCHQHZLSJFNQ-GASJEMHNSA-N,organic,yes,A
+PM4A,C05,2-Deoxy-D-Glucose-6-Phosphate,Phosphorus,PMC0269,UQJFZAAGZAYVKZ-CERMHHMHSA-N,organic,yes,D
+PM4A,C06,D-Glucosamine-6-Phosphate,Phosphorus,PMC0270,XHMJOUIAFHJHBW-IVMDWMLBSA-N,organic,yes,A
+PM4A,C07,6-Phospho-Gluconic Acid,Phosphorus,PMC0271,BIRSGZKFKXLSJQ-SQOUGZDYSA-N,organic,yes,A
+PM4A,C08,Cytidine-2'-monophosphate,Phosphorus,PMC0272,YQUAKORMLHPSLZ-XVFCMESISA-N,organic,yes,A
+PM4A,C09,Cytidine-3'-monophosphate,Phosphorus,PMC0273,UOOOPKANIPLQPU-XVFCMESISA-N,organic,yes,A
+PM4A,C10,Cytidine-5'-monophosphate,Phosphorus,PMC0274,IERHLVCPSMICTF-XVFCMESISA-N,organic,yes,A
+PM4A,C11,"Cytidine-2',3'-cyclic monophosphate",Phosphorus,PMC0275,NMPZCCZXCOMSDQ-XVFCMESISA-N,organic,yes,A
+PM4A,C12,"Cytidine-3',5'-cyclic monophosphate",Phosphorus,PMC0276,WCPTXJJVVDAEMW-XVFCMESISA-N,organic,yes,A
+PM4A,D01,D-Mannose-1-Phosphate,Phosphorus,PMC0277,HXXFSFRBOHSIMQ-RWOPYEJCSA-N,organic,yes,A
+PM4A,D02,D-Mannose-6-Phosphate,Phosphorus,PMC0278,NBSCHQHZLSJFNQ-QTVWNMPRSA-N,organic,yes,A
+PM4A,D03,Cysteamine-S-Phosphate,Phosphorus,PMC0279,RZPNFYXFSHGGBE-UHFFFAOYSA-N,organic,yes,A
+PM4A,D04,Phospho-L-Arginine,Phosphorus,PMC0280,CCTIOCVIZPCTGO-BYPYZUCNSA-N,organic,yes,A
+PM4A,D05,O-Phospho-D-Serine,Phosphorus,PMC0281,BZQFBWGGLXLEPQ-UWTATZPHSA-N,organic,yes,A
+PM4A,D06,O-Phospho-L-Serine,Phosphorus,PMC0282,BZQFBWGGLXLEPQ-REOHCLBHSA-N,organic,yes,A
+PM4A,D07,O-Phospho-L-Threonine,Phosphorus,PMC0283,USRGIUJOYOXOQJ-GBXIJSLDSA-N,organic,yes,A
+PM4A,D08,Uridine-2'-monophosphate,Phosphorus,PMC0284,HQIDPEYTETUCNF-XVFCMESISA-N,organic,yes,A
+PM4A,D09,Uridine-3'-monophosphate,Phosphorus,PMC0285,FOGRQMPFHUHIGU-XVFCMESISA-N,organic,yes,A
+PM4A,D10,Uridine-5'-monophosphate,Phosphorus,PMC0286,DJJCXFVJDGTHFX-XVFCMESISA-N,organic,yes,A
+PM4A,D11,"Uridine-2',3'-cyclic monophosphate",Phosphorus,PMC0287,HWDMHJDYMFRXOX-XVFCMESISA-N,organic,yes,A
+PM4A,D12,"Uridine-3',5'-cyclic monophosphate",Phosphorus,PMC0288,NXIHNBWNDCFCGL-XVFCMESISA-N,organic,yes,A
+PM4A,E01,O-Phospho-D-Tyrosine,Phosphorus,PMC0289,DCWXELXMIBXGTH-MRVPVSSYSA-N,organic,yes,A
+PM4A,E02,O-Phospho-L-Tyrosine,Phosphorus,PMC0290,DCWXELXMIBXGTH-QMMMGPOBSA-N,organic,yes,A
+PM4A,E03,Phosphocreatine,Phosphorus,PMC0291,DRBBFCLWYRJSJZ-UHFFFAOYSA-N,organic,yes,A
+PM4A,E04,Phosphocholine chloride,Phosphorus,PMC0292,YHHSONZFOIEMCP-UHFFFAOYSA-O,organic,yes,A
+PM4A,E05,O-Phosphoryl-Ethanolamine,Phosphorus,PMC0293,SUHOOTKUPISOBE-UHFFFAOYSA-N,organic,yes,A
+PM4A,E06,Phosphono Acetic Acid,Phosphorus,PMC0294,XUYJLQHKOGNDPB-UHFFFAOYSA-N,organic,yes,A
+PM4A,E07,2-Aminoethyl Phosphonic Acid,Phosphorus,PMC0295,QQVDJLLNRSOCEL-UHFFFAOYSA-N,organic,yes,A
+PM4A,E08,Methylene Diphosphonic Acid,Phosphorus,PMC0296,MBKDYNNUVRNNRF-UHFFFAOYSA-N,organic,yes,A
+PM4A,E09,Thymidine-3'-monophosphate,Phosphorus,PMC0297,XXYIANZGUOSQHY-XLPZGREQSA-N,organic,yes,A
+PM4A,E10,Thymidine-5'-monophosphate,Phosphorus,PMC0298,GYOZYWVXFNDGLU-XLPZGREQSA-N,organic,yes,A
+PM4A,E11,Inositol Hexaphosphate,Phosphorus,PMC0299,IMQLKJBTEOYOSI-GPIVLXJGSA-N,organic,yes,B
+PM4A,E12,"Thymidine-3',5'-cyclic monophosphate",Phosphorus,PMC0300,QSJFDOVQWZVUQG-XLPZGREQSA-N,organic,yes,A
+PM4A,F02,Sodium Sulfate,Sulfur,PMC0301,QAOWNCQODCNURD-UHFFFAOYSA-N,inorganic,no,A
+PM4A,F03,Sodium thiophosphate,Sulfur,PMC0302,,disputed_label,no,
+PM4A,F04,Tetrathionate,Sulfur,PMC0303,HPQYKCJIWQFJMS-UHFFFAOYSA-N,inorganic,no,A
+PM4A,F05,Thiophosphate,Sulfur,PMC0256,RYYWUUFWQRZTIU-UHFFFAOYSA-N,inorganic,no,A
+PM4A,F06,Dithiophosphate,Sulfur,PMC0257,NAGJZTKCGNOGPW-UHFFFAOYSA-N,inorganic,no,A
+PM4A,F07,L-Cysteine,Sulfur,PMC0196,XUJNEKJLAYXESH-REOHCLBHSA-N,organic,yes,A
+PM4A,F08,D-Cysteine,Sulfur,PMC0304,XUJNEKJLAYXESH-UWTATZPHSA-N,organic,yes,A
+PM4A,F09,L-Cysteinyl-Glycine,Sulfur,PMC0305,ZUKPVRWZDMRIEO-VKHMYHEASA-N,organic,yes,A
+PM4A,F10,L-Cysteic Acid,Sulfur,PMC0306,XVOYSCVBGLVSOL-REOHCLBHSA-N,organic,yes,A
+PM4A,F11,Cysteamine,Sulfur,PMC0307,UFULAYFCSOUIOV-UHFFFAOYSA-N,organic,yes,A
+PM4A,F12,L-Cysteine Sulfinic Acid,Sulfur,PMC0308,ADVPTQAUNPRNPO-REOHCLBHSA-N,organic,yes,A
+PM4A,G01,N-Acetyl-L-Cysteine,Sulfur,PMC0309,PWKSKIMOESPYIA-BYPYZUCNSA-N,organic,yes,A
+PM4A,G02,S-Methyl-L-Cysteine,Sulfur,PMC0310,IDIDJDIHTAOVLG-VKHMYHEASA-N,organic,yes,A
+PM4A,G03,Cystathionine,Sulfur,PMC0311,ILRYLPWNYFXEMH-UHFFFAOYSA-N,organic,yes,A
+PM4A,G04,Lanthionine,Sulfur,PMC0312,DWPCPZJAHOETAG-UHFFFAOYSA-N,organic,yes,A
+PM4A,G05,Glutathione,Sulfur,PMC0313,RWSXRVCMGQZWBV-WDSKDSINSA-N,organic,yes,A
+PM4A,G06,"D,L-Ethionine",Sulfur,PMC0314,GGLZPLKKBSSKCX-UHFFFAOYSA-N,organic,yes,A
+PM4A,G07,L-Methionine,Sulfur,PMC0178,FFEARJCKVFRZRR-BYPYZUCNSA-N,organic,yes,A
+PM4A,G08,D-Methionine,Sulfur,PMC0315,FFEARJCKVFRZRR-SCSAIBSYSA-N,organic,yes,A
+PM4A,G09,Glycyl-L-Methionine,Sulfur,PMC0243,PFMUCCYYAAFKTH-YFKPBYRVSA-N,organic,yes,A
+PM4A,G10,"N-Acetyl-D,L-Methionine",Sulfur,PMC0316,XUYPXLNMDZIRQH-UHFFFAOYSA-N,organic,yes,A
+PM4A,G11,L-Methionine Sulfoxide,Sulfur,PMC0317,QEFRNWWLZKMPFJ-YGVKFDHGSA-N,organic,yes,A
+PM4A,G12,L-Methionine Sulfone,Sulfur,PMC0318,UCUNFLYVYCGDHP-BYPYZUCNSA-N,organic,yes,A
+PM4A,H01,L-Djenkolic Acid,Sulfur,PMC0319,JMQMNWIBUCGUDO-WHFBIAKZSA-N,organic,yes,A
+PM4A,H02,Thiourea,Sulfur,PMC0320,UMGDCJDMYOKAJW-UHFFFAOYSA-N,organic,yes,A
+PM4A,H03,1-Thio-β-D-Glucose,Sulfur,PMC0321,JUSMHIGDXPKSID-DVKNGEFBSA-N,organic,yes,A
+PM4A,H04,"D,L-Lipoamide",Sulfur,PMC0322,FCCDDURTIIUXBY-UHFFFAOYSA-N,organic,yes,A
+PM4A,H05,Taurocholic Acid,Sulfur,PMC0323,WBWWGRHZICKQGZ-HZAMXZRMSA-N,organic,yes,A
+PM4A,H06,Taurine,Sulfur,PMC0324,XOAAWQZATWQOTB-UHFFFAOYSA-N,organic,yes,A
+PM4A,H07,Hypotaurine,Sulfur,PMC0325,VVIUBCNYACGLLV-UHFFFAOYSA-N,organic,yes,A
+PM4A,H08,m-Amino benzene sulfonic acid,Sulfur,PMC0326,ZAJAQTYSTDTMCU-UHFFFAOYSA-N,organic,yes,D
+PM4A,H09,Butane Sulfonic Acid,Sulfur,PMC0327,QDHFHIQKOVNCNC-UHFFFAOYSA-N,organic,yes,A
+PM4A,H10,2-Hydroxyethane Sulfonic Acid,Sulfur,PMC0328,SUMDYPCJJOFFON-UHFFFAOYSA-N,organic,yes,A
+PM4A,H11,Methane Sulfonic Acid,Sulfur,PMC0329,AFVFQIVMOAPDHO-UHFFFAOYSA-N,organic,yes,A
+PM4A,H12,Tetramethylene Sulfone,Sulfur,PMC0330,HXJUTPCZVOIRIF-UHFFFAOYSA-N,organic,yes,A
+PM5,A03,L-Alanine,Nutrient stimulation,PMC0076,QNAYBMKLOCPYGJ-REOHCLBHSA-N,organic,yes,A
+PM5,A04,L-Arginine,Nutrient stimulation,PMC0170,ODKSFYDXXFIFQN-BYPYZUCNSA-N,organic,yes,A
+PM5,A05,L-Asparagine,Nutrient stimulation,PMC0036,DCXYFEDJOCDNAF-REOHCLBHSA-N,organic,yes,A
+PM5,A06,L-Aspartic Acid,Nutrient stimulation,PMC0006,CKLJMWTZIZZHCS-REOHCLBHSA-N,organic,yes,A
+PM5,A07,L-Cysteine,Nutrient stimulation,PMC0196,XUJNEKJLAYXESH-REOHCLBHSA-N,organic,yes,A
+PM5,A08,L-Glutamic Acid,Nutrient stimulation,PMC0023,WHUUTDBJXJRKMK-VKHMYHEASA-N,organic,yes,A
+PM5,A09,"Adenosine-3',5'-cyclic monophosphate",Nutrient stimulation,PMC0255,IVOMOUWHDPKRLL-KQYNXXCUSA-N,organic,yes,A
+PM5,A10,Adenine,Nutrient stimulation,PMC0218,GFFGJBXGBJISGV-UHFFFAOYSA-N,organic,yes,A
+PM5,A11,Adenosine,Nutrient stimulation,PMC0059,OIRDTQYFTABQOQ-KQYNXXCUSA-N,organic,yes,A
+PM5,A12,2'-Deoxy Adenosine,Nutrient stimulation,PMC0058,OLXZPDWKRNYJJZ-RRKCRQDMSA-N,organic,yes,A
+PM5,B01,L-Glutamine,Nutrient stimulation,PMC0048,ZDXPYRJPNDTMRX-VKHMYHEASA-N,organic,yes,A
+PM5,B02,Glycine,Nutrient stimulation,PMC0171,DHMQDGOQFOQNFH-UHFFFAOYSA-N,organic,yes,A
+PM5,B03,L-Histidine,Nutrient stimulation,PMC0172,HNDVDQJCIGZPNO-YFKPBYRVSA-N,organic,yes,A
+PM5,B04,L-Isoleucine,Nutrient stimulation,PMC0175,AGPKZVBTJJNPAG-WHFBIAKZSA-N,organic,yes,A
+PM5,B05,L-Leucine,Nutrient stimulation,PMC0176,ROHFNLRQFUQHCH-YFKPBYRVSA-N,organic,yes,A
+PM5,B06,L-Lysine,Nutrient stimulation,PMC0177,KDXKERNSBIXSRK-YFKPBYRVSA-N,organic,yes,A
+PM5,B07,L-Methionine,Nutrient stimulation,PMC0178,FFEARJCKVFRZRR-BYPYZUCNSA-N,organic,yes,A
+PM5,B08,L-Phenylalanine,Nutrient stimulation,PMC0180,COLNVLDHVKWLRT-QMMMGPOBSA-N,organic,yes,A
+PM5,B09,"Guanosine-3',5'-cyclic monophosphate",Nutrient stimulation,PMC0266,ZOOGRGPOEVQQDX-UUOKFMHZSA-N,organic,yes,A
+PM5,B10,Guanine,Nutrient stimulation,PMC0221,UYTPUPDQBNUYGX-UHFFFAOYSA-N,organic,yes,A
+PM5,B11,Guanosine,Nutrient stimulation,PMC0222,NYHBQMYGNKIUIF-UUOKFMHZSA-N,organic,yes,A
+PM5,B12,2'-Deoxy Guanosine,Nutrient stimulation,PMC0331,YKBGVTZYEHREMT-KVQBGUIXSA-N,organic,yes,A
+PM5,C01,L-Proline,Nutrient stimulation,PMC0007,ONIBWKKTOPOVIA-BYPYZUCNSA-N,organic,yes,A
+PM5,C02,L-Serine,Nutrient stimulation,PMC0074,MTCFGRXMJLQNBG-REOHCLBHSA-N,organic,yes,A
+PM5,C03,L-Threonine,Nutrient stimulation,PMC0075,AYFVYJQAPQTCCC-GBXIJSLDSA-N,organic,yes,A
+PM5,C04,L-Tryptophan,Nutrient stimulation,PMC0197,QIVBCDIJIAJPQS-VIFPVBQESA-N,organic,yes,A
+PM5,C05,L-Tyrosine,Nutrient stimulation,PMC0198,OUYCCCASQSFEME-QMMMGPOBSA-N,organic,yes,A
+PM5,C06,L-Valine,Nutrient stimulation,PMC0182,KZSNJWFQEVHDMF-BYPYZUCNSA-N,organic,yes,A
+PM5,C07,L-Isoleucine + L-Valine,Nutrient stimulation,PMC0332,,mixture,no,
+PM5,C08,trans-4-Hydroxy L-Proline,Nutrient stimulation,PMC0174,PMMYEEVYMWASQN-DMTCNVIQSA-N,organic,yes,A
+PM5,C09,5-Amino-4-imidazole-carboxamide,Nutrient stimulation,PMC0333,DVNYTAVYBRSTGK-UHFFFAOYSA-N,organic,yes,A
+PM5,C10,Hypoxanthine,Nutrient stimulation,PMC0334,FDGQSTZJBFJUBT-UHFFFAOYSA-N,organic,yes,A
+PM5,C11,Inosine,Nutrient stimulation,PMC0071,UGQMRVRMYYASKQ-KQYNXXCUSA-N,organic,yes,A
+PM5,C12,2'-Deoxy Inosine,Nutrient stimulation,PMC0335,VGONTNSXDCQUGY-RRKCRQDMSA-N,organic,yes,A
+PM5,D01,L-Ornithine,Nutrient stimulation,PMC0179,AHLPHDHHMVZTML-BYPYZUCNSA-N,organic,yes,A
+PM5,D02,L-Citrulline,Nutrient stimulation,PMC0203,RHGKLRLOHDJJDR-BYPYZUCNSA-N,organic,yes,A
+PM5,D03,Chorismic Acid,Nutrient stimulation,PMC0336,WTFXTQVDAKGDEY-HTQZYQBOSA-N,organic,yes,A
+PM5,D04,(-)Shikimic Acid,Nutrient stimulation,PMC0337,JXOHGGNKMLTUBP-HSUXUTPPSA-N,organic,yes,A
+PM5,D05,L-Homoserine Lactone,Nutrient stimulation,PMC0338,QJPWUUJVYOJNMH-VKHMYHEASA-N,organic,yes,A
+PM5,D06,D-Alanine,Nutrient stimulation,PMC0008,QNAYBMKLOCPYGJ-UWTATZPHSA-N,organic,yes,A
+PM5,D07,D-Aspartic Acid,Nutrient stimulation,PMC0037,CKLJMWTZIZZHCS-UWTATZPHSA-N,organic,yes,A
+PM5,D08,D-Glutamic Acid,Nutrient stimulation,PMC0200,WHUUTDBJXJRKMK-GSVOUGTGSA-N,organic,yes,A
+PM5,D09,"2,6-Diaminopimelic acid",Nutrient stimulation,PMC0339,GMKMEZVLHJARHF-UHFFFAOYSA-N,organic,yes,B
+PM5,D10,Cytosine,Nutrient stimulation,PMC0220,OPTASPLRGRRNAP-UHFFFAOYSA-N,organic,yes,A
+PM5,D11,Cytidine,Nutrient stimulation,PMC0219,UHDGCWIWMRVCDJ-XVFCMESISA-N,organic,yes,A
+PM5,D12,2'-Deoxy Cytidine,Nutrient stimulation,PMC0340,CKTSBUTUHBMZGZ-SHYZEUOFSA-N,organic,yes,A
+PM5,E01,Putrescine,Nutrient stimulation,PMC0186,KIDHWZJUCRJVML-UHFFFAOYSA-N,organic,yes,A
+PM5,E02,Spermidine,Nutrient stimulation,PMC0341,ATHGHQPFGPMSJY-UHFFFAOYSA-N,organic,yes,A
+PM5,E03,Spermine,Nutrient stimulation,PMC0342,PFNFFQXMRSDOHW-UHFFFAOYSA-N,organic,yes,A
+PM5,E04,Pyridoxine,Nutrient stimulation,PMC0343,LXNHXLLTXMVWPM-UHFFFAOYSA-N,organic,yes,A
+PM5,E05,Pyridoxal,Nutrient stimulation,PMC0344,RADKZDMFGJYCBB-UHFFFAOYSA-N,organic,yes,A
+PM5,E06,Pyridoxamine,Nutrient stimulation,PMC0345,NHZMQXZHNVQTQA-UHFFFAOYSA-N,organic,yes,A
+PM5,E07,β-Alanine,Nutrient stimulation,PMC0346,UCMIRNVEIXFBKS-UHFFFAOYSA-N,organic,yes,A
+PM5,E08,D-Pantothenic Acid,Nutrient stimulation,PMC0347,GHOKWGTUZJEAQD-ZETCQYMHSA-N,organic,yes,A
+PM5,E09,Orotic Acid,Nutrient stimulation,PMC0348,PXQPEWDEAKTCGB-UHFFFAOYSA-N,organic,yes,A
+PM5,E10,Uracil,Nutrient stimulation,PMC0224,ISAKRJDGNUQOIC-UHFFFAOYSA-N,organic,yes,A
+PM5,E11,Uridine,Nutrient stimulation,PMC0047,DRTQHJPVMGBUCF-XVFCMESISA-N,organic,yes,A
+PM5,E12,2'-Deoxy Uridine,Nutrient stimulation,PMC0349,MXHRCPNRJAMMIM-SHYZEUOFSA-N,organic,yes,A
+PM5,F01,Quinolinic Acid,Nutrient stimulation,PMC0350,GJAWHXHKYYXBSV-UHFFFAOYSA-N,organic,yes,A
+PM5,F02,Nicotinic Acid,Nutrient stimulation,PMC0351,PVNIIMVLHYAWGP-UHFFFAOYSA-N,organic,yes,A
+PM5,F03,Nicotinamide,Nutrient stimulation,PMC0352,DFPAKSUCGFBDDF-UHFFFAOYSA-N,organic,yes,A
+PM5,F04,β-Nicotinamide Adenine Dinucleotide,Nutrient stimulation,PMC0353,BAWFJGJZGIEFAR-NNYOXOHSSA-N,organic,yes,A
+PM5,F05,δ-Amino-Levulinic Acid,Nutrient stimulation,PMC0354,ZGXJTSGNIOSYLO-UHFFFAOYSA-N,organic,yes,A
+PM5,F06,Hematin,Nutrient stimulation,PMC0355,,metal_complex,no,
+PM5,F07,Deferoxamine Mesylate,Nutrient stimulation,PMC0356,UBQYURCVBFRUQT-UHFFFAOYSA-N,organic,yes,A
+PM5,F08,D-(+)-Glucose,Nutrient stimulation,PMC0357,WQZGKKKJIJFFOK-GASJEMHNSA-N,organic,yes,A
+PM5,F09,N-Acetyl D-Glucosamine,Nutrient stimulation,PMC0002,OVRNDRQMDRJTHS-RTRLPJTCSA-N,organic,yes,A
+PM5,F10,Thymine,Nutrient stimulation,PMC0223,RWQNBRDOKXIBIV-UHFFFAOYSA-N,organic,yes,A
+PM5,F11,Glutathione (reduced form),Nutrient stimulation,PMC0313,RWSXRVCMGQZWBV-WDSKDSINSA-N,organic,yes,A
+PM5,F12,Thymidine,Nutrient stimulation,PMC0035,IQFYYKKMVGJFEH-XLPZGREQSA-N,organic,yes,A
+PM5,G01,Oxaloacetic Acid,Nutrient stimulation,PMC0358,KHPXUQMNIQBQEV-UHFFFAOYSA-N,organic,yes,A
+PM5,G02,D-Biotin,Nutrient stimulation,PMC0359,YBJHBAHKTGYVGT-ZKWXMUAHSA-N,organic,yes,A
+PM5,G03,Cyano-Cobalamine,Nutrient stimulation,PMC0360,,metal_complex,no,
+PM5,G04,p-Amino-Benzoic Acid,Nutrient stimulation,PMC0361,ALYNCZNDIQEVRV-UHFFFAOYSA-N,organic,yes,A
+PM5,G05,Folic Acid,Nutrient stimulation,PMC0362,OVBPIULPVIDEAO-LBPRGKRZSA-N,organic,yes,A
+PM5,G06,Inosine + Thiamine,Nutrient stimulation,PMC0363,,mixture,no,
+PM5,G07,Thiamine,Nutrient stimulation,PMC0364,JZRWCGZRTZMZEH-UHFFFAOYSA-N,organic,yes,A
+PM5,G08,Thiamine Pyrophosphate,Nutrient stimulation,PMC0365,AYEKOFBPNLCAJY-UHFFFAOYSA-N,organic,yes,A
+PM5,G09,Riboflavin,Nutrient stimulation,PMC0366,AUNGANRZJHBGPY-SCRDCRAPSA-N,organic,yes,A
+PM5,G10,Pyrrolo-Quinoline Quinone,Nutrient stimulation,PMC0367,MMXZSJMASHPLLR-UHFFFAOYSA-N,organic,yes,A
+PM5,G11,Menadione,Nutrient stimulation,PMC0368,MJVAVZPDRWSRRC-UHFFFAOYSA-N,organic,yes,A
+PM5,G12,myo-Inositol,Nutrient stimulation,PMC0062,CDAISMWEOUEBRE-GPIVLXJGSA-N,organic,yes,B
+PM5,H01,Butyric Acid,Nutrient stimulation,PMC0142,FERIUCNNQQJTOY-UHFFFAOYSA-N,organic,yes,A
+PM5,H02,"D,L-α-Hydroxy-Butyric Acid",Nutrient stimulation,PMC0054,AFENDNXGAFYKQO-UHFFFAOYSA-N,organic,yes,A
+PM5,H03,α-Keto-Butyric Acid,Nutrient stimulation,PMC0042,TYEYBOSBBBHJIV-UHFFFAOYSA-N,organic,yes,A
+PM5,H04,Caprylic Acid,Nutrient stimulation,PMC0369,WWZKQHOCKIZLMA-UHFFFAOYSA-N,organic,yes,A
+PM5,H05,"D,L-α-Lipoic Acid (oxidized form)",Nutrient stimulation,PMC0370,AGBQKNBQESQNJD-UHFFFAOYSA-N,organic,yes,A
+PM5,H06,DL-Mevalonic acid lactone,Nutrient stimulation,PMC0371,JYVXNLLUYHCIIH-UHFFFAOYSA-N,organic,yes,A
+PM5,H07,"D,L-Carnitine",Nutrient stimulation,PMC0183,PHIQHXFUZVPYII-UHFFFAOYSA-N,organic,yes,A
+PM5,H08,Choline,Nutrient stimulation,PMC0372,OEYIOHPDSNJKLS-UHFFFAOYSA-N,organic,yes,A
+PM5,H09,Tween 20,Nutrient stimulation,PMC0028,,polymer,no,
+PM5,H10,Tween 40,Nutrient stimulation,PMC0040,,polymer,no,
+PM5,H11,Tween 60,Nutrient stimulation,PMC0373,,polymer,no,
+PM5,H12,Tween 80,Nutrient stimulation,PMC0052,,polymer,no,
+PM6,A03,Ala-Ala,Nitrogen (peptide),PMC0374,DEFJQIDDEAULHB-IMJSIDKUSA-N,organic,yes,A
+PM6,A04,Ala-Arg,Nitrogen (peptide),PMC0375,SITWEMZOJNKJCH-WDSKDSINSA-N,organic,yes,A
+PM6,A05,Ala-Asn,Nitrogen (peptide),PMC0376,CCUAQNUWXLYFRA-IMJSIDKUSA-N,organic,yes,A
+PM6,A06,Ala-Glu,Nitrogen (peptide),PMC0237,VYZAGTDAHUIRQA-WHFBIAKZSA-N,organic,yes,A
+PM6,A07,Ala-Gly,Nitrogen (peptide),PMC0077,CXISPYVYMQWFLE-VKHMYHEASA-N,organic,yes,A
+PM6,A08,Ala-His,Nitrogen (peptide),PMC0238,XZWXFWBHYRFLEF-FSPLSTOPSA-N,organic,yes,A
+PM6,A09,Ala-Leu,Nitrogen (peptide),PMC0239,RDIKFPRVLJLMER-BQBZGAKWSA-N,organic,yes,A
+PM6,A10,Ala-Lys,Nitrogen (peptide),PMC0377,QXRNAOYBCYVZCD-BQBZGAKWSA-N,organic,yes,A
+PM6,A11,Ala-Phe,Nitrogen (peptide),PMC0378,OMNVYXHOSHNURL-WPRPVWTQSA-N,organic,yes,A
+PM6,A12,Ala-Pro,Nitrogen (peptide),PMC0379,WPWUFUBLGADILS-WDSKDSINSA-N,organic,yes,A
+PM6,B01,Ala-Ser,Nitrogen (peptide),PMC0380,IPWKGIFRRBGCJO-IMJSIDKUSA-N,organic,yes,A
+PM6,B02,Ala-Thr,Nitrogen (peptide),PMC0240,BUQICHWNXBIBOG-LMVFSUKVSA-N,organic,yes,A
+PM6,B03,Ala-Trp,Nitrogen (peptide),PMC0381,WUGMRIBZSVSJNP-UFBFGSQYSA-N,organic,yes,A
+PM6,B04,Ala-Tyr,Nitrogen (peptide),PMC0382,ALZVPLKYDKJKQU-XVKPBYJWSA-N,organic,yes,A
+PM6,B05,Arg-Ala,Nitrogen (peptide),PMC0383,WVRUNFYJIHNFKD-WDSKDSINSA-N,organic,yes,A
+PM6,B06,Arg-Arg,Nitrogen (peptide),PMC0384,OMLWNBVRVJYMBQ-YUMQZZPRSA-N,organic,yes,A
+PM6,B07,Arg-Asp,Nitrogen (peptide),PMC0385,SIFXMYAHXJGAFC-WDSKDSINSA-N,organic,yes,A
+PM6,B08,Arg-Gln,Nitrogen (peptide),PMC0386,PMGDADKJMCOXHX-BQBZGAKWSA-N,organic,yes,A
+PM6,B09,Arg-Glu,Nitrogen (peptide),PMC0387,HFKJBCPRWWGPEY-BQBZGAKWSA-N,organic,yes,A
+PM6,B10,Arg-Ile,Nitrogen (peptide),PMC0388,QYLJIYOGHRGUIH-CIUDSAMLSA-N,organic,yes,A
+PM6,B11,Arg-Leu,Nitrogen (peptide),PMC0389,WYBVBIHNJWOLCJ-IUCAKERBSA-N,organic,yes,A
+PM6,B12,Arg-Lys,Nitrogen (peptide),PMC0390,JQFZHHSQMKZLRU-IUCAKERBSA-N,organic,yes,A
+PM6,C01,Arg-Met,Nitrogen (peptide),PMC0391,ROWCTNFEMKOIFQ-YUMQZZPRSA-N,organic,yes,A
+PM6,C02,Arg-Phe,Nitrogen (peptide),PMC0392,PQBHGSGQZSOLIR-RYUDHWBXSA-N,organic,yes,A
+PM6,C03,Arg-Ser,Nitrogen (peptide),PMC0393,IJYZHIOOBGIINM-WDSKDSINSA-N,organic,yes,A
+PM6,C04,Arg-Trp,Nitrogen (peptide),PMC0394,QADCERNTBWTXFV-JSGCOSHPSA-N,organic,yes,A
+PM6,C05,Arg-Tyr,Nitrogen (peptide),PMC0395,XTWSWDJMIKUJDQ-RYUDHWBXSA-N,organic,yes,A
+PM6,C06,Arg-Val,Nitrogen (peptide),PMC0396,DAQIJMOLTMGJLO-YUMQZZPRSA-N,organic,yes,A
+PM6,C07,Asn-Glu,Nitrogen (peptide),PMC0397,IIFDPDVJAHQFSR-WHFBIAKZSA-N,organic,yes,A
+PM6,C08,Asn-Val,Nitrogen (peptide),PMC0398,KWBQPGIYEZKDEG-FSPLSTOPSA-N,organic,yes,A
+PM6,C09,Asp-Asp,Nitrogen (peptide),PMC0399,FRYULLIZUDQONW-IMJSIDKUSA-N,organic,yes,A
+PM6,C10,Asp-Glu,Nitrogen (peptide),PMC0400,CKAJHWFHHFSCDT-WHFBIAKZSA-N,organic,yes,A
+PM6,C11,Asp-Leu,Nitrogen (peptide),PMC0401,ZVDPYSVOZFINEE-BQBZGAKWSA-N,organic,yes,A
+PM6,C12,Asp-Lys,Nitrogen (peptide),PMC0402,OAMLVOVXNKILLQ-BQBZGAKWSA-N,organic,yes,A
+PM6,D01,Asp-Phe,Nitrogen (peptide),PMC0403,YZQCXOFQZKCETR-UWVGGRQHSA-N,organic,yes,A
+PM6,D02,Asp-Trp,Nitrogen (peptide),PMC0404,ZARXTZFGQZBYFO-JQWIXIFHSA-N,organic,yes,A
+PM6,D03,Asp-Val,Nitrogen (peptide),PMC0405,CPMKYMGGYUFOHS-FSPLSTOPSA-N,organic,yes,A
+PM6,D04,Cys-Gly,Nitrogen (peptide),PMC0305,ZUKPVRWZDMRIEO-VKHMYHEASA-N,organic,yes,A
+PM6,D05,Gln-Gln,Nitrogen (peptide),PMC0406,LOJYQMFIIJVETK-WDSKDSINSA-N,organic,yes,A
+PM6,D06,Gln-Gly,Nitrogen (peptide),PMC0407,JEFZIKRIDLHOIF-BYPYZUCNSA-N,organic,yes,A
+PM6,D07,Glu-Asp,Nitrogen (peptide),PMC0408,FYYSIASRLDJUNP-WHFBIAKZSA-N,organic,yes,A
+PM6,D08,Glu-Glu,Nitrogen (peptide),PMC0409,KOSRFJWDECSPRO-WDSKDSINSA-N,organic,yes,A
+PM6,D09,Glu-Gly,Nitrogen (peptide),PMC0410,LSPKYLAFTPBWIL-BYPYZUCNSA-N,organic,yes,A
+PM6,D10,Glu-Ser,Nitrogen (peptide),PMC0411,UQHGAYSULGRWRG-WHFBIAKZSA-N,organic,yes,A
+PM6,D11,Glu-Trp,Nitrogen (peptide),PMC0412,LLEUXCDZPQOJMY-AAEUAGOBSA-N,organic,yes,A
+PM6,D12,Glu-Tyr,Nitrogen (peptide),PMC0413,YSWHPLCDIMUKFE-QWRGUYRKSA-N,organic,yes,A
+PM6,E01,Glu-Val,Nitrogen (peptide),PMC0414,SITLTJHOQZFJGG-XPUUQOCRSA-N,organic,yes,A
+PM6,E02,Gly-Ala,Nitrogen (peptide),PMC0415,VPZXBVLAVMBEQI-VKHMYHEASA-N,organic,yes,A
+PM6,E03,Gly-Arg,Nitrogen (peptide),PMC0416,JLXVRFDTDUGQEE-YFKPBYRVSA-N,organic,yes,A
+PM6,E04,Gly-Cys,Nitrogen (peptide),PMC0417,MFBYPDKTAJXHNI-VKHMYHEASA-N,organic,yes,A
+PM6,E05,Gly-Gly,Nitrogen (peptide),PMC0418,YMAWOPBAYDPSLA-UHFFFAOYSA-N,organic,yes,A
+PM6,E06,Gly-His,Nitrogen (peptide),PMC0419,YIWFXZNIBQBFHR-LURJTMIESA-N,organic,yes,A
+PM6,E07,Gly-Leu,Nitrogen (peptide),PMC0420,DKEXFJVMVGETOO-LURJTMIESA-N,organic,yes,A
+PM6,E08,Gly-Lys,Nitrogen (peptide),PMC0421,IKAIKUBBJHFNBZ-LURJTMIESA-N,organic,yes,A
+PM6,E09,Gly-Met,Nitrogen (peptide),PMC0243,PFMUCCYYAAFKTH-YFKPBYRVSA-N,organic,yes,A
+PM6,E10,Gly-Phe,Nitrogen (peptide),PMC0422,JBCLFWXMTIKCCB-VIFPVBQESA-N,organic,yes,A
+PM6,E11,Gly-Pro,Nitrogen (peptide),PMC0084,KZNQNBZMBZJQJO-YFKPBYRVSA-N,organic,yes,A
+PM6,E12,Gly-Ser,Nitrogen (peptide),PMC0423,BCCRXDTUTZHDEU-VKHMYHEASA-N,organic,yes,A
+PM6,F01,Gly-Thr,Nitrogen (peptide),PMC0424,OLIFSFOFKGKIRH-WUJLRWPWSA-N,organic,yes,A
+PM6,F02,Gly-Trp,Nitrogen (peptide),PMC0425,AJHCSUXXECOXOY-NSHDSACASA-N,organic,yes,A
+PM6,F03,Gly-Tyr,Nitrogen (peptide),PMC0426,XBGGUPMXALFZOT-VIFPVBQESA-N,organic,yes,A
+PM6,F04,Gly-Val,Nitrogen (peptide),PMC0427,STKYPAFSDFAEPH-LURJTMIESA-N,organic,yes,A
+PM6,F05,His-Asp,Nitrogen (peptide),PMC0428,MDCTVRUPVLZSPG-BQBZGAKWSA-N,organic,yes,A
+PM6,F06,His-Gly,Nitrogen (peptide),PMC0429,LYCVKHSJGDMDLM-LURJTMIESA-N,organic,yes,A
+PM6,F07,His-Leu,Nitrogen (peptide),PMC0430,MMFKFJORZBJVNF-UWVGGRQHSA-N,organic,yes,A
+PM6,F08,His-Lys,Nitrogen (peptide),PMC0431,CZVQSYNVUHAILZ-UWVGGRQHSA-N,organic,yes,A
+PM6,F09,His-Met,Nitrogen (peptide),PMC0432,AYIZHKDZYOSOGY-IUCAKERBSA-N,organic,yes,A
+PM6,F10,His-Pro,Nitrogen (peptide),PMC0433,LNCFUHAPNTYMJB-IUCAKERBSA-N,organic,yes,A
+PM6,F11,His-Ser,Nitrogen (peptide),PMC0434,KRBMQYPTDYSENE-BQBZGAKWSA-N,organic,yes,A
+PM6,F12,His-Trp,Nitrogen (peptide),PMC0435,FBTYOQIYBULKEH-ZFWWWQNUSA-N,organic,yes,A
+PM6,G01,His-Tyr,Nitrogen (peptide),PMC0436,HTOOKGDPMXSJSY-STQMWFEESA-N,organic,yes,A
+PM6,G02,His-Val,Nitrogen (peptide),PMC0437,VLDVBZICYBVQHB-IUCAKERBSA-N,organic,yes,A
+PM6,G03,Ile-Ala,Nitrogen (peptide),PMC0438,RCFDOSNHHZGBOY-ACZMJKKPSA-N,organic,yes,A
+PM6,G04,Ile-Arg,Nitrogen (peptide),PMC0439,HYXQKVOADYPQEA-CIUDSAMLSA-N,organic,yes,A
+PM6,G05,Ile-Gln,Nitrogen (peptide),PMC0440,CNPNWGHRMBQHBZ-ZKWXMUAHSA-N,organic,yes,A
+PM6,G06,Ile-Gly,Nitrogen (peptide),PMC0441,UCGDDTHMMVWVMV-FSPLSTOPSA-N,organic,yes,A
+PM6,G07,Ile-His,Nitrogen (peptide),PMC0442,QNBYCZTZNOVDMI-HGNGGELXSA-N,organic,yes,A
+PM6,G08,Ile-Ile,Nitrogen (peptide),PMC0443,BCVIOZZGJNOEQS-XKNYDFJKSA-N,organic,yes,A
+PM6,G09,Ile-Met,Nitrogen (peptide),PMC0444,TUYOFUHICRWDGA-CIUDSAMLSA-N,organic,yes,A
+PM6,G10,Ile-Phe,Nitrogen (peptide),PMC0445,WMDZARSFSMZOQO-DRZSPHRISA-N,organic,yes,A
+PM6,G11,Ile-Pro,Nitrogen (peptide),PMC0446,BBIXOODYWPFNDT-CIUDSAMLSA-N,organic,yes,A
+PM6,G12,Ile-Ser,Nitrogen (peptide),PMC0447,TWVKGYNQQAUNRN-ACZMJKKPSA-N,organic,yes,A
+PM6,H01,Ile-Trp,Nitrogen (peptide),PMC0448,BVRPESWOSNFUCJ-LKTVYLICSA-N,organic,yes,A
+PM6,H02,Ile-Tyr,Nitrogen (peptide),PMC0449,MUFXDFWAJSPHIQ-XDTLVQLUSA-N,organic,yes,A
+PM6,H03,Ile-Val,Nitrogen (peptide),PMC0450,BCXBIONYYJCSDF-CIUDSAMLSA-N,organic,yes,A
+PM6,H04,Leu-Ala,Nitrogen (peptide),PMC0451,HSQGMTRYSIHDAC-BQBZGAKWSA-N,organic,yes,A
+PM6,H05,Leu-Arg,Nitrogen (peptide),PMC0452,SENJXOPIZNYLHU-IUCAKERBSA-N,organic,yes,A
+PM6,H06,Leu-Asp,Nitrogen (peptide),PMC0453,DVCSNHXRZUVYAM-BQBZGAKWSA-N,organic,yes,A
+PM6,H07,Leu-Glu,Nitrogen (peptide),PMC0454,NFNVDJGXRFEYTK-YUMQZZPRSA-N,organic,yes,A
+PM6,H08,Leu-Gly,Nitrogen (peptide),PMC0455,LESXFEZIFXFIQR-LURJTMIESA-N,organic,yes,A
+PM6,H09,Leu-Ile,Nitrogen (peptide),PMC0456,AZLASBBHHSLQDB-GUBZILKMSA-N,organic,yes,A
+PM6,H10,Leu-Leu,Nitrogen (peptide),PMC0457,LCPYQJIKPJDLLB-UWVGGRQHSA-N,organic,yes,A
+PM6,H11,Leu-Met,Nitrogen (peptide),PMC0458,NTISAKGPIGTIJJ-IUCAKERBSA-N,organic,yes,A
+PM6,H12,Leu-Phe,Nitrogen (peptide),PMC0459,KFKWRHQBZQICHA-STQMWFEESA-N,organic,yes,A
+PM7,A03,Leu-Ser,Nitrogen (peptide),PMC0460,XGDCYUQSFDQISZ-BQBZGAKWSA-N,organic,yes,A
+PM7,A04,Leu-Trp,Nitrogen (peptide),PMC0461,BQVUABVGYYSDCJ-ZFWWWQNUSA-N,organic,yes,A
+PM7,A05,Leu-Val,Nitrogen (peptide),PMC0462,MDSUKZSLOATHMH-IUCAKERBSA-N,organic,yes,A
+PM7,A06,Lys-Ala,Nitrogen (peptide),PMC0463,QOOWRKBDDXQRHC-BQBZGAKWSA-N,organic,yes,A
+PM7,A07,Lys-Arg,Nitrogen (peptide),PMC0464,NPBGTPKLVJEOBE-IUCAKERBSA-N,organic,yes,A
+PM7,A08,Lys-Glu,Nitrogen (peptide),PMC0465,UGTZHPSKYRIGRJ-YUMQZZPRSA-N,organic,yes,A
+PM7,A09,Lys-Ile,Nitrogen (peptide),PMC0466,FMIIKPHLJKUXGE-GUBZILKMSA-N,organic,yes,A
+PM7,A10,Lys-Leu,Nitrogen (peptide),PMC0467,ATIPDCIQTUXABX-UWVGGRQHSA-N,organic,yes,A
+PM7,A11,Lys-Lys,Nitrogen (peptide),PMC0468,NVGBPTNZLWRQSY-UWVGGRQHSA-N,organic,yes,A
+PM7,A12,Lys-Phe,Nitrogen (peptide),PMC0469,QCZYYEFXOBKCNQ-STQMWFEESA-N,organic,yes,A
+PM7,B01,Lys-Pro,Nitrogen (peptide),PMC0470,AIXUQKMMBQJZCU-IUCAKERBSA-N,organic,yes,A
+PM7,B02,Lys-Ser,Nitrogen (peptide),PMC0471,YSZNURNVYFUEHC-BQBZGAKWSA-N,organic,yes,A
+PM7,B03,Lys-Thr,Nitrogen (peptide),PMC0472,ZOKVLMBYDSIDKG-CSMHCCOUSA-N,organic,yes,A
+PM7,B04,Lys-Trp,Nitrogen (peptide),PMC0473,RVKIPWVMZANZLI-ZFWWWQNUSA-N,organic,yes,A
+PM7,B05,Lys-Tyr,Nitrogen (peptide),PMC0474,MYTOTTSMVMWVJN-STQMWFEESA-N,organic,yes,A
+PM7,B06,Lys-Val,Nitrogen (peptide),PMC0475,YQAIUOWPSUOINN-IUCAKERBSA-N,organic,yes,A
+PM7,B07,Met-Arg,Nitrogen (peptide),PMC0476,UASDAHIAHBRZQV-YUMQZZPRSA-N,organic,yes,A
+PM7,B08,Met-Asp,Nitrogen (peptide),PMC0477,QTZXSYBVOSXBEJ-WDSKDSINSA-N,organic,yes,A
+PM7,B09,Met-Gln,Nitrogen (peptide),PMC0478,MUMXFARPYQTTSL-BQBZGAKWSA-N,organic,yes,A
+PM7,B10,Met-Glu,Nitrogen (peptide),PMC0479,ADHNYKZHPOEULM-BQBZGAKWSA-N,organic,yes,A
+PM7,B11,Met-Gly,Nitrogen (peptide),PMC0480,QXOHLNCNYLGICT-YFKPBYRVSA-N,organic,yes,A
+PM7,B12,Met-His,Nitrogen (peptide),PMC0481,MWAYJIAKVUBKKP-IUCAKERBSA-N,organic,yes,A
+PM7,C01,Met-Ile,Nitrogen (peptide),PMC0482,OGGRSJFVXREKOR-CIUDSAMLSA-N,organic,yes,A
+PM7,C02,Met-Leu,Nitrogen (peptide),PMC0483,PBOUVYGPDSARIS-IUCAKERBSA-N,organic,yes,A
+PM7,C03,Met-Lys,Nitrogen (peptide),PMC0484,IMTUWVJPCQPJEE-IUCAKERBSA-N,organic,yes,A
+PM7,C04,Met-Met,Nitrogen (peptide),PMC0485,ZYTPOUNUXRBYGW-YUMQZZPRSA-N,organic,yes,A
+PM7,C05,Met-Phe,Nitrogen (peptide),PMC0486,HGCNKOLVKRAVHD-RYUDHWBXSA-N,organic,yes,A
+PM7,C06,Met-Pro,Nitrogen (peptide),PMC0487,DZMGFGQBRYWJOR-YUMQZZPRSA-N,organic,yes,A
+PM7,C07,Met-Trp,Nitrogen (peptide),PMC0488,XYVRXLDSCKEYES-JSGCOSHPSA-N,organic,yes,A
+PM7,C08,Met-Val,Nitrogen (peptide),PMC0489,BJFJQOMZCSHBMY-YUMQZZPRSA-N,organic,yes,A
+PM7,C09,Phe-Ala,Nitrogen (peptide),PMC0490,MIDZLCFIAINOQN-WPRPVWTQSA-N,organic,yes,A
+PM7,C10,Phe-Gly,Nitrogen (peptide),PMC0491,GLUBLISJVJFHQS-VIFPVBQESA-N,organic,yes,A
+PM7,C11,Phe-Ile,Nitrogen (peptide),PMC0492,JWBLQDDHSDGEGR-DRZSPHRISA-N,organic,yes,A
+PM7,C12,Phe-Phe,Nitrogen (peptide),PMC0493,GKZIWHRNKRBEOH-HOTGVXAUSA-N,organic,yes,A
+PM7,D01,Phe-Pro,Nitrogen (peptide),PMC0494,WEQJQNWXCSUVMA-RYUDHWBXSA-N,organic,yes,A
+PM7,D02,Phe-Ser,Nitrogen (peptide),PMC0495,ROHDXJUFQVRDAV-UWVGGRQHSA-N,organic,yes,A
+PM7,D03,Phe-Trp,Nitrogen (peptide),PMC0496,JMCOUWKXLXDERB-WMZOPIPTSA-N,organic,yes,A
+PM7,D04,Pro-Ala,Nitrogen (peptide),PMC0497,FELJDCNGZFDUNR-WDSKDSINSA-N,organic,yes,A
+PM7,D05,Pro-Asp,Nitrogen (peptide),PMC0498,GLEOIKLQBZNKJZ-WDSKDSINSA-N,organic,yes,A
+PM7,D06,Pro-Gln,Nitrogen (peptide),PMC0499,SHAQGFGGJSLLHE-BQBZGAKWSA-N,organic,yes,A
+PM7,D07,Pro-Gly,Nitrogen (peptide),PMC0500,RNKSNIBMTUYWSH-YFKPBYRVSA-N,organic,yes,A
+PM7,D08,Pro-Hyp,Nitrogen (peptide),PMC0501,ONPXCLZMBSJLSP-CSMHCCOUSA-N,organic,yes,A
+PM7,D09,Pro-Leu,Nitrogen (peptide),PMC0502,ZKQOUHVVXABNDG-IUCAKERBSA-N,organic,yes,A
+PM7,D10,Pro-Phe,Nitrogen (peptide),PMC0503,IWIANZLCJVYEFX-RYUDHWBXSA-N,organic,yes,A
+PM7,D11,Pro-Pro,Nitrogen (peptide),PMC0504,RWCOTTLHDJWHRS-YUMQZZPRSA-N,organic,yes,A
+PM7,D12,Pro-Tyr,Nitrogen (peptide),PMC0505,OIDKVWTWGDWMHY-RYUDHWBXSA-N,organic,yes,A
+PM7,E01,Ser-Ala,Nitrogen (peptide),PMC0506,SSJMZMUVNKEENT-IMJSIDKUSA-N,organic,yes,A
+PM7,E02,Ser-Gly,Nitrogen (peptide),PMC0507,WOUIMBGNEUWXQG-VKHMYHEASA-N,organic,yes,A
+PM7,E03,Ser-His,Nitrogen (peptide),PMC0508,YZMPDHTZJJCGEI-BQBZGAKWSA-N,organic,yes,A
+PM7,E04,Ser-Leu,Nitrogen (peptide),PMC0509,NFDYGNFETJVMSE-BQBZGAKWSA-N,organic,yes,A
+PM7,E05,Ser-Met,Nitrogen (peptide),PMC0510,PBUXMVYWOSKHMF-WDSKDSINSA-N,organic,yes,A
+PM7,E06,Ser-Phe,Nitrogen (peptide),PMC0511,PPQRSMGDOHLTBE-UWVGGRQHSA-N,organic,yes,A
+PM7,E07,Ser-Pro,Nitrogen (peptide),PMC0512,WBAXJMCUFIXCNI-WDSKDSINSA-N,organic,yes,A
+PM7,E08,Ser-Ser,Nitrogen (peptide),PMC0513,XZKQVQKUZMAADP-IMJSIDKUSA-N,organic,yes,A
+PM7,E09,Ser-Tyr,Nitrogen (peptide),PMC0514,MALNXHYEPCSPPU-UWVGGRQHSA-N,organic,yes,A
+PM7,E10,Ser-Val,Nitrogen (peptide),PMC0515,ILVGMCVCQBJPSH-WDSKDSINSA-N,organic,yes,A
+PM7,E11,Thr-Ala,Nitrogen (peptide),PMC0516,VPZKQTYZIVOJDV-LMVFSUKVSA-N,organic,yes,A
+PM7,E12,Thr-Arg,Nitrogen (peptide),PMC0517,HYLXOQURIOCKIH-VQVTYTSYSA-N,organic,yes,A
+PM7,F01,Thr-Glu,Nitrogen (peptide),PMC0518,BECPPKYKPSRKCP-ZDLURKLDSA-N,organic,yes,A
+PM7,F02,Thr-Gly,Nitrogen (peptide),PMC0519,BIYXEUAFGLTAEM-WUJLRWPWSA-N,organic,yes,A
+PM7,F03,Thr-Leu,Nitrogen (peptide),PMC0520,BQBCIBCLXBKYHW-CSMHCCOUSA-N,organic,yes,A
+PM7,F04,Thr-Met,Nitrogen (peptide),PMC0521,APIDTRXFGYOLLH-VQVTYTSYSA-N,organic,yes,A
+PM7,F05,Thr-Pro,Nitrogen (peptide),PMC0522,QOLYAJSZHIJCTO-VQVTYTSYSA-N,organic,yes,A
+PM7,F06,Trp-Ala,Nitrogen (peptide),PMC0523,OHGNSVACHBZKSS-KWQFWETISA-N,organic,yes,A
+PM7,F07,Trp-Arg,Nitrogen (peptide),PMC0524,LCPVBXOHXMBLFW-JSGCOSHPSA-N,organic,yes,A
+PM7,F08,Trp-Asp,Nitrogen (peptide),PMC0525,PEEAINPHPNDNGE-JQWIXIFHSA-N,organic,yes,A
+PM7,F09,Trp-Glu,Nitrogen (peptide),PMC0526,PWIQCLSQVQBOQV-AAEUAGOBSA-N,organic,yes,A
+PM7,F10,Trp-Gly,Nitrogen (peptide),PMC0527,UYKREHOKELZSPB-JTQLQIEISA-N,organic,yes,A
+PM7,F11,Trp-Leu,Nitrogen (peptide),PMC0528,LYMVXFSTACVOLP-ZFWWWQNUSA-N,organic,yes,A
+PM7,F12,Trp-Lys,Nitrogen (peptide),PMC0529,DZHDVYLBNKMLMB-ZFWWWQNUSA-N,organic,yes,A
+PM7,G01,Trp-Phe,Nitrogen (peptide),PMC0530,IMMPMHKLUUZKAZ-WMZOPIPTSA-N,organic,yes,A
+PM7,G02,Trp-Ser,Nitrogen (peptide),PMC0531,MYVYPSWUSKCCHG-JQWIXIFHSA-N,organic,yes,A
+PM7,G03,Trp-Trp,Nitrogen (peptide),PMC0532,NQIHMZLGCZNZBN-PXNSSMCTSA-N,organic,yes,A
+PM7,G04,Trp-Tyr,Nitrogen (peptide),PMC0533,TYYLDKGBCJGJGW-WMZOPIPTSA-N,organic,yes,A
+PM7,G05,Tyr-Ala,Nitrogen (peptide),PMC0534,NLKUJNGEGZDXGO-XVKPBYJWSA-N,organic,yes,A
+PM7,G06,Tyr-Gln,Nitrogen (peptide),PMC0535,UBAQSAUDKMIEQZ-QWRGUYRKSA-N,organic,yes,A
+PM7,G07,Tyr-Glu,Nitrogen (peptide),PMC0536,PDSLRCZINIDLMU-QWRGUYRKSA-N,organic,yes,A
+PM7,G08,Tyr-Gly,Nitrogen (peptide),PMC0537,HPYDSVWYXXKHRD-VIFPVBQESA-N,organic,yes,A
+PM7,G09,Tyr-His,Nitrogen (peptide),PMC0538,ZQOOYCZQENFIMC-STQMWFEESA-N,organic,yes,A
+PM7,G10,Tyr-Leu,Nitrogen (peptide),PMC0539,AUEJLPRZGVVDNU-STQMWFEESA-N,organic,yes,A
+PM7,G11,Tyr-Lys,Nitrogen (peptide),PMC0540,AOLHUMAVONBBEZ-STQMWFEESA-N,organic,yes,A
+PM7,G12,Tyr-Phe,Nitrogen (peptide),PMC0541,CGWAPUBOXJWXMS-HOTGVXAUSA-N,organic,yes,A
+PM7,H01,Tyr-Trp,Nitrogen (peptide),PMC0542,BMPPMAOOKQJYIP-WMZOPIPTSA-N,organic,yes,A
+PM7,H02,Tyr-Tyr,Nitrogen (peptide),PMC0543,JAQGKXUEKGKTKX-HOTGVXAUSA-N,organic,yes,A
+PM7,H03,Val-Arg,Nitrogen (peptide),PMC0544,IBIDRSSEHFLGSD-YUMQZZPRSA-N,organic,yes,A
+PM7,H04,Val-Asn,Nitrogen (peptide),PMC0545,WITCOKQIPFWQQD-FSPLSTOPSA-N,organic,yes,A
+PM7,H05,Val-Asp,Nitrogen (peptide),PMC0546,OBTCMSPFOITUIJ-FSPLSTOPSA-N,organic,yes,A
+PM7,H06,Val-Gly,Nitrogen (peptide),PMC0547,IOUPEELXVYPCPG-LURJTMIESA-N,organic,yes,A
+PM7,H07,Val-His,Nitrogen (peptide),PMC0548,BNQVUHQWZGTIBX-IUCAKERBSA-N,organic,yes,A
+PM7,H08,Val-Ile,Nitrogen (peptide),PMC0549,PNVLWFYAPWAQMU-CIUDSAMLSA-N,organic,yes,A
+PM7,H09,Val-Leu,Nitrogen (peptide),PMC0550,XCTHZFGSVQBHBW-IUCAKERBSA-N,organic,yes,A
+PM7,H10,Val-Tyr,Nitrogen (peptide),PMC0551,VEYJKJORLPYVLO-RYUDHWBXSA-N,organic,yes,A
+PM7,H11,Val-Val,Nitrogen (peptide),PMC0552,KRNYOVHEKOBTEF-YUMQZZPRSA-N,organic,yes,A
+PM7,H12,γ-Glu-Gly,Nitrogen (peptide),PMC0553,ACIJGUBIMXQCMF-BYPYZUCNSA-N,organic,yes,A
+PM8,A03,Ala-Asp,Nitrogen (peptide),PMC0235,XAEWTDMGFGHWFK-IMJSIDKUSA-N,organic,yes,A
+PM8,A04,Ala-Gln,Nitrogen (peptide),PMC0236,HJCMDXDYPOUFDY-WHFBIAKZSA-N,organic,yes,A
+PM8,A05,Ala-Ile,Nitrogen (peptide),PMC0554,ZSOICJZJSRWNHX-ACZMJKKPSA-N,organic,yes,A
+PM8,A06,Ala-Met,Nitrogen (peptide),PMC0555,FSHURBQASBLAPO-WDSKDSINSA-N,organic,yes,A
+PM8,A07,Ala-Val,Nitrogen (peptide),PMC0556,LIWMQSWFLXEGMA-WDSKDSINSA-N,organic,yes,A
+PM8,A08,Asp-Ala,Nitrogen (peptide),PMC0557,DVUFTQLHHHJEMK-IMJSIDKUSA-N,organic,yes,A
+PM8,A09,Asp-Gln,Nitrogen (peptide),PMC0558,GSMPSRPMQQDRIB-WHFBIAKZSA-N,organic,yes,A
+PM8,A10,Asp-Gly,Nitrogen (peptide),PMC0559,JHFNSBBHKSZXKB-VKHMYHEASA-N,organic,yes,A
+PM8,A11,Glu-Ala,Nitrogen (peptide),PMC0560,JZDHUJAFXGNDSB-WHFBIAKZSA-N,organic,yes,A
+PM8,A12,Gly-Asn,Nitrogen (peptide),PMC0241,FUESBOMYALLFNI-VKHMYHEASA-N,organic,yes,A
+PM8,B01,Gly-Asp,Nitrogen (peptide),PMC0060,SCCPDJAQCXWPTF-VKHMYHEASA-N,organic,yes,A
+PM8,B02,Gly-Ile,Nitrogen (peptide),PMC0561,KGVHCTWYMPWEGN-FSPLSTOPSA-N,organic,yes,A
+PM8,B03,His-Ala,Nitrogen (peptide),PMC0562,FRJIAZKQGSCKPQ-FSPLSTOPSA-N,organic,yes,A
+PM8,B04,His-Glu,Nitrogen (peptide),PMC0563,VHOLZZKNEBBHTH-YUMQZZPRSA-N,organic,yes,A
+PM8,B05,His-His,Nitrogen (peptide),PMC0564,SGCGMORCWLEJNZ-UWVGGRQHSA-N,organic,yes,A
+PM8,B06,Ile-Asn,Nitrogen (peptide),PMC0565,HZYHBDVRCBDJJV-HAFWLYHUSA-N,organic,yes,A
+PM8,B07,Ile-Leu,Nitrogen (peptide),PMC0566,JWBXCSQZLLIOCI-GUBZILKMSA-N,organic,yes,A
+PM8,B08,Leu-Asn,Nitrogen (peptide),PMC0567,MLTRLIITQPXHBJ-BQBZGAKWSA-N,organic,yes,A
+PM8,B09,Leu-His,Nitrogen (peptide),PMC0568,XWOBNBRUDDUEEY-UWVGGRQHSA-N,organic,yes,A
+PM8,B10,Leu-Pro,Nitrogen (peptide),PMC0569,VTJUNIYRYIAIHF-IUCAKERBSA-N,organic,yes,A
+PM8,B11,Leu-Tyr,Nitrogen (peptide),PMC0570,LHSGPCFBGJHPCY-STQMWFEESA-N,organic,yes,A
+PM8,B12,Lys-Asp,Nitrogen (peptide),PMC0571,CIOWSLJGLSUOME-BQBZGAKWSA-N,organic,yes,A
+PM8,C01,Lys-Gly,Nitrogen (peptide),PMC0572,HGNRJCINZYHNOU-LURJTMIESA-N,organic,yes,A
+PM8,C02,Lys-Met,Nitrogen (peptide),PMC0573,XBZOQGHZGQLEQO-IUCAKERBSA-N,organic,yes,A
+PM8,C03,Met-Thr,Nitrogen (peptide),PMC0574,KAKJTZWHIUWTTD-VQVTYTSYSA-N,organic,yes,A
+PM8,C04,Met-Tyr,Nitrogen (peptide),PMC0575,PESQCPHRXOFIPX-RYUDHWBXSA-N,organic,yes,A
+PM8,C05,Phe-Asp,Nitrogen (peptide),PMC0576,HWMGTNOVUDIKRE-UWVGGRQHSA-N,organic,yes,A
+PM8,C06,Phe-Glu,Nitrogen (peptide),PMC0577,JXWLMUIXUXLIJR-QWRGUYRKSA-N,organic,yes,A
+PM8,C07,Gln-Glu,Nitrogen (peptide),PMC0578,OWOFCNWTMWOOJJ-WDSKDSINSA-N,organic,yes,A
+PM8,C08,Phe-Met,Nitrogen (peptide),PMC0579,PYOHODCEOHCZBM-RYUDHWBXSA-N,organic,yes,A
+PM8,C09,Phe-Tyr,Nitrogen (peptide),PMC0580,FSXRLASFHBWESK-HOTGVXAUSA-N,organic,yes,A
+PM8,C10,Phe-Val,Nitrogen (peptide),PMC0581,IEHDJWSAXBGJIP-RYUDHWBXSA-N,organic,yes,A
+PM8,C11,Pro-Arg,Nitrogen (peptide),PMC0582,HMNSRTLZAJHSIK-YUMQZZPRSA-N,organic,yes,A
+PM8,C12,Pro-Asn,Nitrogen (peptide),PMC0583,JQOHKCDMINQZRV-WDSKDSINSA-N,organic,yes,A
+PM8,D01,Pro-Glu,Nitrogen (peptide),PMC0584,QLROSWPKSBORFJ-BQBZGAKWSA-N,organic,yes,A
+PM8,D02,Pro-Ile,Nitrogen (peptide),PMC0585,OCYROESYHWUPBP-CIUDSAMLSA-N,organic,yes,A
+PM8,D03,Pro-Lys,Nitrogen (peptide),PMC0586,RVQDZELMXZRSSI-IUCAKERBSA-N,organic,yes,A
+PM8,D04,Pro-Ser,Nitrogen (peptide),PMC0587,AFWBWPCXSWUCLB-WDSKDSINSA-N,organic,yes,A
+PM8,D05,Pro-Trp,Nitrogen (peptide),PMC0588,UEKYKRQIAQHOOZ-KBPBESRZSA-N,organic,yes,A
+PM8,D06,Pro-Val,Nitrogen (peptide),PMC0589,AWJGUZSYVIVZGP-YUMQZZPRSA-N,organic,yes,A
+PM8,D07,Ser-Asn,Nitrogen (peptide),PMC0590,LTFSLKWFMWZEBD-IMJSIDKUSA-N,organic,yes,A
+PM8,D08,Ser-Asp,Nitrogen (peptide),PMC0591,VBKBDLMWICBSCY-IMJSIDKUSA-N,organic,yes,A
+PM8,D09,Ser-Gln,Nitrogen (peptide),PMC0592,UJTZHGHXJKIAOS-WHFBIAKZSA-N,organic,yes,A
+PM8,D10,Ser-Glu,Nitrogen (peptide),PMC0593,LAFKUZYWNCHOHT-WHFBIAKZSA-N,organic,yes,A
+PM8,D11,Thr-Asp,Nitrogen (peptide),PMC0594,IOWJRKAVLALBQB-IWGUZYHVSA-N,organic,yes,A
+PM8,D12,Thr-Gln,Nitrogen (peptide),PMC0595,BWUHENPAEMNGQJ-ZDLURKLDSA-N,organic,yes,A
+PM8,E01,Thr-Phe,Nitrogen (peptide),PMC0596,IQHUITKNHOKGFC-MIMYLULJSA-N,organic,yes,A
+PM8,E02,Thr-Ser,Nitrogen (peptide),PMC0597,GXDLGHLJTHMDII-WISUUJSJSA-N,organic,yes,A
+PM8,E03,Trp-Val,Nitrogen (peptide),PMC0598,LWFWZRANSFAJDR-JSGCOSHPSA-N,organic,yes,A
+PM8,E04,Tyr-Ile,Nitrogen (peptide),PMC0599,QJKMCQRFHJRIPU-XDTLVQLUSA-N,organic,yes,A
+PM8,E05,Tyr-Val,Nitrogen (peptide),PMC0600,OYOQKMOWUDVWCR-RYUDHWBXSA-N,organic,yes,A
+PM8,E06,Val-Ala,Nitrogen (peptide),PMC0601,HSRXSKHRSXRCFC-WDSKDSINSA-N,organic,yes,A
+PM8,E07,Val-Gln,Nitrogen (peptide),PMC0602,XXDVDTMEVBYRPK-XPUUQOCRSA-N,organic,yes,A
+PM8,E08,Val-Glu,Nitrogen (peptide),PMC0603,UPJONISHZRADBH-XPUUQOCRSA-N,organic,yes,A
+PM8,E09,Val-Lys,Nitrogen (peptide),PMC0604,JKHXYJKMNSSFFL-IUCAKERBSA-N,organic,yes,A
+PM8,E10,Val-Met,Nitrogen (peptide),PMC0605,YSGSDAIMSCVPHG-YUMQZZPRSA-N,organic,yes,A
+PM8,E11,Val-Phe,Nitrogen (peptide),PMC0606,GJNDXQBALKCYSZ-RYUDHWBXSA-N,organic,yes,A
+PM8,E12,Val-Pro,Nitrogen (peptide),PMC0607,GIAZPLMMQOERPN-YUMQZZPRSA-N,organic,yes,A
+PM8,F01,Val-Ser,Nitrogen (peptide),PMC0608,STTYIMSDIYISRG-WDSKDSINSA-N,organic,yes,A
+PM8,F02,β-Ala-Ala,Nitrogen (peptide),PMC0609,OSOCQWFTTAPWEK-BYPYZUCNSA-N,organic,yes,A
+PM8,F03,β-Ala-Gly,Nitrogen (peptide),PMC0610,QDHYJVJAGQLHBA-UHFFFAOYSA-N,organic,yes,A
+PM8,F04,β-Ala-His,Nitrogen (peptide),PMC0611,CQOVPNPJLQNMDC-ZETCQYMHSA-N,organic,yes,A
+PM8,F05,Met-β-Ala,Nitrogen (peptide),PMC0612,ANKIAKMHIAGBNN-LURJTMIESA-N,organic,yes,A
+PM8,F06,β-Ala-Phe,Nitrogen (peptide),PMC0613,FLJLAJANCPPHDW-JTQLQIEISA-N,organic,yes,A
+PM8,F07,D-Ala-D-Ala,Nitrogen (peptide),PMC0614,DEFJQIDDEAULHB-QWWZWVQMSA-N,organic,yes,A
+PM8,F08,D-Ala-Gly,Nitrogen (peptide),PMC0615,CXISPYVYMQWFLE-GSVOUGTGSA-N,organic,yes,A
+PM8,F09,D-Ala-Leu,Nitrogen (peptide),PMC0616,RDIKFPRVLJLMER-RQJHMYQMSA-N,organic,yes,A
+PM8,F10,D-Leu-D-Leu,Nitrogen (peptide),PMC0617,LCPYQJIKPJDLLB-NXEZZACHSA-N,organic,yes,A
+PM8,F11,D-Leu-Gly,Nitrogen (peptide),PMC0618,LESXFEZIFXFIQR-ZCFIWIBFSA-N,organic,yes,A
+PM8,F12,D-Leu-Tyr,Nitrogen (peptide),PMC0619,LHSGPCFBGJHPCY-OLZOCXBDSA-N,organic,yes,A
+PM8,G01,γ-Glu-Gly,Nitrogen (peptide),PMC0553,ACIJGUBIMXQCMF-BYPYZUCNSA-N,organic,yes,A
+PM8,G02,γ-D-Glu-Gly,Nitrogen (peptide),PMC0620,ACIJGUBIMXQCMF-SCSAIBSYSA-N,organic,yes,A
+PM8,G03,Gly-D-Ala,Nitrogen (peptide),PMC0621,VPZXBVLAVMBEQI-GSVOUGTGSA-N,organic,yes,A
+PM8,G04,Gly-D-Asp,Nitrogen (peptide),PMC0622,SCCPDJAQCXWPTF-GSVOUGTGSA-N,organic,yes,A
+PM8,G05,Gly-D-Ser,Nitrogen (peptide),PMC0623,BCCRXDTUTZHDEU-GSVOUGTGSA-N,organic,yes,A
+PM8,G06,Gly-D-Thr,Nitrogen (peptide),PMC0624,OLIFSFOFKGKIRH-WVZVXSGGSA-N,organic,yes,A
+PM8,G07,Gly-D-Val,Nitrogen (peptide),PMC0625,STKYPAFSDFAEPH-ZCFIWIBFSA-N,organic,yes,A
+PM8,G08,Leu-β-Ala,Nitrogen (peptide),PMC0626,CFXOQFNBROAEHM-ZETCQYMHSA-N,organic,yes,A
+PM8,G09,Leu-D-Leu,Nitrogen (peptide),PMC0627,LCPYQJIKPJDLLB-VHSXEESVSA-N,organic,yes,A
+PM8,G10,Phe-β-Ala,Nitrogen (peptide),PMC0628,DJOQXEVNENIIIV-JTQLQIEISA-N,organic,yes,A
+PM8,G11,Ala-Ala-Ala,Nitrogen (peptide),PMC0629,BYXHQQCXAJARLQ-ZLUOBGJFSA-N,organic,yes,A
+PM8,G12,D-Ala-Gly-Gly,Nitrogen (peptide),PMC0630,VGPWRRFOPXVGOH-SCSAIBSYSA-N,organic,yes,A
+PM8,H01,Gly-Gly-Ala,Nitrogen (peptide),PMC0631,CCQOOWAONKGYKQ-BYPYZUCNSA-N,organic,yes,A
+PM8,H02,Gly-Gly-D-Leu,Nitrogen (peptide),PMC0632,XPJBQTCXPJNIFE-SSDOTTSWSA-N,organic,yes,A
+PM8,H03,Gly-Gly-Gly,Nitrogen (peptide),PMC0633,XKUKSGPZAADMRA-UHFFFAOYSA-N,organic,yes,A
+PM8,H04,Gly-Gly-Ile,Nitrogen (peptide),PMC0634,XMPXVJIDADUOQB-RCOVLWMOSA-N,organic,yes,A
+PM8,H05,Gly-Gly-Leu,Nitrogen (peptide),PMC0635,XPJBQTCXPJNIFE-ZETCQYMHSA-N,organic,yes,A
+PM8,H06,Gly-Gly-Phe,Nitrogen (peptide),PMC0636,KAJAOGBVWCYGHZ-JTQLQIEISA-N,organic,yes,A
+PM8,H07,Val-Tyr-Val,Nitrogen (peptide),PMC0637,ZNGPROMGGGFOAA-JYJNAYRXSA-N,organic,yes,A
+PM8,H08,Gly-Phe-Phe,Nitrogen (peptide),PMC0638,FEUPVVCGQLNXNP-IRXDYDNUSA-N,organic,yes,A
+PM8,H09,Leu-Gly-Gly,Nitrogen (peptide),PMC0639,VWHGTYCRDRBSFI-ZETCQYMHSA-N,organic,yes,A
+PM8,H10,Leu-Leu-Leu,Nitrogen (peptide),PMC0640,DNDWZFHLZVYOGF-KKUMJFAQSA-N,organic,yes,A
+PM8,H11,Phe-Gly-Gly,Nitrogen (peptide),PMC0641,NAXPHWZXEXNDIW-JTQLQIEISA-N,organic,yes,A
+PM8,H12,Tyr-Gly-Gly,Nitrogen (peptide),PMC0642,HIINQLBHPIQYHN-JTQLQIEISA-N,organic,yes,A

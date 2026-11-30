@@ -1,0 +1,21 @@
+# Main environment: structures, MORFEUS v2 / xTB descriptors, workbook, ingest, models, tests.
+# Versions are the ones the committed outputs were produced with (2026-11).
+name: template-biolog
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - rdkit=2026.09.1
+  - xtb=6.7.1              # GFN2-xTB binary; must be on PATH (conda puts it in the env's bin)
+  - numpy
+  - pandas=2.3
+  - scipy
+  - scikit-learn=1.9
+  - openpyxl=3.1
+  - pytest
+  - pip
+  - pip:
+      - morfeus-ml==0.8.0
+      - dimorphite_dl==2.1.0
+      # optional, only for 11_model.py --automl:
+      # - autogluon.tabular

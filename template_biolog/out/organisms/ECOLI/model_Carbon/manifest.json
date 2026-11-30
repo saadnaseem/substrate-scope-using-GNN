@@ -1,0 +1,16 @@
+{
+ "organism": "ECOLI",
+ "categories": [
+  "Carbon"
+ ],
+ "n": 179,
+ "grow": 86,
+ "no_grow": 93,
+ "folds": 5,
+ "repeats": 5,
+ "seed": 20261125,
+ "permutations": 20,
+ "automl": false,
+ "sugar_form": "cyclic",
+ "n_reducing_sugars": 37
+}

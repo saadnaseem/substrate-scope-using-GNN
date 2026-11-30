@@ -1,0 +1,16 @@
+{
+ "organism": "SCEREVISIAE",
+ "categories": [
+  "Carbon"
+ ],
+ "n": 179,
+ "grow": 26,
+ "no_grow": 153,
+ "folds": 5,
+ "repeats": 5,
+ "seed": 20261125,
+ "permutations": 20,
+ "automl": false,
+ "sugar_form": "cyclic",
+ "n_reducing_sugars": 37
+}

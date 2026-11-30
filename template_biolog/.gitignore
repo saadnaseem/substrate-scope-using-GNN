@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+# checkpoints of structures replaced by the 2026-11-29 audit, and audit scratch
+runs/superseded/
+runs/audit_recompute/
+# your own filled workbooks (the worked example is kept)
+input/*
+!input/example_ECOLI_SCEREVISIAE.xlsx

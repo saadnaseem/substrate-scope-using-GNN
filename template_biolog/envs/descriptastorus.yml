@@ -1,0 +1,12 @@
+# Second environment, used only by scripts/05_rdkit2d.py (called as a subprocess) for the
+# descriptastorus RDKit2DNormalized features. Point DESCRIPTASTORUS_PY at its python if the env
+# is not ~/miniconda3/envs/chemprop.
+name: chemprop
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit=2025.09.1
+  - pip
+  - pip:
+      - descriptastorus==2.8.0

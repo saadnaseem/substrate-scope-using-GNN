@@ -1,0 +1,12 @@
+﻿plate_id,well,compound,compound_id,y,reason
+PM1,C05,Tween 20,PMC0028,0.0,no descriptors: polymer
+PM1,D05,Tween 40,PMC0040,0.0,no descriptors: polymer
+PM1,E05,Tween 80,PMC0052,0.0,no descriptors: polymer
+PM2A,A02,Chondroitin Sulfate C,PMC0096,0.0,no descriptors: polymer
+PM2A,A06,Dextrin,PMC0100,1.0,no descriptors: polymer
+PM2A,A07,Gelatin,PMC0101,0.0,no descriptors: polymer
+PM2A,A08,Glycogen,PMC0102,0.0,no descriptors: polymer
+PM2A,A09,Inulin,PMC0103,0.0,no descriptors: polymer
+PM2A,A10,Laminarin,PMC0104,0.0,no descriptors: polymer
+PM2A,A11,Mannan,PMC0105,0.0,no descriptors: polymer
+PM2A,A12,Pectin,PMC0106,0.0,no descriptors: polymer

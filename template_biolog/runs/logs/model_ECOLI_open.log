@@ -1,0 +1,18 @@
+ECOLI / Carbon: 178 compounds modelled (86 grow / 92 no-grow), 140 structure groups, 11 wells left out
+  lr   morfeus   ROC-AUC 0.608
+  rf   morfeus   ROC-AUC 0.618
+  lr   rdkit2d   ROC-AUC 0.700
+  rf   rdkit2d   ROC-AUC 0.672
+  lr   combined  ROC-AUC 0.704
+  rf   combined  ROC-AUC 0.688
+      model features  roc_auc_mean  roc_auc_sd  pr_auc_mean  mcc_mean
+   majority        -         0.500       0.000        0.483     0.000
+lr_permuted combined         0.509       0.065          NaN       NaN
+         lr combined         0.704       0.087        0.683     0.253
+         rf combined         0.688       0.088        0.658     0.264
+lr_permuted  morfeus         0.500       0.057          NaN       NaN
+         lr  morfeus         0.608       0.100        0.628     0.123
+         rf  morfeus         0.618       0.088        0.628     0.210
+lr_permuted  rdkit2d         0.510       0.058          NaN       NaN
+         lr  rdkit2d         0.700       0.091        0.686     0.225
+         rf  rdkit2d         0.672       0.081        0.633     0.291
