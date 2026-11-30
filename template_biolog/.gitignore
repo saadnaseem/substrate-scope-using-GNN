@@ -8,3 +8,6 @@ runs/audit_recompute/
 # your own filled workbooks (the worked example is kept)
 input/*
 !input/example_ECOLI_SCEREVISIAE.xlsx
+
+# the repository root ignores every vendor/ folder; this one holds the copied protocol code and must be tracked
+!vendor/
