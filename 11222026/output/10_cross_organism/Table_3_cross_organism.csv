@@ -1,0 +1,25 @@
+Organism,Labels,Compounds,Growth-positive,Model,Random split AUROC (95% CI),Random split AUPRC (95% CI),"Random split per-fold AUROC, median",Random split compounds scored,Tanimoto-cluster split AUROC (95% CI),Tanimoto-cluster split AUPRC (95% CI),"Tanimoto-cluster split per-fold AUROC, median",Tanimoto-cluster split compounds scored
+S. cerevisiae,All plates (merged),271,99,SVM (MORFEUS),0.66 (0.60–0.72),0.53 (0.47–0.60),0.67,266,0.64 (0.58–0.70),0.48 (0.43–0.56),0.65,266
+S. cerevisiae,All plates (merged),271,99,Random forest (MORFEUS),0.67 (0.61–0.73),0.52 (0.46–0.61),0.67,266,0.63 (0.57–0.70),0.49 (0.43–0.58),0.63,266
+S. cerevisiae,All plates (merged),271,99,AutoML (MORFEUS),0.70 (0.64–0.76),0.55 (0.49–0.64),0.70,266,0.65 (0.58–0.71),0.49 (0.43–0.58),0.64,266
+S. cerevisiae,All plates (merged),271,99,Chemprop (graph),0.74 (0.68–0.80),0.67 (0.60–0.74),0.75,271,0.71 (0.65–0.77),0.63 (0.56–0.71),0.73,271
+S. cerevisiae,All plates (merged),271,99,Chemprop + RDKit 2D,0.74 (0.68–0.80),0.65 (0.59–0.73),0.76,271,0.72 (0.66–0.77),0.61 (0.54–0.69),0.73,271
+S. cerevisiae,All plates (merged),271,99,Plate prior (no molecule),0.77 (0.71–0.82),0.60 (0.54–0.68),0.79,271,0.76 (0.71–0.82),0.59 (0.52–0.67),0.80,271
+S. cerevisiae,Carbon plates only,156,20,SVM (MORFEUS),0.66 (0.58–0.74),0.22 (0.17–0.35),0.67,156,0.60 (0.51–0.68),0.18 (0.15–0.27),0.71,156
+S. cerevisiae,Carbon plates only,156,20,Random forest (MORFEUS),0.68 (0.60–0.76),0.20 (0.17–0.30),0.71,156,0.65 (0.55–0.76),0.22 (0.17–0.33),0.82,156
+S. cerevisiae,Carbon plates only,156,20,AutoML (MORFEUS),0.68 (0.58–0.77),0.20 (0.16–0.30),0.71,156,0.67 (0.55–0.78),0.21 (0.16–0.34),0.80,156
+S. cerevisiae,Carbon plates only,156,20,Chemprop (graph),0.65 (0.54–0.76),0.24 (0.18–0.36),0.68,156,0.65 (0.56–0.73),0.26 (0.19–0.40),0.70,156
+S. cerevisiae,Carbon plates only,156,20,Chemprop + RDKit 2D,0.66 (0.55–0.76),0.25 (0.19–0.38),0.67,156,0.68 (0.59–0.76),0.27 (0.20–0.41),0.71,156
+S. cerevisiae,Carbon plates only,156,20,Plate prior (no molecule),0.46 (0.33–0.58),0.12 (0.10–0.16),0.50,156,0.39 (0.26–0.51),0.11 (0.09–0.15),0.37,156
+E. coli Nissle 1917,All plates (merged),182,86,SVM (MORFEUS),0.62 (0.56–0.69),0.58 (0.53–0.66),0.62,182,0.57 (0.50–0.64),0.53 (0.48–0.61),0.61,182
+E. coli Nissle 1917,All plates (merged),182,86,Random forest (MORFEUS),0.67 (0.60–0.74),0.65 (0.58–0.73),0.67,182,0.59 (0.52–0.67),0.55 (0.49–0.63),0.61,182
+E. coli Nissle 1917,All plates (merged),182,86,AutoML (MORFEUS),0.68 (0.61–0.75),0.67 (0.60–0.74),0.67,182,0.62 (0.54–0.69),0.59 (0.52–0.67),0.67,182
+E. coli Nissle 1917,All plates (merged),182,86,Chemprop (graph),0.67 (0.61–0.73),0.61 (0.56–0.69),0.67,182,0.63 (0.56–0.70),0.58 (0.53–0.66),0.65,182
+E. coli Nissle 1917,All plates (merged),182,86,Chemprop + RDKit 2D,0.72 (0.65–0.78),0.68 (0.61–0.76),0.75,182,0.69 (0.62–0.76),0.65 (0.58–0.73),0.71,182
+E. coli Nissle 1917,All plates (merged),182,86,Plate prior (no molecule),0.52 (0.44–0.59),0.48 (0.44–0.56),0.56,182,0.46 (0.38–0.53),0.45 (0.41–0.52),0.53,182
+E. coli Nissle 1917,Carbon plates only,149,64,SVM (MORFEUS),0.62 (0.54–0.69),0.53 (0.47–0.61),0.61,149,0.53 (0.44–0.61),0.47 (0.42–0.55),0.60,149
+E. coli Nissle 1917,Carbon plates only,149,64,Random forest (MORFEUS),0.61 (0.53–0.70),0.53 (0.47–0.62),0.62,149,0.52 (0.44–0.61),0.45 (0.40–0.54),0.58,149
+E. coli Nissle 1917,Carbon plates only,149,64,AutoML (MORFEUS),0.61 (0.53–0.69),0.52 (0.46–0.61),0.60,149,0.51 (0.42–0.59),0.43 (0.38–0.52),0.59,149
+E. coli Nissle 1917,Carbon plates only,149,64,Chemprop (graph),0.63 (0.56–0.69),0.53 (0.48–0.61),0.67,149,0.59 (0.52–0.65),0.48 (0.44–0.55),0.65,149
+E. coli Nissle 1917,Carbon plates only,149,64,Chemprop + RDKit 2D,0.69 (0.61–0.76),0.60 (0.54–0.69),0.73,149,0.66 (0.58–0.73),0.57 (0.50–0.66),0.75,149
+E. coli Nissle 1917,Carbon plates only,149,64,Plate prior (no molecule),0.73 (0.65–0.80),0.61 (0.54–0.71),0.76,149,0.69 (0.61–0.78),0.59 (0.51–0.69),0.76,149

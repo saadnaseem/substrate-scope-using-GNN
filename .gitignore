@@ -108,7 +108,7 @@ analysis/putida/out/within_class_null_LEAKY_AUDIT_*.csv
 # third-party PDFs and spreadsheets that are not ours to redistribute. Ignoring them is a
 # guard, not a decision about their future: `git add -f <path>` still commits any of them
 # deliberately, in a change of their own.
-11222026/
+# (11222026/, the manuscript folder, is now tracked: see 11222026/README.md.)
 literature/
 pm_kit/
 # A local reading aid for the figures (5 MB, images embedded), written by hand rather than by

@@ -1,0 +1,27 @@
+{
+ "selected": {
+  "n_estimators": 500,
+  "min_samples_leaf": 10,
+  "max_features": 0.3,
+  "max_depth": 10,
+  "class_weight": "balanced"
+ },
+ "inner_auroc": 0.47240981136478394,
+ "n_configs": 20,
+ "cell": "rf_morfeus__random__r0f3__perm10",
+ "arm": "rf_morfeus",
+ "split_type": "random",
+ "repeat": 0,
+ "fold": 3,
+ "n_train": 182,
+ "n_test": 44,
+ "features": 39,
+ "inner_seed": 30033,
+ "outer_auroc": 0.493801652892562,
+ "shuffle": 10,
+ "shuffle_seed": 780003,
+ "wall_seconds": 59.2,
+ "files": {
+  "oof.csv": "4f1a14803e4d12051b8d5661cf76e2a9e7da0c8e5b80a8f016adf65f9bd0127f"
+ }
+}

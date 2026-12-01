@@ -1,0 +1,48 @@
+{
+ "cell": "rdkit__S_cerevisiae_merged__random__r3f0",
+ "arm": "rdkit",
+ "variant": "S_cerevisiae_merged",
+ "split_type": "random",
+ "repeat": 3,
+ "fold": 0,
+ "n_outer_train": 217,
+ "n_inner_train": 172,
+ "n_inner_val": 45,
+ "n_test": 54,
+ "selected_config": {
+  "depth": 6,
+  "ffn_num_layers": 2,
+  "dropout": 0.0,
+  "hidden_size": 400
+ },
+ "selected_inner_val_auroc": 0.7972350230414746,
+ "config_at_boundary": {
+  "depth": true,
+  "ffn_num_layers": false,
+  "dropout": true,
+  "hidden_size": false
+ },
+ "n_trials": 20,
+ "n_startup": 10,
+ "ensemble_size": 5,
+ "epochs": 30,
+ "seed": 0,
+ "pytorch_seed_final": 3500,
+ "pytorch_seed_trials": "3000+trial",
+ "inner_seed": 31331,
+ "class_balance": false,
+ "cuda": false,
+ "outer_test_auroc": 0.7102941176470589,
+ "wall_seconds": 456.0,
+ "dataset": "S_cerevisiae_merged",
+ "outer_auroc": 0.7102941176470589,
+ "smoke": false,
+ "local_archive": "<HOME>/gnn_runs/11222026/cross_organism_chemprop/archive/rdkit__S_cerevisiae_merged__random__r3f0",
+ "harness_sha256": "883035df03dd47a8205af1bd2c6c5f7e7054494abd13e3baaecf238eb7600db6",
+ "data_sha256": "7b3ed9d5e947305fa22a89afee284c65f806cd07fe92024834f1c16a5123a7ff",
+ "files": {
+  "oof.csv": "40f80c839554e0bd3d743cbeaf4195c27b630fb646218388e4d3f7c75fe2885c",
+  "preds_full.csv": "b18e498c73e1fb4090cfc3c8a2c92c6b9050e8190be66bcb16e4f84fa550f0ea",
+  "hyperopt_trials.csv": "385aae77cac6c83867bb77402d975c8b22e6e24622848148184d230f219667fa"
+ }
+}

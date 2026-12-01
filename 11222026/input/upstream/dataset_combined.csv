@@ -1,0 +1,227 @@
+inchikey,smiles_canonical,structure_key_flat,compound_name,activity,evidence_group,n_label_rows,provenance_ref
+AAWZDTNXLSGCEK-WYWMIBKRSA-N,O=C(O)[C@]1(O)C[C@@H](O)[C@@H](O)[C@H](O)C1,O=C(O)C1(O)CC(O)C(O)C(O)C1,Quinic Acid,1,biolog,1,label_row=144;workbook_row=147
+AEMRFAOFKBGASW-UHFFFAOYSA-N,O=C(O)CO,O=C(O)CO,Glycolic Acid,0,biolog,1,label_row=64;workbook_row=64
+AGPKZVBTJJNPAG-WHFBIAKZSA-N,CC[C@H](C)[C@H](N)C(=O)O,CCC(C)C(N)C(=O)O,L-Isoleucine | L-isoleucine,1,both,2,label_row=159;workbook_row=162;label_row=245;workbook_row=254
+AHLPHDHHMVZTML-BYPYZUCNSA-N,NCCC[C@H](N)C(=O)O,NCCCC(N)C(=O)O,L-Ornithine | L-ornithine,1,both,2,label_row=163;workbook_row=166;label_row=249;workbook_row=258
+ALQSHHUCVQOPAS-UHFFFAOYSA-N,OCCCCCO,OCCCCCO,"1,5-pentanediol",1,fitness_browser,1,label_row=178;workbook_row=181
+AMQJEAYHLZJPGS-UHFFFAOYSA-N,CCCCCO,CCCCCO,1-pentanol,1,fitness_browser,1,label_row=179;workbook_row=182
+ASJSAQIRZKANQN-CRCLSJGQSA-N,O=CC[C@H](O)[C@H](O)CO,O=CCC(O)C(O)CO,2-Deoxy-D-Ribose,0,biolog,1,label_row=101;workbook_row=102
+ATHGHQPFGPMSJY-UHFFFAOYSA-N,NCCCCNCCCN,NCCCCNCCCN,spermidine,1,fitness_browser,1,label_row=258;workbook_row=268
+AWUCVROLDVIAJX-UHFFFAOYSA-N,O=P(O)(O)OCC(O)CO,O=P(O)(O)OCC(O)CO,"D,L-α-Glycerol-Phosphate",0,biolog,1,label_row=17;workbook_row=17
+AYFVYJQAPQTCCC-STHAYSLISA-N,C[C@H](O)[C@@H](N)C(=O)O,CC(O)C(N)C(=O)O,D-Threonine,0,biolog,1,label_row=59;workbook_row=59
+BDAGIHXWWSANSR-UHFFFAOYSA-N,O=CO,O=CO,Formic Acid,0,biolog,1,label_row=20;workbook_row=20
+BHHGXPLMPWCGHP-UHFFFAOYSA-N,NCCc1ccccc1,NCCc1ccccc1,Phenylethylamine,1,biolog,1,label_row=90;workbook_row=90
+BHRZNVHARXXAHW-UHFFFAOYSA-N,CCC(C)N,CCC(C)N,Sec-Butylamine,0,biolog,1,label_row=168;workbook_row=171
+BJEPYKJPYRNKOW-REOHCLBHSA-N,O=C(O)C[C@H](O)C(=O)O,O=C(O)CC(O)C(=O)O,L-Malic Acid,1,biolog,1,label_row=79;workbook_row=79
+BJEPYKJPYRNKOW-UHFFFAOYSA-N,O=C(O)CC(O)C(=O)O,O=C(O)CC(O)C(=O)O,"D,L-Malic Acid",1,biolog,1,label_row=25;workbook_row=25
+BJEPYKJPYRNKOW-UWTATZPHSA-N,O=C(O)C[C@@H](O)C(=O)O,O=C(O)CC(O)C(=O)O,D-Malic Acid,0,biolog,1,label_row=78;workbook_row=78
+BJHIKXHVCXFQLS-OTWZMJIISA-N,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO,O=C(CO)C(O)C(O)C(O)CO,L-Sorbose,0,biolog,1,label_row=120;workbook_row=121
+BJHIKXHVCXFQLS-PQLUHFTBSA-N,O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO,O=C(CO)C(O)C(O)C(O)CO,D-Tagatose,0,biolog,1,label_row=122;workbook_row=123
+BJHIKXHVCXFQLS-PUFIMZNGSA-N,O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,O=C(CO)C(O)C(O)C(O)CO,D-Psicose,0,biolog,1,label_row=84;workbook_row=84
+BJHIKXHVCXFQLS-UYFOZJQFSA-N,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,O=C(CO)C(O)C(O)C(O)CO,D-Fructose,1,biolog,1,label_row=28;workbook_row=28
+BJRNKVDFDLYUGJ-RMPHRYRLSA-N,OC[C@H]1O[C@@H](Oc2ccc(O)cc2)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(Oc2ccc(O)cc2)C(O)C(O)C1O,Arbutin,0,biolog,1,label_row=100;workbook_row=101
+BKAJNAXTPSGJCU-UHFFFAOYSA-N,CC(C)CC(=O)C(=O)O,CC(C)CC(=O)C(=O)O,4-methyl-2-oxopentanoic acid,1,fitness_browser,1,label_row=188;workbook_row=192
+BTCSSZJGUNDROE-UHFFFAOYSA-N,NCCCC(=O)O,NCCCC(=O)O,4-aminobutyric acid,1,fitness_browser,1,label_row=185;workbook_row=189
+BVZWHKDKWJZNOW-UHFFFAOYSA-N,O=C1OC(C(=O)O)CC1O,O=C1OC(C(=O)O)CC1O,α-Hydroxy Glutaric Acid-γ-Lactone,1,biolog,1,label_row=49;workbook_row=49
+CDAISMWEOUEBRE-GPIVLXJGSA-N,O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O,OC1C(O)C(O)C(O)C(O)C1O,myo-Inositol,0,biolog,1,label_row=58;workbook_row=58
+CKLJMWTZIZZHCS-REOHCLBHSA-N,N[C@@H](CC(=O)O)C(=O)O,NC(CC(=O)O)C(=O)O,L-Aspartic Acid | L-aspartic acid,1,both,2,label_row=5;workbook_row=5;label_row=242;workbook_row=249
+CKLJMWTZIZZHCS-UWTATZPHSA-N,N[C@H](CC(=O)O)C(=O)O,NC(CC(=O)O)C(=O)O,D-Aspartic Acid,0,biolog,1,label_row=35;workbook_row=35
+CPJRRXSHAYUTGL-UHFFFAOYSA-N,C=C(C)CCO,C=C(C)CCO,3-methyl-3-butenol,1,fitness_browser,1,label_row=184;workbook_row=188
+CUOKHACJLGPRHD-BXXZVTAOSA-N,O=C1O[C@H](CO)[C@@H](O)[C@H]1O,O=C1OC(CO)C(O)C1O,"D-Ribono-1,4-Lactone",1,biolog,1,label_row=145;workbook_row=148
+CWKLZLBVOJRSOM-UHFFFAOYSA-N,COC(=O)C(C)=O,COC(=O)C(C)=O,Methyl Pyruvate,1,biolog,1,label_row=77;workbook_row=77
+CXISPYVYMQWFLE-VKHMYHEASA-N,C[C@H](N)C(=O)NCC(=O)O,CC(N)C(=O)NCC(=O)O,L-Alanyl-Glycine,1,biolog,1,label_row=73;workbook_row=73
+CXMXRPHRNRROMY-UHFFFAOYSA-N,O=C(O)CCCCCCCCC(=O)O,O=C(O)CCCCCCCCC(=O)O,Sebacic Acid,0,biolog,1,label_row=146;workbook_row=149
+CZMRCDWAGMRECN-UGDNZRGBSA-N,OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,Sucrose,0,biolog,1,label_row=43;workbook_row=43
+DCXYFEDJOCDNAF-REOHCLBHSA-N,NC(=O)C[C@H](N)C(=O)O,NC(=O)CC(N)C(=O)O,L-Asparagine | L-asparagine,1,both,2,label_row=34;workbook_row=34;label_row=241;workbook_row=248
+DLFVBJFMPXGRIB-UHFFFAOYSA-N,CC(N)=O,CC(N)=O,Acetamide,0,biolog,1,label_row=151;workbook_row=154
+DLRVVLDZNNYCBX-LIZSDCNHSA-N,OC[C@H]1O[C@@H](OC[C@H]2O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O,Gentiobiose,0,biolog,1,label_row=105;workbook_row=106
+DLRVVLDZNNYCBX-ZZFZYMBESA-N,OC[C@H]1O[C@H](OC[C@H]2O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@H]1O,OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O,D-Melibiose,0,biolog,1,label_row=32;workbook_row=32
+DRTQHJPVMGBUCF-XVFCMESISA-N,O=c1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)[nH]1,O=c1ccn(C2OC(CO)C(O)C2O)c(=O)[nH]1,Uridine,1,biolog,1,label_row=44;workbook_row=44
+DSLZVSRJTYRBFB-DUHBMQHGSA-N,O=C(O)[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)C(=O)O,O=C(O)C(O)C(O)C(O)C(O)C(=O)O,Mucic Acid,1,biolog,1,label_row=63;workbook_row=63
+DSLZVSRJTYRBFB-LLEIAEIESA-N,O=C(O)[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)C(=O)O,O=C(O)C(O)C(O)C(O)C(O)C(=O)O,D-Saccharic Acid,1,biolog,1,label_row=2;workbook_row=2
+DZGWFCGJZKJUFP-UHFFFAOYSA-N,NCCc1ccc(O)cc1,NCCc1ccc(O)cc1,Tyramine,0,biolog,1,label_row=83;workbook_row=83
+FBPFZTCFMRRESA-GUCUJZIJSA-N,OC[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)CO,OCC(O)C(O)C(O)C(O)CO,Dulcitol,0,biolog,1,label_row=10;workbook_row=10
+FBPFZTCFMRRESA-JGWLITMVSA-N,OC[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)CO,OCC(O)C(O)C(O)C(O)CO,D-Sorbitol,0,biolog,1,label_row=12;workbook_row=12
+FBPFZTCFMRRESA-KVTDHHQDSA-N,OC[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,OCC(O)C(O)C(O)C(O)CO,D-Mannitol,0,biolog,1,label_row=21;workbook_row=21
+FBUKVWPVBMHYJY-UHFFFAOYSA-N,CCCCCCCCC(=O)O,CCCCCCCCC(=O)O,nonanoic,1,fitness_browser,1,label_row=207;workbook_row=212
+FERIUCNNQQJTOY-UHFFFAOYSA-M,CCCC(=O)[O-],CCCC(=O)[O-],butyrate,1,fitness_browser,1,label_row=214;workbook_row=219
+FERIUCNNQQJTOY-UHFFFAOYSA-N,CCCC(=O)O,CCCC(=O)O,Butyric Acid,1,biolog,1,label_row=127;workbook_row=129
+FEWJPZIEWOKRBE-JCYAYHJZSA-N,O=C(O)[C@H](O)[C@@H](O)C(=O)O,O=C(O)C(O)C(O)C(=O)O,L-Tartaric Acid,0,biolog,1,label_row=150;workbook_row=153
+FEWJPZIEWOKRBE-LWMBPPNESA-N,O=C(O)[C@@H](O)[C@H](O)C(=O)O,O=C(O)C(O)C(O)C(=O)O,D-Tartaric Acid,0,biolog,1,label_row=149;workbook_row=152
+FEWJPZIEWOKRBE-XIXRPRMCSA-N,O=C(O)[C@@H](O)[C@@H](O)C(=O)O,O=C(O)C(O)C(O)C(=O)O,m-Tartaric Acid,0,biolog,1,label_row=46;workbook_row=46
+FGMPLJWBKKVCDB-BYPYZUCNSA-N,O=C(O)[C@@H]1CCCN1O,O=C(O)C1CCCN1O,Hydroxy-L-Proline | hydroxy-L-proline,1,both,2,label_row=158;workbook_row=161;label_row=200;workbook_row=205
+FJKROLUGYXJWQN-UHFFFAOYSA-N,O=C(O)c1ccc(O)cc1,O=C(O)c1ccc(O)cc1,4-Hydroxy Benzoic Acid,1,biolog,1,label_row=134;workbook_row=136
+FLDFNEBHEXLZRX-DLQNOBSRSA-N,OC[C@H]1O[C@@](CO)(OC[C@@]2(OC[C@@]3(O[C@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)O[C@H](CO)[C@@H](O)[C@@H]3O)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@@H](O)[C@@H]1O,OCC1OC(OC2(COC3(COC4(CO)OC(CO)C(O)C4O)OC(CO)C(O)C3O)OC(CO)C(O)C2O)C(O)C(O)C1O,Inulin,0,biolog,1,label_row=92;workbook_row=93
+FUZZWVXGSFPDMH-UHFFFAOYSA-N,CCCCCC(=O)O,CCCCCC(=O)O,Caproic Acid | hexanoic acid,1,both,2,label_row=129;workbook_row=131;label_row=199;workbook_row=204
+FVMDYYGIDFPZAX-UHFFFAOYSA-N,O=C(O)Cc1cccc(O)c1,O=C(O)Cc1cccc(O)c1,m-Hydroxy Phenyl Acetic Acid,0,biolog,1,label_row=82;workbook_row=82
+FYGDTMLNYKFZSV-DZOUCCHMSA-N,OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O[C@H]3[C@H](O)[C@@H](O)C(O)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OC2C(CO)OC(OC3C(CO)OC(O)C(O)C3O)C(O)C2O)C(O)C(O)C1O,Maltotriose,0,biolog,1,label_row=53;workbook_row=53
+GFFGJBXGBJISGV-UHFFFAOYSA-N,Nc1ncnc2nc[nH]c12,Nc1ncnc2nc[nH]c12,Adenine,1,fitness_browser,1,label_row=225;workbook_row=230
+GHVNFZFCNZKVNT-UHFFFAOYSA-N,CCCCCCCCCC(=O)O,CCCCCCCCCC(=O)O,Capric Acid | decanoic acid,1,both,2,label_row=128;workbook_row=130;label_row=195;workbook_row=200
+GKUQBELMWYQKKJ-UHFFFAOYSA-N,OCC12OCC(O1)C(O)C(O)C2O,OCC12OCC(O1)C(O)C(O)C2O,Sedoheptulosan,0,biolog,1,label_row=119;workbook_row=120
+GSXOAOHZAIYLCY-HSUXUTPPSA-N,O=C(CO)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O,O=C(CO)C(O)C(O)C(O)COP(=O)(O)O,D-Fructose-6-Phosphate,0,biolog,1,label_row=48;workbook_row=48
+GUBGYTABKSRVRQ-QKKXKWKRSA-N,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,α-D-Lactose,0,biolog,1,label_row=41;workbook_row=41
+GUBGYTABKSRVRQ-QRZGKKJRSA-N,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,D-Cellobiose,0,biolog,1,label_row=66;workbook_row=66
+GUBGYTABKSRVRQ-QUYVBRFLSA-N,OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,Maltose,0,biolog,1,label_row=31;workbook_row=31
+GZCGUPFRVQAUEE-BGPJRJDNSA-N,O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)C(O)CO,ß-D-Allose,0,biolog,1,label_row=95;workbook_row=96
+GZCGUPFRVQAUEE-KCDKBNATSA-N,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)C(O)CO,D-Galactose,0,biolog,1,label_row=4;workbook_row=4
+GZCGUPFRVQAUEE-KVTDHHQDSA-N,O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)C(O)CO,D-Mannose,1,biolog,1,label_row=9;workbook_row=9
+GZCGUPFRVQAUEE-SLPGGIOYSA-N,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)C(O)CO,α-D-Glucose | glucose,1,both,2,label_row=30;workbook_row=30;label_row=193;workbook_row=198
+GZCGUPFRVQAUEE-VANKVMQKSA-N,O=C[C@@H](O)[C@H](O)[C@@H](O)[C@@H](O)CO,O=CC(O)C(O)C(O)C(O)CO,L-Glucose,0,biolog,1,label_row=106;workbook_row=107
+HDTRYLNUVZCQOY-LIZSDCNHSA-N,OC[C@H]1O[C@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O,D-Trehalose,0,biolog,1,label_row=8;workbook_row=8
+HEBKCHPVOIAQTA-IMJSIDKUSA-N,OC[C@H](O)C(O)[C@@H](O)CO,OCC(O)C(O)C(O)CO,L-Arabitol,0,biolog,1,label_row=99;workbook_row=100
+HEBKCHPVOIAQTA-QWWZWVQMSA-N,OC[C@@H](O)C(O)[C@H](O)CO,OCC(O)C(O)C(O)CO,D-Arabitol,0,biolog,1,label_row=98;workbook_row=99
+HEBKCHPVOIAQTA-SCDXWVJYSA-N,OC[C@@H](O)[C@H](O)[C@@H](O)CO,OCC(O)C(O)C(O)CO,Xylitol,0,biolog,1,label_row=124;workbook_row=125
+HEBKCHPVOIAQTA-ZXFHETKHSA-N,OC[C@@H](O)[C@@H](O)[C@@H](O)CO,OCC(O)C(O)C(O)CO,Adonitol,0,biolog,1,label_row=52;workbook_row=52
+HEVPOMZWTZQALZ-XZBKPIIZSA-N,C[C@](O)([C@H](O)[C@H](O)CO)[C@@H](O)C=O,CC(O)(C(O)C=O)C(O)C(O)CO,3-Methyl Glucose,0,biolog,1,label_row=112;workbook_row=113
+HHLFWLYXYJOTON-UHFFFAOYSA-N,O=CC(=O)O,O=CC(=O)O,Glyoxylic Acid,0,biolog,1,label_row=65;workbook_row=65
+HMCUNCSRFXXUOR-YHCGEDBISA-L,CC(=O)N[C@@H]1[C@@H](O[C@@H]2O[C@H](C(=O)[O-])[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H](COS(=O)(=O)[O-])O[C@H]1O,CC(=O)NC1C(O)OC(COS(=O)(=O)[O-])C(O)C1OC1OC(C(=O)[O-])C(O)C(O)C1O,Chondroitin Sulfate C,0,biolog,1,label_row=91;workbook_row=92
+HNDVDQJCIGZPNO-YFKPBYRVSA-N,N[C@@H](Cc1c[nH]cn1)C(=O)O,NC(Cc1c[nH]cn1)C(=O)O,L-Histidine | L-histidine,1,both,2,label_row=156;workbook_row=159;label_row=203;workbook_row=208
+HNEGQIOMVPPMNR-IHWYPQMZSA-N,C/C(=C/C(=O)O)C(=O)O,CC(=CC(=O)O)C(=O)O,citraconic acid,0,biolog,1,label_row=130;workbook_row=132
+HNJBEVLQSNELDL-UHFFFAOYSA-N,O=C1CCCN1,O=C1CCCN1,Butyrolactam,1,fitness_browser,1,label_row=228;workbook_row=233
+HOVAGTYPODGVJG-PZRMXXKTSA-N,CO[C@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O,COC1OC(CO)C(O)C(O)C1O,α-Methyl-D-Galactoside,0,biolog,1,label_row=40;workbook_row=40
+HOVAGTYPODGVJG-VEIUFWFVSA-N,CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@@H]1O,COC1OC(CO)C(O)C(O)C1O,α-Methyl-D-Mannoside,0,biolog,1,label_row=114;workbook_row=115
+HOVAGTYPODGVJG-WLDMJGECSA-N,COC1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,COC1OC(CO)C(O)C(O)C1O,α-Methyl-D-Glucoside,0,biolog,1,label_row=110;workbook_row=111
+HOVAGTYPODGVJG-XUUWZHRGSA-N,CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,COC1OC(CO)C(O)C(O)C1O,β-Methyl-D-Glucoside,0,biolog,1,label_row=51;workbook_row=51
+HQMLIDZJXVVKCW-REOHCLBHSA-N,C[C@H](N)C(N)=O,CC(N)C(N)=O,L-Alaninamide,0,biolog,1,label_row=152;workbook_row=155
+HXEACLLIILLPRG-UHFFFAOYSA-N,O=C(O)C1CCCCN1,O=C(O)C1CCCCN1,L-pipecolic acid,1,fitness_browser,1,label_row=251;workbook_row=260
+HZAXFHJVJLSVMW-UHFFFAOYSA-N,NCCO,NCCO,Ethanolamine,1,fitness_browser,1,label_row=237;workbook_row=243
+IAJILQKETJEXLJ-QTBDOELSSA-N,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O,O=CC(O)C(O)C(O)C(O)C(=O)O,D-Glucuronic Acid,1,biolog,1,label_row=15;workbook_row=15
+IAJILQKETJEXLJ-RSJOWCBRSA-N,O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)C(=O)O,O=CC(O)C(O)C(O)C(O)C(=O)O,D-Galacturonic Acid | d-galacturonic acid,1,both,2,label_row=89;workbook_row=89;label_row=192;workbook_row=197
+IEFJWDNGDZAYNZ-BYPYZUCNSA-N,NCC(=O)N[C@@H](CCC(=O)O)C(=O)O,NCC(=O)NC(CCC(=O)O)C(=O)O,Glycyl-L-Glutamic Acid,1,biolog,1,label_row=68;workbook_row=68
+IJFXRHURBJZNAO-UHFFFAOYSA-N,O=C(O)c1cccc(O)c1,O=C(O)c1cccc(O)c1,3-hydroxybenzoic acid,1,fitness_browser,1,label_row=186;workbook_row=190
+IMLGFCBIORERST-SQOUGZDYSA-N,O=C(OP(=O)(O)O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,O=C(OP(=O)(O)O)C(O)C(O)C(O)C(O)CO,D-Glucose-1-Phosphate,0,biolog,1,label_row=47;workbook_row=47
+IQFYYKKMVGJFEH-XLPZGREQSA-N,Cc1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[nH]c1=O,Cc1cn(C2CC(O)C(CO)O2)c(=O)[nH]c1=O,Thymidine,0,biolog,1,label_row=33;workbook_row=33
+ISAKRJDGNUQOIC-UHFFFAOYSA-N,O=c1cc[nH]c(=O)[nH]1,O=c1cc[nH]c(=O)[nH]1,uracil,1,fitness_browser,1,label_row=259;workbook_row=269
+IZSRJDGCGRAUAR-MROZADKFSA-N,O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)C(=O)O,O=C(O)C(O)C(O)C(O)C(=O)CO,5-Keto-D-Gluconic Acid,0,biolog,1,label_row=138;workbook_row=141
+JBKVHLHDHHXQEQ-UHFFFAOYSA-N,O=C1CCCCCN1,O=C1CCCCCN1,Caprolactam,1,fitness_browser,1,label_row=230;workbook_row=235
+JCQLYHFGKNRPGE-FCVZTGTOSA-N,OC[C@H]1O[C@@H](O[C@@H]2[C@@H](CO)O[C@](O)(CO)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O,OCC1OC(OC2C(CO)OC(O)(CO)C2O)C(O)C(O)C1O,Lactulose,0,biolog,1,label_row=42;workbook_row=42
+JCZPMGDSEAFWDY-SQOUGZDYSA-N,NC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,NC(=O)C(O)C(O)C(O)C(O)CO,Glucronamide,0,biolog,1,label_row=86;workbook_row=86
+JDRMYOQETPMYQX-UHFFFAOYSA-M,COC(=O)CCC(=O)[O-],COC(=O)CCC(=O)[O-],Mono Methyl Succinate,0,biolog,1,label_row=76;workbook_row=76
+JDVPQXZIJDEHAN-UHFFFAOYSA-N,NC(=O)CCC(=O)O,NC(=O)CCC(=O)O,Succinamic Acid,0,biolog,1,label_row=148;workbook_row=151
+JJMDCOVWQOJGCB-UHFFFAOYSA-N,NCCCCC(=O)O,NCCCCC(=O)O,5-Aminovaleric,1,fitness_browser,1,label_row=224;workbook_row=229
+JNIQBPHJIAOMQU-FSIIMWSLSA-N,CC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O,CC(=O)C(O)C(O)C(O)C(O)C(=O)O,ß-Methyl-D-Glucuronic Acid,0,biolog,1,label_row=113;workbook_row=114
+JOOXCMJARBKPKM-UHFFFAOYSA-N,CC(=O)CCC(=O)O,CC(=O)CCC(=O)O,Levulinic acid,1,fitness_browser,1,label_row=205;workbook_row=210
+JVQYSWDUAOAHFM-UHFFFAOYSA-N,CCC(C)C(=O)C(=O)O,CCC(C)C(=O)C(=O)O,3-methyl-2-oxopentanoic acid,1,fitness_browser,1,label_row=183;workbook_row=187
+JVTAAEKCZFNVCJ-REOHCLBHSA-N,C[C@H](O)C(=O)O,CC(O)C(=O)O,L-Lactic Acid,1,biolog,1,label_row=19;workbook_row=19
+JXXCENBLGFBQJM-RGMNGODLSA-N,C[N+](C)(C)C[C@@H](O)CC(=O)O.[Cl-],C[N+](C)(C)CC(O)CC(=O)O.[Cl-],Carnitine Hydrochloride,1,fitness_browser,1,label_row=231;workbook_row=236
+KDVFRMMRZOCFLS-UHFFFAOYSA-N,CCCC(=O)C(=O)O,CCCC(=O)C(=O)O,α-Keto-Valeric Acid,0,biolog,1,label_row=136;workbook_row=139
+KDXKERNSBIXSRK-RXMQYKEDSA-N,NCCCC[C@@H](N)C(=O)O,NCCCCC(N)C(=O)O,D-lysine,1,fitness_browser,1,label_row=194;workbook_row=199
+KDXKERNSBIXSRK-YFKPBYRVSA-N,NCCCC[C@H](N)C(=O)O,NCCCCC(N)C(=O)O,L-Lysine | L-lysine,1,both,2,label_row=161;workbook_row=164;label_row=247;workbook_row=256
+KDYFGRWQOYBRFD-UHFFFAOYSA-L,O=C([O-])CCC(=O)[O-],O=C([O-])CCC(=O)[O-],succinate,1,fitness_browser,1,label_row=216;workbook_row=221
+KDYFGRWQOYBRFD-UHFFFAOYSA-N,O=C(O)CCC(=O)O,O=C(O)CCC(=O)O,Succinic Acid,1,biolog,1,label_row=3;workbook_row=3
+KIDHWZJUCRJVML-UHFFFAOYSA-N,NCCCCN,NCCCCN,Putrescine,1,biolog,1,label_row=170;workbook_row=173
+KPGXRSRHYNQIFN-UHFFFAOYSA-N,O=C(O)CCC(=O)C(=O)O,O=C(O)CCC(=O)C(=O)O,α-Keto-Glutaric Acid,0,biolog,1,label_row=38;workbook_row=38
+KQTIIICEAUMSDG-UHFFFAOYSA-N,O=C(O)CC(CC(=O)O)C(=O)O,O=C(O)CC(CC(=O)O)C(=O)O,Tricarballylic Acid,0,biolog,1,label_row=69;workbook_row=69
+KRKNYBCHXYNGOX-UHFFFAOYSA-N,O=C(O)CC(O)(CC(=O)O)C(=O)O,O=C(O)CC(O)(CC(=O)O)C(=O)O,Citric Acid,1,biolog,1,label_row=57;workbook_row=57
+KSEBMYQBYZTDHS-UHFFFAOYSA-N,COc1cc(C=CC(=O)O)ccc1O,COc1cc(C=CC(=O)O)ccc1O,ferulic acid,1,fitness_browser,1,label_row=197;workbook_row=202
+KWIUHFFTVRNATP-UHFFFAOYSA-N,C[N+](C)(C)CC(=O)[O-],C[N+](C)(C)CC(=O)[O-],Betaine,1,fitness_browser,1,label_row=227;workbook_row=232
+KZNQNBZMBZJQJO-YFKPBYRVSA-N,NCC(=O)N1CCC[C@H]1C(=O)O,NCC(=O)N1CCCC1C(=O)O,Glycyl-L-Proline,0,biolog,1,label_row=80;workbook_row=80
+KZSNJWFQEVHDMF-BYPYZUCNSA-N,CC(C)[C@H](N)C(=O)O,CC(C)C(N)C(=O)O,L-Valine | L-valine,1,both,2,label_row=166;workbook_row=169;label_row=256;workbook_row=265
+LCTONWCANYUPML-UHFFFAOYSA-N,CC(=O)C(=O)O,CC(=O)C(=O)O,Pyruvic Acid,1,biolog,1,label_row=87;workbook_row=87
+LFQSCWFLJHTTHZ-UHFFFAOYSA-N,CCO,CCO,ethanol,1,fitness_browser,1,label_row=196;workbook_row=201
+LMRVFVDBBWZLJM-KZCQQNKXSA-N,OC[C@H]1O[C@H](OC[C@H]2O[C@H](O[C@H]3[C@@H](O[C@]4(CO)O[C@H](CO)[C@@H](O)[C@@H]4O)O[C@H](CO)[C@@H](O)[C@@H]3O)[C@H](O)[C@@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O,OCC1OC(OCC2OC(OC3C(OC4(CO)OC(CO)C(O)C4O)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,Stachyose,0,biolog,1,label_row=121;workbook_row=122
+LPEKGGXMPWTOCB-GSVOUGTGSA-N,COC(=O)[C@@H](C)O,COC(=O)C(C)O,D-Lactic Acid Methyl Ester,0,biolog,1,label_row=139;workbook_row=142
+LRHPLDYGYMQRHN-UHFFFAOYSA-N,CCCCO,CCCCO,butanol,1,fitness_browser,1,label_row=190;workbook_row=195
+LVHBHZANLOWSRM-UHFFFAOYSA-N,C=C(CC(=O)O)C(=O)O,C=C(CC(=O)O)C(=O)O,Itaconic Acid,0,biolog,1,label_row=137;workbook_row=140
+MNWFXJYAOYHMED-UHFFFAOYSA-N,CCCCCCC(=O)O,CCCCCCC(=O)O,heptanoic acid,1,fitness_browser,1,label_row=198;workbook_row=203
+MSWZFWKMSRAUBD-IVMDWMLBSA-N,N[C@H]1C(O)O[C@H](CO)[C@@H](O)[C@@H]1O,NC1C(O)OC(CO)C(O)C1O,D-Glucosamine,0,biolog,1,label_row=132;workbook_row=134
+MTCFGRXMJLQNBG-REOHCLBHSA-N,N[C@@H](CO)C(=O)O,NC(CO)C(=O)O,L-Serine | L-serine,1,both,2,label_row=70;workbook_row=70;label_row=254;workbook_row=263
+MTCFGRXMJLQNBG-UWTATZPHSA-N,N[C@H](CO)C(=O)O,NC(CO)C(=O)O,D-Serine,0,biolog,1,label_row=11;workbook_row=11
+MUBZPKHOEPUJKR-UHFFFAOYSA-N,O=C(O)C(=O)O,O=C(O)C(=O)O,Oxalic Acid,0,biolog,1,label_row=142;workbook_row=145
+MUPFEKGTMRGPLJ-BQCSWRFHSA-N,OC[C@H]1OC(OC[C@H]2OC(O[C@]3(CO)O[C@H](CO)[C@@H](O)[C@@H]3O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@H]1O,OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,D-Raffinose,0,biolog,1,label_row=117;workbook_row=118
+MUUBPEHTAPZMCA-RQPDCMAESA-N,O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO[C@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O,O=C(O)C(O)C(O)C(O)C(O)COC1OC(CO)C(O)C(O)C1O,Melibionic Acid,0,biolog,1,label_row=141;workbook_row=144
+MWOOGOJBHIARFG-UHFFFAOYSA-N,COc1cc(C=O)ccc1O,COc1cc(C=O)ccc1O,vanillin,1,fitness_browser,1,label_row=219;workbook_row=224
+NAQMVNRVTILPCV-UHFFFAOYSA-N,NCCCCCCN,NCCCCCCN,"1,6-Hexanediamine",1,fitness_browser,1,label_row=220;workbook_row=225
+NGFMICBWJRZIBI-UJPOAAIJSA-N,OCc1ccccc1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,Salicin,0,biolog,1,label_row=118;workbook_row=119
+NGSWKAQJJWESNS-UHFFFAOYSA-N,O=C(O)C=Cc1ccc(O)cc1,O=C(O)C=Cc1ccc(O)cc1,p-coumaric,1,fitness_browser,1,label_row=210;workbook_row=215
+NQPDZGIKBAWPEJ-UHFFFAOYSA-N,CCCCC(=O)O,CCCCC(=O)O,valeric,1,fitness_browser,1,label_row=217;workbook_row=222
+ODHCTXKNWHHXJC-VKHMYHEASA-N,O=C1CC[C@@H](C(=O)O)N1,O=C1CCC(C(=O)O)N1,L-Pyroglutamic Acid | L-pyroglutamic acid,1,both,2,label_row=165;workbook_row=168;label_row=253;workbook_row=262
+ODKSFYDXXFIFQN-BYPYZUCNSA-N,N=C(N)NCCC[C@H](N)C(=O)O,N=C(N)NCCCC(N)C(=O)O,L-Arginine | L-arginine,1,both,2,label_row=154;workbook_row=157;label_row=201;workbook_row=206
+OFOBLEOULBTSOW-UHFFFAOYSA-N,O=C(O)CC(=O)O,O=C(O)CC(=O)O,Malonic Acid,0,biolog,1,label_row=140;workbook_row=143
+OIRDTQYFTABQOQ-KQYNXXCUSA-N,Nc1ncnc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O,Nc1ncnc2c1ncn2C1OC(CO)C(O)C1O,Adenosine,1,biolog,1,label_row=55;workbook_row=55
+OLXZPDWKRNYJJZ-RRKCRQDMSA-N,Nc1ncnc2c1ncn2[C@H]1C[C@H](O)[C@@H](CO)O1,Nc1ncnc2c1ncn2C1CC(O)C(CO)O1,2-Deoxy Adenosine,0,biolog,1,label_row=54;workbook_row=54
+ONIBWKKTOPOVIA-BYPYZUCNSA-N,O=C(O)[C@@H]1CCCN1,O=C(O)C1CCCN1,L-Proline | L-proline,1,both,2,label_row=6;workbook_row=6;label_row=252;workbook_row=261
+OPTASPLRGRRNAP-UHFFFAOYSA-N,Nc1cc[nH]c(=O)n1,Nc1cc[nH]c(=O)n1,Cytosine,1,fitness_browser,1,label_row=232;workbook_row=238
+OQEBBZSWEGYTPG-UHFFFAOYSA-N,CC(N)CC(=O)O,CC(N)CC(=O)O,3-aminobutyric,1,fitness_browser,1,label_row=222;workbook_row=227
+OVRNDRQMDRJTHS-KEWYIRBNSA-N,CC(=O)N[C@H]1C(O)O[C@H](CO)[C@H](O)[C@@H]1O,CC(=O)NC1C(O)OC(CO)C(O)C1O,N-Acetyl-D-Galactosamine,0,biolog,1,label_row=93;workbook_row=94
+OVRNDRQMDRJTHS-RTRLPJTCSA-N,CC(=O)N[C@H]1C(O)O[C@H](CO)[C@@H](O)[C@@H]1O,CC(=O)NC1C(O)OC(CO)C(O)C1O,N-Acetyl-D-Glucosamine | N-Acetyl-D-Glucosaminitol,0,biolog,2,label_row=1;workbook_row=1;label_row=125;workbook_row=126
+OVRNDRQMDRJTHS-ZTVVOAFPSA-N,CC(=O)N[C@@H]1C(O)O[C@H](CO)[C@@H](O)[C@@H]1O,CC(=O)NC1C(O)OC(CO)C(O)C1O,N-Acetyl-ß-D-Mannosamine,0,biolog,1,label_row=75;workbook_row=75
+OWBTYPJTUOEWEK-UHFFFAOYSA-N,CC(O)C(C)O,CC(O)C(C)O,"2,3-Butanediol",0,biolog,1,label_row=172;workbook_row=175
+PEDCQBHIVMGVHV-UHFFFAOYSA-N,OCC(O)CO,OCC(O)CO,Glycerol,1,biolog,1,label_row=13;workbook_row=13
+PHIQHXFUZVPYII-UHFFFAOYSA-O,C[N+](C)(C)CC(O)CC(=O)O,C[N+](C)(C)CC(O)CC(=O)O,"D,L-Carnitine",1,biolog,1,label_row=167;workbook_row=170
+PHTQWCKDNZKARW-UHFFFAOYSA-N,CC(C)CCO,CC(C)CCO,3-methyl-1-butanol,1,fitness_browser,1,label_row=181;workbook_row=185
+PLQJHTCOCUREQD-XZBKPIIZSA-N,CO[C@@H]1O[C](C)[C@@H](O)[C@H](O)[C@H]1O,COC1O[C](C)C(O)C(O)C1O,ß-Methyl-D-Galactoside,0,biolog,1,label_row=111;workbook_row=112
+PNNNRSAQSRJVSB-BXKVDMCESA-N,C[C@H](O)[C@H](O)[C@@H](O)[C@@H](O)C=O,CC(O)C(O)C(O)C(O)C=O,L-Rhamnose,0,biolog,1,label_row=27;workbook_row=27
+PNNNRSAQSRJVSB-DPYQTVNSSA-N,C[C@@H](O)[C@H](O)[C@H](O)[C@@H](O)C=O,CC(O)C(O)C(O)C(O)C=O,D-Fucose,0,biolog,1,label_row=103;workbook_row=104
+PNNNRSAQSRJVSB-KCDKBNATSA-N,C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)C=O,CC(O)C(O)C(O)C(O)C=O,L-Fucose,0,biolog,1,label_row=14;workbook_row=14
+POULHZVOKOAJMA-UHFFFAOYSA-N,CCCCCCCCCCCC(=O)O,CCCCCCCCCCCC(=O)O,Lauric acid,1,fitness_browser,1,label_row=204;workbook_row=209
+PUMZXCBVHLCWQG-UHFFFAOYSA-N,Cl.NCC(O)c1ccc(O)cc1,Cl.NCC(O)c1ccc(O)cc1,"D,L-Octopamine",0,biolog,1,label_row=169;workbook_row=172
+PUPZLCDOIYMWBV-UHFFFAOYSA-N,CC(O)CCO,CC(O)CCO,"1,3-butandiol",1,fitness_browser,1,label_row=176;workbook_row=179
+PVNIIMVLHYAWGP-UHFFFAOYSA-N,O=C(O)c1cccnc1,O=C(O)c1cccnc1,nicotinic acid,1,fitness_browser,1,label_row=257;workbook_row=266
+PVXPPJIGRGXGCY-IPFGBZKGSA-N,OC[C@H]1O[C@H](OC[C@H]2O[C@](O)(CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OCC2OC(O)(CO)C(O)C2O)C(O)C(O)C1O,Palatinose,0,biolog,1,label_row=116;workbook_row=117
+PYMYPHUHKUWMLA-LMVFSUKVSA-N,O=C[C@H](O)[C@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)CO,D-Ribose,0,biolog,1,label_row=26;workbook_row=26
+PYMYPHUHKUWMLA-VAYJURFESA-N,O=C[C@H](O)[C@@H](O)[C@@H](O)CO,O=CC(O)C(O)C(O)CO,L-Arabinose,0,biolog,1,label_row=0;workbook_row=0
+PYMYPHUHKUWMLA-VPENINKCSA-N,O=C[C@H](O)[C@@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)CO,D-Xylose,0,biolog,1,label_row=18;workbook_row=18
+PYMYPHUHKUWMLA-WDCZJNDASA-N,O=C[C@@H](O)[C@H](O)[C@H](O)CO,O=CC(O)C(O)C(O)CO,D-Arabinose,0,biolog,1,label_row=97;workbook_row=98
+PYMYPHUHKUWMLA-YUPRTTJUSA-N,O=C[C@H](O)[C@H](O)[C@@H](O)CO,O=CC(O)C(O)C(O)CO,L-Lyxose,0,biolog,1,label_row=85;workbook_row=85
+QCHPKSFMDHPSNR-UHFFFAOYSA-N,CC(CN)C(=O)O,CC(CN)C(=O)O,DL-3-Aminoisobutyric,1,fitness_browser,1,label_row=235;workbook_row=241
+QHKABHOOEWYVLI-UHFFFAOYSA-N,CC(C)C(=O)C(=O)O,CC(C)C(=O)C(=O)O,3-methyl-2-oxobutanoic acid,1,fitness_browser,1,label_row=182;workbook_row=186
+QNAYBMKLOCPYGJ-REOHCLBHSA-N,C[C@H](N)C(=O)O,CC(N)C(=O)O,L-Alanine | L-alanine,1,both,2,label_row=72;workbook_row=72;label_row=240;workbook_row=246
+QNAYBMKLOCPYGJ-UWTATZPHSA-N,C[C@@H](N)C(=O)O,CC(N)C(=O)O,D-Alanine,1,both,2,label_row=7;workbook_row=7;label_row=233;workbook_row=239
+QPRQEDXDYOZYLA-UHFFFAOYSA-N,CCC(C)CO,CCC(C)CO,2-methyl-1-butanol,1,fitness_browser,1,label_row=180;workbook_row=183
+QQWGVQWAEANRTK-UHFFFAOYSA-N,O=C(O)CC(Br)C(=O)O,O=C(O)CC(Br)C(=O)O,Bromo Succinic Acid,0,biolog,1,label_row=61;workbook_row=61
+QSJXEFYPDANLFS-UHFFFAOYSA-N,CC(=O)C(C)=O,CC(=O)C(C)=O,"2,3-Butanedione",0,biolog,1,label_row=173;workbook_row=176
+QTBSBXVTEAMEQO-UHFFFAOYSA-M,CC(=O)[O-],CC(=O)[O-],acetate,1,fitness_browser,1,label_row=212;workbook_row=217
+QTBSBXVTEAMEQO-UHFFFAOYSA-N,CC(=O)O,CC(=O)O,Acetic Acid,1,biolog,1,label_row=29;workbook_row=29
+QWCKQJZIFLGMSD-UHFFFAOYSA-N,CCC(N)C(=O)O,CCC(N)C(=O)O,DL-2-Aminobutyric,1,fitness_browser,1,label_row=234;workbook_row=240
+QWIZNVHXZXRPDR-WSCXOGSTSA-N,OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H]1O,OCC1OC(OC2C(O)C(CO)OC2(CO)OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O,D-Melezitose,0,biolog,1,label_row=108;workbook_row=109
+REKYPYSUBKSCAT-UHFFFAOYSA-M,CCC(O)CC(=O)[O-],CCC(O)CC(=O)[O-],3-hydroxyvalerate,1,fitness_browser,1,label_row=187;workbook_row=191
+RFMMMVDNIPUKGG-YFKPBYRVSA-N,CC(=O)N[C@@H](CCC(=O)O)C(=O)O,CC(=O)NC(CCC(=O)O)C(=O)O,N-Acetyl-L-Glutamic Acid,0,biolog,1,label_row=153;workbook_row=156
+RGHNJXZEOKUKBD-SQOUGZDYSA-N,O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,O=C(O)C(O)C(O)C(O)C(O)CO,D-Gluconic Acid,1,biolog,1,label_row=16;workbook_row=16
+ROWKJAVDOGWPAT-UHFFFAOYSA-N,CC(=O)C(C)O,CC(=O)C(C)O,3-Hydroxy-2-Butanone,0,biolog,1,label_row=174;workbook_row=177
+SCCPDJAQCXWPTF-VKHMYHEASA-N,NCC(=O)N[C@@H](CC(=O)O)C(=O)O,NCC(=O)NC(CC(=O)O)C(=O)O,Glycyl-L-Aspartic Acid,0,biolog,1,label_row=56;workbook_row=56
+SEWFWJUQVJHATO-PUVWEJBASA-N,OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@H](O)COC2(O)CO)[C@H](O)[C@@H](O)[C@@H]1O,OCC1OC(OC2C(O)C(O)COC2(O)CO)C(O)C(O)C1O,Turanose,0,biolog,1,label_row=123;workbook_row=124
+SLXKOJJOQWFEFD-UHFFFAOYSA-N,NCCCCCC(=O)O,NCCCCCC(=O)O,6-aminocaproic,1,fitness_browser,1,label_row=236;workbook_row=242
+SNDPXSYFESPGGJ-UHFFFAOYSA-N,CCCC(N)C(=O)O,CCCC(N)C(=O)O,δ-Amino Valeric Acid,1,biolog,1,label_row=126;workbook_row=128
+SQVRNKJHWKZAKO-LUWBGTNYSA-N,CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(O)(C(=O)O)C[C@@H]1O,CC(=O)NC1C(O)CC(O)(C(=O)O)OC1C(O)C(O)CO,N-Acetyl-Neuraminic Acid,0,biolog,1,label_row=94;workbook_row=95
+SXZYCXMUPBBULW-AIHAYLRMSA-N,O=C1O[C@@H]([C@H](O)CO)[C@H](O)[C@H]1O,O=C1OC(C(O)CO)C(O)C1O,D-Galactonic Acid-γ-Lactone,0,biolog,1,label_row=24;workbook_row=24
+SXZYCXMUPBBULW-NEEWWZBLSA-N,O=C1O[C@H]([C@@H](O)CO)[C@@H](O)[C@@H]1O,O=C1OC(C(O)CO)C(O)C1O,L-Galactonic Acid-γ-Lactone,1,biolog,1,label_row=88;workbook_row=88
+TUHVEAJXIMEOSA-UHFFFAOYSA-N,NC(N)=NCCCC(=O)O,NC(N)=NCCCC(=O)O,4-Guanidinobutyric,1,fitness_browser,1,label_row=223;workbook_row=228
+TUNFSRHWOTWDNC-UHFFFAOYSA-N,CCCCCCCCCCCCCC(=O)O,CCCCCCCCCCCCCC(=O)O,myristic,1,fitness_browser,1,label_row=206;workbook_row=211
+TYEYBOSBBBHJIV-UHFFFAOYSA-N,CCC(=O)C(=O)O,CCC(=O)C(=O)O,α-Keto-Butyric Acid,0,biolog,1,label_row=39;workbook_row=39
+UCMIRNVEIXFBKS-UHFFFAOYSA-N,NCCC(=O)O,NCCC(=O)O,Beta-alanine,1,fitness_browser,1,label_row=226;workbook_row=231
+UFYKDFXCZBTLOO-TXICZTDVSA-N,N[C@@H](C(=O)O)[C@@H](O)[C@H](O)[C@H](O)CO,NC(C(=O)O)C(O)C(O)C(O)CO,D-Glucosaminic Acid,0,biolog,1,label_row=36;workbook_row=36
+UGQMRVRMYYASKQ-KQYNXXCUSA-N,OC[C@H]1O[C@@H](n2cnc3c(O)ncnc32)[C@H](O)[C@@H]1O,OCC1OC(n2cnc3c(O)ncnc32)C(O)C1O,Inosine,1,biolog,1,label_row=67;workbook_row=67
+UKAUYVFTDYCKQA-VKHMYHEASA-N,N[C@@H](CCO)C(=O)O,NC(CCO)C(=O)O,L-Homoserine,0,biolog,1,label_row=157;workbook_row=160
+ULBTUVJTXULMLP-UHFFFAOYSA-N,CCCCCCCCCCCCCCCCCC(=O)OCCCC,CCCCCCCCCCCCCCCCCC(=O)OCCCC,butyl stearate,1,fitness_browser,1,label_row=191;workbook_row=196
+UNXHWFMMPAWVPI-QWWZWVQMSA-N,OC[C@@H](O)[C@H](O)CO,OCC(O)C(O)CO,i-Erythritol,0,biolog,1,label_row=102;workbook_row=103
+UOQFZGVGGMHGEE-UHFFFAOYSA-N,CC(=O)C(O)O,CC(=O)C(O)O,Dihydroxy Acetone,0,biolog,1,label_row=171;workbook_row=174
+VFRROHXSMXFLSN-SLPGGIOYSA-N,O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)COP(=O)(O)O,O=CC(O)C(O)C(O)C(O)COP(=O)(O)O,D-Glucose-6-Phosphate,0,biolog,1,label_row=23;workbook_row=23
+VHRGRCVQAFMJIZ-UHFFFAOYSA-N,NCCCCCN,NCCCCCN,Cadaverine,1,fitness_browser,1,label_row=229;workbook_row=234
+VQHSOMBJVWLPSR-BNWWXUGXSA-N,OCC(O)C(O)C(O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C(O)CO,OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,Maltitol,0,biolog,1,label_row=109;workbook_row=110
+VQHSOMBJVWLPSR-UHFFFAOYSA-N,OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,Lactitol,0,biolog,1,label_row=107;workbook_row=108
+VZCYOOQTPOCHFL-OWOJBTEDSA-N,O=C(O)/C=C/C(=O)O,O=C(O)C=CC(=O)O,Fumaric Acid,1,biolog,1,label_row=60;workbook_row=60
+WDJHALXBUFZDSR-UHFFFAOYSA-N,CC(=O)CC(=O)O,CC(=O)CC(=O)O,Acetoacetic Acid,0,biolog,1,label_row=74;workbook_row=74
+WERYXYBDKMZEQL-UHFFFAOYSA-N,OCCCCO,OCCCCO,"1,4-butandiol",1,fitness_browser,1,label_row=177;workbook_row=180
+WHUUTDBJXJRKMK-VKHMYHEASA-N,N[C@@H](CCC(=O)O)C(=O)O,NC(CCC(=O)O)C(=O)O,L-Glutamic Acid | L-glutamic acid,1,both,2,label_row=22;workbook_row=22;label_row=202;workbook_row=207
+WJRBRSLFGCUECM-UHFFFAOYSA-N,O=C1CNC(=O)N1,O=C1CNC(=O)N1,hydantoin,1,fitness_browser,1,label_row=239;workbook_row=245
+WKOLLVMJNQIZCI-UHFFFAOYSA-N,COc1cc(C(=O)O)ccc1O,COc1cc(C(=O)O)ccc1O,vanillic acid,1,fitness_browser,1,label_row=218;workbook_row=223
+WLJVXDMOQOGPHL-UHFFFAOYSA-N,O=C(O)Cc1ccccc1,O=C(O)Cc1ccccc1,phenylacetic,1,fitness_browser,1,label_row=211;workbook_row=216
+WPYMKLBDIGXBTP-UHFFFAOYSA-N,O=C(O)c1ccccc1,O=C(O)c1ccccc1,benzoic acid,1,fitness_browser,1,label_row=189;workbook_row=194
+WSWCOQWTEOXDQX-MQQKCMAXSA-N,C/C=C/C=C/C(=O)O,CC=CC=CC(=O)O,Sorbic Acid,0,biolog,1,label_row=147;workbook_row=150
+WWZKQHOCKIZLMA-UHFFFAOYSA-N,CCCCCCCC(=O)O,CCCCCCCC(=O)O,octanoic,1,fitness_browser,1,label_row=208;workbook_row=213
+XBDQKXXYIPTUBI-UHFFFAOYSA-M,CCC(=O)[O-],CCC(=O)[O-],propionate,1,fitness_browser,1,label_row=215;workbook_row=220
+XBDQKXXYIPTUBI-UHFFFAOYSA-N,CCC(=O)O,CCC(=O)O,Propionic Acid,1,biolog,1,label_row=62;workbook_row=62
+XFTRTWQBIOMVPK-UHFFFAOYSA-N,CC(O)(CC(=O)O)C(=O)O,CC(O)(CC(=O)O)C(=O)O,Citramalic Acid,0,biolog,1,label_row=131;workbook_row=133
+XQXPVVBIMDBYFF-UHFFFAOYSA-N,O=C(O)Cc1ccc(O)cc1,O=C(O)Cc1ccc(O)cc1,p-Hydroxy Phenyl Acetic Acid,0,biolog,1,label_row=81;workbook_row=81
+XSQUKJJJFZCRTK-UHFFFAOYSA-N,NC(N)=O,NC(N)=O,urea,1,fitness_browser,1,label_row=260;workbook_row=270
+XUCIJNAGGSZNQT-JHSLDZJXSA-N,N#C[C@H](O[C@@H]1O[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O)c1ccccc1,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,Amygdalin,0,biolog,1,label_row=96;workbook_row=97
+XUJNEKJLAYXESH-REOHCLBHSA-N,N[C@@H](CS)C(=O)O,NC(CS)C(=O)O,L-cysteine,1,fitness_browser,1,label_row=243;workbook_row=250
+XUWHAWMETYGRKB-UHFFFAOYSA-N,O=C1CCCCN1,O=C1CCCCN1,Valerolactam,1,fitness_browser,1,label_row=221;workbook_row=226
+YGSDEFSMJLZEOE-UHFFFAOYSA-N,O=C(O)c1ccccc1O,O=C(O)c1ccccc1O,2-Hydroxy Benzoic Acid,0,biolog,1,label_row=133;workbook_row=135
+YQUVCSBJEUQKSH-UHFFFAOYSA-N,O=C(O)c1ccc(O)c(O)c1,O=C(O)c1ccc(O)c(O)c1,protocatechuic acid,1,fitness_browser,1,label_row=213;workbook_row=218
+YROAMQYSUQOLTM-UHFFFAOYSA-N,O=C(O)CC(O)(C(=O)O)C(=O)C(=O)O,O=C(O)CC(O)(C(=O)O)C(=O)C(=O)O,Oxalomalic Acid,0,biolog,1,label_row=143;workbook_row=146
+ZBDGHWFPLXXWRD-JGWLITMVSA-N,CO[C@@H]1OC[C@@H](O)[C@H](O)[C@H]1O,COC1OCC(O)C(O)C1O,ß-Methyl-D-Xyloside,0,biolog,1,label_row=115;workbook_row=116
+ZDXPYRJPNDTMRX-VKHMYHEASA-N,NC(=O)CC[C@H](N)C(=O)O,NC(=O)CCC(N)C(=O)O,L-Glutamine | L-glutamine,1,both,2,label_row=45;workbook_row=45;label_row=244;workbook_row=252
+ZQPPMHVWECSIRJ-KTKRTIGZSA-N,CCCCCCCC/C=C\CCCCCCCC(=O)O,CCCCCCCCC=CCCCCCCCC(=O)O,oleic,1,fitness_browser,1,label_row=209;workbook_row=214
+ZTTRCZJSZGZSTB-DFWVXENVSA-N,O=C[C@@H](O)[C@H](OC1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO,O=CC(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,3-O-ß-D-Galactopyranosyl-D-Arabinose,0,biolog,1,label_row=104;workbook_row=105

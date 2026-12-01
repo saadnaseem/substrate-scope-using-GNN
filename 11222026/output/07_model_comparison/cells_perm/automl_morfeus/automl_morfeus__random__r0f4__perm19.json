@@ -1,0 +1,137 @@
+{
+ "best_model": "WeightedEnsemble_L2",
+ "ensemble_model": "WeightedEnsemble_L2",
+ "score_val_best": 0.7275946275946275,
+ "n_models_trained": 21,
+ "n_configs": 20,
+ "ag_fit_seeded": true,
+ "model_random_seed": 30034,
+ "vary_seed_across_folds": true,
+ "ensemble_weights": {
+  "LightGBMSmall_BAG_L1": 0.894737,
+  "CatBoostD4_BAG_L1": 0.105263
+ },
+ "leaderboard": [
+  {
+   "model": "WeightedEnsemble_L2",
+   "score_val": 0.727595,
+   "fit_time": 20.399256
+  },
+  {
+   "model": "LightGBMSmall_BAG_L1",
+   "score_val": 0.725641,
+   "fit_time": 2.417509
+  },
+  {
+   "model": "LightGBMLarge_BAG_L1",
+   "score_val": 0.707204,
+   "fit_time": 5.987482
+  },
+  {
+   "model": "XGBoostD10_BAG_L1",
+   "score_val": 0.684127,
+   "fit_time": 6.074827
+  },
+  {
+   "model": "CatBoostD4_BAG_L1",
+   "score_val": 0.665324,
+   "fit_time": 17.954066
+  },
+  {
+   "model": "CatBoostD8_BAG_L1",
+   "score_val": 0.660195,
+   "fit_time": 116.545998
+  },
+  {
+   "model": "XGBoost_BAG_L1",
+   "score_val": 0.65116,
+   "fit_time": 5.699902
+  },
+  {
+   "model": "XGBoostD3_BAG_L1",
+   "score_val": 0.646764,
+   "fit_time": 4.476928
+  },
+  {
+   "model": "CatBoost_BAG_L1",
+   "score_val": 0.644078,
+   "fit_time": 41.090697
+  },
+  {
+   "model": "LinearModelL2_BAG_L1",
+   "score_val": 0.598779,
+   "fit_time": 0.709434
+  },
+  {
+   "model": "LightGBM_BAG_L1",
+   "score_val": 0.593773,
+   "fit_time": 2.234512
+  },
+  {
+   "model": "LightGBMXT_BAG_L1",
+   "score_val": 0.587668,
+   "fit_time": 2.11231
+  },
+  {
+   "model": "LinearModelL1_BAG_L1",
+   "score_val": 0.582906,
+   "fit_time": 2.034435
+  },
+  {
+   "model": "KNeighborsDist_BAG_L1",
+   "score_val": 0.573565,
+   "fit_time": 0.001332
+  },
+  {
+   "model": "KNeighborsUnif_BAG_L1",
+   "score_val": 0.560623,
+   "fit_time": 0.010598
+  },
+  {
+   "model": "RandomForestEntr_BAG_L1",
+   "score_val": 0.553846,
+   "fit_time": 0.99845
+  },
+  {
+   "model": "ExtraTreesGini50_BAG_L1",
+   "score_val": 0.548962,
+   "fit_time": 0.488294
+  },
+  {
+   "model": "ExtraTreesEntr_BAG_L1",
+   "score_val": 0.547314,
+   "fit_time": 0.474681
+  },
+  {
+   "model": "RandomForestGini50_BAG_L1",
+   "score_val": 0.545971,
+   "fit_time": 0.764861
+  },
+  {
+   "model": "RandomForestGini_BAG_L1",
+   "score_val": 0.542918,
+   "fit_time": 0.525259
+  },
+  {
+   "model": "ExtraTreesGini_BAG_L1",
+   "score_val": 0.54243,
+   "fit_time": 0.529913
+  }
+ ],
+ "cell": "automl_morfeus__random__r0f4__perm19",
+ "arm": "automl_morfeus",
+ "split_type": "random",
+ "repeat": 0,
+ "fold": 4,
+ "n_train": 181,
+ "n_test": 45,
+ "features": 39,
+ "inner_seed": 30034,
+ "outer_auroc": 0.5612648221343873,
+ "shuffle": 19,
+ "shuffle_seed": 789004,
+ "wall_seconds": 215.3,
+ "files": {
+  "oof.csv": "ff60a87c017fd86c6f2f11684a1fbf73c6873030e3ca8120fc8c9b25c1a87ec4"
+ }
+}

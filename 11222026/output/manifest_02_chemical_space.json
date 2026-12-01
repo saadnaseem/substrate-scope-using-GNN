@@ -1,0 +1,122 @@
+{
+  "step": "02_chemical_space",
+  "run_utc": "2026-11-29T19:19:56+00:00",
+  "producer": {
+    "path": "analysis/02_chemical_space.py",
+    "sha256": "9bb4a2cb2865abac8c3c08523a27db1ea91236bd6ee22d465c9413f736b1dec6"
+  },
+  "inputs": {
+    "input/analysis_table.csv": "7c808b5064d4ad1e779a3251ad165062c55b6b69a0ec19858043901fe5a8017f",
+    "input/upstream/annotations_putida.csv": "658813212ad15d1b1ce06b28aa7d2debf340406079f090ea308b23dc2ffee296"
+  },
+  "outputs": {
+    "output/02_chemical_space/descriptor_growth_auroc.csv": "e45e90001cb6c29921c4cf8888b29a3be504407a70a6e43cff60c8a0b716b2a7",
+    "output/02_chemical_space/embedding_coordinates.csv": "d32f33d28cb6c23a528c0858b8827321ef305c2ef7d9962071832c5b9f6e9178",
+    "output/02_chemical_space/embedding_metrics_all.csv": "1ec48d798cbeeb5b6ad8854c5f9232ce641eff12b0425a6a23bc400603de45d7",
+    "output/02_chemical_space/embedding_metrics_summary.csv": "742e6e4786a568bc466e67d9cdbb57c4da46fb1dca60ec4b888cb301264cf69d",
+    "output/02_chemical_space/fig1_structure_tsne.pdf": "bdda89f3536cf7572b4fe4161d57b21de0ffeea4cdab84e68f896f3f345c71d2",
+    "output/02_chemical_space/fig1_structure_tsne.png": "4387c87060a8ebadc9e3478ff0ebbbb06abd34bd15b47795cf45987b96e335c2",
+    "output/02_chemical_space/fig2_structure_tsne_by_class.pdf": "7ecba88db3027378930b26ef0961980160d4981b03ddd6be21fef93c4bf02dd5",
+    "output/02_chemical_space/fig2_structure_tsne_by_class.png": "3cfb8efc27821c98d5f1b4acf4597624d50f6e1d9cba560f3f576b5f8414987d",
+    "output/02_chemical_space/fig3_morfeus_pca_ica_tsne.pdf": "67272c148e088d4ab12885dca83a292313b869c95efde0e211b7f28f5c1c44fc",
+    "output/02_chemical_space/fig3_morfeus_pca_ica_tsne.png": "d276e2ab72507f04d6e29e8fd69f49b15c07f79a4592fac720855aeeb61c7962",
+    "output/02_chemical_space/fig4_embedding_scorecard.pdf": "b2469e6a4a0fa64c1efc4a6ac50b610565728347548192aecff2f7eef0393a6c",
+    "output/02_chemical_space/fig4_embedding_scorecard.png": "8c191450ce5208cfd54fa66f8bf47383798b0b3583f96b95427873de1444f9b0",
+    "output/02_chemical_space/fig5_morfeus_drivers.pdf": "76f3ed5a2c33abfcc512b63e6f602058f5810fc6717a88100210e79526239d7a",
+    "output/02_chemical_space/fig5_morfeus_drivers.png": "04b8e08adfd5bce5f7913764d01f4e45834ef31bfbb4930dba6bdce972f7f59c"
+  },
+  "settings": {
+    "fingerprint": "ECFP4 counts, radius 2, 2048, includeChirality=False; MinMax distance",
+    "descriptors": [
+      "sasa_area",
+      "sasa_volume",
+      "disp_area",
+      "disp_volume",
+      "disp_p_int",
+      "disp_p_max",
+      "disp_p_min",
+      "buried_volume_frac",
+      "xtb_homo_ev",
+      "xtb_lumo_ev",
+      "xtb_gap_ev",
+      "xtb_ip_ev",
+      "xtb_ea_ev",
+      "xtb_electrophilicity",
+      "xtb_nucleophilicity",
+      "xtb_electrofugality",
+      "xtb_nucleofugality",
+      "xtb_dipole_debye"
+    ],
+    "scaling": "z-score (population sd)",
+    "k": 10,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "perplexities": [
+      5,
+      15,
+      30,
+      50
+    ],
+    "main_perplexity": 30,
+    "n_perm": 1000,
+    "n_boot": 2000,
+    "ica_k": 4,
+    "ica_top2_kurtosis": [
+      2.901,
+      2.254
+    ]
+  },
+  "facts": {
+    "n": 226,
+    "n_grow": 112,
+    "n_identical_fingerprint_pairs": 65,
+    "pca_explained_variance": [
+      0.3493,
+      0.3017,
+      0.2002,
+      0.0539,
+      0.0423
+    ],
+    "growth_null_full_space": {
+      "ECFP4_95pct": 0.569,
+      "MORFEUS_95pct": 0.5624
+    },
+    "growth_auroc_2d_with_null": {
+      "fp_tsne": {
+        "observed": 0.8465,
+        "null_mean": 0.4896,
+        "null_95pct": 0.5732,
+        "p_perm": 0.001
+      },
+      "pca": {
+        "observed": 0.7112,
+        "null_mean": 0.4888,
+        "null_95pct": 0.5676,
+        "p_perm": 0.001
+      },
+      "ica2": {
+        "observed": 0.7114,
+        "null_mean": 0.4882,
+        "null_95pct": 0.5625,
+        "p_perm": 0.001
+      },
+      "icak": {
+        "observed": 0.7371,
+        "null_mean": 0.4884,
+        "null_95pct": 0.5678,
+        "p_perm": 0.001
+      },
+      "mf_tsne": {
+        "observed": 0.8007,
+        "null_mean": 0.4861,
+        "null_95pct": 0.5665,
+        "p_perm": 0.001
+      }
+    }
+  }
+}

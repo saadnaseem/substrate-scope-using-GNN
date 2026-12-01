@@ -1,0 +1,8 @@
+space,method,trustworthiness_k10,neighbourhood_preservation_k10,growth_knn_auroc,class_knn_acc,source_fb_knn_auroc,trustworthiness_k10_sd,trustworthiness_k10_range_over_perplexity,neighbourhood_preservation_k10_sd,neighbourhood_preservation_k10_range_over_perplexity,growth_knn_auroc_sd,growth_knn_auroc_range_over_perplexity,class_knn_acc_sd,class_knn_acc_range_over_perplexity,source_fb_knn_auroc_sd,source_fb_knn_auroc_range_over_perplexity,growth_auroc_perm_null_95pct
+ECFP4,full space (reference),1.0000,1.0000,0.8451,0.7080,0.9272,,,,,,,,,,,0.5690
+ECFP4,"t-SNE (perplexity 30, 5 seeds)",0.9680,0.6772,0.8466,0.6867,0.9139,0.0023,0.960-0.969,0.0045,0.648-0.680,0.0025,0.830-0.850,0.0085,0.667-0.699,0.0069,0.903-0.915,0.5690
+MORFEUS,full space (reference),1.0000,1.0000,0.8109,0.6991,0.8414,,,,,,,,,,,0.5624
+MORFEUS,PCA,0.8540,0.4372,0.7112,0.4381,0.7289,,,,,,,,,,,0.5624
+MORFEUS,ICA-2,0.8553,0.4394,0.7114,0.4602,0.7382,,,,,,,,,,,0.5624
+MORFEUS,ICA-4 (top-2 by kurtosis),0.7502,0.3217,0.7371,0.3407,0.7521,,,,,,,,,,,0.5624
+MORFEUS,"t-SNE (perplexity 30, 5 seeds)",0.9729,0.7230,0.8007,0.7035,0.8182,0.0000,0.963-0.973,0.0000,0.680-0.723,0.0000,0.778-0.821,0.0000,0.686-0.708,0.0000,0.784-0.821,0.5624

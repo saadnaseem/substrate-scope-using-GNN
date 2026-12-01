@@ -1,0 +1,30 @@
+{
+ "selected": {
+  "svc__C": 153.053712316321,
+  "svc__gamma": 0.0007286643982083447
+ },
+ "inner_auroc": 0.758150183150183,
+ "n_configs": 20,
+ "probability": "Platt sigmoid, grouped inner folds",
+ "cell": "svm_morfeus__E_coli_merged__grouped__r4f0",
+ "model": "svm_morfeus",
+ "dataset": "E_coli_merged",
+ "split_type": "grouped",
+ "repeat": 4,
+ "fold": 0,
+ "n_train": 145,
+ "n_test": 37,
+ "n_left_out_no_descriptors": 0,
+ "features": 39,
+ "inner_seed": 30430,
+ "outer_auroc": 0.5529411764705882,
+ "smoke": false,
+ "producer_sha256": "22e6d9e526bf057e3db85b8125becf1ec68ead6a2cef2e2889c461fa531bb607",
+ "spec002_sha256": "388da8b01865b13fd0efe00ec802371483ae873c6859fe697316bb2c5486c62f",
+ "data_sha256": "9e14fc1ad1e3d2e6d98e1d21cb98934ccdf02583ec4928850461e8c2e6aac638",
+ "descriptors_sha256": "66bbe650121cf944e7591b0b16fe5ead4d10a44b4185e327273f17dd53eaa866",
+ "wall_seconds": 0.7,
+ "files": {
+  "oof.csv": "4d5fe0842ca38b2d97126f228bdde9b00db583f0aa5116cb1824d696a3e3eb92"
+ }
+}

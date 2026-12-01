@@ -1,0 +1,11 @@
+chem_class,n,prevalence,biolog,both,fitness_browser
+alcohol_carbonyl,14,0.7143,5,0,9
+amine_amide,35,0.6286,17,0,18
+amino_acid,23,0.7826,6,14,3
+aromatic,21,0.619,10,1,10
+carboxylic_acid,58,0.5862,39,3,16
+nucleoside,7,0.7143,5,0,2
+phosphate,4,0.0,4,0,0
+polyol,32,0.125,31,0,1
+sugar,30,0.1667,28,2,0
+sulfur_species,2,0.5,1,0,1

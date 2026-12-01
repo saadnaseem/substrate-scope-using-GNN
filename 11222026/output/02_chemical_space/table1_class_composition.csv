@@ -1,0 +1,12 @@
+Chemical class,SMARTS priority,n,Grows,No growth,Share growing (%),95% CI low (%),95% CI high (%),Biolog only,Fitness Browser only,Both sources
+Carboxylic acid,8,58,34,24,58.6,45.8,70.4,39,16,3
+Amine / amide,6,35,22,13,62.9,46.3,76.8,17,18,0
+Polyol,9,32,4,28,12.5,5.0,28.1,31,1,0
+Sugar,7,30,5,25,16.7,7.3,33.6,28,0,2
+Amino acid,5,23,18,5,78.3,58.1,90.3,6,3,14
+Aromatic,4,21,13,8,61.9,40.9,79.2,10,10,1
+Alcohol / carbonyl,10,14,10,4,71.4,45.4,88.3,5,9,0
+Nucleoside / nucleobase,3,7,5,2,71.4,35.9,91.8,5,2,0
+Phosphate,1,4,0,4,0.0,0.0,49.0,4,0,0
+Sulfur-containing,2,2,1,1,50.0,9.5,90.5,1,1,0
+All compounds,,226,112,114,49.6,43.1,56.0,146,60,20

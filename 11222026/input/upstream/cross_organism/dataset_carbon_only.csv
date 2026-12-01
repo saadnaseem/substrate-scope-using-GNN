@@ -1,0 +1,157 @@
+smiles,activity,n_wells,plates,categories,compounds,scaffold,chem_class
+C=C(CC(=O)O)C(=O)O,0,1,PM2A,Carbon,Itaconic Acid,acyclic:C=C(CC(=O)O)C(=O)O,carboxylic_acid
+C=CC=CC(=O)O,1,1,PM2A,Carbon,Sorbic Acid,acyclic:C=CC=CC(=O)O,carboxylic_acid
+CC(=O)C(=O)O,1,1,PM1,Carbon,Pyruvic Acid,acyclic:CC(=O)C(=O)O,carboxylic_acid
+CC(=O)C(C)=O,0,1,PM2A,Carbon,"2,3-Butanedione",acyclic:CC(=O)C(C)=O,other
+CC(=O)C(C)O,0,1,PM2A,Carbon,3-Hydroxy 2- Butanone,acyclic:CC(=O)C(C)O,alcohol
+CC(=O)C(O)[C@H](O)[C@H](O)CO,0,1,PM2A,Carbon,i-Erythritol,acyclic:CC(=O)C(O)C(O)C(O)CO,polyol
+CC(=O)CC(=O)O,1,1,PM1,Carbon,Acetoacetic Acid,acyclic:CC(=O)CC(=O)O,carboxylic_acid
+CC(=O)CCC(=O)O,0,1,PM2A,Carbon,a-Keto-Valeric Acid,acyclic:CC(=O)CCC(=O)O,carboxylic_acid
+CC(=O)NC1C(O)C(O)C(O)C(O)C1O,0,1,PM1,Carbon,N-Acetyl-D- Mannosamine,ring:C1CCCCC1,peptide
+CC(=O)NC1C(O)CC(O)(C(=O)O)C1OC(CO)C(O)C(O)CO,0,1,PM2A,Carbon,N-Acetyl- Neuraminic Acid,ring:C1CCCC1,peptide
+CC(=O)NC1OC(CO)C(O)C(O)C1O,0,1,PM2A,Carbon,N-Acetyl-D- Galactosamine,ring:C1CCOCC1,peptide
+CC(=O)N[C@@H](CCC(=O)O)C(=O)O,0,1,PM2A,Carbon,N-Acetyl-L- Glutamic Acid,acyclic:CC(=O)NC(CCC(=O)O)C(=O)O,peptide
+CC(=O)N[C@H]1O[C@@H](CO)[C@@H](O)C(O)C1O,0,1,PM2A,Carbon,N-Acetyl-D- Glucosaminitol,ring:C1CCOCC1,peptide
+CC(=O)N[C@H]1O[C@@H](CO)[C@@H](O)[C@H](O)[C@H]1O,0,1,PM1,Carbon,N-Acetyl-D- Glucosamine,ring:C1CCOCC1,peptide
+CC(=O)O,0,1,PM1,Carbon,Acetic Acid,acyclic:CC(=O)O,carboxylic_acid
+CC(C)C(C)N,0,1,PM2A,Carbon,Sec-Butylamine,acyclic:CC(C)C(C)N,amide_amine
+CC(C)C[C@H](N)C(=O)O,0,2,PM2A,Carbon,L-Leucine | L-Valine,acyclic:CC(C)CC(N)C(=O)O,amino_acid
+CC(CO)CO,0,1,PM2A,Carbon,"2,3-Butanediol",acyclic:CC(CO)CO,alcohol
+CC(N)=O,0,1,PM2A,Carbon,Acetamide,acyclic:CC(N)=O,amide_amine
+CC(N)C(=O)NCC(=O)O,0,1,PM1,Carbon,L-Alanyl-Glycine,acyclic:CC(N)C(=O)NCC(=O)O,peptide
+CC(N)C(N)=O,0,1,PM2A,Carbon,L-Alaninamide,acyclic:CC(N)C(N)=O,amide_amine
+CC(N)c1ccccc1,0,1,PM1,Carbon,Phenylethyl- amine,ring:c1ccccc1,amide_amine
+CC(O)(C(=O)O)C(=O)O,0,1,PM2A,Carbon,Citramalic Acid,acyclic:CC(O)(C(=O)O)C(=O)O,carboxylic_acid
+CC(O)CC(=O)O,0,2,PM1;PM2A,Carbon,𝛂-Hydroxy Butyric Acid | 𝛃-Hydroxy Butyric Acid,acyclic:CC(O)CC(=O)O,carboxylic_acid
+CC(O)CO,0,1,PM1,Carbon,"1,2-Propanediol",acyclic:CC(O)CO,polyol
+CC1=CC(C)CC2(C)CCC(O2)C23CCC(C(=O)O)(CC(O2)C2OC(C)(CC2=O)C(O)C2CCC4(CCCC(O4)C(C)C(=O)OC4CC(C5(O)OCCC(C)C5O)OC4C=C1)O2)O3,0,1,PM2A,Carbon,Pectin,ring:O=C1CC2CCCC3(CCC(CC4CC(=O)C(O4)C4CC5CCC(O5)(O4)C4CCC(CCC=CC=CC5OC(C6CCCCO6)CC5O1)O4)O3)O2,sugar_ring
+CC=C(C(=O)O)C(=O)O,0,1,PM2A,Carbon,Citraconic Acid,acyclic:CC=C(C(=O)O)C(=O)O,carboxylic_acid
+CCC(=O)O,0,1,PM1,Carbon,Propionic Acid,acyclic:CCC(=O)O,carboxylic_acid
+CCCC(=O)O,0,2,PM1;PM2A,Carbon,Butyric Acid,acyclic:CCCC(=O)O,carboxylic_acid
+CCCC(N)C(=O)O,0,1,PM2A,Carbon,𝛄-Amino Butyric Acid,acyclic:CCCC(N)C(=O)O,amino_acid
+CCCC(N)CC(=O)O,0,1,PM2A,Carbon,#NAME?,acyclic:CCCC(N)CC(=O)O,amide_amine
+CCCCCC(=O)O,0,1,PM2A,Carbon,Caproic Acid,acyclic:CCCCCC(=O)O,carboxylic_acid
+CCCCCCCCCC(=O)O,0,1,PM2A,Carbon,Capric Acid,acyclic:CCCCCCCCCC(=O)O,carboxylic_acid
+CCCCCCCCCCCC(=O)OCC(O)C1OC(CO)C(O)C1OCCOCCOCCO,0,1,PM1,Carbon,Tween 20,ring:C1CCOC1,alcohol
+CCCCCCCCCCCC(=O)OCCOC[C@@H](OCCO)[C@H]1OC[C@@H](OCCO)[C@H]1OCCO,0,1,PM1,Carbon,Tween 40,ring:C1CCOC1,alcohol
+CC[C@H](C)[C@H](N)C(=O)O,0,1,PM2A,Carbon,L-Isoleucine,acyclic:CCC(C)C(N)C(=O)O,amino_acid
+COC(=O)C(C)=O,0,1,PM1,Carbon,Methyl Pyruvate,acyclic:COC(=O)C(C)=O,other
+COC(=O)CCC(=O)[O-],0,1,PM1,Carbon,Mono Methyl Succinate,acyclic:COC(=O)CCC(=O)[O-],carboxylic_acid
+COC(=O)[C@H](C)O,0,1,PM2A,Carbon,D-Lactic Acid Methyl Ester,acyclic:COC(=O)C(C)O,alcohol
+COC1C(O)C(O)C(O)C(O)C1O,0,1,PM1,Carbon,β-Methyl-D- Glucoside,ring:C1CCCCC1,polyol
+CO[C@@H]([C@H](O)[C@H](O)CO)[C@@H](O)C=O,0,1,PM2A,Carbon,3-Methyl Glucose,acyclic:COC(C(O)C=O)C(O)C(O)CO,polyol
+CO[C@H]1O[C@@H](CO)[C@@H](O)[C@H](O)[C@H]1O,0,1,PM2A,Carbon,β-Methyl-D- Galactoside,ring:C1CCOCC1,polyol
+CO[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O,0,1,PM2A,Carbon,𝛂-Methyl-D- Mannoside,ring:C1CCOCC1,sugar_ring
+CO[C@H]1[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)[C@H]1O,0,1,PM1,Carbon,α-Methyl-D- Galactoside,ring:C1CCCCC1,polyol
+CO[C@H]1[C@H](O)[C@@H](O)[C@H](O)O[C@@H]1C(=O)O,0,1,PM2A,Carbon,β-Methyl-D- Glucuronic Acid,ring:C1CCOCC1,sugar_ring
+CSCC(N)C(=O)O,0,1,PM2A,Carbon,L-Methionine,acyclic:CSCC(N)C(=O)O,sulfur_species
+C[C@@H](CC(=O)O)C(=O)O,0,1,PM1,Carbon,L-Glutamic Acid,acyclic:CC(CC(=O)O)C(=O)O,carboxylic_acid
+C[C@@H](NC(=O)[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)S(=O)(=O)O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1C(=O)[O-],0,1,PM2A,Carbon,Chondroitin Sulfate C,ring:O=C(NCS(=O)(=O)O[C@@H]1CCCCO1)[C@H]1CCCCO1,sulfonate
+C[C@@H](O)[C@H](N)C(=O)[O-],0,1,PM1,Carbon,L-Threonine,acyclic:CC(O)C(N)C(=O)[O-],amino_acid
+C[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@H]1O,0,2,PM1;PM2A,Carbon,D-Fucose | L-Fucose,ring:C1CCOCC1,sugar_ring
+C[C@H](C[N+](C)(C)C)O[C@@H](C)CC(=O)[O-],0,1,PM2A,Carbon,L-Carnitine,acyclic:CC(CC(=O)[O-])OC(C)C[N+](C)(C)C,carboxylic_acid
+C[C@H](N)C(=O)O,0,2,PM1,Carbon,D-Alanine | L-Alanine,acyclic:CC(N)C(=O)O,amino_acid
+C[C@H](O)[C@H](N)C(=O)O,0,1,PM1,Carbon,D-Threonine,acyclic:CC(O)C(N)C(=O)O,amino_acid
+C[C@H]1O[C@H](CO)[C@@H](O)[C@@H](O)[C@H]1O,0,1,PM1,Carbon,L-Rhamnose,ring:C1CCOCC1,polyol
+C[C@]1(O)C(O)OC[C@@H](O)[C@@H]1O,0,1,PM2A,Carbon,β-Methyl-D- Xyloside,ring:C1CCOCC1,sugar_ring
+N#CC(O[C@@H]1[C@@H](O)[C@@H](O)[C@H](O[C@@H]2[C@@H](O)[C@H](O)[C@@H](O)[C@H](CO)O[C@@H]2CO)O[C@@H]1CO)c1ccccc1,0,1,PM2A,Carbon,Amygdalin,ring:c1ccc(CO[C@@H]2CC[C@H](O[C@@H]3CCCCOC3)OC2)cc1,polyol
+NC(=O)C1OC(O)C(O)C(O)C1O,1,1,PM1,Carbon,Glucuronamide,ring:C1CCOCC1,amide_amine
+NC(=O)CC(N)C(=O)O,0,1,PM1,Carbon,L-Asparagine,acyclic:NC(=O)CC(N)C(=O)O,amino_acid
+NC(=O)CCC(=O)O,0,1,PM2A,Carbon,Succinamic Acid,acyclic:NC(=O)CCC(=O)O,amide_amine
+NC(=O)CC[C@H](N)C(=O)O,0,1,PM1,Carbon,L-Glutamine,acyclic:NC(=O)CCC(N)C(=O)O,amino_acid
+NC(CC(=O)O)C(=O)O,0,1,PM1,Carbon,L-Aspartic Acid,acyclic:NC(CC(=O)O)C(=O)O,amino_acid
+NC(CO)(CO)C(O)C(O)C(=O)O,0,1,PM1,Carbon,D-Glucosaminic Acid,acyclic:NC(CO)(CO)C(O)C(O)C(=O)O,amide_amine
+NC(N)=NCCC[C@H](N)C(=O)O,0,1,PM2A,Carbon,L-Arginine,acyclic:NC(N)=NCCCC(N)C(=O)O,amino_acid
+NCC(=O)N1CCC[C@H]1C(=O)O,0,1,PM1,Carbon,Glycyl-L-Proline,ring:C1CCNC1,amide_amine
+NCC(=O)NCC(=O)O,0,1,PM1,Carbon,Glycyl-L-Aspartic Acid,acyclic:NCC(=O)NCC(=O)O,peptide
+NCC(=O)NCC(=O)OCCC(=O)O,0,1,PM1,Carbon,Glycyl-L- Glutamic Acid,acyclic:NCC(=O)NCC(=O)OCCC(=O)O,peptide
+NCC(=O)O,0,1,PM2A,Carbon,Glycine,acyclic:NCC(=O)O,amino_acid
+NCCCCN,0,1,PM2A,Carbon,Putrescine,acyclic:NCCCCN,amide_amine
+NCCCC[C@@H](N)C(=O)O,0,1,PM2A,Carbon,L-Lysine,acyclic:NCCCCC(N)C(=O)O,amino_acid
+NCCC[C@H](N)C(=O)O,0,1,PM2A,Carbon,L-Ornithine,acyclic:NCCCC(N)C(=O)O,amino_acid
+NCCO,0,1,PM1,Carbon,ethanolamine,acyclic:NCCO,amide_amine
+NCCc1ccc(O)cc1,0,1,PM1,Carbon,Tyramine,ring:c1ccccc1,amide_amine
+NC[C@@H](O)Cc1ccc(O)cc1,0,1,PM2A,Carbon,D.L-Octopamine,ring:c1ccccc1,amide_amine
+NC[C@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@H]1CO,1,1,PM2A,Carbon,D-Glucosamine,ring:C1CCOCC1,amide_amine
+N[C@@H](CC(=O)O)C(=O)O,0,1,PM1,Carbon,D-Aspartic Acid,acyclic:NC(CC(=O)O)C(=O)O,amino_acid
+N[C@@H](CO)C(=O)O,0,3,PM1;PM2A,Carbon,D-Serine | L-Homoserine | L-Serine,acyclic:NC(CO)C(=O)O,amino_acid
+N[C@@H](Cc1c[nH]cn1)C(=O)O,0,1,PM2A,Carbon,L-Histidine,ring:c1c[nH]cn1,nucleoside
+N[C@@H](Cc1ccccc1)C(=O)O,0,1,PM2A,Carbon,L-Phenylalanine,ring:c1ccccc1,amino_acid
+N[C@@H]1[C@H](O)[C@@H](CO)O[C@H]1[n+]1c[nH]c2nc[nH]c21,0,1,PM1,Carbon,2-Deoxy Adenosine,ring:c1nc2[nH]c[n+]([C@H]3CCCO3)c2[nH]1,nucleoside
+O.O=P(O)(O)OCC1OCC(O)C(O)C1O.[Na+].[Na+],0,1,PM1,Carbon,alpha-D-Glucose 1-phosphate disodium salt hydrate,ring:C1CCOCC1,phosphate
+O=C(CO)C(O)C(O)C(O)CO,1,1,PM2A,Carbon,D-Tagatose,acyclic:O=C(CO)C(O)C(O)C(O)CO,polyol
+O=C(CO)CO,1,1,PM2A,Carbon,Dihydroxy Acetone,acyclic:O=C(CO)CO,alcohol
+O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)C(=O)O,1,1,PM2A,Carbon,5-Keto-D- Gluconic Acid,acyclic:O=C(O)C(O)C(O)C(O)C(=O)CO,carboxylic_acid
+O=C(CO)[C@@H](O)[C@H](O)[C@H](O)[C@H](O)CO,0,1,PM2A,Carbon,Sedoheptulosan,acyclic:O=C(CO)C(O)C(O)C(O)C(O)CO,polyol
+O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO,0,1,PM1,Carbon,D-Psicose,acyclic:O=C(CO)C(O)C(O)C(O)CO,polyol
+O=C(O)C(=O)C(C(=O)O)C(O)C(=O)O,1,1,PM2A,Carbon,Oxalomalic Acid,acyclic:O=C(O)C(=O)C(C(=O)O)C(O)C(=O)O,carboxylic_acid
+O=C(O)C(=O)O,0,1,PM2A,Carbon,Oxalic Acid,acyclic:O=C(O)C(=O)O,carboxylic_acid
+O=C(O)C(O)C(O)C(=O)O,0,1,PM1,Carbon,"D,L-Malic Acid",acyclic:O=C(O)C(O)C(O)C(=O)O,carboxylic_acid
+O=C(O)C(O)C(O)C(O)C(O)C(=O)O,0,1,PM1,Carbon,Mucic Acid,acyclic:O=C(O)C(O)C(O)C(O)C(O)C(=O)O,carboxylic_acid
+O=C(O)C(O)C(O)C(O)C(O)CO,0,1,PM1,Carbon,D-Gluconic Acid,acyclic:O=C(O)C(O)C(O)C(O)C(O)CO,carboxylic_acid
+O=C(O)C1COC(C(=O)O)C(O)C1O,0,1,PM1,Carbon,D-(+)-Glucuronic acid gamma-lactone,ring:C1CCOCC1,carboxylic_acid
+O=C(O)C1[C@@H](O)CC(O)[C@H](O)[C@H]1O,0,1,PM2A,Carbon,Quinic Acid,ring:C1CCCCC1,carboxylic_acid
+O=C(O)C=CC(=O)O,0,1,PM1,Carbon,Fumaric Acid,acyclic:O=C(O)C=CC(=O)O,carboxylic_acid
+O=C(O)CC(=O)O,0,1,PM2A,Carbon,Malonic Acid,acyclic:O=C(O)CC(=O)O,carboxylic_acid
+O=C(O)CC(Br)C(=O)O,0,1,PM1,Carbon,Bromosuccinic Acid,acyclic:O=C(O)CC(Br)C(=O)O,carboxylic_acid
+O=C(O)CC(C(=O)O)C(=O)O,0,1,PM1,Carbon,Tricarballylic Acid,acyclic:O=C(O)CC(C(=O)O)C(=O)O,carboxylic_acid
+O=C(O)CC(O)(CC(=O)O)C(=O)O,0,1,PM1,Carbon,Citric Acid,acyclic:O=C(O)CC(O)(CC(=O)O)C(=O)O,carboxylic_acid
+O=C(O)CCC(=O)O,0,1,PM1,Carbon,Succinic Acid,acyclic:O=C(O)CCC(=O)O,carboxylic_acid
+O=C(O)CCCC(=O)O,0,1,PM1,Carbon,Glutaric Acid,acyclic:O=C(O)CCCC(=O)O,carboxylic_acid
+O=C(O)CCCCCCCCC(=O)O,0,1,PM2A,Carbon,Sebacic Acid,acyclic:O=C(O)CCCCCCCCC(=O)O,carboxylic_acid
+O=C(O)CCCO,0,1,PM2A,Carbon,𝛄-Hydroxy Butyric Acid,acyclic:O=C(O)CCCO,carboxylic_acid
+O=C(O)CO,0,1,PM1,Carbon,Glycolic Acid,acyclic:O=C(O)CO,carboxylic_acid
+O=C(O)C[C@@H](O)C(=O)O,0,1,PM1,Carbon,D-Malic Acid,acyclic:O=C(O)CC(O)C(=O)O,carboxylic_acid
+O=C(O)Cc1ccc(O)cc1,0,1,PM1,Carbon,p-Hydroxy Phenyl Acetic Acid,ring:c1ccccc1,carboxylic_acid
+O=C(O)[C@@H](O)[C@H](O)C(=O)O,0,2,PM1;PM2A,Carbon,L-Tartaric Acid,acyclic:O=C(O)C(O)C(O)C(=O)O,carboxylic_acid
+O=C(O)[C@@H](O)[C@H](O)[C@@H](O)[C@H](O)C(=O)O,0,1,PM1,Carbon,D-Saccharic Acid,acyclic:O=C(O)C(O)C(O)C(O)C(O)C(=O)O,carboxylic_acid
+O=C(O)[C@@H]1CCCN1,0,1,PM1,Carbon,L-Proline,ring:C1CCNC1,amino_acid
+O=C(O)[C@@H]1[C@@H](O)[C@@H](O)[C@H](O)O[C@@H]1CO,0,1,PM1,Carbon,D-Glucuronic Acid,ring:C1CCOCC1,sugar_ring
+O=C(O)[C@@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]2[C@@H](O)[C@H](O)[C@H](O)[C@H](CO)O[C@@H]2O)O[C@@H]1CO,0,1,PM2A,Carbon,Melibionic Acid,ring:C1CC[C@H](O[C@H]2CCCCO2)COC1,carboxylic_acid
+O=C(O)[C@H](O)[C@@H](O)C(=O)O,0,1,PM2A,Carbon,D-Tartaric Acid,acyclic:O=C(O)C(O)C(O)C(=O)O,carboxylic_acid
+O=C(O)[C@H]1[C@@H](O)[C@@H](O)[C@H](O)O[C@@H]1CO,0,1,PM1,Carbon,D-Galacturonic Acid,ring:C1CCOCC1,sugar_ring
+O=C(O)c1ccc(O)cc1,0,1,PM2A,Carbon, 4-Hydroxy Benzoic Acid,ring:c1ccccc1,carboxylic_acid
+O=C(O)c1cccc(O)c1,0,1,PM1,Carbon,m-Hydroxy Phenyl Acetic Acid,ring:c1ccccc1,carboxylic_acid
+O=C(O)c1ccccc1O,0,1,PM2A,Carbon,2-Hydroxy Benzoic Acid,ring:c1ccccc1,carboxylic_acid
+O=C1C(OCC2OC(O)C(O)C(O)C2O)OC(CO)C(O)C1O,1,1,PM2A,Carbon,Turanose,ring:O=C1CCCOC1OCC1CCCCO1,sugar_ring
+O=C1CCC(C(=O)O)N1,0,1,PM2A,Carbon,L-Pyroglutamic Acid,ring:O=C1CCCN1,peptide
+O=C1CC[C@@H](C(=O)[O-])O1,0,1,PM1,Carbon,α-Hydroxy Glutaric Acid-γ-Lactone,ring:O=C1CCCO1,carboxylic_acid
+O=C1N[C@@H](CO)C[C@@H]1O,0,1,PM2A,Carbon,Hydroxy-L- Proline,ring:O=C1CCCN1,peptide
+O=C1O[C@H](CO)[C@@H](O)[C@H]1O,0,1,PM2A,Carbon,"D-Ribono-1,4- Lactone",ring:O=C1CCCO1,polyol
+O=C1[C@@H](O)[C@H](O)O[C@@H]1[C@@H](O)CO,0,1,PM1,Carbon,L-Galactonic Acid-𝛄-Lactone,ring:O=C1CCOC1,sugar_ring
+O=CC1OC(O)C(O)C(O)C1O,1,2,PM1,Carbon,D-Fructose | D-Xylose,ring:C1CCOCC1,sugar_ring
+O=CO,0,1,PM1,Carbon,Formic Acid,acyclic:O=CO,carboxylic_acid
+O=C[C@@H](O)[C@@H](O)[C@@H](O)CO,1,1,PM2A,Carbon,D-Arabinose,acyclic:O=CC(O)C(O)C(O)CO,polyol
+O=C[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO,0,1,PM2A,Carbon,3-0-β-D-Galacto- pyranosyl-D- Arabinose,ring:C1CCOCC1,polyol
+O=P(O)(O)OCC(O)CO,0,1,PM1,Carbon,"D,L-α-Glycerol- Phosphate",acyclic:O=P(O)(O)OCC(O)CO,phosphate
+O=P(O)(O)OCC1OC(COP(=O)(O)O)C(O)C(O)C1O.[Na+].[Na+],0,1,PM1,Carbon,D-Fructose 6-phosphate disodium salt hydrate,ring:C1CCOCC1,phosphate
+O=P(O)(O)OC[C@H]1OC[C@H](O)[C@@H](O)[C@@H]1O,0,1,PM1,Carbon,D-Glucose-6- Phosphate sodium salt,ring:C1CCOCC1,phosphate
+O=c1[nH]cnc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O,0,1,PM1,Carbon,Inosine,ring:O=c1[nH]cnc2c1ncn2[C@H]1CCCO1,nucleoside
+O=c1ccn(C2OC(CO)C(O)C2O)c(=O)[nH]1,0,1,PM1,Carbon,Uridine,ring:O=c1ccn(C2CCCO2)c(=O)[nH]1,polyol
+OC1C(O)C(O)C(O)C(O)C1O,0,1,PM1,Carbon,Inositol,ring:C1CCCCC1,polyol
+OC1OC[C@@H](O)C(O)C1O,1,1,PM1,Carbon,L-Arabinose,ring:C1CCOCC1,sugar_ring
+OCC(O)C(O)C(O)C(O)CO,0,3,PM1,Carbon,D-Mannitol | D-Sorbitol | Dulcitol,acyclic:OCC(O)C(O)C(O)C(O)CO,polyol
+OCC(O)C(O)C(O)CO,0,3,PM1;PM2A,Carbon,Adonitol | L-Arabitol | Xylitol,acyclic:OCC(O)C(O)C(O)CO,polyol
+OCC(O)CO,0,1,PM1,Carbon,Glycerol,acyclic:OCC(O)CO,polyol
+OCC1OC(CO[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)C(O)C(O)C1O,0,1,PM1,Carbon,Lactulose,ring:C1CCC(CO[C@H]2CCCOC2)OC1,sugar_ring
+OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O,1,1,PM1,Carbon,Sucrose,ring:C1CCC(OC2CCCCO2)OC1,polyol
+OCC1OC(n2cnc3[nH]cnc32)C(O)C1O,0,1,PM1,Carbon,Adenosine,ring:c1nc2c(ncn2C2CCCO2)[nH]1,nucleoside
+OCC1OCC(OCC2OC(CO)C(O)C2O)C(O)C1O,1,1,PM2A,Carbon,Palatinose,ring:C1COCC(OCC2CCCO2)C1,polyol
+OC[C@@H](O)C(O)[C@H](O)CO,0,1,PM2A,Carbon,D-Arabitol,acyclic:OCC(O)C(O)C(O)CO,polyol
+OC[C@@H](O)[C@@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)[C@@H](O)CO,0,1,PM2A,Carbon,Lactitol,ring:C1CCOCC1,polyol
+OC[C@@H]1O[C@H](O)[C@@H](O)[C@H](O)[C@@H](CO)O1,0,1,PM2A,Carbon,β-D-Allose,ring:C1CCOCOC1,polyol
+OC[C@@H]1O[C@H](O[C@@H]2O[C@H](O[C@@H]3O[C@H](O[C@@H]4O[C@H](CO)[C@H](O)[C@@H](O)[C@@H]4O)[C@H](O)[C@@H](O)[C@@H]3O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,0,1,PM2A,Carbon,Mannan,ring:C1CC[C@@H](O[C@H]2CCC[C@@H](O[C@H]3CCC[C@@H](O[C@H]4CCCCO4)O3)O2)OC1,polyol
+OC[C@@H]1O[C@H](O[C@@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@H](O)[C@H]1O,0,2,PM1;PM2A,Carbon,D-Cellobiose | Gentiobiose,ring:C1CC[C@@H](O[C@@H]2CCCOC2)OC1,sugar_ring
+OC[C@@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@H]1O[C@H]1[C@H](O)[C@@H](O)[C@@H](CO)[C@H](O)[C@H]1O,0,1,PM2A,Carbon,D-Raffinose,ring:C1CCC(O[C@@H]2CC[C@@H](OC3CCCCC3)OC2)CC1,polyol
+OC[C@@H]1[C@@H](O)[C@@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O)[C@@H]1O,0,1,PM1,Carbon,D-Trehalose,ring:C1CCC(O[C@H]2CCCCCO2)CC1,polyol
+OC[C@@H]1[C@@H](O)[C@H](O)O[C@@H]1CO,1,2,PM1;PM2A,Carbon,2-Deoxy-D- Ribose | L-Lyxose,ring:C1CCOC1,sugar_ring
+OC[C@H]1OC[C@H](O)[C@@H](O)[C@@H]1O,1,1,PM2A,Carbon,a-Methyl-D- Glucoside,ring:C1CCOCC1,polyol
+OC[C@H]1O[C@@H](O)[C@H](O)[C@H](O)[C@H]1O,1,1,PM1,Carbon,D-Mannose,ring:C1CCOCC1,sugar_ring
+OC[C@H]1O[C@@H](O[C@@H]2[C@H](O)[C@@H](O)[C@@H](O)[C@H](O[C@H]3[C@@H](O)[C@H](O)[C@@H](CO)O[C@H]3O)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O,1,1,PM1,Carbon,Maltotriose,ring:C1CC[C@H](O[C@@H]2CCC[C@H](O[C@H]3CCCOC3)CC2)OC1,sugar_ring
+OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O,0,1,PM1,Carbon,D-Melibiose,ring:C1CCC(O[C@H]2CCCCO2)CC1,polyol
+OC[C@H]1O[C@@](CO)(OC2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O.OC[C@H]1O[C@](O)(CO)[C@@H](O)[C@@H]1O,1,1,PM2A,Carbon,Inulin,ring:C1CCC(OC2CCCO2)OC1.C1CCOC1,sugar_ring
+OC[C@H]1O[C@H](CO[C@H]2O[C@H](CO)[C@H](O)[C@@H](O)[C@@H]2O)[C@@H](O)[C@H](O)[C@H]1O,0,1,PM2A,Carbon,Glycogen,ring:C1CC[C@@H](CO[C@@H]2CCCCO2)OC1,polyol
+OC[C@H]1O[C@H](O[C@@H]2OC[C@H](O[C@H]3O[C@H](CO)[C@@H](O)[C@@H]3O)[C@H]2O)[C@@H](O)[C@@H]1O,0,1,PM1,Carbon,D-Lactose,ring:C1CO[C@H](O[C@H]2CO[C@@H](O[C@@H]3CCCO3)C2)C1,polyol
+OCc1ccccc1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,0,1,PM2A,Carbon,Salicin,ring:c1ccc(O[C@H]2CCCCO2)cc1,polyol
+Oc1ccc(OC2C(O)C(O)C(O)C(O)C2O)cc1,0,1,PM2A,Carbon,Arbutin,ring:c1ccc(OC2CCCCC2)cc1,polyol
+[3H]C([3H])([3H])c1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[nH]c1=O,0,1,PM1,Carbon,𝛂-Thymidine,ring:O=c1ccn([C@H]2CCCO2)c(=O)[nH]1,alcohol

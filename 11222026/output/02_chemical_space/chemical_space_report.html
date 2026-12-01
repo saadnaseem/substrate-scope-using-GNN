@@ -1,0 +1,322 @@
+<title>P. putida Chemical Space</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; figures break wider onto white plates so the PNGs read in both themes. */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --fg: #16191f;
+  --muted: #565d6b;
+  --line: #dfe3ea;
+  --accent: #2a78d6;      /* = "grows" blue in the figures */
+  --warm: #c4521f;        /* = "no growth" orange, darkened for text */
+  --chip: #e9eef6;
+  --plate: #ffffff;
+  --font-display: "Space Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151b; --surface: #1a1e26; --fg: #e8ebf0; --muted: #a3abb9; --line: #2c323d;
+    --accent: #5b9cec; --warm: #ef8a5b; --chip: #232a36; --plate: #ffffff; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151b; --surface: #1a1e26; --fg: #e8ebf0; --muted: #a3abb9; --line: #2c323d;
+  --accent: #5b9cec; --warm: #ef8a5b; --chip: #232a36; --plate: #ffffff; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body);
+  font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px;
+}
+main { max-width: 1120px; margin: 0 auto; }
+.col { max-width: 720px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 600; }
+h2 { font-size: 1.55rem; font-weight: 600; }
+h3 { font-size: 1.1rem; font-weight: 600; }
+p { margin: 0; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+header { padding-block: 48px 28px; border-bottom: 1px solid var(--line); display: grid; gap: 14px; }
+header .lede { font-size: 1.12rem; color: var(--muted); max-width: 68ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-family: var(--font-mono); font-size: 0.78rem; background: var(--chip); border-radius: 4px; padding: 3px 8px; color: var(--fg); }
+nav.toc { padding-block: 18px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.92rem; }
+nav.toc a { text-decoration: none; }
+nav.toc a:hover { text-decoration: underline; }
+section { padding-block: 44px 8px; display: grid; gap: 18px; }
+.answer { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 20px 22px; display: grid; gap: 12px; }
+.answer ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.grow { color: var(--accent); font-weight: 600; }
+.nogrow { color: var(--warm); font-weight: 600; }
+figure { margin: 0; display: grid; gap: 10px; }
+.plate { background: var(--plate); border: 1px solid var(--line); border-radius: 6px; padding: 10px; overflow-x: auto; }
+.plate img { display: block; width: 100%; height: auto; min-width: 640px; }
+figcaption { font-size: 0.9rem; color: var(--muted); max-width: 80ch; }
+figcaption b { color: var(--fg); }
+.read { display: grid; gap: 10px; max-width: 72ch; }
+.read h3 { margin-top: 6px; }
+.read ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td.num, th.num { text-align: right; }
+tr:last-child td { border-bottom: 0; }
+tr.ref td { color: var(--muted); font-style: italic; }
+tr.best td { background: var(--chip); }
+code { font-family: var(--font-mono); font-size: 0.86em; background: var(--chip); padding: 1px 5px; border-radius: 3px; }
+.bar { display: inline-block; height: 8px; border-radius: 2px; vertical-align: middle; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.two > * { min-width: 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; display: grid; gap: 8px; }
+.warn { border-left: 4px solid var(--warm); }
+.small { font-size: 0.88rem; color: var(--muted); }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); display: grid; gap: 6px; }
+</style>
+
+<main>
+<header>
+  <span class="eyebrow">11222026 · step 02 · trace T-004 · 2026-11-29</span>
+  <h1>Where <i>P. putida</i> substrates sit in chemical space</h1>
+  <p class="lede">A t-SNE map of the 226 labelled compounds by structure, then a comparison of t-SNE, PCA and ICA on the 18 MORFEUS v2 descriptors, scored on how well each map keeps neighbourhoods, chemical classes and the grow / no-grow label.</p>
+  <div class="meta">
+    <span class="chip">n = 226</span>
+    <span class="chip">112 grow · 114 no growth</span>
+    <span class="chip">10 chemical classes</span>
+    <span class="chip">18 MORFEUS descriptors</span>
+    <span class="chip">k = 10 neighbours</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#answer">Short answer</a>
+  <a href="#data">Data and method</a>
+  <a href="#step1">Step 1: structure t-SNE</a>
+  <a href="#step2">Step 2: MORFEUS maps</a>
+  <a href="#scores">Which map is best</a>
+  <a href="#drivers">What drives growth</a>
+  <a href="#caveats">Caveats</a>
+  <a href="#next">Open decision</a>
+</nav>
+
+<section id="answer">
+  <div class="answer col">
+    <h2>Short answer</h2>
+    <ul>
+      <li><b>Structure separates growth well.</b> On the fingerprint t-SNE, chemical classes form islands and growth follows them. A compound's 10 nearest map neighbours rank growers above non-growers with AUROC 0.85 (shuffled labels: at most 0.57).</li>
+      <li><b>For MORFEUS descriptors, t-SNE draws the clusters best.</b> It keeps 97% trustworthiness and nearly all the growth signal of the full 18-descriptor space (0.80 vs 0.81). PCA and ICA lose about a third of it (0.71–0.74).</li>
+      <li><b>PCA is the one map whose axes you can explain.</b> PC1 (35% of variance) is molecular size, and bigger molecules grow less often. PC2 (30%) is the orbital-energy block and carries no growth signal.</li>
+      <li><b>ICA adds nothing here.</b> Two-component ICA is the PCA plane rotated; four-component ICA scrambles neighbourhoods.</li>
+      <li><b>Two cautions.</b> The size effect is mostly sugars and polyols. And evidence source shows on the maps as clearly as growth does, because every Fitness Browser compound is a grower.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="data">
+  <div class="read">
+    <span class="eyebrow">Data and method</span>
+    <h2>What went in</h2>
+    <p>The analysis table from T-003 (<code>input/analysis_table.csv</code>): 226 compounds from the combined Biolog + Fitness Browser label set, each with a binary growth label and the 18 Boltzmann-weighted MORFEUS v2 descriptors (pH-7 species, multi-conformer). Chemical classes are the 10 SMARTS classes already used in the GNN manuscript, taken from a pinned copy of <code>annotations_putida.csv</code>.</p>
+    <h3>Step 1: structure map</h3>
+    <ul>
+      <li>Each compound is an ECFP4 count fingerprint (radius 2, 2048 bits, stereo-blind), the same definition the GNN work uses.</li>
+      <li>Distance between compounds is MinMax (Tanimoto generalised to counts).</li>
+      <li>t-SNE on that distance matrix, perplexity 30 shown; perplexities 5, 15, 30 and 50 with five seeds each were also run and scored.</li>
+    </ul>
+    <h3>Step 2: descriptor maps</h3>
+    <ul>
+      <li>The 18 descriptors are z-scored, then embedded four ways: PCA, ICA with 2 components, ICA with 4 components (the number of PCs reaching 90% variance, showing the two most non-Gaussian), and t-SNE.</li>
+      <li>Every map is scored on numbers, not by eye (see <a href="#scores">Which map is best</a>).</li>
+    </ul>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Chemical class</th><th class="num">n</th><th class="num">Grow</th><th class="num">Share growing</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>Carboxylic acid</td><td class="num">58</td><td class="num">34</td><td class="num">59%</td><td><span class="bar" style="width:59px;background:var(--accent)"></span></td></tr>
+        <tr><td>Amine / amide</td><td class="num">35</td><td class="num">22</td><td class="num">63%</td><td><span class="bar" style="width:63px;background:var(--accent)"></span></td></tr>
+        <tr><td>Polyol</td><td class="num">32</td><td class="num">4</td><td class="num">13%</td><td><span class="bar" style="width:13px;background:var(--accent)"></span></td></tr>
+        <tr><td>Sugar</td><td class="num">30</td><td class="num">5</td><td class="num">17%</td><td><span class="bar" style="width:17px;background:var(--accent)"></span></td></tr>
+        <tr><td>Amino acid</td><td class="num">23</td><td class="num">18</td><td class="num">78%</td><td><span class="bar" style="width:78px;background:var(--accent)"></span></td></tr>
+        <tr><td>Aromatic</td><td class="num">21</td><td class="num">13</td><td class="num">62%</td><td><span class="bar" style="width:62px;background:var(--accent)"></span></td></tr>
+        <tr><td>Alcohol / carbonyl</td><td class="num">14</td><td class="num">10</td><td class="num">71%</td><td><span class="bar" style="width:71px;background:var(--accent)"></span></td></tr>
+        <tr><td>Nucleoside</td><td class="num">7</td><td class="num">5</td><td class="num">71%</td><td><span class="bar" style="width:71px;background:var(--accent)"></span></td></tr>
+        <tr><td>Phosphate</td><td class="num">4</td><td class="num">0</td><td class="num">0%</td><td></td></tr>
+        <tr><td>Sulfur species</td><td class="num">2</td><td class="num">1</td><td class="num">50%</td><td><span class="bar" style="width:50px;background:var(--accent)"></span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="step1">
+  <span class="eyebrow">Step 1</span>
+  <h2>Structure t-SNE: classes form islands, growth follows them</h2>
+  <figure>
+    <div class="plate"><img src="fig1_structure_tsne.png" alt="Three t-SNE panels of 226 compounds: coloured by chemical class with filled markers for growers, coloured by growth label, and coloured by evidence source." loading="lazy"></div>
+    <figcaption><b>Figure 1.</b> The same t-SNE map three times. (a) Coloured by chemical class; filled markers grow, hollow ones don't. (b) Coloured by growth: <span class="grow">blue grows</span>, <span class="nogrow">orange does not</span>. (c) Coloured by where the label came from. ECFP4 counts, MinMax distance, perplexity 30, seed 0.</figcaption>
+  </figure>
+  <div class="read">
+    <h3>What the map shows</h3>
+    <ul>
+      <li><b>Bottom-left and bottom-centre islands</b> are sugars, polyols and phosphates, almost all hollow (no growth).</li>
+      <li><b>The top half</b> holds carboxylic acids, amines, amino acids and alcohol/carbonyls, mostly filled (grows).</li>
+      <li><b>Aromatics</b> make their own island on the right with a mix of growers and non-growers, so structure alone doesn't settle them.</li>
+      <li><b>Panel c</b> is the warning: the top region is largely Fitness Browser compounds, which are all growers by construction. Part of the clean split in panel b is that source.</li>
+    </ul>
+  </div>
+  <figure>
+    <div class="plate"><img src="fig2_structure_tsne_by_class.png" alt="Ten small panels of the same t-SNE map, each highlighting one chemical class coloured by growth." loading="lazy"></div>
+    <figcaption><b>Figure 2.</b> The Figure 1 map, one panel per class; other compounds in grey. Sugars and polyols split into two islands each, both mostly non-growers. Amino acids cluster tightly and nearly all grow.</figcaption>
+  </figure>
+</section>
+
+<section id="step2">
+  <span class="eyebrow">Step 2</span>
+  <h2>MORFEUS descriptors: PCA, ICA and t-SNE side by side</h2>
+  <figure>
+    <div class="plate"><img src="fig3_morfeus_pca_ica_tsne.png" alt="Grid of eight scatter plots: PCA, ICA-2, ICA-4 and t-SNE on the MORFEUS descriptors, top row coloured by growth, bottom row by chemical class." loading="lazy"></div>
+    <figcaption><b>Figure 3.</b> Four maps of the same 18 z-scored descriptors. Top row coloured by growth, bottom row by class (filled = grows). Each panel title gives the growth kNN AUROC: how well a compound's 10 nearest map neighbours predict its label.</figcaption>
+  </figure>
+  <div class="read">
+    <h3>Reading each map</h3>
+    <ul>
+      <li><b>PCA</b> puts sugars and polyols far out along PC1 (large molecules) and in a band high on PC2. The growers sit in the dense lower-left cloud with many non-growers mixed in.</li>
+      <li><b>ICA-2</b> is the same picture turned and stretched; its scores are identical to PCA within rounding.</li>
+      <li><b>ICA-4</b> picks out two heavy-tailed directions. The growth split survives in a rough way (0.74), but classes smear together.</li>
+      <li><b>t-SNE</b> pulls sugars and polyols into compact islands at the bottom and keeps growers together at the top, which is why it scores highest. Its axes and the gaps between islands carry no meaning.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="scores">
+  <span class="eyebrow">Comparison</span>
+  <h2>Which map is best</h2>
+  <div class="read">
+    <p>Each map was scored five ways. <b>Trustworthiness</b> and <b>neighbourhood preservation</b> ask whether a compound's map neighbours are its real neighbours in the full space. <b>Growth kNN AUROC</b> asks whether neighbours on the map predict growth. <b>Class kNN accuracy</b> asks whether classes cluster. <b>Source kNN AUROC</b> asks how easily the map separates Fitness Browser compounds from the rest; lower means less confounded. t-SNE rows are the mean of five seeds at perplexity 30.</p>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Map</th><th class="num">Trust­worthiness</th><th class="num">Neighbour­hood kept</th><th class="num">Growth AUROC</th><th class="num">Class accuracy</th><th class="num">Source AUROC</th></tr></thead>
+      <tbody>
+        <tr class="ref"><td>ECFP4, full space (no map)</td><td class="num">—</td><td class="num">—</td><td class="num">0.845</td><td class="num">0.71</td><td class="num">0.93</td></tr>
+        <tr><td>Structure t-SNE</td><td class="num">0.968</td><td class="num">0.68</td><td class="num">0.847</td><td class="num">0.69</td><td class="num">0.91</td></tr>
+        <tr class="ref"><td>MORFEUS, full space (no map)</td><td class="num">—</td><td class="num">—</td><td class="num">0.811</td><td class="num">0.70</td><td class="num">0.84</td></tr>
+        <tr><td>MORFEUS PCA</td><td class="num">0.854</td><td class="num">0.44</td><td class="num">0.711</td><td class="num">0.44</td><td class="num">0.73</td></tr>
+        <tr><td>MORFEUS ICA-2</td><td class="num">0.855</td><td class="num">0.44</td><td class="num">0.711</td><td class="num">0.46</td><td class="num">0.74</td></tr>
+        <tr><td>MORFEUS ICA-4 (top 2)</td><td class="num">0.750</td><td class="num">0.32</td><td class="num">0.737</td><td class="num">0.34</td><td class="num">0.75</td></tr>
+        <tr class="best"><td>MORFEUS t-SNE</td><td class="num">0.973</td><td class="num">0.72</td><td class="num">0.801</td><td class="num">0.70</td><td class="num">0.82</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Label-permutation null for growth AUROC: 95th percentile ≈ 0.57 for every map (1,000 shuffles, p ≤ 0.001 for all). Across perplexity 5–50, MORFEUS t-SNE growth AUROC ranges 0.78–0.82 and trustworthiness 0.96–0.97, so the ranking doesn't depend on the perplexity chosen.</p>
+  <figure>
+    <div class="plate"><img src="fig4_embedding_scorecard.png" alt="Dot plot comparing the five maps on trustworthiness, neighbourhood preservation, growth AUROC, class accuracy and source AUROC." loading="lazy"></div>
+    <figcaption><b>Figure 4.</b> The table as a chart. Dots are values; bars on the t-SNE rows span the perplexity sweep. Dashed and dotted lines are the same score in the full MORFEUS and ECFP4 spaces. The grey band is the label-permutation null.</figcaption>
+  </figure>
+  <div class="two">
+    <div class="card">
+      <h3>Best for seeing clusters: t-SNE</h3>
+      <p>Keeps the full space's neighbourhoods, classes and growth signal almost intact. Use it to show <i>that</i> molecules group and how the label sits on those groups.</p>
+    </div>
+    <div class="card">
+      <h3>Best for explaining why: PCA</h3>
+      <p>Loses some neighbourhood detail, but every axis is a weighted sum of named descriptors, so you can say which property moves a compound toward growth.</p>
+    </div>
+  </div>
+</section>
+
+<section id="drivers">
+  <span class="eyebrow">Interpretation</span>
+  <h2>What in the descriptors relates to growth</h2>
+  <figure>
+    <div class="plate"><img src="fig5_morfeus_drivers.png" alt="Left: heatmap of PCA loadings for 18 descriptors on PC1 to PC3. Right: forest plot of single-descriptor AUROC for growth with bootstrap intervals." loading="lazy"></div>
+    <figcaption><b>Figure 5.</b> (a) How much each descriptor contributes to PC1–PC3. (b) Each descriptor alone as a growth ranker, with 95% bootstrap intervals (2,000 resamples). Below 0.5 means higher values go with fewer growers.</figcaption>
+  </figure>
+  <div class="read">
+    <h3>What the loadings say</h3>
+    <ul>
+      <li><b>PC1 (35%) is size.</b> Surface area, dispersion area and volume, and buried volume all load at about +0.38. PC1 alone ranks growth at AUROC 0.33, meaning bigger molecules grow less.</li>
+      <li><b>PC2 (30%) is the frontier-orbital block:</b> LUMO, gap and nucleofugality against electron affinity and electrophilicity. It has no link to growth (0.50).</li>
+      <li><b>PC3 (20%) is ionisation and electrofugality vs HOMO and nucleophilicity</b> (0.40).</li>
+      <li>A small component, <b>PC4 (5%)</b>, carries more growth signal (0.69) than PC2 or PC3. The directions that explain the most variance aren't the ones that matter most for growth, which is part of why PCA's top-two plane looks mixed.</li>
+    </ul>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Descriptor</th><th class="num">AUROC, all 226</th><th class="num">95% CI</th><th class="num">AUROC, sugars &amp; polyols removed (n = 164)</th><th>Direction</th></tr></thead>
+      <tbody>
+        <tr><td>Dipole</td><td class="num">0.672</td><td class="num">0.597–0.738</td><td class="num">0.573</td><td>higher → more growth</td></tr>
+        <tr><td>HOMO energy</td><td class="num">0.634</td><td class="num">0.561–0.708</td><td class="num">0.508</td><td>higher → more growth</td></tr>
+        <tr><td>Nucleofugality</td><td class="num">0.519</td><td class="num">0.445–0.597</td><td class="num">0.673</td><td>emerges without sugars</td></tr>
+        <tr><td>LUMO energy</td><td class="num">0.518</td><td class="num">0.442–0.595</td><td class="num">0.662</td><td>emerges without sugars</td></tr>
+        <tr><td>HOMO–LUMO gap</td><td class="num">0.494</td><td class="num">0.419–0.573</td><td class="num">0.638</td><td>emerges without sugars</td></tr>
+        <tr><td>Electrophilicity</td><td class="num">0.487</td><td class="num">0.410–0.565</td><td class="num">0.342</td><td>emerges without sugars (inverse)</td></tr>
+        <tr><td>Electron affinity</td><td class="num">0.479</td><td class="num">0.401–0.557</td><td class="num">0.326</td><td>emerges without sugars (inverse)</td></tr>
+        <tr><td>Dispersion P<sub>max</sub></td><td class="num">0.379</td><td class="num">0.309–0.455</td><td class="num">0.430</td><td>higher → less growth</td></tr>
+        <tr><td>Dispersion P<sub>int</sub></td><td class="num">0.362</td><td class="num">0.290–0.433</td><td class="num">0.402</td><td>higher → less growth</td></tr>
+        <tr><td>SASA area</td><td class="num">0.324</td><td class="num">0.252–0.391</td><td class="num">0.429</td><td>bigger → less growth</td></tr>
+        <tr><td>Dispersion volume</td><td class="num">0.324</td><td class="num">0.254–0.396</td><td class="num">0.454</td><td>bigger → less growth</td></tr>
+        <tr><td>SASA volume</td><td class="num">0.315</td><td class="num">0.251–0.388</td><td class="num">0.423</td><td>bigger → less growth</td></tr>
+        <tr><td>Buried volume fraction</td><td class="num">0.252</td><td class="num">0.191–0.321</td><td class="num">0.357</td><td>more buried → less growth</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="read">
+    <h3>The sugar and polyol check</h3>
+    <p>Sugars and polyols are large and rarely grow (9 of 62). With those two classes removed, the size AUROCs move from about 0.32 toward 0.43–0.45, so most of the size effect is those classes. Buried volume stays strongest (0.36). Once they are gone, the orbital descriptors take over: LUMO, gap and nucleofugality near 0.66, electron affinity and electrophilicity near 0.33. Among the remaining acids, amines and amino acids, electronic structure carries more of the signal than size does.</p>
+  </div>
+</section>
+
+<section id="caveats">
+  <span class="eyebrow">Read before using</span>
+  <h2>Caveats</h2>
+  <div class="two">
+    <div class="card warn">
+      <h3>Evidence source is a confound</h3>
+      <p>Fitness Browser compounds (60) are all growers because that source records no negatives. The maps separate them from Biolog compounds almost as well as they separate growth (source AUROC 0.91 structure, 0.82 MORFEUS). Part of every grow / no-grow split here is source, not chemistry.</p>
+    </div>
+    <div class="card warn">
+      <h3>Single descriptors overlap with class</h3>
+      <p>The size signal is largely "sugars and polyols are big and don't grow". These are associations within this dataset, not mechanisms.</p>
+    </div>
+    <div class="card">
+      <h3>Stereoisomers overlap</h3>
+      <p>The fingerprint ignores stereochemistry, so 65 pairs of compounds (D/L sugars and amino acids, mostly) have identical fingerprints and sit on top of each other in Figures 1–2.</p>
+    </div>
+    <div class="card">
+      <h3>t-SNE geometry has no units</h3>
+      <p>Axes, island sizes and distances between islands mean nothing. Only "who is near whom" is meaningful. MORFEUS t-SNE used PCA initialisation, so its five seeds gave the same map; its robustness comes from the perplexity sweep.</p>
+    </div>
+  </div>
+</section>
+
+<section id="next">
+  <span class="eyebrow">Open decision</span>
+  <h2>Which map goes in Fig 2d</h2>
+  <div class="read">
+    <p>My recommendation: <b>PCA in the main text with its loadings, and t-SNE in the SI.</b> PCA lets the paper say which descriptors move compounds toward growth; t-SNE shows the cluster structure but cannot be explained axis by axis. The alternative is t-SNE in the main text with PCA in the SI, if the figure's job is to show grouping rather than explain it.</p>
+    <h3>Settings I chose (easy to change)</h3>
+    <ul>
+      <li>The 18 Boltzmann-averaged descriptors only; charge state and per-conformer spread columns left out.</li>
+      <li>z-score scaling; k = 10 neighbours for every score.</li>
+      <li>Perplexity 30 shown; 5, 15, 30 and 50 scored.</li>
+      <li>ICA-4's two components chosen by non-Gaussianity, without looking at the labels.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <span>Code: <code>11222026/analysis/02_chemical_space.py</code> · outputs in <code>11222026/output/02_chemical_space/</code> · input and output hashes in <code>output/manifest_02_chemical_space.json</code> and <code>TRACE.md</code> entry T-004.</span>
+  <span>Two runs produced byte-identical CSVs. This is exploratory work and is not yet governed by a spec in <code>11222026/sdd/</code>.</span>
+</footer>
+</main>

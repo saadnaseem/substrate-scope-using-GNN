@@ -1,0 +1,23 @@
+{
+ "selected": {
+  "svc__C": 0.7850830064159672,
+  "svc__gamma": 0.045159157822555855
+ },
+ "inner_auroc": 0.8381596147230821,
+ "n_configs": 20,
+ "probability": "Platt sigmoid, grouped inner folds",
+ "cell": "svm_morfeus__grouped__r4f3",
+ "arm": "svm_morfeus",
+ "split_type": "grouped",
+ "repeat": 4,
+ "fold": 3,
+ "n_train": 178,
+ "n_test": 48,
+ "features": 39,
+ "inner_seed": 30433,
+ "outer_auroc": 0.5873015873015873,
+ "wall_seconds": 0.6,
+ "files": {
+  "oof.csv": "a932efc8f588ef397a21d2d149643c584d85d9f825c166cc1a5a7cbdb9547d15"
+ }
+}

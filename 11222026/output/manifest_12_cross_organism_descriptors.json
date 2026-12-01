@@ -1,0 +1,104 @@
+{
+ "step": "12_cross_organism_descriptors",
+ "written_utc": "2026-11-30T11:59:44+00:00",
+ "producer_sha256": "65f880ac6a99eddda5b3219b0fba3700d6e8d6016c4ecfe31339ea79bf9a6163",
+ "upstream_sha256": "9982243d714e6c9582fe6a6dfbf40f6e01c9f606f541bd27b5fe4d994fa43eef",
+ "protocol": {
+  "ph": 7.0,
+  "ph_range_alternatives": [
+   6.9,
+   7.1
+  ],
+  "dimorphite_dominant_call": {
+   "ph_min": 7.0,
+   "ph_max": 7.0,
+   "precision": 0.001
+  },
+  "dimorphite_alternatives_call": {
+   "ph_min": 6.9,
+   "ph_max": 7.1,
+   "precision": 1.0
+  },
+  "fragment_rule": "rdMolStandardize.LargestFragmentChooser(preferOrganic=True)",
+  "neutral_rule": "rdMolStandardize.Uncharger(canonicalOrder=True) on the largest fragment",
+  "embedding": "RDKit ETKDGv3",
+  "embed_random_seed": 20261011,
+  "n_conformers": 200,
+  "n_conformers_if_rotb_ge_5": 300,
+  "rotatable_bond_definition": "rdMolDescriptors.CalcNumRotatableBonds (default/strict)",
+  "embed_prune_rms_thresh_A": 0.5,
+  "embed_fallback": "useRandomCoords=True if <1 conformer embedded",
+  "mmff": "MMFF94, maxIters=2000, distance-dependent dielectric eps=4 (non-default); UFF fallback if MMFF params missing",
+  "xtb_window_kcal_mmff": 10.0,
+  "xtb_max_conformers": 50,
+  "xtb_selection_rmsd_A": 0.5,
+  "xtb_method": "GFN2-xTB",
+  "xtb_opt_level": "normal",
+  "xtb_solvation": "ALPB water",
+  "xtb_charge": "formal charge of the species",
+  "xtb_uhf": 0,
+  "xtb_threads_per_call": 1,
+  "xtb_opt_timeout_s": 3600,
+  "post_opt_topology_check": "rdDetermineBonds.DetermineConnectivity adjacency must equal input adjacency",
+  "post_opt_dedup": "heavy-atom best RMSD < 0.25 A and |dE| < 0.1 kcal/mol",
+  "boltzmann_T_K": 298.15,
+  "boltzmann_energy": "xTB GFN2/ALPB(water) total energy at the xTB-optimised geometry",
+  "ip_ea": "morfeus XTB.get_ip/get_ea(corrected=True), xtb --vipea with ALPB water",
+  "global_descriptors": "morfeus XTB.get_global_descriptor(corrected=True)",
+  "dipole_origin": "centre of mass (geometry re-centred before xTB)",
+  "sasa": "morfeus SASA defaults (radii crc, probe 1.4 A, density 0.01)",
+  "dispersion": "morfeus Dispersion defaults (radii rahm, density 0.1, D3 coefficients)",
+  "buried_volume": "morfeus BuriedVolume, radius 3.5 A, bondi*1.17, no H; centre = heavy atom of minimum graph eccentricity, ties -> highest atomic number -> lowest RDKit canonical rank",
+  "excluded_descriptors": {
+   "sterimol": "needs a ligand attachment axis (FR-008)",
+   "cone_angle": "needs a ligand attachment axis (FR-008)",
+   "pyramidalization": "no atom choice defined across all structures (many lack any sp3 N/P or trigonal centre of common chemical meaning)",
+   "fukui": "not in FR-008's set",
+   "dipole_components": "xtb_dipole_x/y/z are orientation-dependent (arbitrary embedding frame); only the magnitude is emitted"
+  }
+ },
+ "tool_versions": {
+  "python": "3.12.15",
+  "rdkit": "2026.09.1",
+  "morfeus-ml": "0.8.0",
+  "dimorphite_dl": "2.1.0",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "xtb_binary": "<HOME>/miniconda3/envs/substrate-gnn/bin/xtb",
+  "xtb": "* xtb version 6.7.1 (edcfbbe) compiled by 'runner@sat12-gn217-0cbadaec-b866-44ae-a866-732403219ae3-6E01A8DFFD18.local' on 2026-06-10",
+  "autogluon.tabular": "1.6.4.dev0"
+ },
+ "n_structures": 427,
+ "n_ok": 422,
+ "n_failed": 5,
+ "n_reused_from_putida": 80,
+ "compute_seconds_total": 20601.4,
+ "per_dataset": {
+  "S_cerevisiae_merged": {
+   "structures": 271,
+   "with_descriptors": 266
+  },
+  "S_cerevisiae_carbon": {
+   "structures": 156,
+   "with_descriptors": 156
+  },
+  "E_coli_merged": {
+   "structures": 182,
+   "with_descriptors": 182
+  },
+  "E_coli_carbon": {
+   "structures": 149,
+   "with_descriptors": 149
+  }
+ },
+ "inputs": {
+  "input/cross_organism/S_cerevisiae_merged.csv": "7b3ed9d5e947305fa22a89afee284c65f806cd07fe92024834f1c16a5123a7ff",
+  "input/cross_organism/S_cerevisiae_carbon.csv": "82db35db5438dc7b6c733b31b65d89de9b5962f5b93f9fe455692994932d7942",
+  "input/cross_organism/E_coli_merged.csv": "9e14fc1ad1e3d2e6d98e1d21cb98934ccdf02583ec4928850461e8c2e6aac638",
+  "input/cross_organism/E_coli_carbon.csv": "f7e10e98fc33be9e7a08303c3855a0f5d2e4fa3e7f599a658a588f65d3b4d423"
+ },
+ "outputs": {
+  "input/cross_organism/descriptors_morfeus_cross_organism.csv": "66bbe650121cf944e7591b0b16fe5ead4d10a44b4185e327273f17dd53eaa866",
+  "output/tables/cross_organism_descriptor_failures.csv": "8a2d755445e0b6a79bfe356d5946decbae7b1f5fa4d4946156b2899cba2614d2"
+ }
+}

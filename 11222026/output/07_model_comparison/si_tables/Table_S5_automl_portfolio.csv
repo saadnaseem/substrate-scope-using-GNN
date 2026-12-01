@@ -1,0 +1,43 @@
+model,split_type,median,q25,q75,min,max,n_folds,mean_weight,share_of_folds_in_ensemble,times_selected_best
+ExtraTreesEntr,Random split,0.8336,0.7986,0.8585,0.7016,0.896,25,0.0,0.0,0.0
+ExtraTreesGini,Random split,0.828,0.8034,0.8601,0.7268,0.9017,25,0.0036,0.04,0.0
+CatBoostD8,Random split,0.8264,0.7841,0.862,0.6996,0.9168,25,0.0769,0.16,0.0
+CatBoostD4,Random split,0.8244,0.7846,0.8636,0.7221,0.9206,25,0.179,0.44,0.0
+ExtraTreesGini50,Random split,0.8214,0.7994,0.8675,0.706,0.9197,25,0.0,0.0,0.0
+RandomForestGini,Random split,0.8213,0.7775,0.8582,0.7016,0.9291,25,0.0,0.0,0.0
+LightGBMSmall,Random split,0.8204,0.7879,0.8471,0.664,0.8941,25,0.0661,0.16,0.0
+XGBoost,Random split,0.8202,0.8015,0.8388,0.673,0.8905,25,0.059,0.16,0.0
+CatBoost,Random split,0.8166,0.7826,0.8634,0.7036,0.9244,25,0.0481,0.24,0.0
+XGBoostD10,Random split,0.8166,0.7866,0.8364,0.6692,0.8926,25,0.1357,0.4,0.0
+LightGBM,Random split,0.8147,0.7866,0.8488,0.6937,0.9074,25,0.004,0.04,0.0
+Weighted ensemble,Random split,0.8147,0.7866,0.8471,0.666,0.8979,25,0.0,0.0,25.0
+XGBoostD3,Random split,0.8129,0.8015,0.8492,0.6843,0.876,25,0.0449,0.16,0.0
+RandomForestGini50,Random split,0.811,0.7816,0.8657,0.6877,0.9206,25,0.0,0.0,0.0
+RandomForestEntr,Random split,0.8083,0.7727,0.852,0.6976,0.9187,25,0.0,0.0,0.0
+LightGBMXT,Random split,0.8058,0.7746,0.8526,0.6779,0.9225,25,0.241,0.6,0.0
+LightGBMLarge,Random split,0.8034,0.7618,0.853,0.664,0.9112,25,0.0256,0.08,0.0
+LinearModelL2,Random split,0.7826,0.7557,0.8185,0.6542,0.8843,25,0.0035,0.08,0.0
+LinearModelL1,Random split,0.7746,0.7538,0.8053,0.6581,0.8926,25,0.0169,0.12,0.0
+KNeighborsDist,Random split,0.6988,0.5744,0.7541,0.5316,0.9338,25,0.0957,0.68,0.0
+KNeighborsUnif,Random split,0.6591,0.5248,0.7089,0.4149,0.88,25,0.0,0.0,0.0
+ExtraTreesEntr,Tanimoto-cluster split,0.736,0.6341,0.81,0.5536,0.9324,25,0.0,0.0,0.0
+CatBoost,Tanimoto-cluster split,0.7315,0.625,0.78,0.5327,0.9586,25,0.0722,0.2,0.0
+CatBoostD8,Tanimoto-cluster split,0.7295,0.6184,0.806,0.5364,0.9448,25,0.057,0.24,0.0
+CatBoostD4,Tanimoto-cluster split,0.726,0.6316,0.796,0.5309,0.9662,25,0.0762,0.36,0.0
+ExtraTreesGini,Tanimoto-cluster split,0.7215,0.624,0.818,0.5409,0.9336,25,0.0,0.0,0.0
+RandomForestGini50,Tanimoto-cluster split,0.7185,0.6239,0.803,0.5114,0.9629,25,0.0,0.0,0.0
+ExtraTreesGini50,Tanimoto-cluster split,0.713,0.6153,0.792,0.5691,0.9483,25,0.0033,0.04,0.0
+LinearModelL1,Tanimoto-cluster split,0.7096,0.638,0.7702,0.5119,0.863,25,0.0099,0.08,0.0
+LightGBMXT,Tanimoto-cluster split,0.7062,0.6346,0.75,0.5455,0.9549,25,0.079,0.24,0.0
+LinearModelL2,Tanimoto-cluster split,0.7043,0.614,0.763,0.5238,0.8835,25,0.0123,0.16,0.0
+RandomForestGini,Tanimoto-cluster split,0.7043,0.6118,0.751,0.4916,0.9448,25,0.0,0.0,0.0
+RandomForestEntr,Tanimoto-cluster split,0.6908,0.6173,0.7554,0.4874,0.9552,25,0.0,0.0,0.0
+LightGBM,Tanimoto-cluster split,0.688,0.6435,0.778,0.5318,0.9436,25,0.0486,0.08,0.0
+LightGBMSmall,Tanimoto-cluster split,0.6846,0.625,0.846,0.5545,0.9568,25,0.0738,0.2,0.0
+Weighted ensemble,Tanimoto-cluster split,0.6763,0.6038,0.754,0.5626,0.9643,25,0.0,0.0,25.0
+LightGBMLarge,Tanimoto-cluster split,0.6731,0.5977,0.8,0.5236,0.9699,25,0.2306,0.4,0.0
+XGBoostD3,Tanimoto-cluster split,0.6667,0.6,0.7269,0.5556,0.9568,25,0.1148,0.44,0.0
+XGBoostD10,Tanimoto-cluster split,0.664,0.6146,0.736,0.5516,0.9624,25,0.0631,0.16,0.0
+XGBoost,Tanimoto-cluster split,0.6491,0.6062,0.75,0.5496,0.9624,25,0.0647,0.2,0.0
+KNeighborsDist,Tanimoto-cluster split,0.5602,0.5223,0.6241,0.4126,0.7739,25,0.0945,0.8,0.0
+KNeighborsUnif,Tanimoto-cluster split,0.5255,0.475,0.601,0.3619,0.6914,25,0.0,0.0,0.0
