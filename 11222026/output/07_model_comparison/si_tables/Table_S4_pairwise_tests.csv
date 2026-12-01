@@ -1,0 +1,21 @@
+split_type,model_a,model_b,n_folds,mean_diff,ci_low,ci_high,p_corrected_t,p_wilcoxon,folds_a_higher,p_corrected_t_holm_split,p_corrected_t_holm_grid,p_wilcoxon_holm_split,p_wilcoxon_holm_grid
+Random split,SVM (MORFEUS),Random forest (MORFEUS),25,-0.0478,-0.0996,0.004,0.0689,0.0002,4,0.5514,0.8271,0.0017,0.0026
+Random split,SVM (MORFEUS),AutoML (MORFEUS),25,-0.0404,-0.0865,0.0057,0.0832,0.0002,6,0.5823,0.915,0.0017,0.0026
+Random split,SVM (MORFEUS),Chemprop (graph),25,-0.0701,-0.1361,-0.004,0.0385,0.0001,3,0.3465,0.5005,0.0005,0.0007
+Random split,SVM (MORFEUS),Chemprop + RDKit 2D,25,-0.0826,-0.1478,-0.0174,0.0152,0.0,1,0.152,0.2432,0.0,0.0
+Random split,Random forest (MORFEUS),AutoML (MORFEUS),25,0.0074,-0.0278,0.0426,0.6687,0.2364,16,1.0,1.0,0.2364,0.9457
+Random split,Random forest (MORFEUS),Chemprop (graph),25,-0.0223,-0.0908,0.0462,0.5081,0.1135,8,1.0,1.0,0.227,0.5675
+Random split,Random forest (MORFEUS),Chemprop + RDKit 2D,25,-0.0348,-0.0957,0.0262,0.2504,0.0054,6,1.0,1.0,0.0268,0.0482
+Random split,AutoML (MORFEUS),Chemprop (graph),25,-0.0297,-0.0926,0.0332,0.34,0.023,8,1.0,1.0,0.0689,0.1608
+Random split,AutoML (MORFEUS),Chemprop + RDKit 2D,25,-0.0422,-0.1017,0.0173,0.1565,0.0005,4,0.9391,1.0,0.0029,0.0049
+Random split,Chemprop (graph),Chemprop + RDKit 2D,25,-0.0125,-0.039,0.014,0.3406,0.0055,5,1.0,1.0,0.0268,0.0482
+Tanimoto-cluster split,SVM (MORFEUS),Random forest (MORFEUS),25,-0.0049,-0.1118,0.1021,0.9262,0.9772,14,1.0,1.0,1.0,1.0
+Tanimoto-cluster split,SVM (MORFEUS),AutoML (MORFEUS),25,-0.0119,-0.1111,0.0873,0.8065,0.5677,12,1.0,1.0,1.0,1.0
+Tanimoto-cluster split,SVM (MORFEUS),Chemprop (graph),25,-0.1235,-0.2245,-0.0225,0.0186,0.0,1,0.0983,0.2606,0.0,0.0
+Tanimoto-cluster split,SVM (MORFEUS),Chemprop + RDKit 2D,25,-0.1375,-0.2318,-0.0433,0.006,0.0,2,0.0422,0.1026,0.0001,0.0002
+Tanimoto-cluster split,Random forest (MORFEUS),AutoML (MORFEUS),25,-0.007,-0.052,0.0379,0.7489,0.4237,10,1.0,1.0,1.0,1.0
+Tanimoto-cluster split,Random forest (MORFEUS),Chemprop (graph),25,-0.1187,-0.2136,-0.0238,0.0164,0.0,1,0.0983,0.2459,0.0,0.0
+Tanimoto-cluster split,Random forest (MORFEUS),Chemprop + RDKit 2D,25,-0.1327,-0.2197,-0.0457,0.0044,0.0,1,0.0393,0.0829,0.0,0.0
+Tanimoto-cluster split,AutoML (MORFEUS),Chemprop (graph),25,-0.1116,-0.1864,-0.0369,0.0051,0.0,1,0.0408,0.0918,0.0,0.0
+Tanimoto-cluster split,AutoML (MORFEUS),Chemprop + RDKit 2D,25,-0.1256,-0.1974,-0.0539,0.0014,0.0,0,0.014,0.0279,0.0,0.0
+Tanimoto-cluster split,Chemprop (graph),Chemprop + RDKit 2D,25,-0.014,-0.0607,0.0327,0.5413,0.0634,10,1.0,1.0,0.2534,0.3802

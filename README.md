@@ -4,6 +4,11 @@ Predicting whether *P. putida* KT2440 can use a compound as a sole carbon source
 molecular structure alone, and asking which molecular representation still works on
 chemistry the model has not seen.
 
+> **Manuscript: "Substrate prediction of *Pseudomonas putida* KT2440 via Graph Neural Networks".**
+> Start with [`11222026/README.md`](11222026/README.md). It has the results, the step-by-step
+> reproduction, the software setup and the data sources for the paper. Where numbers in this
+> README differ from that folder, the folder's numbers are the ones in the manuscript.
+
 This repository holds the code, data, derived results, figures and manuscript working
 documents for that study. Every number in the manuscript is produced by a numbered script
 here and recorded in a manifest with its inputs, outputs, parameters and SHA-256 hashes.

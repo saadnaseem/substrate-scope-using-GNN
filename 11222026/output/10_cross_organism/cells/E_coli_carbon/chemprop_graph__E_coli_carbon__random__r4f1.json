@@ -1,0 +1,50 @@
+{
+ "cell": "graph__E_coli_carbon__random__r4f1",
+ "arm": "graph",
+ "variant": "E_coli_carbon",
+ "split_type": "random",
+ "repeat": 4,
+ "fold": 1,
+ "n_outer_train": 120,
+ "n_inner_train": 96,
+ "n_inner_val": 24,
+ "n_test": 29,
+ "selected_config": {
+  "depth": 5,
+  "ffn_num_layers": 3,
+  "dropout": 0.05,
+  "hidden_size": 600
+ },
+ "selected_inner_val_auroc": 0.8571428571428572,
+ "config_at_boundary": {
+  "depth": false,
+  "ffn_num_layers": true,
+  "dropout": false,
+  "hidden_size": true
+ },
+ "n_trials": 20,
+ "n_startup": 10,
+ "ensemble_size": 5,
+ "epochs": 30,
+ "seed": 0,
+ "pytorch_seed_final": 4510,
+ "pytorch_seed_trials": "4010+trial",
+ "inner_seed": 31432,
+ "class_balance": false,
+ "cuda": false,
+ "outer_test_auroc": 0.6764705882352942,
+ "wall_seconds": 309.0,
+ "dataset": "E_coli_carbon",
+ "model": "chemprop_graph",
+ "outer_auroc": 0.6764705882352942,
+ "smoke": false,
+ "producer_sha256": "dbd2eb61cc4f604d054d12564b57289fbeb8b562317c05204547ea972e0b14a9",
+ "local_archive": "<HOME>/gnn_runs/11222026/cross_organism_chemprop/archive/graph__E_coli_carbon__random__r4f1",
+ "harness_sha256": "883035df03dd47a8205af1bd2c6c5f7e7054494abd13e3baaecf238eb7600db6",
+ "data_sha256": "f7e10e98fc33be9e7a08303c3855a0f5d2e4fa3e7f599a658a588f65d3b4d423",
+ "files": {
+  "oof.csv": "4adce2cf5fa06a79d112e2f0e63adc62bd6db1a2bcd900a4a40228254af09de2",
+  "preds_full.csv": "1ecd60a436b86c4590de9a80bc950cca16852e909a953198ce229591b48c2406",
+  "hyperopt_trials.csv": "1d6b44e728c793c5430e2f0d6492eb987ab13ef84c57235e1c8ce5338542dec0"
+ }
+}

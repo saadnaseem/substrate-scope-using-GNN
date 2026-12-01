@@ -1,0 +1,389 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 900" width="180mm" height="90mm">
+<title>Graphical abstract: predicting microbial growth substrates from chemical structure</title>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#808080"/></marker>
+  <marker id="arrow-sm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker>
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)">
+    <rect width="7" height="7" fill="#bfbfbf"/><line x1="0" y1="0" x2="0" y2="7" stroke="#4d4d4d" stroke-width="2.4"/></pattern>
+</defs>
+<rect x="0.0" y="0.0" width="1800.0" height="900.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g id="panel-1-growth-data">
+<rect x="20.0" y="20.0" width="330.0" height="585.0" rx="16" fill="#ececec" stroke="none" stroke-width="1.5"/>
+<circle cx="54.0" cy="56.0" r="17" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" font-weight="bold" font-style="normal" text-anchor="middle">1</text>
+<text x="82.0" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Growth data</text>
+<text x="50.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Biolog phenotype plates</text>
+<rect x="50.0" y="116.0" width="270.0" height="200.0" rx="12" fill="#ffffff" stroke="#808080" stroke-width="1.5"/>
+<circle cx="65.0" cy="131.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="86.8" cy="131.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="108.6" cy="131.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="130.5" cy="131.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="152.3" cy="131.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="174.1" cy="131.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="195.9" cy="131.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="217.7" cy="131.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="239.5" cy="131.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="261.4" cy="131.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="283.2" cy="131.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="305.0" cy="131.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="65.0" cy="155.3" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="86.8" cy="155.3" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="108.6" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="130.5" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="152.3" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="174.1" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="195.9" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="217.7" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="239.5" cy="155.3" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="261.4" cy="155.3" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="283.2" cy="155.3" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="305.0" cy="155.3" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="65.0" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="86.8" cy="179.6" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="108.6" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="130.5" cy="179.6" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="152.3" cy="179.6" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="174.1" cy="179.6" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="195.9" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="217.7" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="239.5" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="261.4" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="283.2" cy="179.6" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="305.0" cy="179.6" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="65.0" cy="203.9" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="86.8" cy="203.9" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="108.6" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="130.5" cy="203.9" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="152.3" cy="203.9" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="174.1" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="195.9" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="217.7" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="239.5" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="261.4" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="283.2" cy="203.9" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="305.0" cy="203.9" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="65.0" cy="228.1" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="86.8" cy="228.1" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="108.6" cy="228.1" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="130.5" cy="228.1" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="152.3" cy="228.1" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="174.1" cy="228.1" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="195.9" cy="228.1" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="217.7" cy="228.1" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="239.5" cy="228.1" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="261.4" cy="228.1" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="283.2" cy="228.1" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="305.0" cy="228.1" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="65.0" cy="252.4" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="86.8" cy="252.4" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="108.6" cy="252.4" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="130.5" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="152.3" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="174.1" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="195.9" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="217.7" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="239.5" cy="252.4" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="261.4" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="283.2" cy="252.4" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="305.0" cy="252.4" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="65.0" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="86.8" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="108.6" cy="276.7" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="130.5" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="152.3" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="174.1" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="195.9" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="217.7" cy="276.7" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="239.5" cy="276.7" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="261.4" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="283.2" cy="276.7" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="305.0" cy="276.7" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="65.0" cy="301.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="86.8" cy="301.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="108.6" cy="301.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="130.5" cy="301.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="152.3" cy="301.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="174.1" cy="301.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="195.9" cy="301.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="217.7" cy="301.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="239.5" cy="301.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="261.4" cy="301.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="283.2" cy="301.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.3"/>
+<circle cx="305.0" cy="301.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<circle cx="130.5" cy="179.6" r="13" fill="none" stroke="#1a1a1a" stroke-width="2.2"/>
+<circle cx="62.0" cy="345.0" r="8" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<text x="77.0" y="352.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">grows</text>
+<circle cx="170.0" cy="345.0" r="8" fill="#ffffff" stroke="#808080" stroke-width="1.3"/>
+<text x="185.0" y="352.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">no growth</text>
+<text x="50.0" y="405.0" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start"><tspan font-style="italic">P. putida</tspan> KT2440</text>
+<text x="50.0" y="437.0" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">226 compounds · 112 grow</text>
+<line x1="50.0" y1="463.0" x2="320.0" y2="463.0" stroke="#bfbfbf" stroke-width="1.2" stroke-linecap="round"/>
+<text x="50.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Well name → structure</text>
+<rect x="50.0" y="512.0" width="150.0" height="34.0" rx="8" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<text x="125.0" y="535.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">benzoic acid</text>
+<line x1="125.0" y1="548.0" x2="125.0" y2="558.0" stroke="#808080" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="50.0" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start">SMILES: O=C(O)c1ccccc1</text>
+</g>
+<line x1="356.0" y1="312.0" x2="384.0" y2="312.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="panel-2-representations">
+<rect x="390.0" y="20.0" width="470.0" height="585.0" rx="16" fill="#ececec" stroke="none" stroke-width="1.5"/>
+<circle cx="424.0" cy="56.0" r="17" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="424.0" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" font-weight="bold" font-style="normal" text-anchor="middle">2</text>
+<text x="452.0" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Represent each molecule</text>
+<text x="412.0" y="100.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start"><tspan font-weight="bold">3D quantum chemistry</tspan> · MORFEUS</text>
+<rect x="410.0" y="112.0" width="430.0" height="225.0" rx="10" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<line x1="485.4" y1="205.0" x2="473.7" y2="225.3" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="473.7" y1="225.3" x2="450.3" y2="225.3" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="450.3" y1="225.3" x2="438.6" y2="205.0" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="438.6" y1="205.0" x2="450.3" y2="184.7" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="450.3" y1="184.7" x2="473.7" y2="184.7" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="473.7" y1="184.7" x2="485.4" y2="205.0" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470.4" y1="219.6" x2="453.6" y2="219.6" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="445.2" y1="205.0" x2="453.6" y2="190.4" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470.4" y1="190.4" x2="478.8" y2="205.0" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="485.4" y1="205.0" x2="508.8" y2="205.0" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="511.2" y1="206.5" x2="519.5" y2="193.5" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="506.4" y1="203.5" x2="514.7" y2="190.4" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="522.4" y="191.5" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">O</text>
+<line x1="508.8" y1="205.0" x2="517.1" y2="218.1" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="522.4" y="231.1" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">O</text>
+<text x="530.4" y="223.9" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start">−</text>
+<text x="482.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">pH 7 species</text>
+<text x="482.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">(benzoate)</text>
+<line x1="550.0" y1="205.0" x2="570.0" y2="205.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="590.0" y1="150.0" x2="590.0" y2="268.0" stroke="#4d4d4d" stroke-width="1.6" stroke-linecap="round"/>
+<text x="584.0" y="152.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="italic" text-anchor="end">E</text>
+<line x1="600.0" y1="262.0" x2="652.0" y2="262.0" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="600.0" y1="252.0" x2="652.0" y2="252.0" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="600.0" y1="240.0" x2="652.0" y2="240.0" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="600.0" y1="224.0" x2="652.0" y2="224.0" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="600.0" y1="206.0" x2="652.0" y2="206.0" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="600.0" y1="178.0" x2="652.0" y2="178.0" stroke="#bfbfbf" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="600.0" y1="160.0" x2="652.0" y2="160.0" stroke="#bfbfbf" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="662.0" y1="262.0" x2="662.0" y2="200.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="656.0" y1="262.0" x2="662.0" y2="262.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="656.0" y1="200.0" x2="662.0" y2="200.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<text x="630.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">GFN2-xTB</text>
+<text x="630.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">conformers</text>
+<line x1="690.0" y1="205.0" x2="710.0" y2="205.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="722.0" y="200.0" width="7.0" height="62.0" rx="0" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<rect x="732.5" y="224.0" width="7.0" height="38.0" rx="0" fill="#808080" stroke="none" stroke-width="1.5"/>
+<rect x="743.0" y="182.0" width="7.0" height="80.0" rx="0" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<rect x="753.5" y="212.0" width="7.0" height="50.0" rx="0" fill="#808080" stroke="none" stroke-width="1.5"/>
+<rect x="764.0" y="192.0" width="7.0" height="70.0" rx="0" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<rect x="774.5" y="234.0" width="7.0" height="28.0" rx="0" fill="#808080" stroke="none" stroke-width="1.5"/>
+<rect x="785.0" y="206.0" width="7.0" height="56.0" rx="0" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<rect x="795.5" y="218.0" width="7.0" height="44.0" rx="0" fill="#808080" stroke="none" stroke-width="1.5"/>
+<rect x="806.0" y="188.0" width="7.0" height="74.0" rx="0" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<rect x="816.5" y="228.0" width="7.0" height="34.0" rx="0" fill="#808080" stroke="none" stroke-width="1.5"/>
+<line x1="718.0" y1="263.0" x2="832.0" y2="263.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<text x="775.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">39 features</text>
+<text x="775.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">(Boltzmann)</text>
+<text x="412.0" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start"><tspan font-weight="bold">2D molecular graph</tspan> · Chemprop</text>
+<rect x="410.0" y="387.0" width="430.0" height="208.0" rx="10" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<line x1="508.0" y1="470.0" x2="493.0" y2="496.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="493.0" y1="496.0" x2="463.0" y2="496.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="463.0" y1="496.0" x2="448.0" y2="470.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="448.0" y1="470.0" x2="463.0" y2="444.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="463.0" y1="444.0" x2="493.0" y2="444.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="493.0" y1="444.0" x2="508.0" y2="470.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="508.0" y1="470.0" x2="540.0" y2="470.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="540.0" y1="470.0" x2="558.0" y2="444.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="540.0" y1="470.0" x2="558.0" y2="496.0" stroke="#4d4d4d" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="508.0" cy="470.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="493.0" cy="496.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="463.0" cy="496.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="448.0" cy="470.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="463.0" cy="444.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="493.0" cy="444.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="540.0" cy="470.0" r="8.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="558.0" cy="444.0" r="8.5" fill="#808080" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="558.0" cy="496.0" r="8.5" fill="#808080" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M 552.0 458.0 Q 558.0 448.0 549.0 461.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow-sm)"/>
+<path d="M 479.0 500.0 Q 491.0 514.0 485.0 502.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow-sm)"/>
+<text x="500.0" y="556.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">message</text>
+<text x="500.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">passing</text>
+<line x1="590.0" y1="470.0" x2="620.0" y2="470.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="642.0" y="418.0" width="22.0" height="12.0" rx="0" fill="#1a1a1a" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="431.5" width="22.0" height="12.0" rx="0" fill="#808080" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="445.0" width="22.0" height="12.0" rx="0" fill="#4d4d4d" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="458.5" width="22.0" height="12.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="472.0" width="22.0" height="12.0" rx="0" fill="#1a1a1a" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="485.5" width="22.0" height="12.0" rx="0" fill="#4d4d4d" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="499.0" width="22.0" height="12.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="642.0" y="512.5" width="22.0" height="12.0" rx="0" fill="#808080" stroke="#4d4d4d" stroke-width="0.8"/>
+<text x="653.0" y="556.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">learned</text>
+<text x="653.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">features</text>
+<text x="702.0" y="480.0" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">+</text>
+<rect x="735.0" y="466.0" width="9.0" height="44.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="748.0" y="486.0" width="9.0" height="24.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="761.0" y="452.0" width="9.0" height="58.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="774.0" y="478.0" width="9.0" height="32.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<rect x="787.0" y="460.0" width="9.0" height="50.0" rx="0" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="0.8"/>
+<text x="768.0" y="556.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">RDKit 2D</text>
+<text x="768.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">(optional)</text>
+</g>
+<line x1="866.0" y1="312.0" x2="894.0" y2="312.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="panel-3-train-and-test">
+<rect x="900.0" y="20.0" width="450.0" height="585.0" rx="16" fill="#ececec" stroke="none" stroke-width="1.5"/>
+<circle cx="934.0" cy="56.0" r="17" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="934.0" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" font-weight="bold" font-style="normal" text-anchor="middle">3</text>
+<text x="962.0" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Train and test</text>
+<rect x="920.0" y="80.0" width="195.0" height="165.0" rx="10" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<text x="1017.5" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="middle">Descriptors</text>
+<line x1="934.0" y1="122.0" x2="1101.0" y2="122.0" stroke="#bfbfbf" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1017.5" y="153.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">SVM</text>
+<text x="1017.5" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">Random forest</text>
+<text x="1017.5" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">AutoML</text>
+<rect x="1135.0" y="80.0" width="195.0" height="165.0" rx="10" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<text x="1232.5" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="middle">Graph</text>
+<line x1="1149.0" y1="122.0" x2="1316.0" y2="122.0" stroke="#bfbfbf" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1232.5" y="153.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">Chemprop</text>
+<text x="1232.5" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="middle">Chemprop + RDKit</text>
+<text x="1125.0" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="middle">5 × 5 repeated cross-validation</text>
+<circle cx="1043.0" cy="300.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="1056.0" y="307.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">train</text>
+<circle cx="1140.0" cy="300.0" r="7" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1153.0" y="307.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">test</text>
+<rect x="920.0" y="318.0" width="200.0" height="262.0" rx="10" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<ellipse cx="972.0" cy="380.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="972.0" cy="380.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="955.0" cy="371.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="987.0" cy="368.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="961.0" cy="395.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="988.0" cy="391.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<ellipse cx="1072.0" cy="374.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="1072.0" cy="374.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1055.0" cy="365.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1087.0" cy="362.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1061.0" cy="389.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="1088.0" cy="385.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<ellipse cx="977.0" cy="463.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="977.0" cy="463.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="960.0" cy="454.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="992.0" cy="451.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="966.0" cy="478.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="993.0" cy="474.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<ellipse cx="1070.0" cy="456.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="1070.0" cy="456.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1053.0" cy="447.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1085.0" cy="444.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1059.0" cy="471.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1086.0" cy="467.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="960.0" cy="520.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="976.0" y="527.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start">Random split</text>
+<text x="1020.0" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">mixed chemotypes</text>
+<rect x="1130.0" y="318.0" width="200.0" height="262.0" rx="10" fill="#ffffff" stroke="#bfbfbf" stroke-width="1.5"/>
+<ellipse cx="1182.0" cy="380.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="1182.0" cy="380.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1165.0" cy="371.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1197.0" cy="368.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1171.0" cy="395.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1198.0" cy="391.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<ellipse cx="1282.0" cy="374.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="1282.0" cy="374.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1265.0" cy="365.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1297.0" cy="362.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1271.0" cy="389.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1298.0" cy="385.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<ellipse cx="1187.0" cy="463.0" rx="33" ry="29" fill="none" fill-opacity="1" stroke="#bfbfbf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="1187.0" cy="463.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1170.0" cy="454.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1202.0" cy="451.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1176.0" cy="478.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1203.0" cy="474.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<ellipse cx="1280.0" cy="456.0" rx="33" ry="29" fill="url(#hatch)" fill-opacity="0.55" stroke="#1a1a1a" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="1280.0" cy="456.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="1263.0" cy="447.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="1295.0" cy="444.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="1269.0" cy="471.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="1296.0" cy="467.0" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="1172.0" cy="520.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1188.0" y="527.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start">Cluster split</text>
+<text x="1230.0" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">unseen chemotypes</text>
+</g>
+<line x1="1356.0" y1="312.0" x2="1384.0" y2="312.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="panel-4-result">
+<rect x="1390.0" y="20.0" width="390.0" height="585.0" rx="16" fill="#ececec" stroke="none" stroke-width="1.5"/>
+<circle cx="1424.0" cy="56.0" r="17" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1424.0" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" font-weight="bold" font-style="normal" text-anchor="middle">4</text>
+<text x="1452.0" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Result · <tspan font-style="italic">P. putida</tspan></text>
+<circle cx="1424.0" cy="95.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="1442.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Random split</text>
+<circle cx="1424.0" cy="125.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1442.0" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Tanimoto-cluster split</text>
+<line x1="1590.4" y1="150.0" x2="1590.4" y2="368.0" stroke="#bfbfbf" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="1671.2" y1="150.0" x2="1671.2" y2="368.0" stroke="#bfbfbf" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="1752.0" y1="150.0" x2="1752.0" y2="368.0" stroke="#bfbfbf" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="1410.0" y1="275.0" x2="1760.0" y2="275.0" stroke="#bfbfbf" stroke-width="1" stroke-linecap="round"/>
+<text x="1538.0" y="179.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="end">SVM</text>
+<line x1="1638.1" y1="172.0" x2="1582.3" y2="172.0" stroke="#808080" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1638.1" cy="172.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1582.3" cy="172.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1538.0" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="end">RF</text>
+<line x1="1680.1" y1="210.0" x2="1600.9" y2="210.0" stroke="#808080" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1680.1" cy="210.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1600.9" cy="210.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1538.0" y="255.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="end">AutoML</text>
+<line x1="1675.2" y1="248.0" x2="1595.2" y2="248.0" stroke="#808080" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1675.2" cy="248.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1595.2" cy="248.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1538.0" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="end">Chemprop</text>
+<line x1="1691.4" y1="302.0" x2="1698.7" y2="302.0" stroke="#808080" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1691.4" cy="302.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1698.7" cy="302.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="1538.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="end">+ RDKit 2D</text>
+<line x1="1701.9" y1="340.0" x2="1701.9" y2="340.0" stroke="#808080" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1701.9" cy="340.0" r="9" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="1.5"/>
+<circle cx="1701.9" cy="340.0" r="6.5" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<line x1="1550.0" y1="368.0" x2="1752.0" y2="368.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1590.4" y1="368.0" x2="1590.4" y2="375.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1590.4" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">0.7</text>
+<line x1="1671.2" y1="368.0" x2="1671.2" y2="375.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1671.2" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">0.8</text>
+<line x1="1752.0" y1="368.0" x2="1752.0" y2="375.0" stroke="#4d4d4d" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1752.0" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">0.9</text>
+<text x="1651.0" y="426.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="middle">AUROC</text>
+<text x="1414.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Graph models keep their</text>
+<text x="1414.0" y="515.0" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">accuracy on unseen</text>
+<text x="1414.0" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">chemotypes</text>
+<text x="1414.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Descriptor models lose 0.07–0.10</text>
+</g>
+<g id="panel-5-other-organisms">
+<rect x="20.0" y="630.0" width="1760.0" height="250.0" rx="16" fill="#ececec" stroke="none" stroke-width="1.5"/>
+<circle cx="54.0" cy="666.0" r="17" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="674.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" font-weight="bold" font-style="normal" text-anchor="middle">5</text>
+<text x="82.0" y="676.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Same pipeline, other organisms</text>
+<ellipse cx="95" cy="770" rx="38" ry="32" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="2"/>
+<ellipse cx="136" cy="738" rx="16" ry="14" fill="#bfbfbf" stroke="#4d4d4d" stroke-width="2"/>
+<circle cx="88.0" cy="772.0" r="10" fill="#808080" stroke="#4d4d4d" stroke-width="1.2"/>
+<rect x="170.0" y="752.0" width="100.0" height="40.0" rx="20" fill="#ffffff" stroke="#4d4d4d" stroke-width="2"/>
+<path d="M 270 772 q 10 -12 20 0 t 20 0 t 20 0" fill="none" stroke="#4d4d4d" stroke-width="1.8"/>
+<text x="345.0" y="735.0" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start"><tspan font-style="italic">S. cerevisiae</tspan> S288c</text>
+<text x="345.0" y="767.0" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start"><tspan font-style="italic">E. coli</tspan> Nissle 1917</text>
+<text x="345.0" y="807.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">New input: growth calls only</text>
+<text x="345.0" y="837.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Descriptors reused per compound</text>
+<line x1="715.0" y1="770.0" x2="763.0" y2="770.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="790.0" y="765.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1a1a1a" font-weight="normal" font-style="normal" text-anchor="start">AUROC up to</text>
+<text x="950.0" y="770.0" font-family="Arial, Helvetica, sans-serif" font-size="58" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">0.74</text>
+<text x="790.0" y="807.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Best model: Chemprop, both organisms</text>
+<text x="790.0" y="837.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">Plate-only baseline as control</text>
+<line x1="1235.0" y1="770.0" x2="1283.0" y2="770.0" stroke="#808080" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="1312.0" cy="715.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<rect x="1328.0" y="707.0" width="150.0" height="16.0" rx="3" fill="#1a1a1a" stroke="none" stroke-width="1.5"/>
+<circle cx="1312.0" cy="745.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<rect x="1328.0" y="737.0" width="122.0" height="16.0" rx="3" fill="#4d4d4d" stroke="none" stroke-width="1.5"/>
+<circle cx="1312.0" cy="775.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<rect x="1328.0" y="767.0" width="94.0" height="16.0" rx="3" fill="#808080" stroke="none" stroke-width="1.5"/>
+<circle cx="1312.0" cy="805.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<rect x="1328.0" y="797.0" width="66.0" height="16.0" rx="3" fill="#bfbfbf" stroke="none" stroke-width="1.5"/>
+<circle cx="1312.0" cy="835.0" r="7" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<rect x="1328.0" y="827.0" width="40.0" height="16.0" rx="3" fill="#bfbfbf" stroke="none" stroke-width="1.5"/>
+<text x="1500.0" y="735.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">Rank new compounds</text>
+<text x="1500.0" y="767.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1a1a1a" font-weight="bold" font-style="normal" text-anchor="start">before bench work</text>
+<text x="1500.0" y="807.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">rhizosphere exudates,</text>
+<text x="1500.0" y="837.0" font-family="Arial, Helvetica, sans-serif" font-size="21.5" fill="#4d4d4d" font-weight="normal" font-style="normal" text-anchor="start">waste-stream compounds</text>
+</g>
+</svg>

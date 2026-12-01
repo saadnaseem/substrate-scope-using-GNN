@@ -1,0 +1,16 @@
+{
+  "step": "03_fig1a",
+  "run_utc": "2026-11-29T22:35:38+00:00",
+  "producer": {
+    "path": "analysis/03_fig1a_structure_tsne_class.py",
+    "sha256": "d9b1a27ec1318ec3ed906842c02c7494171e7c7a05024c3ab076b75b67bba411"
+  },
+  "inputs": {
+    "output/02_chemical_space/embedding_coordinates.csv": "d32f33d28cb6c23a528c0858b8827321ef305c2ef7d9962071832c5b9f6e9178"
+  },
+  "outputs": {
+    "output/02_chemical_space/fig1a_structure_tsne_class.png": "1136c5b670cd80cf14a0c2d7db8f2d5ab225a7912884f91c638b826ddddb2fb5",
+    "output/02_chemical_space/fig1a_structure_tsne_class.pdf": "76322e5468a692d0ef71e31bee1b2530ab1f50e51db49eaa04e9a986175c4fd7"
+  },
+  "note": "Redraw of fig1_structure_tsne panel a from step-02 coordinates; no recomputation."
+}

@@ -1,0 +1,227 @@
+inchikey,compound_name,structure_key_flat,chem_class,tanimoto_cluster,scaffold,ring_containing,activity,evidence_group
+AAWZDTNXLSGCEK-WYWMIBKRSA-N,Quinic Acid,O=C(O)C1(O)CC(O)C(O)C(O)C1,carboxylic_acid,20,C1CCCCC1,True,1,biolog
+AEMRFAOFKBGASW-UHFFFAOYSA-N,Glycolic Acid,O=C(O)CO,carboxylic_acid,43,,False,0,biolog
+AGPKZVBTJJNPAG-WHFBIAKZSA-N,L-Isoleucine | L-isoleucine,CCC(C)C(N)C(=O)O,amino_acid,36,,False,1,both
+AHLPHDHHMVZTML-BYPYZUCNSA-N,L-Ornithine | L-ornithine,NCCCC(N)C(=O)O,amino_acid,35,,False,1,both
+ALQSHHUCVQOPAS-UHFFFAOYSA-N,"1,5-pentanediol",OCCCCCO,alcohol_carbonyl,54,,False,1,fitness_browser
+AMQJEAYHLZJPGS-UHFFFAOYSA-N,1-pentanol,CCCCCO,alcohol_carbonyl,54,,False,1,fitness_browser
+ASJSAQIRZKANQN-CRCLSJGQSA-N,2-Deoxy-D-Ribose,O=CCC(O)C(O)CO,polyol,48,,False,0,biolog
+ATHGHQPFGPMSJY-UHFFFAOYSA-N,spermidine,NCCCCNCCCN,amine_amide,4,,False,1,fitness_browser
+AWUCVROLDVIAJX-UHFFFAOYSA-N,"D,L-α-Glycerol-Phosphate",O=P(O)(O)OCC(O)CO,phosphate,46,,False,0,biolog
+AYFVYJQAPQTCCC-STHAYSLISA-N,D-Threonine,CC(O)C(N)C(=O)O,amino_acid,36,,False,0,biolog
+BDAGIHXWWSANSR-UHFFFAOYSA-N,Formic Acid,O=CO,carboxylic_acid,56,,False,0,biolog
+BHHGXPLMPWCGHP-UHFFFAOYSA-N,Phenylethylamine,NCCc1ccccc1,aromatic,22,c1ccccc1,True,1,biolog
+BHRZNVHARXXAHW-UHFFFAOYSA-N,Sec-Butylamine,CCC(C)N,amine_amide,53,,False,0,biolog
+BJEPYKJPYRNKOW-REOHCLBHSA-N,L-Malic Acid,O=C(O)CC(O)C(=O)O,carboxylic_acid,34,,False,1,biolog
+BJEPYKJPYRNKOW-UHFFFAOYSA-N,"D,L-Malic Acid",O=C(O)CC(O)C(=O)O,carboxylic_acid,34,,False,1,biolog
+BJEPYKJPYRNKOW-UWTATZPHSA-N,D-Malic Acid,O=C(O)CC(O)C(=O)O,carboxylic_acid,34,,False,0,biolog
+BJHIKXHVCXFQLS-OTWZMJIISA-N,L-Sorbose,O=C(CO)C(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+BJHIKXHVCXFQLS-PQLUHFTBSA-N,D-Tagatose,O=C(CO)C(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+BJHIKXHVCXFQLS-PUFIMZNGSA-N,D-Psicose,O=C(CO)C(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+BJHIKXHVCXFQLS-UYFOZJQFSA-N,D-Fructose,O=C(CO)C(O)C(O)C(O)CO,sugar,48,,False,1,biolog
+BJRNKVDFDLYUGJ-RMPHRYRLSA-N,Arbutin,OCC1OC(Oc2ccc(O)cc2)C(O)C(O)C1O,aromatic,9,c1ccc(OC2CCCCO2)cc1,True,0,biolog
+BKAJNAXTPSGJCU-UHFFFAOYSA-N,4-methyl-2-oxopentanoic acid,CC(C)CC(=O)C(=O)O,carboxylic_acid,40,,False,1,fitness_browser
+BTCSSZJGUNDROE-UHFFFAOYSA-N,4-aminobutyric acid,NCCCC(=O)O,amine_amide,44,,False,1,fitness_browser
+BVZWHKDKWJZNOW-UHFFFAOYSA-N,α-Hydroxy Glutaric Acid-γ-Lactone,O=C1OC(C(=O)O)CC1O,carboxylic_acid,13,O=C1CCCO1,True,1,biolog
+CDAISMWEOUEBRE-GPIVLXJGSA-N,myo-Inositol,OC1C(O)C(O)C(O)C(O)C1O,polyol,15,C1CCCCC1,True,0,biolog
+CKLJMWTZIZZHCS-REOHCLBHSA-N,L-Aspartic Acid | L-aspartic acid,NC(CC(=O)O)C(=O)O,amino_acid,35,,False,1,both
+CKLJMWTZIZZHCS-UWTATZPHSA-N,D-Aspartic Acid,NC(CC(=O)O)C(=O)O,amino_acid,35,,False,0,biolog
+CPJRRXSHAYUTGL-UHFFFAOYSA-N,3-methyl-3-butenol,C=C(C)CCO,alcohol_carbonyl,55,,False,1,fitness_browser
+CUOKHACJLGPRHD-BXXZVTAOSA-N,"D-Ribono-1,4-Lactone",O=C1OC(CO)C(O)C1O,polyol,12,O=C1CCCO1,True,1,biolog
+CWKLZLBVOJRSOM-UHFFFAOYSA-N,Methyl Pyruvate,COC(=O)C(C)=O,alcohol_carbonyl,30,,False,1,biolog
+CXISPYVYMQWFLE-VKHMYHEASA-N,L-Alanyl-Glycine,CC(N)C(=O)NCC(=O)O,amine_amide,36,,False,1,biolog
+CXMXRPHRNRROMY-UHFFFAOYSA-N,Sebacic Acid,O=C(O)CCCCCCCCC(=O)O,carboxylic_acid,44,,False,0,biolog
+CZMRCDWAGMRECN-UGDNZRGBSA-N,Sucrose,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,polyol,9,C1CCC(OC2CCCO2)OC1,True,0,biolog
+DCXYFEDJOCDNAF-REOHCLBHSA-N,L-Asparagine | L-asparagine,NC(=O)CC(N)C(=O)O,amino_acid,35,,False,1,both
+DLFVBJFMPXGRIB-UHFFFAOYSA-N,Acetamide,CC(N)=O,amine_amide,29,,False,0,biolog
+DLRVVLDZNNYCBX-LIZSDCNHSA-N,Gentiobiose,OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(COC2CCCCO2)OC1,True,0,biolog
+DLRVVLDZNNYCBX-ZZFZYMBESA-N,D-Melibiose,OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(COC2CCCCO2)OC1,True,0,biolog
+DRTQHJPVMGBUCF-XVFCMESISA-N,Uridine,O=c1ccn(C2OC(CO)C(O)C2O)c(=O)[nH]1,nucleoside,8,O=c1ccn(C2CCCO2)c(=O)[nH]1,True,1,biolog
+DSLZVSRJTYRBFB-DUHBMQHGSA-N,Mucic Acid,O=C(O)C(O)C(O)C(O)C(O)C(=O)O,carboxylic_acid,33,,False,1,biolog
+DSLZVSRJTYRBFB-LLEIAEIESA-N,D-Saccharic Acid,O=C(O)C(O)C(O)C(O)C(O)C(=O)O,carboxylic_acid,33,,False,1,biolog
+DZGWFCGJZKJUFP-UHFFFAOYSA-N,Tyramine,NCCc1ccc(O)cc1,aromatic,22,c1ccccc1,True,0,biolog
+FBPFZTCFMRRESA-GUCUJZIJSA-N,Dulcitol,OCC(O)C(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+FBPFZTCFMRRESA-JGWLITMVSA-N,D-Sorbitol,OCC(O)C(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+FBPFZTCFMRRESA-KVTDHHQDSA-N,D-Mannitol,OCC(O)C(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+FBUKVWPVBMHYJY-UHFFFAOYSA-N,nonanoic,CCCCCCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+FERIUCNNQQJTOY-UHFFFAOYSA-M,butyrate,CCCC(=O)[O-],carboxylic_acid,38,,False,1,fitness_browser
+FERIUCNNQQJTOY-UHFFFAOYSA-N,Butyric Acid,CCCC(=O)O,carboxylic_acid,44,,False,1,biolog
+FEWJPZIEWOKRBE-JCYAYHJZSA-N,L-Tartaric Acid,O=C(O)C(O)C(O)C(=O)O,carboxylic_acid,33,,False,0,biolog
+FEWJPZIEWOKRBE-LWMBPPNESA-N,D-Tartaric Acid,O=C(O)C(O)C(O)C(=O)O,carboxylic_acid,33,,False,0,biolog
+FEWJPZIEWOKRBE-XIXRPRMCSA-N,m-Tartaric Acid,O=C(O)C(O)C(O)C(=O)O,carboxylic_acid,33,,False,0,biolog
+FGMPLJWBKKVCDB-BYPYZUCNSA-N,Hydroxy-L-Proline | hydroxy-L-proline,O=C(O)C1CCCN1O,carboxylic_acid,18,C1CCNC1,True,1,both
+FJKROLUGYXJWQN-UHFFFAOYSA-N,4-Hydroxy Benzoic Acid,O=C(O)c1ccc(O)cc1,aromatic,26,c1ccccc1,True,1,biolog
+FLDFNEBHEXLZRX-DLQNOBSRSA-N,Inulin,OCC1OC(OC2(COC3(COC4(CO)OC(CO)C(O)C4O)OC(CO)C(O)C3O)OC(CO)C(O)C2O)C(O)C(O)C1O,polyol,9,C1CCC(OC2(COC3(COC4CCCO4)CCCO3)CCCO2)OC1,True,0,biolog
+FUZZWVXGSFPDMH-UHFFFAOYSA-N,Caproic Acid | hexanoic acid,CCCCCC(=O)O,carboxylic_acid,44,,False,1,both
+FVMDYYGIDFPZAX-UHFFFAOYSA-N,m-Hydroxy Phenyl Acetic Acid,O=C(O)Cc1cccc(O)c1,aromatic,25,c1ccccc1,True,0,biolog
+FYGDTMLNYKFZSV-DZOUCCHMSA-N,Maltotriose,OCC1OC(OC2C(CO)OC(OC3C(CO)OC(O)C(O)C3O)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(OC2CCC(OC3CCCOC3)OC2)OC1,True,0,biolog
+GFFGJBXGBJISGV-UHFFFAOYSA-N,Adenine,Nc1ncnc2nc[nH]c12,nucleoside,3,c1ncc2[nH]cnc2n1,True,1,fitness_browser
+GHVNFZFCNZKVNT-UHFFFAOYSA-N,Capric Acid | decanoic acid,CCCCCCCCCC(=O)O,carboxylic_acid,44,,False,1,both
+GKUQBELMWYQKKJ-UHFFFAOYSA-N,Sedoheptulosan,OCC12OCC(O1)C(O)C(O)C2O,polyol,14,C1CC2COC(C1)O2,True,0,biolog
+GSXOAOHZAIYLCY-HSUXUTPPSA-N,D-Fructose-6-Phosphate,O=C(CO)C(O)C(O)C(O)COP(=O)(O)O,phosphate,46,,False,0,biolog
+GUBGYTABKSRVRQ-QKKXKWKRSA-N,α-D-Lactose,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(OC2CCCOC2)OC1,True,0,biolog
+GUBGYTABKSRVRQ-QRZGKKJRSA-N,D-Cellobiose,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(OC2CCCOC2)OC1,True,0,biolog
+GUBGYTABKSRVRQ-QUYVBRFLSA-N,Maltose,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(OC2CCCOC2)OC1,True,0,biolog
+GZCGUPFRVQAUEE-BGPJRJDNSA-N,ß-D-Allose,O=CC(O)C(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+GZCGUPFRVQAUEE-KCDKBNATSA-N,D-Galactose,O=CC(O)C(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+GZCGUPFRVQAUEE-KVTDHHQDSA-N,D-Mannose,O=CC(O)C(O)C(O)C(O)CO,sugar,48,,False,1,biolog
+GZCGUPFRVQAUEE-SLPGGIOYSA-N,α-D-Glucose | glucose,O=CC(O)C(O)C(O)C(O)CO,sugar,48,,False,1,both
+GZCGUPFRVQAUEE-VANKVMQKSA-N,L-Glucose,O=CC(O)C(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+HDTRYLNUVZCQOY-LIZSDCNHSA-N,D-Trehalose,OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O,polyol,9,C1CCC(OC2CCCCO2)OC1,True,0,biolog
+HEBKCHPVOIAQTA-IMJSIDKUSA-N,L-Arabitol,OCC(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+HEBKCHPVOIAQTA-QWWZWVQMSA-N,D-Arabitol,OCC(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+HEBKCHPVOIAQTA-SCDXWVJYSA-N,Xylitol,OCC(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+HEBKCHPVOIAQTA-ZXFHETKHSA-N,Adonitol,OCC(O)C(O)C(O)CO,polyol,48,,False,0,biolog
+HEVPOMZWTZQALZ-XZBKPIIZSA-N,3-Methyl Glucose,CC(O)(C(O)C=O)C(O)C(O)CO,sugar,49,,False,0,biolog
+HHLFWLYXYJOTON-UHFFFAOYSA-N,Glyoxylic Acid,O=CC(=O)O,carboxylic_acid,27,,False,0,biolog
+HMCUNCSRFXXUOR-YHCGEDBISA-L,Chondroitin Sulfate C,CC(=O)NC1C(O)OC(COS(=O)(=O)[O-])C(O)C1OC1OC(C(=O)[O-])C(O)C(O)C1O,sulfur_species,11,C1CCC(OC2CCOCC2)OC1,True,0,biolog
+HNDVDQJCIGZPNO-YFKPBYRVSA-N,L-Histidine | L-histidine,NC(Cc1c[nH]cn1)C(=O)O,aromatic,37,c1c[nH]cn1,True,1,both
+HNEGQIOMVPPMNR-IHWYPQMZSA-N,citraconic acid,CC(=CC(=O)O)C(=O)O,carboxylic_acid,28,,False,0,biolog
+HNJBEVLQSNELDL-UHFFFAOYSA-N,Butyrolactam,O=C1CCCN1,amine_amide,16,O=C1CCCN1,True,1,fitness_browser
+HOVAGTYPODGVJG-PZRMXXKTSA-N,α-Methyl-D-Galactoside,COC1OC(CO)C(O)C(O)C1O,polyol,9,C1CCOCC1,True,0,biolog
+HOVAGTYPODGVJG-VEIUFWFVSA-N,α-Methyl-D-Mannoside,COC1OC(CO)C(O)C(O)C1O,polyol,9,C1CCOCC1,True,0,biolog
+HOVAGTYPODGVJG-WLDMJGECSA-N,α-Methyl-D-Glucoside,COC1OC(CO)C(O)C(O)C1O,polyol,9,C1CCOCC1,True,0,biolog
+HOVAGTYPODGVJG-XUUWZHRGSA-N,β-Methyl-D-Glucoside,COC1OC(CO)C(O)C(O)C1O,polyol,9,C1CCOCC1,True,0,biolog
+HQMLIDZJXVVKCW-REOHCLBHSA-N,L-Alaninamide,CC(N)C(N)=O,amine_amide,36,,False,0,biolog
+HXEACLLIILLPRG-UHFFFAOYSA-N,L-pipecolic acid,O=C(O)C1CCCCN1,amino_acid,19,C1CCNCC1,True,1,fitness_browser
+HZAXFHJVJLSVMW-UHFFFAOYSA-N,Ethanolamine,NCCO,amine_amide,5,,False,1,fitness_browser
+IAJILQKETJEXLJ-QTBDOELSSA-N,D-Glucuronic Acid,O=CC(O)C(O)C(O)C(O)C(=O)O,sugar,33,,False,1,biolog
+IAJILQKETJEXLJ-RSJOWCBRSA-N,D-Galacturonic Acid | d-galacturonic acid,O=CC(O)C(O)C(O)C(O)C(=O)O,sugar,33,,False,1,both
+IEFJWDNGDZAYNZ-BYPYZUCNSA-N,Glycyl-L-Glutamic Acid,NCC(=O)NC(CCC(=O)O)C(=O)O,amine_amide,42,,False,1,biolog
+IJFXRHURBJZNAO-UHFFFAOYSA-N,3-hydroxybenzoic acid,O=C(O)c1cccc(O)c1,aromatic,26,c1ccccc1,True,1,fitness_browser
+IMLGFCBIORERST-SQOUGZDYSA-N,D-Glucose-1-Phosphate,O=C(OP(=O)(O)O)C(O)C(O)C(O)C(O)CO,phosphate,48,,False,0,biolog
+IQFYYKKMVGJFEH-XLPZGREQSA-N,Thymidine,Cc1cn(C2CC(O)C(CO)O2)c(=O)[nH]c1=O,nucleoside,8,O=c1ccn(C2CCCO2)c(=O)[nH]1,True,0,biolog
+ISAKRJDGNUQOIC-UHFFFAOYSA-N,uracil,O=c1cc[nH]c(=O)[nH]1,nucleoside,1,O=c1cc[nH]c(=O)[nH]1,True,1,fitness_browser
+IZSRJDGCGRAUAR-MROZADKFSA-N,5-Keto-D-Gluconic Acid,O=C(O)C(O)C(O)C(O)C(=O)CO,sugar,48,,False,0,biolog
+JBKVHLHDHHXQEQ-UHFFFAOYSA-N,Caprolactam,O=C1CCCCCN1,amine_amide,16,O=C1CCCCCN1,True,1,fitness_browser
+JCQLYHFGKNRPGE-FCVZTGTOSA-N,Lactulose,OCC1OC(OC2C(CO)OC(O)(CO)C2O)C(O)C(O)C1O,sugar,9,C1CCC(OC2CCOC2)OC1,True,0,biolog
+JCZPMGDSEAFWDY-SQOUGZDYSA-N,Glucronamide,NC(=O)C(O)C(O)C(O)C(O)CO,amine_amide,48,,False,0,biolog
+JDRMYOQETPMYQX-UHFFFAOYSA-M,Mono Methyl Succinate,COC(=O)CCC(=O)[O-],carboxylic_acid,38,,False,0,biolog
+JDVPQXZIJDEHAN-UHFFFAOYSA-N,Succinamic Acid,NC(=O)CCC(=O)O,amine_amide,44,,False,0,biolog
+JJMDCOVWQOJGCB-UHFFFAOYSA-N,5-Aminovaleric,NCCCCC(=O)O,amine_amide,44,,False,1,fitness_browser
+JNIQBPHJIAOMQU-FSIIMWSLSA-N,ß-Methyl-D-Glucuronic Acid,CC(=O)C(O)C(O)C(O)C(O)C(=O)O,carboxylic_acid,33,,False,0,biolog
+JOOXCMJARBKPKM-UHFFFAOYSA-N,Levulinic acid,CC(=O)CCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+JVQYSWDUAOAHFM-UHFFFAOYSA-N,3-methyl-2-oxopentanoic acid,CCC(C)C(=O)C(=O)O,carboxylic_acid,39,,False,1,fitness_browser
+JVTAAEKCZFNVCJ-REOHCLBHSA-N,L-Lactic Acid,CC(O)C(=O)O,carboxylic_acid,31,,False,1,biolog
+JXXCENBLGFBQJM-RGMNGODLSA-N,Carnitine Hydrochloride,C[N+](C)(C)CC(O)CC(=O)O.[Cl-],amine_amide,34,,False,1,fitness_browser
+KDVFRMMRZOCFLS-UHFFFAOYSA-N,α-Keto-Valeric Acid,CCCC(=O)C(=O)O,carboxylic_acid,40,,False,0,biolog
+KDXKERNSBIXSRK-RXMQYKEDSA-N,D-lysine,NCCCCC(N)C(=O)O,amino_acid,35,,False,1,fitness_browser
+KDXKERNSBIXSRK-YFKPBYRVSA-N,L-Lysine | L-lysine,NCCCCC(N)C(=O)O,amino_acid,35,,False,1,both
+KDYFGRWQOYBRFD-UHFFFAOYSA-L,succinate,O=C([O-])CCC(=O)[O-],carboxylic_acid,38,,False,1,fitness_browser
+KDYFGRWQOYBRFD-UHFFFAOYSA-N,Succinic Acid,O=C(O)CCC(=O)O,carboxylic_acid,44,,False,1,biolog
+KIDHWZJUCRJVML-UHFFFAOYSA-N,Putrescine,NCCCCN,amine_amide,4,,False,1,biolog
+KPGXRSRHYNQIFN-UHFFFAOYSA-N,α-Keto-Glutaric Acid,O=C(O)CCC(=O)C(=O)O,carboxylic_acid,44,,False,0,biolog
+KQTIIICEAUMSDG-UHFFFAOYSA-N,Tricarballylic Acid,O=C(O)CC(CC(=O)O)C(=O)O,carboxylic_acid,34,,False,0,biolog
+KRKNYBCHXYNGOX-UHFFFAOYSA-N,Citric Acid,O=C(O)CC(O)(CC(=O)O)C(=O)O,carboxylic_acid,41,,False,1,biolog
+KSEBMYQBYZTDHS-UHFFFAOYSA-N,ferulic acid,COc1cc(C=CC(=O)O)ccc1O,aromatic,24,c1ccccc1,True,1,fitness_browser
+KWIUHFFTVRNATP-UHFFFAOYSA-N,Betaine,C[N+](C)(C)CC(=O)[O-],amine_amide,38,,False,1,fitness_browser
+KZNQNBZMBZJQJO-YFKPBYRVSA-N,Glycyl-L-Proline,NCC(=O)N1CCCC1C(=O)O,amine_amide,18,C1CCNC1,True,0,biolog
+KZSNJWFQEVHDMF-BYPYZUCNSA-N,L-Valine | L-valine,CC(C)C(N)C(=O)O,amino_acid,36,,False,1,both
+LCTONWCANYUPML-UHFFFAOYSA-N,Pyruvic Acid,CC(=O)C(=O)O,carboxylic_acid,29,,False,1,biolog
+LFQSCWFLJHTTHZ-UHFFFAOYSA-N,ethanol,CCO,alcohol_carbonyl,52,,False,1,fitness_browser
+LMRVFVDBBWZLJM-KZCQQNKXSA-N,Stachyose,OCC1OC(OCC2OC(OC3C(OC4(CO)OC(CO)C(O)C4O)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,polyol,9,C1CCC(OCC2CCCC(OC3CCCOC3OC3CCCO3)O2)OC1,True,0,biolog
+LPEKGGXMPWTOCB-GSVOUGTGSA-N,D-Lactic Acid Methyl Ester,COC(=O)C(C)O,alcohol_carbonyl,31,,False,0,biolog
+LRHPLDYGYMQRHN-UHFFFAOYSA-N,butanol,CCCCO,alcohol_carbonyl,54,,False,1,fitness_browser
+LVHBHZANLOWSRM-UHFFFAOYSA-N,Itaconic Acid,C=C(CC(=O)O)C(=O)O,carboxylic_acid,43,,False,0,biolog
+MNWFXJYAOYHMED-UHFFFAOYSA-N,heptanoic acid,CCCCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+MSWZFWKMSRAUBD-IVMDWMLBSA-N,D-Glucosamine,NC1C(O)OC(CO)C(O)C1O,amine_amide,10,C1CCOCC1,True,0,biolog
+MTCFGRXMJLQNBG-REOHCLBHSA-N,L-Serine | L-serine,NC(CO)C(=O)O,amino_acid,35,,False,1,both
+MTCFGRXMJLQNBG-UWTATZPHSA-N,D-Serine,NC(CO)C(=O)O,amino_acid,35,,False,0,biolog
+MUBZPKHOEPUJKR-UHFFFAOYSA-N,Oxalic Acid,O=C(O)C(=O)O,carboxylic_acid,29,,False,0,biolog
+MUPFEKGTMRGPLJ-BQCSWRFHSA-N,D-Raffinose,OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,polyol,9,C1CCC(OCC2CCCC(OC3CCCO3)O2)OC1,True,0,biolog
+MUUBPEHTAPZMCA-RQPDCMAESA-N,Melibionic Acid,O=C(O)C(O)C(O)C(O)C(O)COC1OC(CO)C(O)C(O)C1O,carboxylic_acid,9,C1CCOCC1,True,0,biolog
+MWOOGOJBHIARFG-UHFFFAOYSA-N,vanillin,COc1cc(C=O)ccc1O,aromatic,24,c1ccccc1,True,1,fitness_browser
+NAQMVNRVTILPCV-UHFFFAOYSA-N,"1,6-Hexanediamine",NCCCCCCN,amine_amide,4,,False,1,fitness_browser
+NGFMICBWJRZIBI-UJPOAAIJSA-N,Salicin,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,aromatic,9,c1ccc(OC2CCCCO2)cc1,True,0,biolog
+NGSWKAQJJWESNS-UHFFFAOYSA-N,p-coumaric,O=C(O)C=Cc1ccc(O)cc1,aromatic,24,c1ccccc1,True,1,fitness_browser
+NQPDZGIKBAWPEJ-UHFFFAOYSA-N,valeric,CCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+ODHCTXKNWHHXJC-VKHMYHEASA-N,L-Pyroglutamic Acid | L-pyroglutamic acid,O=C1CCC(C(=O)O)N1,amino_acid,19,O=C1CCCN1,True,1,both
+ODKSFYDXXFIFQN-BYPYZUCNSA-N,L-Arginine | L-arginine,N=C(N)NCCCC(N)C(=O)O,amino_acid,35,,False,1,both
+OFOBLEOULBTSOW-UHFFFAOYSA-N,Malonic Acid,O=C(O)CC(=O)O,carboxylic_acid,43,,False,0,biolog
+OIRDTQYFTABQOQ-KQYNXXCUSA-N,Adenosine,Nc1ncnc2c1ncn2C1OC(CO)C(O)C1O,nucleoside,7,c1ncc2ncn(C3CCCO3)c2n1,True,1,biolog
+OLXZPDWKRNYJJZ-RRKCRQDMSA-N,2-Deoxy Adenosine,Nc1ncnc2c1ncn2C1CC(O)C(CO)O1,nucleoside,7,c1ncc2ncn(C3CCCO3)c2n1,True,0,biolog
+ONIBWKKTOPOVIA-BYPYZUCNSA-N,L-Proline | L-proline,O=C(O)C1CCCN1,amino_acid,19,C1CCNC1,True,1,both
+OPTASPLRGRRNAP-UHFFFAOYSA-N,Cytosine,Nc1cc[nH]c(=O)n1,aromatic,2,O=c1nccc[nH]1,True,1,fitness_browser
+OQEBBZSWEGYTPG-UHFFFAOYSA-N,3-aminobutyric,CC(N)CC(=O)O,amine_amide,36,,False,1,fitness_browser
+OVRNDRQMDRJTHS-KEWYIRBNSA-N,N-Acetyl-D-Galactosamine,CC(=O)NC1C(O)OC(CO)C(O)C1O,amine_amide,10,C1CCOCC1,True,0,biolog
+OVRNDRQMDRJTHS-RTRLPJTCSA-N,N-Acetyl-D-Glucosamine | N-Acetyl-D-Glucosaminitol,CC(=O)NC1C(O)OC(CO)C(O)C1O,amine_amide,10,C1CCOCC1,True,0,biolog
+OVRNDRQMDRJTHS-ZTVVOAFPSA-N,N-Acetyl-ß-D-Mannosamine,CC(=O)NC1C(O)OC(CO)C(O)C1O,amine_amide,10,C1CCOCC1,True,0,biolog
+OWBTYPJTUOEWEK-UHFFFAOYSA-N,"2,3-Butanediol",CC(O)C(C)O,polyol,32,,False,0,biolog
+PEDCQBHIVMGVHV-UHFFFAOYSA-N,Glycerol,OCC(O)CO,polyol,50,,False,1,biolog
+PHIQHXFUZVPYII-UHFFFAOYSA-O,"D,L-Carnitine",C[N+](C)(C)CC(O)CC(=O)O,amine_amide,34,,False,1,biolog
+PHTQWCKDNZKARW-UHFFFAOYSA-N,3-methyl-1-butanol,CC(C)CCO,alcohol_carbonyl,51,,False,1,fitness_browser
+PLQJHTCOCUREQD-XZBKPIIZSA-N,ß-Methyl-D-Galactoside,COC1O[C](C)C(O)C(O)C1O,polyol,6,[CH]1CCCCO1,True,0,biolog
+PNNNRSAQSRJVSB-BXKVDMCESA-N,L-Rhamnose,CC(O)C(O)C(O)C(O)C=O,sugar,47,,False,0,biolog
+PNNNRSAQSRJVSB-DPYQTVNSSA-N,D-Fucose,CC(O)C(O)C(O)C(O)C=O,sugar,47,,False,0,biolog
+PNNNRSAQSRJVSB-KCDKBNATSA-N,L-Fucose,CC(O)C(O)C(O)C(O)C=O,sugar,47,,False,0,biolog
+POULHZVOKOAJMA-UHFFFAOYSA-N,Lauric acid,CCCCCCCCCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+PUMZXCBVHLCWQG-UHFFFAOYSA-N,"D,L-Octopamine",Cl.NCC(O)c1ccc(O)cc1,aromatic,23,c1ccccc1,True,0,biolog
+PUPZLCDOIYMWBV-UHFFFAOYSA-N,"1,3-butandiol",CC(O)CCO,polyol,51,,False,1,fitness_browser
+PVNIIMVLHYAWGP-UHFFFAOYSA-N,nicotinic acid,O=C(O)c1cccnc1,aromatic,26,c1ccncc1,True,1,fitness_browser
+PVXPPJIGRGXGCY-IPFGBZKGSA-N,Palatinose,OCC1OC(OCC2OC(O)(CO)C(O)C2O)C(O)C(O)C1O,sugar,9,C1CCC(OCC2CCCO2)OC1,True,0,biolog
+PYMYPHUHKUWMLA-LMVFSUKVSA-N,D-Ribose,O=CC(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+PYMYPHUHKUWMLA-VAYJURFESA-N,L-Arabinose,O=CC(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+PYMYPHUHKUWMLA-VPENINKCSA-N,D-Xylose,O=CC(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+PYMYPHUHKUWMLA-WDCZJNDASA-N,D-Arabinose,O=CC(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+PYMYPHUHKUWMLA-YUPRTTJUSA-N,L-Lyxose,O=CC(O)C(O)C(O)CO,sugar,48,,False,0,biolog
+QCHPKSFMDHPSNR-UHFFFAOYSA-N,DL-3-Aminoisobutyric,CC(CN)C(=O)O,amine_amide,36,,False,1,fitness_browser
+QHKABHOOEWYVLI-UHFFFAOYSA-N,3-methyl-2-oxobutanoic acid,CC(C)C(=O)C(=O)O,carboxylic_acid,39,,False,1,fitness_browser
+QNAYBMKLOCPYGJ-REOHCLBHSA-N,L-Alanine | L-alanine,CC(N)C(=O)O,amino_acid,36,,False,1,both
+QNAYBMKLOCPYGJ-UWTATZPHSA-N,D-Alanine,CC(N)C(=O)O,amino_acid,36,,False,1,both
+QPRQEDXDYOZYLA-UHFFFAOYSA-N,2-methyl-1-butanol,CCC(C)CO,alcohol_carbonyl,52,,False,1,fitness_browser
+QQWGVQWAEANRTK-UHFFFAOYSA-N,Bromo Succinic Acid,O=C(O)CC(Br)C(=O)O,carboxylic_acid,34,,False,0,biolog
+QSJXEFYPDANLFS-UHFFFAOYSA-N,"2,3-Butanedione",CC(=O)C(C)=O,alcohol_carbonyl,29,,False,0,biolog
+QTBSBXVTEAMEQO-UHFFFAOYSA-M,acetate,CC(=O)[O-],carboxylic_acid,29,,False,1,fitness_browser
+QTBSBXVTEAMEQO-UHFFFAOYSA-N,Acetic Acid,CC(=O)O,carboxylic_acid,29,,False,1,biolog
+QWCKQJZIFLGMSD-UHFFFAOYSA-N,DL-2-Aminobutyric,CCC(N)C(=O)O,amino_acid,35,,False,1,fitness_browser
+QWIZNVHXZXRPDR-WSCXOGSTSA-N,D-Melezitose,OCC1OC(OC2C(O)C(CO)OC2(CO)OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O,polyol,9,C1CCC(OC2CCOC2OC2CCCCO2)OC1,True,0,biolog
+REKYPYSUBKSCAT-UHFFFAOYSA-M,3-hydroxyvalerate,CCC(O)CC(=O)[O-],carboxylic_acid,38,,False,1,fitness_browser
+RFMMMVDNIPUKGG-YFKPBYRVSA-N,N-Acetyl-L-Glutamic Acid,CC(=O)NC(CCC(=O)O)C(=O)O,amine_amide,42,,False,0,biolog
+RGHNJXZEOKUKBD-SQOUGZDYSA-N,D-Gluconic Acid,O=C(O)C(O)C(O)C(O)C(O)CO,carboxylic_acid,48,,False,1,biolog
+ROWKJAVDOGWPAT-UHFFFAOYSA-N,3-Hydroxy-2-Butanone,CC(=O)C(C)O,alcohol_carbonyl,31,,False,0,biolog
+SCCPDJAQCXWPTF-VKHMYHEASA-N,Glycyl-L-Aspartic Acid,NCC(=O)NC(CC(=O)O)C(=O)O,amine_amide,42,,False,0,biolog
+SEWFWJUQVJHATO-PUVWEJBASA-N,Turanose,OCC1OC(OC2C(O)C(O)COC2(O)CO)C(O)C(O)C1O,sugar,9,C1CCC(OC2CCCOC2)OC1,True,0,biolog
+SLXKOJJOQWFEFD-UHFFFAOYSA-N,6-aminocaproic,NCCCCCC(=O)O,amine_amide,44,,False,1,fitness_browser
+SNDPXSYFESPGGJ-UHFFFAOYSA-N,δ-Amino Valeric Acid,CCCC(N)C(=O)O,amino_acid,35,,False,1,biolog
+SQVRNKJHWKZAKO-LUWBGTNYSA-N,N-Acetyl-Neuraminic Acid,CC(=O)NC1C(O)CC(O)(C(=O)O)OC1C(O)C(O)CO,amine_amide,21,C1CCOCC1,True,0,biolog
+SXZYCXMUPBBULW-AIHAYLRMSA-N,D-Galactonic Acid-γ-Lactone,O=C1OC(C(O)CO)C(O)C1O,polyol,12,O=C1CCCO1,True,0,biolog
+SXZYCXMUPBBULW-NEEWWZBLSA-N,L-Galactonic Acid-γ-Lactone,O=C1OC(C(O)CO)C(O)C1O,polyol,12,O=C1CCCO1,True,1,biolog
+TUHVEAJXIMEOSA-UHFFFAOYSA-N,4-Guanidinobutyric,NC(N)=NCCCC(=O)O,amine_amide,44,,False,1,fitness_browser
+TUNFSRHWOTWDNC-UHFFFAOYSA-N,myristic,CCCCCCCCCCCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+TYEYBOSBBBHJIV-UHFFFAOYSA-N,α-Keto-Butyric Acid,CCC(=O)C(=O)O,carboxylic_acid,40,,False,0,biolog
+UCMIRNVEIXFBKS-UHFFFAOYSA-N,Beta-alanine,NCCC(=O)O,amine_amide,44,,False,1,fitness_browser
+UFYKDFXCZBTLOO-TXICZTDVSA-N,D-Glucosaminic Acid,NC(C(=O)O)C(O)C(O)C(O)CO,amino_acid,48,,False,0,biolog
+UGQMRVRMYYASKQ-KQYNXXCUSA-N,Inosine,OCC1OC(n2cnc3c(O)ncnc32)C(O)C1O,nucleoside,7,c1ncc2ncn(C3CCCO3)c2n1,True,1,biolog
+UKAUYVFTDYCKQA-VKHMYHEASA-N,L-Homoserine,NC(CCO)C(=O)O,amino_acid,35,,False,0,biolog
+ULBTUVJTXULMLP-UHFFFAOYSA-N,butyl stearate,CCCCCCCCCCCCCCCCCC(=O)OCCCC,alcohol_carbonyl,45,,False,1,fitness_browser
+UNXHWFMMPAWVPI-QWWZWVQMSA-N,i-Erythritol,OCC(O)C(O)CO,polyol,48,,False,0,biolog
+UOQFZGVGGMHGEE-UHFFFAOYSA-N,Dihydroxy Acetone,CC(=O)C(O)O,alcohol_carbonyl,31,,False,0,biolog
+VFRROHXSMXFLSN-SLPGGIOYSA-N,D-Glucose-6-Phosphate,O=CC(O)C(O)C(O)C(O)COP(=O)(O)O,phosphate,46,,False,0,biolog
+VHRGRCVQAFMJIZ-UHFFFAOYSA-N,Cadaverine,NCCCCCN,amine_amide,4,,False,1,fitness_browser
+VQHSOMBJVWLPSR-BNWWXUGXSA-N,Maltitol,OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,polyol,9,C1CCOCC1,True,0,biolog
+VQHSOMBJVWLPSR-UHFFFAOYSA-N,Lactitol,OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,polyol,9,C1CCOCC1,True,0,biolog
+VZCYOOQTPOCHFL-OWOJBTEDSA-N,Fumaric Acid,O=C(O)C=CC(=O)O,carboxylic_acid,27,,False,1,biolog
+WDJHALXBUFZDSR-UHFFFAOYSA-N,Acetoacetic Acid,CC(=O)CC(=O)O,carboxylic_acid,43,,False,0,biolog
+WERYXYBDKMZEQL-UHFFFAOYSA-N,"1,4-butandiol",OCCCCO,alcohol_carbonyl,54,,False,1,fitness_browser
+WHUUTDBJXJRKMK-VKHMYHEASA-N,L-Glutamic Acid | L-glutamic acid,NC(CCC(=O)O)C(=O)O,amino_acid,35,,False,1,both
+WJRBRSLFGCUECM-UHFFFAOYSA-N,hydantoin,O=C1CNC(=O)N1,amine_amide,17,O=C1CNC(=O)N1,True,1,fitness_browser
+WKOLLVMJNQIZCI-UHFFFAOYSA-N,vanillic acid,COc1cc(C(=O)O)ccc1O,aromatic,26,c1ccccc1,True,1,fitness_browser
+WLJVXDMOQOGPHL-UHFFFAOYSA-N,phenylacetic,O=C(O)Cc1ccccc1,aromatic,25,c1ccccc1,True,1,fitness_browser
+WPYMKLBDIGXBTP-UHFFFAOYSA-N,benzoic acid,O=C(O)c1ccccc1,aromatic,26,c1ccccc1,True,1,fitness_browser
+WSWCOQWTEOXDQX-MQQKCMAXSA-N,Sorbic Acid,CC=CC=CC(=O)O,carboxylic_acid,27,,False,0,biolog
+WWZKQHOCKIZLMA-UHFFFAOYSA-N,octanoic,CCCCCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+XBDQKXXYIPTUBI-UHFFFAOYSA-M,propionate,CCC(=O)[O-],carboxylic_acid,38,,False,1,fitness_browser
+XBDQKXXYIPTUBI-UHFFFAOYSA-N,Propionic Acid,CCC(=O)O,carboxylic_acid,43,,False,1,biolog
+XFTRTWQBIOMVPK-UHFFFAOYSA-N,Citramalic Acid,CC(O)(CC(=O)O)C(=O)O,carboxylic_acid,41,,False,0,biolog
+XQXPVVBIMDBYFF-UHFFFAOYSA-N,p-Hydroxy Phenyl Acetic Acid,O=C(O)Cc1ccc(O)cc1,aromatic,25,c1ccccc1,True,0,biolog
+XSQUKJJJFZCRTK-UHFFFAOYSA-N,urea,NC(N)=O,amine_amide,29,,False,1,fitness_browser
+XUCIJNAGGSZNQT-JHSLDZJXSA-N,Amygdalin,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,aromatic,9,c1ccc(COC2CCCC(COC3CCCCO3)O2)cc1,True,0,biolog
+XUJNEKJLAYXESH-REOHCLBHSA-N,L-cysteine,NC(CS)C(=O)O,sulfur_species,35,,False,1,fitness_browser
+XUWHAWMETYGRKB-UHFFFAOYSA-N,Valerolactam,O=C1CCCCN1,amine_amide,16,O=C1CCCCN1,True,1,fitness_browser
+YGSDEFSMJLZEOE-UHFFFAOYSA-N,2-Hydroxy Benzoic Acid,O=C(O)c1ccccc1O,aromatic,26,c1ccccc1,True,0,biolog
+YQUVCSBJEUQKSH-UHFFFAOYSA-N,protocatechuic acid,O=C(O)c1ccc(O)c(O)c1,aromatic,26,c1ccccc1,True,1,fitness_browser
+YROAMQYSUQOLTM-UHFFFAOYSA-N,Oxalomalic Acid,O=C(O)CC(O)(C(=O)O)C(=O)C(=O)O,carboxylic_acid,41,,False,0,biolog
+ZBDGHWFPLXXWRD-JGWLITMVSA-N,ß-Methyl-D-Xyloside,COC1OCC(O)C(O)C1O,polyol,6,C1CCOCC1,True,0,biolog
+ZDXPYRJPNDTMRX-VKHMYHEASA-N,L-Glutamine | L-glutamine,NC(=O)CCC(N)C(=O)O,amino_acid,35,,False,1,both
+ZQPPMHVWECSIRJ-KTKRTIGZSA-N,oleic,CCCCCCCCC=CCCCCCCCC(=O)O,carboxylic_acid,44,,False,1,fitness_browser
+ZTTRCZJSZGZSTB-DFWVXENVSA-N,3-O-ß-D-Galactopyranosyl-D-Arabinose,O=CC(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)CO,polyol,9,C1CCOCC1,True,0,biolog

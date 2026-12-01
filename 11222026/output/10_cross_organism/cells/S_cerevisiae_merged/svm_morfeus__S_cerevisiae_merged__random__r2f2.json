@@ -1,0 +1,30 @@
+{
+ "selected": {
+  "svc__C": 22.49905321732753,
+  "svc__gamma": 0.0009141939356783085
+ },
+ "inner_auroc": 0.7309854497354497,
+ "n_configs": 20,
+ "probability": "Platt sigmoid, grouped inner folds",
+ "cell": "svm_morfeus__S_cerevisiae_merged__random__r2f2",
+ "model": "svm_morfeus",
+ "dataset": "S_cerevisiae_merged",
+ "split_type": "random",
+ "repeat": 2,
+ "fold": 2,
+ "n_train": 213,
+ "n_test": 53,
+ "n_left_out_no_descriptors": 5,
+ "features": 39,
+ "inner_seed": 30232,
+ "outer_auroc": 0.6068111455108359,
+ "smoke": false,
+ "producer_sha256": "22e6d9e526bf057e3db85b8125becf1ec68ead6a2cef2e2889c461fa531bb607",
+ "spec002_sha256": "388da8b01865b13fd0efe00ec802371483ae873c6859fe697316bb2c5486c62f",
+ "data_sha256": "7b3ed9d5e947305fa22a89afee284c65f806cd07fe92024834f1c16a5123a7ff",
+ "descriptors_sha256": "66bbe650121cf944e7591b0b16fe5ead4d10a44b4185e327273f17dd53eaa866",
+ "wall_seconds": 0.7,
+ "files": {
+  "oof.csv": "e79ce9f2973636e886363b2bfc19cee006dd674267fd67792718abb1f68e09eb"
+ }
+}

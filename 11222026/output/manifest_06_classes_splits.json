@@ -1,0 +1,34 @@
+{
+  "step": "06_classes_splits",
+  "written_utc": "2026-11-30T02:43:01+00:00",
+  "producer_sha256": "54ebddfa935b25913e9caf5d957eab73c53d1db0821daa9cb3b9a3438587a01c",
+  "inputs": {
+    "input/analysis_table.csv": "7c808b5064d4ad1e779a3251ad165062c55b6b69a0ec19858043901fe5a8017f",
+    "input/upstream/annotations_putida.csv": "658813212ad15d1b1ce06b28aa7d2debf340406079f090ea308b23dc2ffee296",
+    "input/upstream/splits_manifest.json": "f06cc516741a940eb6503a7c9f0afcb6f3baf8e75284af69f87c2a8eeff1d776",
+    "input/upstream/dataset_combined.csv": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052",
+    "input/upstream/splits_combined_tanimoto_cluster.csv": "993c4f919ebc445c085dad8406fd4ea3f3440fe61528b35d3867f815a6e4c963",
+    "input/upstream/splits_combined_random.csv": "f5e4ce0445ba7b860334231ac351bd37a4494f459a2ed03f031e750c466be325",
+    "input/upstream/splits_combined_class_holdout.csv": "b8e0b12e579095241f191d15ff0642ce120b79f2c7406d426e31b60a03111ce0"
+  },
+  "outputs": {
+    "input/classes_clusters.csv": "7d0f0b5427adaaf46a8469034c202029fec00096c71b01f5d7859c8ce4a8dc66",
+    "input/folds.csv": "95cf8123d7c8db9c4d6948bcd2c454a2a9770cd1e4ecc0121d889515baddd34e",
+    "output/tables/split_summary.csv": "df2cf700364aacd17d5c9c9c14eda855f2bb9dd7b3eb82e368cc65de11bfbf46",
+    "output/tables/class_summary.csv": "46ea3f99fbdd65e756d3d19ac3e539a230b4328032d032a4e5549a279c6f457c"
+  },
+  "split_names": {
+    "grouped": "tanimoto_cluster",
+    "random": "random",
+    "loco": "class_holdout"
+  },
+  "repeat_seeds": [
+    20261011,
+    20261012,
+    20261013,
+    20261014,
+    20261015
+  ],
+  "evidence_group_is_model_feature": false,
+  "similarity": "ECFP4 counts, 2048, achiral, MinMax; nearest training neighbour per test compound"
+}

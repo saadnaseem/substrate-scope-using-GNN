@@ -1,0 +1,141 @@
+{
+ "step": "09_cross_organism_data",
+ "written_utc": "2026-11-30T06:06:03+00:00",
+ "producer_sha256": "2809cb82018191bd6560d3a9a3cf783aff9b80adcc4f50873a28d6f25c0017e6",
+ "inputs": {
+  "input/upstream/cross_organism/Ecoli_substrate_utilization.xlsx": "664b74fb4cb66a71f17fb4936374a12ea105b61ddcd273d07a32d0c29f73f879",
+  "input/upstream/cross_organism/Nissle_TableS2.xlsx": "3c05ff0e8d40e745943f92effc72d77f16f59875b621217d93c30e6ee14f555b",
+  "input/upstream/cross_organism/dataset_carbon_only.csv": "22abf62082229ff277fad46e18ff99f74f543cba00877286a9346c541f92e22a",
+  "input/upstream/cross_organism/dataset_merged_as_published.csv": "008663b7a0c9edbda975ddde0cb21aa5dfb83b0f11817b9967f486954bd9e842",
+  "input/upstream/cross_organism/labels_sacc.csv": "93fce8a9b1b56c45756fa27f762bdcd80e8a23bb810b5d3308893fb016d557da"
+ },
+ "outputs": {
+  "input/cross_organism/S_cerevisiae_merged.csv": "7b3ed9d5e947305fa22a89afee284c65f806cd07fe92024834f1c16a5123a7ff",
+  "input/cross_organism/S_cerevisiae_carbon.csv": "82db35db5438dc7b6c733b31b65d89de9b5962f5b93f9fe455692994932d7942",
+  "input/cross_organism/E_coli_merged.csv": "9e14fc1ad1e3d2e6d98e1d21cb98934ccdf02583ec4928850461e8c2e6aac638",
+  "input/cross_organism/E_coli_carbon.csv": "f7e10e98fc33be9e7a08303c3855a0f5d2e4fa3e7f599a658a588f65d3b4d423",
+  "output/tables/cross_organism_datasets.csv": "e87bd816051586526c75cc9cae14e2e02ced07dc40f3ece05b6b6d2598fa766f"
+ },
+ "seeds": [
+  20261011,
+  20261012,
+  20261013,
+  20261014,
+  20261015
+ ],
+ "cluster_distance": 0.65,
+ "ecoli_alignment_qc": {
+  "rows": 286,
+  "name_exact_after_normalising": 272,
+  "name_mismatches": [
+   {
+    "row_id": "22",
+    "compound_name": "Formic Acid",
+    "plate": "PM1",
+    "well": "B10",
+    "s2_name": "Sodium Formate"
+   },
+   {
+    "row_id": "33",
+    "compound_name": "Œ±-D-Glucose",
+    "plate": "PM1",
+    "well": "C09",
+    "s2_name": "D-Glucose"
+   },
+   {
+    "row_id": "34",
+    "compound_name": "Maltose",
+    "plate": "PM1",
+    "well": "C10",
+    "s2_name": "D-Maltose"
+   },
+   {
+    "row_id": "127",
+    "compound_name": "3-Methylglucose",
+    "plate": "PM2",
+    "well": "C08",
+    "s2_name": "3-O-Methyl-D-Glucose"
+   },
+   {
+    "row_id": "130",
+    "compound_name": "Œ≤-Methyl-D-Xyloside",
+    "plate": "PM2",
+    "well": "C11",
+    "s2_name": "β-Methyl-D-Xylopyranoside"
+   },
+   {
+    "row_id": "147",
+    "compound_name": "D,L-Citramalic Acid",
+    "plate": "PM2",
+    "well": "E04",
+    "s2_name": "D-Citramalic Acid"
+   },
+   {
+    "row_id": "175",
+    "compound_name": "Hydroxy-L-Proline",
+    "plate": "PM2",
+    "well": "G08",
+    "s2_name": "L-Hydroxyproline"
+   },
+   {
+    "row_id": "185",
+    "compound_name": "Sec-Butylamine",
+    "plate": "PM2",
+    "well": "H06",
+    "s2_name": "Butylamine [sec]"
+   },
+   {
+    "row_id": "190",
+    "compound_name": "2,3-Butanone",
+    "plate": "PM2",
+    "well": "H11",
+    "s2_name": "2,3-Butanedione"
+   },
+   {
+    "row_id": "227",
+    "compound_name": "N-Acetyl-D,L-Glutamic Acid",
+    "plate": "PM3",
+    "well": "D01",
+    "s2_name": "N-Acetyl-L-Glutamic Acid"
+   },
+   {
+    "row_id": "251",
+    "compound_name": "N-Acetyl-D-Mannosamine",
+    "plate": "PM3",
+    "well": "F01",
+    "s2_name": "N-Acetyl-β-D-Mannosamine"
+   },
+   {
+    "row_id": "269",
+    "compound_name": "D,L-Œ±-Amino-N-Butyric Acid",
+    "plate": "PM3",
+    "well": "G07",
+    "s2_name": "D,L-α-Amino-Butyric Acid"
+   },
+   {
+    "row_id": "273",
+    "compound_name": "Œ¥-Amino-N-Valeric Acid",
+    "plate": "PM3",
+    "well": "G11",
+    "s2_name": "δ-Amino-Valeric Acid"
+   },
+   {
+    "row_id": "274",
+    "compound_name": "Œ±-Amino-N-Valeric Acid",
+    "plate": "PM3",
+    "well": "G12",
+    "s2_name": "L-Norvaline"
+   }
+  ],
+  "label_agreement_with_TableS2_Nissle": 286,
+  "label_mismatches": [],
+  "structure_corrections": [
+   {
+    "plate": "PM2",
+    "well": "H11",
+    "smiles": "CC(=O)C(C)=O",
+    "reason": "well is 2,3-Butanedione (Table S2); the activity table's '2,3-Butanone' was resolved to butanone CC(=O)CC"
+   }
+  ]
+ }
+}

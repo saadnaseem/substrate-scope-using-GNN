@@ -1,0 +1,47 @@
+{
+ "cell": "graph__combined__tanimoto_cluster__r4f4",
+ "arm": "chemprop_graph",
+ "variant": "combined",
+ "split_type": "grouped",
+ "repeat": 4,
+ "fold": 4,
+ "n_outer_train": 182,
+ "n_inner_train": 151,
+ "n_inner_val": 31,
+ "n_test": 44,
+ "selected_config": {
+  "depth": 3,
+  "ffn_num_layers": 3,
+  "dropout": 0.0,
+  "hidden_size": 400
+ },
+ "selected_inner_val_auroc": 0.8289473684210527,
+ "config_at_boundary": {
+  "depth": false,
+  "ffn_num_layers": true,
+  "dropout": true,
+  "hidden_size": false
+ },
+ "n_trials": 20,
+ "n_startup": 10,
+ "ensemble_size": 5,
+ "epochs": 30,
+ "seed": 0,
+ "pytorch_seed_final": 4540,
+ "pytorch_seed_trials": "4040+trial",
+ "inner_seed": 31435,
+ "class_balance": false,
+ "cuda": false,
+ "outer_test_auroc": 0.8041666666666667,
+ "wall_seconds": 246.5,
+ "upstream_split": "tanimoto_cluster",
+ "outer_auroc": 0.8041666666666667,
+ "smoke": false,
+ "local_archive": "<HOME>/gnn_runs/11222026/chemprop/archive/graph__combined__tanimoto_cluster__r4f4",
+ "harness_sha256": "883035df03dd47a8205af1bd2c6c5f7e7054494abd13e3baaecf238eb7600db6",
+ "files": {
+  "oof.csv": "603491864526e0d478dc23bb4268b89fc818432d8a9f2656fb6326e449fee5b1",
+  "preds_full.csv": "a3e49ddb601209516d9a14f69c7ac928ff51eb12d4c4d2a6279809419f4547c0",
+  "hyperopt_trials.csv": "94c7914c8b3a96d869c63e0adf9ae7a5b83b54aa8060da4c100f9327b67c1c1a"
+ }
+}

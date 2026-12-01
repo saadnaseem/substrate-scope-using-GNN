@@ -1,0 +1,32 @@
+{
+ "selected": {
+  "n_estimators": 500,
+  "min_samples_leaf": 1,
+  "max_features": "sqrt",
+  "max_depth": 20,
+  "class_weight": null
+ },
+ "inner_auroc": 0.5961188811188811,
+ "n_configs": 20,
+ "cell": "rf_morfeus__E_coli_carbon__grouped__r4f4",
+ "model": "rf_morfeus",
+ "dataset": "E_coli_carbon",
+ "split_type": "grouped",
+ "repeat": 4,
+ "fold": 4,
+ "n_train": 123,
+ "n_test": 26,
+ "n_left_out_no_descriptors": 0,
+ "features": 39,
+ "inner_seed": 30434,
+ "outer_auroc": 0.7875000000000001,
+ "smoke": false,
+ "producer_sha256": "22e6d9e526bf057e3db85b8125becf1ec68ead6a2cef2e2889c461fa531bb607",
+ "spec002_sha256": "388da8b01865b13fd0efe00ec802371483ae873c6859fe697316bb2c5486c62f",
+ "data_sha256": "f7e10e98fc33be9e7a08303c3855a0f5d2e4fa3e7f599a658a588f65d3b4d423",
+ "descriptors_sha256": "66bbe650121cf944e7591b0b16fe5ead4d10a44b4185e327273f17dd53eaa866",
+ "wall_seconds": 44.2,
+ "files": {
+  "oof.csv": "0917ba64aa136391c0ff2ea16bb9842564428e46ead63077ee60f7adfb7f7a89"
+ }
+}

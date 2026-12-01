@@ -1,0 +1,9 @@
+dataset,organism,view,split,n,positives,prevalence,conflicts_dropped,n_groups,single_label_test_folds,nn_tanimoto_mean,frac_nn_ge_07,frac_nn_eq_1,categories
+S_cerevisiae_merged,S_cerevisiae,merged,random,271,99,0.3653,25,259,0,0.508,0.1203,0.0,"{""Carbon"": 121, ""Phosphorus_Sulfur"": 81, ""Nitrogen"": 54, ""Carbon;Nitrogen"": 14, ""Nitrogen;Phosphorus_Sulfur"": 1}"
+S_cerevisiae_merged,S_cerevisiae,merged,grouped,271,99,0.3653,25,110,0,0.3804,0.0,0.0,"{""Carbon"": 121, ""Phosphorus_Sulfur"": 81, ""Nitrogen"": 54, ""Carbon;Nitrogen"": 14, ""Nitrogen;Phosphorus_Sulfur"": 1}"
+S_cerevisiae_carbon,S_cerevisiae,carbon,random,156,20,0.1282,3,146,0,0.5375,0.1474,0.0,"{""Carbon"": 156}"
+S_cerevisiae_carbon,S_cerevisiae,carbon,grouped,156,20,0.1282,3,51,0,0.3903,0.0,0.0,"{""Carbon"": 156}"
+E_coli_merged,E_coli,merged,random,182,86,0.4725,28,172,0,0.5457,0.1846,0.022,"{""Carbon"": 113, ""Nitrogen"": 48, ""Carbon;Nitrogen"": 21}"
+E_coli_merged,E_coli,merged,grouped,182,86,0.4725,28,67,0,0.3927,0.0,0.0,"{""Carbon"": 113, ""Nitrogen"": 48, ""Carbon;Nitrogen"": 21}"
+E_coli_carbon,E_coli,carbon,random,149,64,0.4295,12,141,0,0.5582,0.2054,0.0255,"{""Carbon"": 149}"
+E_coli_carbon,E_coli,carbon,grouped,149,64,0.4295,12,49,0,0.3903,0.0,0.0,"{""Carbon"": 149}"

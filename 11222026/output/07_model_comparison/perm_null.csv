@@ -1,0 +1,8 @@
+arm,split_type,shuffle_scope,statistic,observed,n_shuffles,null_mean,null_sd,null_q95,null_max,p,tuning_inside_shuffle,source
+svm_morfeus,random,all,"mean outer-fold AUROC, repeat 0",0.751,20,0.4737,0.0584,0.5878,0.5895,0.0476,True,this run
+svm_morfeus,grouped,all,"mean outer-fold AUROC, repeat 0",0.6899,20,0.4885,0.075,0.5782,0.5949,0.0476,True,this run
+rf_morfeus,random,all,"mean outer-fold AUROC, repeat 0",0.7973,20,0.4888,0.055,0.582,0.5942,0.0476,True,this run
+rf_morfeus,grouped,all,"mean outer-fold AUROC, repeat 0",0.6828,20,0.4982,0.0691,0.5963,0.6171,0.0476,True,this run
+automl_morfeus,random,all,"mean outer-fold AUROC, repeat 0",0.7781,20,0.4873,0.0445,0.5604,0.5704,0.0476,True,this run
+automl_morfeus,grouped,all,"mean outer-fold AUROC, repeat 0",0.6839,20,0.4918,0.0686,0.5836,0.5904,0.0476,True,this run
+chemprop_rdkit,random,all,"mean outer-fold AUROC, repeat 0",0.8386,50,0.4916,0.0529,0.5794,,0.0196,False,"upstream spec 031 (hyperparameters fixed per fold, not re-searched)"

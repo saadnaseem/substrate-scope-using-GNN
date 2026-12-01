@@ -1,0 +1,48 @@
+{
+ "cell": "rdkit__E_coli_merged__grouped__r4f0",
+ "arm": "rdkit",
+ "variant": "E_coli_merged",
+ "split_type": "grouped",
+ "repeat": 4,
+ "fold": 0,
+ "n_outer_train": 145,
+ "n_inner_train": 115,
+ "n_inner_val": 30,
+ "n_test": 37,
+ "selected_config": {
+  "depth": 5,
+  "ffn_num_layers": 3,
+  "dropout": 0.15,
+  "hidden_size": 600
+ },
+ "selected_inner_val_auroc": 0.7777777777777778,
+ "config_at_boundary": {
+  "depth": false,
+  "ffn_num_layers": true,
+  "dropout": false,
+  "hidden_size": true
+ },
+ "n_trials": 20,
+ "n_startup": 10,
+ "ensemble_size": 5,
+ "epochs": 30,
+ "seed": 0,
+ "pytorch_seed_final": 4500,
+ "pytorch_seed_trials": "4000+trial",
+ "inner_seed": 31431,
+ "class_balance": false,
+ "cuda": false,
+ "outer_test_auroc": 0.6911764705882353,
+ "wall_seconds": 353.7,
+ "dataset": "E_coli_merged",
+ "outer_auroc": 0.6911764705882353,
+ "smoke": false,
+ "local_archive": "<HOME>/gnn_runs/11222026/cross_organism_chemprop/archive/rdkit__E_coli_merged__grouped__r4f0",
+ "harness_sha256": "883035df03dd47a8205af1bd2c6c5f7e7054494abd13e3baaecf238eb7600db6",
+ "data_sha256": "9e14fc1ad1e3d2e6d98e1d21cb98934ccdf02583ec4928850461e8c2e6aac638",
+ "files": {
+  "oof.csv": "67e25f603c7f1e89e629da0a3b130afdc0a7deed0b6589c26f2d47c5560f767b",
+  "preds_full.csv": "f8d0910551f04cd26956a4396dbdda437c3c6c8502d2cc0b8d538eb8f63c30d7",
+  "hyperopt_trials.csv": "edab4d87234abbb8a6ef49fb8df3da18682995b6e3a4fed1a2be3e856ca34ce4"
+ }
+}

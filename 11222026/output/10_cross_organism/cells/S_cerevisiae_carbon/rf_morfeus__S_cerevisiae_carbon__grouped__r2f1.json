@@ -1,0 +1,32 @@
+{
+ "selected": {
+  "n_estimators": 300,
+  "min_samples_leaf": 2,
+  "max_features": 0.3,
+  "max_depth": null,
+  "class_weight": null
+ },
+ "inner_auroc": 0.7876105778279692,
+ "n_configs": 20,
+ "cell": "rf_morfeus__S_cerevisiae_carbon__grouped__r2f1",
+ "model": "rf_morfeus",
+ "dataset": "S_cerevisiae_carbon",
+ "split_type": "grouped",
+ "repeat": 2,
+ "fold": 1,
+ "n_train": 124,
+ "n_test": 32,
+ "n_left_out_no_descriptors": 0,
+ "features": 39,
+ "inner_seed": 30231,
+ "outer_auroc": 0.4358974358974359,
+ "smoke": false,
+ "producer_sha256": "22e6d9e526bf057e3db85b8125becf1ec68ead6a2cef2e2889c461fa531bb607",
+ "spec002_sha256": "388da8b01865b13fd0efe00ec802371483ae873c6859fe697316bb2c5486c62f",
+ "data_sha256": "82db35db5438dc7b6c733b31b65d89de9b5962f5b93f9fe455692994932d7942",
+ "descriptors_sha256": "66bbe650121cf944e7591b0b16fe5ead4d10a44b4185e327273f17dd53eaa866",
+ "wall_seconds": 37.9,
+ "files": {
+  "oof.csv": "9413f995abcace3ed51748759211083282ae7636737f5a1eb6260e7129de1b0a"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "step": "05_fig_tsne",
+  "run_utc": "2026-11-29T23:23:43+00:00",
+  "producer": {
+    "path": "analysis/05_fig_tsne_three_panel.py",
+    "sha256": "d5bea5b72ea7f2c8168f5737c9193b1e44d5d611c14e6fc8de6950c002bd2316"
+  },
+  "inputs": {
+    "output/02_chemical_space/embedding_coordinates.csv": "d32f33d28cb6c23a528c0858b8827321ef305c2ef7d9962071832c5b9f6e9178"
+  },
+  "outputs": {
+    "output/02_chemical_space/fig_tsne_three_panel.png": "158b67fd140e81a53dda5210bc384ec4a13234c90859ec18d0bbe6b71f0e8aef",
+    "output/02_chemical_space/fig_tsne_three_panel.pdf": "342df231ca0f6011c661c46bfdce8680d5674c09548cfdbc977fc8d0106bfc14"
+  },
+  "note": "Redraw from step-02 coordinates; 180 mm wide, 7-10 pt text."
+}

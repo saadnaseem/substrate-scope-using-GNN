@@ -1,0 +1,20 @@
+smiles_canonical,inchikey,species_smiles,reason,S_cerevisiae_merged,S_cerevisiae_carbon,E_coli_merged,E_coli_carbon
+O=C1Nc2c[nH]c(=O)n1c2=O,AYQADVJHSNUYSJ-UHFFFAOYSA-N,O=C1Nc2c[nH]c(=O)n1c2=O,RuntimeError: ETKDGv3 embedding produced no conformer,True,False,False,False
+NC1=NC(=O)n2cnc(c2N)N1,BGBRSUMVSBGLJG-UHFFFAOYSA-N,NC1=[NH+]C(=O)n2cnc(c2N)N1,RuntimeError: ETKDGv3 embedding produced no conformer,True,False,False,False
+O=[S]([O-])([O-])SSS(=O)(=O)[O-],BQATUDBVRUAEKK-UHFFFAOYSA-M,O=[S](O)(O)SSS(=O)(=O)O,"RuntimeError: no usable xTB conformer (not converged=0, topology changed=4)",True,False,False,False
+O=P([O-])([O-])[O-],NBIIXXVUZAFLBC-UHFFFAOYSA-K,O=P([O-])([O-])O,"RuntimeError: xtb calculation failed. Error:
+########################################################################
+[ERROR] Program stopped due to fatal error
+-3- Calculation terminated
+-2- xtb_calculator_singlepoint: Electronic structure method terminated
+-1- scf: Self consistent charge iterator did not converge
+########################################################################
+",True,False,False,False
+O=P([O-])(O)OP(=O)([O-])O,XPPKVPWEQAFLFU-UHFFFAOYSA-L,O=P([O-])([O-])OP(=O)([O-])[O-],"RuntimeError: xtb calculation failed. Error:
+########################################################################
+[ERROR] Program stopped due to fatal error
+-3- Calculation terminated
+-2- xtb_calculator_singlepoint: Electronic structure method terminated
+-1- scf: Self consistent charge iterator did not converge
+########################################################################
+",True,False,False,False

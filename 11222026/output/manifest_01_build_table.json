@@ -1,0 +1,67 @@
+{
+  "step": "01_build_table",
+  "written_utc": "2026-11-29T18:44:38+00:00",
+  "producer_sha256": "e5f343ad4f8208e018338f64ab91eea926e1bbdd1d978b8423e8a0ffc4bd46ad",
+  "inputs": {
+    "input/upstream/dataset_combined.csv": "fd853094d0e1d528f36b6edd8476f8b468c061d3fa24b33d1affc386335f7052",
+    "input/upstream/descriptors_morfeus_v2.csv": "74b678239d3f554677fc80f144f863d6c3332eac28a27e844179427f052a5fb4"
+  },
+  "outputs": {
+    "input/analysis_table.csv": "7c808b5064d4ad1e779a3251ad165062c55b6b69a0ec19858043901fe5a8017f"
+  },
+  "rows": 226,
+  "columns": 44,
+  "grow": 112,
+  "no_grow": 114,
+  "evidence_group": {
+    "biolog": 146,
+    "fitness_browser": 60,
+    "both": 20
+  },
+  "descriptor_columns": [
+    "sasa_area",
+    "sasa_volume",
+    "disp_area",
+    "disp_volume",
+    "disp_p_int",
+    "disp_p_max",
+    "disp_p_min",
+    "buried_volume_frac",
+    "xtb_homo_ev",
+    "xtb_lumo_ev",
+    "xtb_gap_ev",
+    "xtb_ip_ev",
+    "xtb_ea_ev",
+    "xtb_electrophilicity",
+    "xtb_nucleophilicity",
+    "xtb_electrofugality",
+    "xtb_nucleofugality",
+    "xtb_dipole_debye"
+  ],
+  "sd_columns": [
+    "sasa_area_sd",
+    "sasa_volume_sd",
+    "disp_area_sd",
+    "disp_volume_sd",
+    "disp_p_int_sd",
+    "disp_p_max_sd",
+    "disp_p_min_sd",
+    "buried_volume_frac_sd",
+    "xtb_homo_ev_sd",
+    "xtb_lumo_ev_sd",
+    "xtb_gap_ev_sd",
+    "xtb_ip_ev_sd",
+    "xtb_ea_ev_sd",
+    "xtb_electrophilicity_sd",
+    "xtb_nucleophilicity_sd",
+    "xtb_electrofugality_sd",
+    "xtb_nucleofugality_sd",
+    "xtb_dipole_debye_sd"
+  ],
+  "charge_columns": [
+    "net_charge",
+    "is_zwitterion",
+    "n_charged_atoms"
+  ],
+  "unused_descriptor_rows": 7
+}
